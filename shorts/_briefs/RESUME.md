@@ -26,3 +26,8 @@ Already scheduled: tape-wiggle (9 Dec), lights-door (10 Dec), usb-holes (11 Dec)
 - **Drafts without the GPU:** `ANGLE=swiftshader CHROME_PROFILE=0 SPP=3 W=270 node engine/tools/snap.js shorts/<slug> <times>` takes about 5 s a still
   on the CPU. `CUDA_VISIBLE_DEVICES=-1` does the same for the voice (about 10 min).
 - **GitHub:** https://github.com/zed6991/jet-spiral (public) gets clean snapshots without the old commit history, which holds private emails.
+
+## can-dome finished (12 Dec 2026, evening)
+Rendered: `shorts/can-dome/out/can-dome.mp4` and `can-dome_1440.mp4` (36.4 s, 60 fps). check, layout and qc: 0 FAIL. Not uploaded or scheduled.
+First word "See" was timed by hand from the waveform (0.19-0.43 s); re-running `align` will undo that.
+Next topics: pitches in `2026-12-12-viral-research.md`, waiting for the owner's pick.
