@@ -1,0 +1,58 @@
+{
+ "hook_title": "Brazil Election & Yemen War",
+ "stories": [
+  {
+   "headline": "Brazil's presidential election heads to a run-off between incumbent Lula and right-wing Fl\u00e1vio Bolsonaro, with the final vote scheduled for October 25.",
+   "country": "Brazil",
+   "lon": -51.9253,
+   "lat": -14.235,
+   "facts": [
+    "Fl\u00e1vio Bolsonaro won the first round with 47.03% of the vote.",
+    "Incumbent President Lula da Silva received 45.16% of the vote.",
+    "Neither candidate reached the 50% threshold required for an outright victory.",
+    "The run-off election is scheduled for October 25."
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/ck1l34ed592no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "Yemen's internationally recognized government has announced an all-out war to reclaim territory from the Houthi rebels following recent strikes on Saudi oil facilities.",
+   "country": "Yemen",
+   "lon": 45.4365,
+   "lat": 15.5527,
+   "facts": [
+    "Yemeni President Rashad al-Alimi declared an all-out war against the Houthis.",
+    "The Houthis claimed responsibility for striking Saudi Aramco facilities.",
+    "The Houthis stated these strikes were in response to 50 Saudi-led coalition strikes in 12 hours.",
+    "The Houthis previously seized control of Yemen's coastline, including the Bab al-Mandab Strait."
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cx8dzj9vpp01o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "The United States Federal Bureau of Investigation arrested a woman in California accused of being a Chinese foreign agent who spied on the son of Taiwan's president.",
+   "country": "United States of America",
+   "lon": -118.2437,
+   "lat": 34.0522,
+   "facts": [
+    "The FBI arrested Wanying Zhang, also known as Heather, at Los Angeles International Airport.",
+    "Zhang, 34, was charged with acting as an unregistered foreign agent.",
+    "She allegedly sent photos and videos of Taiwanese President William Lai Ching-te's son to Chinese officials.",
+    "Zhang was arrested before her planned departure to China."
+   ],
+   "link": "https://www.aljazeera.com/news/2026/10/5/fbi-arrests-chinese-foreign-agent-for-spying-on-taiwan-presidents-son?traffic_source=rss"
+  },
+  {
+   "headline": "A Russian lab worker in Siberia has died of a suspected pneumonic plague infection, prompting the United States Centers for Disease Control and Prevention to monitor the situation closely.",
+   "country": "Russia",
+   "lon": 104.2964,
+   "lat": 52.287,
+   "facts": [
+    "A woman working at a Russian anti-plague institute in Irkutsk Oblast died of suspected pneumonic plague.",
+    "The United States State Department confirmed the CDC is monitoring the case.",
+    "Russian authorities initially described the cause of death as pneumonia of unknown origin.",
+    "The governor of the neighboring Buryatia region stated the woman may have died of the plague."
+   ],
+   "link": "https://www.aljazeera.com/news/2026/10/5/russian-lab-worker-dies-of-suspected-plague-in-siberia-us-monitoring-case?traffic_source=rss"
+  }
+ ],
+ "script": "Here's what's happening in the world right now... in under a minute. One. Brazil. The presidential election just went to a run-off. Fl\u00e1vio Bolsonaro won the first round with forty-seven percent of the vote. The current president, Lula, got forty-five percent. Neither got the fifty percent needed to win right now. So they will face each other again on October twenty-fifth. Two. Yemen. The government announced an all-out war. They want to take back land from the Houthis. The Houthis hit Saudi oil sites. They said it was revenge for fifty strikes in twelve hours. Three. United States of America. The FBI arrested a woman in California. She was accused of being a Chinese spy. She allegedly sent photos of the Taiwan president's son to Chinese officials. Four. Russia. A lab worker in Siberia died. It looks like she caught the plague. The United States is watching closely. So from voting in Brazil to war in Yemen, the world is in a state of flux."
+}

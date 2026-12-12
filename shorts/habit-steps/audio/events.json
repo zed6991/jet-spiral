@@ -1,0 +1,613 @@
+{
+ "duration": 52.54,
+ "endHit": 50.54,
+ "drop": 4.893,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.25,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 0.45,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 0.65,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 0.85,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 1.05,
+   "gain": -14
+  },
+  {
+   "kind": "rip",
+   "t": 1.11,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 1.95,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.074,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.194,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.314,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.434,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 4.093,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 4.993,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 9.87,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 10.77,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 8.57,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 11.21,
+   "gain": -11
+  },
+  {
+   "kind": "marker",
+   "t": 13.09,
+   "dur": 0.8,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.593,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 14.786,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 16.55,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 16.95,
+   "gain": -12
+  },
+  {
+   "kind": "marker",
+   "t": 18.63,
+   "dur": 1.9,
+   "gain": -15
+  },
+  {
+   "kind": "type",
+   "t": 21.41,
+   "dur": 1,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 25.37,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.386,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 27.454,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 29.87,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 31.27,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 32.25,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 32.5,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.054,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 35.15,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 35.75,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 36,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 36.25,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 36.5,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 37.59,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 38.29,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 38.54,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 38.79,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 39.21,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 39.56,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 42.75,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 43.15,
+   "gain": -10
+  },
+  {
+   "kind": "rip",
+   "t": 45.13,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.75,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 45.95,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 46.65,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 47.29,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 47.81,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 49.89,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 45.65,
+   "gain": -14
+  },
+  {
+   "kind": "endhit",
+   "t": 50.54
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.593,
+  "finaleAt": 50.54
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.61,
+   "text": "You don't need"
+  },
+  {
+   "s": 0.61,
+   "e": 1.747,
+   "text": "more willpower."
+  },
+  {
+   "s": 1.747,
+   "e": 1.95,
+   "text": "You need a"
+  },
+  {
+   "s": 1.95,
+   "e": 2.8200000000000003,
+   "text": "better system."
+  },
+  {
+   "s": 3.074,
+   "e": 3.993,
+   "text": "Four steps."
+  },
+  {
+   "s": 3.993,
+   "e": 4.893,
+   "text": "Save this."
+  },
+  {
+   "s": 4.893,
+   "e": 5.781,
+   "text": "Step one:"
+  },
+  {
+   "s": 5.781,
+   "e": 6.680000000000001,
+   "text": "shrink it."
+  },
+  {
+   "s": 6.81,
+   "e": 7.29,
+   "text": "Make the habit"
+  },
+  {
+   "s": 7.29,
+   "e": 8.37,
+   "text": "so small it"
+  },
+  {
+   "s": 8.37,
+   "e": 9.739999999999998,
+   "text": "takes two minutes."
+  },
+  {
+   "s": 9.79,
+   "e": 10.43,
+   "text": "Not \"run five"
+  },
+  {
+   "s": 10.43,
+   "e": 11.77,
+   "text": "K.\" Just \"put"
+  },
+  {
+   "s": 11.77,
+   "e": 13.059999999999999,
+   "text": "on your shoes.\""
+  },
+  {
+   "s": 13.09,
+   "e": 13.81,
+   "text": "Starting is the"
+  },
+  {
+   "s": 13.81,
+   "e": 14.686,
+   "text": "hard part."
+  },
+  {
+   "s": 14.686,
+   "e": 15.593,
+   "text": "Step two:"
+  },
+  {
+   "s": 15.593,
+   "e": 16.42,
+   "text": "stack it."
+  },
+  {
+   "s": 16.55,
+   "e": 17.11,
+   "text": "Attach it to"
+  },
+  {
+   "s": 17.11,
+   "e": 17.49,
+   "text": "something you"
+  },
+  {
+   "s": 17.49,
+   "e": 18.63,
+   "text": "already do."
+  },
+  {
+   "s": 18.63,
+   "e": 19.11,
+   "text": "\"After I pour"
+  },
+  {
+   "s": 19.11,
+   "e": 19.99,
+   "text": "my coffee,"
+  },
+  {
+   "s": 19.99,
+   "e": 20.55,
+   "text": "I'll read one"
+  },
+  {
+   "s": 20.55,
+   "e": 21.61,
+   "text": "page.\" Across"
+  },
+  {
+   "s": 21.61,
+   "e": 23.23,
+   "text": "ninety-four studies,"
+  },
+  {
+   "s": 23.23,
+   "e": 24.09,
+   "text": "if-then plans like"
+  },
+  {
+   "s": 24.09,
+   "e": 24.57,
+   "text": "this had a"
+  },
+  {
+   "s": 24.57,
+   "e": 25.29,
+   "text": "medium-to-large"
+  },
+  {
+   "s": 25.29,
+   "e": 26.19,
+   "text": "effect on actually"
+  },
+  {
+   "s": 26.19,
+   "e": 27.354,
+   "text": "following through."
+  },
+  {
+   "s": 27.354,
+   "e": 28.221,
+   "text": "Step three:"
+  },
+  {
+   "s": 28.221,
+   "e": 29.22,
+   "text": "make it obvious."
+  },
+  {
+   "s": 29.287,
+   "e": 29.61,
+   "text": "Put the book"
+  },
+  {
+   "s": 29.61,
+   "e": 30.548,
+   "text": "on your pillow."
+  },
+  {
+   "s": 30.548,
+   "e": 31.13,
+   "text": "The shoes by"
+  },
+  {
+   "s": 31.13,
+   "e": 31.89,
+   "text": "the door."
+  },
+  {
+   "s": 31.89,
+   "e": 32.39,
+   "text": "Let your room"
+  },
+  {
+   "s": 32.39,
+   "e": 33.25,
+   "text": "remind you,"
+  },
+  {
+   "s": 33.25,
+   "e": 33.81,
+   "text": "so your memory"
+  },
+  {
+   "s": 33.81,
+   "e": 35.05,
+   "text": "doesn't have to."
+  },
+  {
+   "s": 35.05,
+   "e": 35.97,
+   "text": "Step four:"
+  },
+  {
+   "s": 35.97,
+   "e": 37.077,
+   "text": "never miss twice."
+  },
+  {
+   "s": 37.077,
+   "e": 37.89,
+   "text": "Missing once is"
+  },
+  {
+   "s": 37.89,
+   "e": 38.71,
+   "text": "fine."
+  },
+  {
+   "s": 38.71,
+   "e": 39.75,
+   "text": "In one study,"
+  },
+  {
+   "s": 39.75,
+   "e": 40.33,
+   "text": "a single missed"
+  },
+  {
+   "s": 40.33,
+   "e": 41.21,
+   "text": "day didn't hurt"
+  },
+  {
+   "s": 41.21,
+   "e": 42.53,
+   "text": "habit formation."
+  },
+  {
+   "s": 42.53,
+   "e": 43.833,
+   "text": "But miss twice,"
+  },
+  {
+   "s": 43.833,
+   "e": 44.25,
+   "text": "and you're building"
+  },
+  {
+   "s": 44.25,
+   "e": 45.23,
+   "text": "a new habit..."
+  },
+  {
+   "s": 45.23,
+   "e": 45.95,
+   "text": "quitting."
+  },
+  {
+   "s": 45.95,
+   "e": 46.65,
+   "text": "Shrink it."
+  },
+  {
+   "s": 46.65,
+   "e": 47.29,
+   "text": "Stack it."
+  },
+  {
+   "s": 47.29,
+   "e": 47.81,
+   "text": "See it."
+  },
+  {
+   "s": 47.81,
+   "e": 48.95,
+   "text": "Never miss twice."
+  },
+  {
+   "s": 48.95,
+   "e": 49.43,
+   "text": "So which one"
+  },
+  {
+   "s": 49.43,
+   "e": 49.89,
+   "text": "are you starting"
+  },
+  {
+   "s": 49.89,
+   "e": 50.99,
+   "text": "tonight?"
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.42
+  ],
+  [
+   4.593,
+   5.013
+  ],
+  [
+   14.386,
+   14.806
+  ],
+  [
+   27.054,
+   27.474
+  ],
+  [
+   34.75,
+   35.17
+  ],
+  [
+   45.650000000000006,
+   46.07000000000001
+  ]
+ ]
+}

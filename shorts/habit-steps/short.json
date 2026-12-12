@@ -1,0 +1,80 @@
+{
+ "title": "4 Steps to Make Any Habit Stick",
+ "style": "craft",
+ "kit": "habits",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A friendly, energetic, warm young adult male narrator with a clear, upbeat, conversational American voice, like a popular YouTube explainer. Smiling, crisp diction.",
+ "direction": "Upbeat, punchy and friendly, like a favourite teacher sharing a cheat code. Clear pauses between steps, a little emphasis on each step name. End with a warm, curious question.",
+ "tts_seed": 3,
+ "tempo": 1.06,
+ "music": {
+  "engine": "ace",
+  "seed": 808,
+  "file": "audio/music/score.mp3",
+  "drop": "Step one",
+  "drop_fill": true,
+  "seconds": 70,
+  "bpm": 112,
+  "key": "G major",
+  "prompt": "instrumental, playful upbeat acoustic pop, ukulele, hand claps, pizzicato strings, glockenspiel, light bouncy percussion, warm and positive, catchy, modern YouTube explainer music, polished, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 2.0,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start",
+   "sheet": "#f2b134"
+  },
+  {
+   "type": "shrink",
+   "at": "Step one-0.3",
+   "sheet": "#bfe0da",
+   "from": "right"
+  },
+  {
+   "type": "stack",
+   "at": "Step two-0.3",
+   "sheet": "#f8d2c4",
+   "from": "up"
+  },
+  {
+   "type": "obvious",
+   "at": "Step three-0.3",
+   "sheet": "#d9d5f5",
+   "from": "right"
+  },
+  {
+   "type": "twice",
+   "at": "Step four-0.3",
+   "sheet": "#d5e6c8",
+   "from": "down"
+  },
+  {
+   "type": "recap",
+   "at": "Shrink it#2-0.3",
+   "sheet": "#c9a27a",
+   "from": "right"
+  }
+ ],
+ "keywords": [
+  "willpower",
+  "system",
+  "shrink",
+  "stack",
+  "obvious",
+  "twice",
+  "quitting",
+  "tonight"
+ ],
+ "sfx": {
+  "whoosh": "A sheet of paper sliding quickly across a wooden table, papery swish, one-shot",
+  "pin": "A single bright cheerful xylophone ding, one-shot",
+  "stamp": "A small rubber stamp pressed onto paper, soft thump, one-shot",
+  "type": "Papers shuffling and stacking quickly, continuous",
+  "marker": "A felt-tip marker writing quickly on paper, squeaky strokes, continuous",
+  "endhit": "A cheerful upbeat cartoon ta-da sting with xylophone and claps, one-shot"
+ }
+}

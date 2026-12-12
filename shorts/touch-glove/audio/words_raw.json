@@ -1,0 +1,396 @@
+{
+ "text": " Your phone screen can't feel your finger. It feels your electricity. Under the glass is a grid of see-through wires, holding a tiny electric charge. Your body is mostly salty water, so electricity flows through you. When your finger gets close, it pulls a little charge away, and the phone knows exactly where. A wool glove blocks it, so nothing happens. But a sausage? That works. Because your phone screen can't feel your finger. It feels your electricity.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "word": "phone",
+   "start": 0.16,
+   "end": 0.42
+  },
+  {
+   "word": "screen",
+   "start": 0.42,
+   "end": 0.72
+  },
+  {
+   "word": "can't",
+   "start": 0.72,
+   "end": 1.18
+  },
+  {
+   "word": "feel",
+   "start": 1.18,
+   "end": 1.32
+  },
+  {
+   "word": "your",
+   "start": 1.32,
+   "end": 1.5
+  },
+  {
+   "word": "finger.",
+   "start": 1.5,
+   "end": 2.15
+  },
+  {
+   "word": "It",
+   "start": 2.5,
+   "end": 2.56
+  },
+  {
+   "word": "feels",
+   "start": 2.66,
+   "end": 2.76
+  },
+  {
+   "word": "your",
+   "start": 2.76,
+   "end": 2.98
+  },
+  {
+   "word": "electricity.",
+   "start": 2.98,
+   "end": 3.53
+  },
+  {
+   "word": "Under",
+   "start": 4.06,
+   "end": 4.08
+  },
+  {
+   "word": "the",
+   "start": 4.08,
+   "end": 4.22
+  },
+  {
+   "word": "glass",
+   "start": 4.22,
+   "end": 4.44
+  },
+  {
+   "word": "is",
+   "start": 4.44,
+   "end": 4.76
+  },
+  {
+   "word": "a",
+   "start": 4.76,
+   "end": 4.84
+  },
+  {
+   "word": "grid",
+   "start": 4.84,
+   "end": 5.08
+  },
+  {
+   "word": "of",
+   "start": 5.08,
+   "end": 5.26
+  },
+  {
+   "word": "see-through",
+   "start": 5.26,
+   "end": 5.74
+  },
+  {
+   "word": "wires,",
+   "start": 5.74,
+   "end": 6.29
+  },
+  {
+   "word": "holding",
+   "start": 6.8,
+   "end": 6.94
+  },
+  {
+   "word": "a",
+   "start": 6.94,
+   "end": 7.08
+  },
+  {
+   "word": "tiny",
+   "start": 7.08,
+   "end": 7.38
+  },
+  {
+   "word": "electric",
+   "start": 7.38,
+   "end": 7.8
+  },
+  {
+   "word": "charge.",
+   "start": 7.8,
+   "end": 8.55
+  },
+  {
+   "word": "Your",
+   "start": 8.82,
+   "end": 8.9
+  },
+  {
+   "word": "body",
+   "start": 8.9,
+   "end": 9.16
+  },
+  {
+   "word": "is",
+   "start": 9.16,
+   "end": 9.42
+  },
+  {
+   "word": "mostly",
+   "start": 9.42,
+   "end": 9.66
+  },
+  {
+   "word": "salty",
+   "start": 9.66,
+   "end": 10.52
+  },
+  {
+   "word": "water,",
+   "start": 10.52,
+   "end": 11.17
+  },
+  {
+   "word": "so",
+   "start": 11.6,
+   "end": 11.7
+  },
+  {
+   "word": "electricity",
+   "start": 11.7,
+   "end": 12.0
+  },
+  {
+   "word": "flows",
+   "start": 12.0,
+   "end": 12.5
+  },
+  {
+   "word": "through",
+   "start": 12.5,
+   "end": 12.86
+  },
+  {
+   "word": "you.",
+   "start": 12.86,
+   "end": 13.2
+  },
+  {
+   "word": "When",
+   "start": 13.52,
+   "end": 13.58
+  },
+  {
+   "word": "your",
+   "start": 13.58,
+   "end": 13.66
+  },
+  {
+   "word": "finger",
+   "start": 13.66,
+   "end": 13.92
+  },
+  {
+   "word": "gets",
+   "start": 13.92,
+   "end": 14.12
+  },
+  {
+   "word": "close,",
+   "start": 14.12,
+   "end": 14.62
+  },
+  {
+   "word": "it",
+   "start": 14.96,
+   "end": 15.02
+  },
+  {
+   "word": "pulls",
+   "start": 15.06,
+   "end": 15.16
+  },
+  {
+   "word": "a",
+   "start": 15.16,
+   "end": 15.34
+  },
+  {
+   "word": "little",
+   "start": 15.34,
+   "end": 15.5
+  },
+  {
+   "word": "charge",
+   "start": 15.5,
+   "end": 15.76
+  },
+  {
+   "word": "away,",
+   "start": 15.76,
+   "end": 16.21
+  },
+  {
+   "word": "and",
+   "start": 16.52,
+   "end": 16.62
+  },
+  {
+   "word": "the",
+   "start": 16.62,
+   "end": 16.68
+  },
+  {
+   "word": "phone",
+   "start": 16.68,
+   "end": 16.9
+  },
+  {
+   "word": "knows",
+   "start": 16.9,
+   "end": 17.22
+  },
+  {
+   "word": "exactly",
+   "start": 17.22,
+   "end": 17.62
+  },
+  {
+   "word": "where.",
+   "start": 17.62,
+   "end": 18.26
+  },
+  {
+   "word": "A",
+   "start": 18.46,
+   "end": 18.54
+  },
+  {
+   "word": "wool",
+   "start": 18.54,
+   "end": 18.7
+  },
+  {
+   "word": "glove",
+   "start": 18.7,
+   "end": 18.94
+  },
+  {
+   "word": "blocks",
+   "start": 18.94,
+   "end": 19.26
+  },
+  {
+   "word": "it,",
+   "start": 19.26,
+   "end": 19.62
+  },
+  {
+   "word": "so",
+   "start": 19.94,
+   "end": 20.04
+  },
+  {
+   "word": "nothing",
+   "start": 20.04,
+   "end": 20.22
+  },
+  {
+   "word": "happens.",
+   "start": 20.22,
+   "end": 20.78
+  },
+  {
+   "word": "But",
+   "start": 21.16,
+   "end": 21.26
+  },
+  {
+   "word": "a",
+   "start": 21.26,
+   "end": 21.34
+  },
+  {
+   "word": "sausage?",
+   "start": 21.34,
+   "end": 21.59
+  },
+  {
+   "word": "That",
+   "start": 22.18,
+   "end": 22.28
+  },
+  {
+   "word": "works.",
+   "start": 22.28,
+   "end": 22.38
+  },
+  {
+   "word": "Because",
+   "start": 23.06,
+   "end": 23.16
+  },
+  {
+   "word": "your",
+   "start": 23.16,
+   "end": 23.3
+  },
+  {
+   "word": "phone",
+   "start": 23.3,
+   "end": 23.56
+  },
+  {
+   "word": "screen",
+   "start": 23.56,
+   "end": 23.84
+  },
+  {
+   "word": "can't",
+   "start": 23.84,
+   "end": 24.32
+  },
+  {
+   "word": "feel",
+   "start": 24.4,
+   "end": 24.5
+  },
+  {
+   "word": "your",
+   "start": 24.5,
+   "end": 24.74
+  },
+  {
+   "word": "finger.",
+   "start": 24.74,
+   "end": 25.22
+  },
+  {
+   "word": "It",
+   "start": 25.54,
+   "end": 25.56
+  },
+  {
+   "word": "feels",
+   "start": 25.7,
+   "end": 25.8
+  },
+  {
+   "word": "your",
+   "start": 26.04,
+   "end": 26.14
+  },
+  {
+   "word": "electricity.",
+   "start": 26.14,
+   "end": 26.39
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

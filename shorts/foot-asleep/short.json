@@ -1,0 +1,72 @@
+{
+ "title": "Your Foot Doesn't Fall Asleep",
+ "style": "pop",
+ "kit": "foot",
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Myth-busting on the opening, techy and clear on the cable, dramatic on 'can't get through', building energy on 'reboots all at once', reassuring on 'isn't damage', cheeky punchline 'logging back in'.",
+ "tts_seed": 33,
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "tempo": 1.08,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.6
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "cable",
+   "at": "When you-0.1"
+  },
+  {
+   "type": "block",
+   "at": "Squeeze it-0.1"
+  },
+  {
+   "type": "reboot",
+   "at": "Then you-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That fizzing-0.1"
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 6103,
+  "file": "audio/music/score.mp3",
+  "seconds": 50,
+  "bpm": 120,
+  "key": "A minor",
+  "prompt": "instrumental, quirky tech explainer track, bubbly synth arpeggios, glitchy chiptune accents, punchy drums, bouncy bass, playful and energetic, catchy hook, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Fast clean swoosh transition, modern motion graphics, one-shot",
+  "pop": "Bubbly cartoon pop, short and bright, one-shot",
+  "ding": "Bright notification ding, clean bell, one-shot",
+  "stamp": "Punchy deep slam hit with a short boom, motion graphics title impact, one-shot",
+  "tick": "Single crisp clock tick click, one-shot",
+  "riser": "Short rising whoosh build-up, half a second, one-shot",
+  "endhit": "Satisfying final logo hit, warm boom with sparkle, one-shot",
+  "draw": "Quick marker pen squeak drawing a line, one-shot",
+  "buzz": "Wrong answer error buzzer, short, one-shot",
+  "blip": "Tiny digital UI blip, one-shot",
+  "fizz": "Fizzy static crackle like pins and needles, short, one-shot",
+  "zap": "Small electric zap, one-shot",
+  "boot": "Computer startup chime, short and bright, one-shot",
+  "squish": "Soft cartoon squish squeeze, one-shot"
+ }
+}

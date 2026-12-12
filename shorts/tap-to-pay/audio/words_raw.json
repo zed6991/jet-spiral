@@ -1,0 +1,456 @@
+{
+ "text": " When you tap your phone to pay, it never sends your card number. Your phone and the reader talk by radio, only a few centimetres apart. The reader asks: who are you? Your phone answers with a fake stand-in number, called a token... plus a secret code that only works once. A thief who copies it gets nothing. That code is already used up. Your bank checks it and says yes, in about a second. That's why when you tap your phone to pay, it never sends your card number.",
+ "words": [
+  {
+   "word": "When",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "you",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": "tap",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "word": "your",
+   "start": 0.4,
+   "end": 0.54
+  },
+  {
+   "word": "phone",
+   "start": 0.54,
+   "end": 0.74
+  },
+  {
+   "word": "to",
+   "start": 0.74,
+   "end": 0.88
+  },
+  {
+   "word": "pay,",
+   "start": 0.88,
+   "end": 1.23
+  },
+  {
+   "word": "it",
+   "start": 1.5,
+   "end": 1.52
+  },
+  {
+   "word": "never",
+   "start": 1.52,
+   "end": 1.74
+  },
+  {
+   "word": "sends",
+   "start": 1.74,
+   "end": 2.12
+  },
+  {
+   "word": "your",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "word": "card",
+   "start": 2.4,
+   "end": 2.62
+  },
+  {
+   "word": "number.",
+   "start": 2.62,
+   "end": 3.1
+  },
+  {
+   "word": "Your",
+   "start": 3.38,
+   "end": 3.44
+  },
+  {
+   "word": "phone",
+   "start": 3.44,
+   "end": 3.7
+  },
+  {
+   "word": "and",
+   "start": 3.7,
+   "end": 3.94
+  },
+  {
+   "word": "the",
+   "start": 3.94,
+   "end": 4.04
+  },
+  {
+   "word": "reader",
+   "start": 4.04,
+   "end": 4.2
+  },
+  {
+   "word": "talk",
+   "start": 4.2,
+   "end": 4.5
+  },
+  {
+   "word": "by",
+   "start": 4.5,
+   "end": 4.72
+  },
+  {
+   "word": "radio,",
+   "start": 4.72,
+   "end": 5.32
+  },
+  {
+   "word": "only",
+   "start": 5.44,
+   "end": 5.64
+  },
+  {
+   "word": "a",
+   "start": 5.64,
+   "end": 5.76
+  },
+  {
+   "word": "few",
+   "start": 5.76,
+   "end": 5.96
+  },
+  {
+   "word": "centimetres",
+   "start": 5.96,
+   "end": 6.58
+  },
+  {
+   "word": "apart.",
+   "start": 6.58,
+   "end": 6.94
+  },
+  {
+   "word": "The",
+   "start": 7.36,
+   "end": 7.44
+  },
+  {
+   "word": "reader",
+   "start": 7.44,
+   "end": 7.58
+  },
+  {
+   "word": "asks:",
+   "start": 7.58,
+   "end": 7.9
+  },
+  {
+   "word": "who",
+   "start": 8.48,
+   "end": 8.5
+  },
+  {
+   "word": "are",
+   "start": 8.5,
+   "end": 8.64
+  },
+  {
+   "word": "you?",
+   "start": 8.64,
+   "end": 8.9
+  },
+  {
+   "word": "Your",
+   "start": 9.18,
+   "end": 9.28
+  },
+  {
+   "word": "phone",
+   "start": 9.28,
+   "end": 9.5
+  },
+  {
+   "word": "answers",
+   "start": 9.5,
+   "end": 9.84
+  },
+  {
+   "word": "with",
+   "start": 9.84,
+   "end": 10.12
+  },
+  {
+   "word": "a",
+   "start": 10.12,
+   "end": 10.2
+  },
+  {
+   "word": "fake",
+   "start": 10.3,
+   "end": 10.4
+  },
+  {
+   "word": "stand-in",
+   "start": 10.4,
+   "end": 10.96
+  },
+  {
+   "word": "number,",
+   "start": 10.96,
+   "end": 11.38
+  },
+  {
+   "word": "called",
+   "start": 11.46,
+   "end": 11.56
+  },
+  {
+   "word": "a",
+   "start": 11.56,
+   "end": 11.74
+  },
+  {
+   "word": "token...",
+   "start": 11.74,
+   "end": 12.19
+  },
+  {
+   "word": "plus",
+   "start": 12.52,
+   "end": 12.62
+  },
+  {
+   "word": "a",
+   "start": 12.62,
+   "end": 12.88
+  },
+  {
+   "word": "secret",
+   "start": 13.0,
+   "end": 13.12
+  },
+  {
+   "word": "code",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "word": "that",
+   "start": 13.44,
+   "end": 13.74
+  },
+  {
+   "word": "only",
+   "start": 13.74,
+   "end": 13.98
+  },
+  {
+   "word": "works",
+   "start": 13.98,
+   "end": 14.36
+  },
+  {
+   "word": "once.",
+   "start": 14.36,
+   "end": 14.8
+  },
+  {
+   "word": "A",
+   "start": 15.16,
+   "end": 15.32
+  },
+  {
+   "word": "thief",
+   "start": 15.4,
+   "end": 15.5
+  },
+  {
+   "word": "who",
+   "start": 15.5,
+   "end": 15.72
+  },
+  {
+   "word": "copies",
+   "start": 15.72,
+   "end": 16.0
+  },
+  {
+   "word": "it",
+   "start": 16.0,
+   "end": 16.24
+  },
+  {
+   "word": "gets",
+   "start": 16.24,
+   "end": 16.46
+  },
+  {
+   "word": "nothing.",
+   "start": 16.46,
+   "end": 16.8
+  },
+  {
+   "word": "That",
+   "start": 17.3,
+   "end": 17.4
+  },
+  {
+   "word": "code",
+   "start": 17.4,
+   "end": 17.6
+  },
+  {
+   "word": "is",
+   "start": 17.6,
+   "end": 17.76
+  },
+  {
+   "word": "already",
+   "start": 17.76,
+   "end": 17.98
+  },
+  {
+   "word": "used",
+   "start": 17.98,
+   "end": 18.42
+  },
+  {
+   "word": "up.",
+   "start": 18.42,
+   "end": 18.64
+  },
+  {
+   "word": "Your",
+   "start": 18.94,
+   "end": 19.04
+  },
+  {
+   "word": "bank",
+   "start": 19.04,
+   "end": 19.18
+  },
+  {
+   "word": "checks",
+   "start": 19.18,
+   "end": 19.42
+  },
+  {
+   "word": "it",
+   "start": 19.42,
+   "end": 19.64
+  },
+  {
+   "word": "and",
+   "start": 19.64,
+   "end": 19.8
+  },
+  {
+   "word": "says",
+   "start": 19.86,
+   "end": 19.96
+  },
+  {
+   "word": "yes,",
+   "start": 19.96,
+   "end": 20.36
+  },
+  {
+   "word": "in",
+   "start": 20.58,
+   "end": 20.64
+  },
+  {
+   "word": "about",
+   "start": 20.64,
+   "end": 20.84
+  },
+  {
+   "word": "a",
+   "start": 20.84,
+   "end": 20.94
+  },
+  {
+   "word": "second.",
+   "start": 20.94,
+   "end": 21.04
+  },
+  {
+   "word": "That's",
+   "start": 21.72,
+   "end": 21.8
+  },
+  {
+   "word": "why",
+   "start": 21.8,
+   "end": 21.92
+  },
+  {
+   "word": "when",
+   "start": 21.92,
+   "end": 22.12
+  },
+  {
+   "word": "you",
+   "start": 22.12,
+   "end": 22.22
+  },
+  {
+   "word": "tap",
+   "start": 22.22,
+   "end": 22.36
+  },
+  {
+   "word": "your",
+   "start": 22.36,
+   "end": 22.52
+  },
+  {
+   "word": "phone",
+   "start": 22.52,
+   "end": 22.72
+  },
+  {
+   "word": "to",
+   "start": 22.72,
+   "end": 22.86
+  },
+  {
+   "word": "pay,",
+   "start": 22.86,
+   "end": 23.16
+  },
+  {
+   "word": "it",
+   "start": 23.42,
+   "end": 23.46
+  },
+  {
+   "word": "never",
+   "start": 23.46,
+   "end": 23.66
+  },
+  {
+   "word": "sends",
+   "start": 23.66,
+   "end": 24.0
+  },
+  {
+   "word": "your",
+   "start": 24.0,
+   "end": 24.22
+  },
+  {
+   "word": "card",
+   "start": 24.22,
+   "end": 24.44
+  },
+  {
+   "word": "number.",
+   "start": 24.44,
+   "end": 24.68
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

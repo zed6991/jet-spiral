@@ -1,0 +1,84 @@
+{
+ "title": "Why You Procrastinate",
+ "style": "screen",
+ "kit": "procrastinate",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A warm, friendly young adult female narrator with a relaxed, wry, relatable American voice, like a big sister giving honest advice late at night. Natural and conversational.",
+ "direction": "Intimate and wry at the start, like you caught them in the act. Reassuring on 'You're not.' Clear and practical on the two steps. End warm and a little playful.",
+ "tts_seed": 5,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 2300,
+  "file": "audio/music/score.mp3",
+  "drop": "So the fix",
+  "drop_fill": true,
+  "seconds": 70,
+  "bpm": 84,
+  "key": "F major",
+  "prompt": "instrumental, chill lo-fi hip hop beat, late night, mellow rhodes keys, vinyl crackle, soft dusty drums, warm bass, cozy and relaxed, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "tail": 2.0,
+ "scenes": [
+  {
+   "type": "lock",
+   "at": "start"
+  },
+  {
+   "type": "chat",
+   "at": "You think-0.15"
+  },
+  {
+   "type": "relief",
+   "at": "Scroll-0.1"
+  },
+  {
+   "type": "repair",
+   "at": "It's mood-0.1"
+  },
+  {
+   "type": "pressure",
+   "at": "So the fix-0.1"
+  },
+  {
+   "type": "doc",
+   "at": "First-0.1"
+  },
+  {
+   "type": "forgive",
+   "at": "Second-0.1"
+  },
+  {
+   "type": "toggles",
+   "at": "Guilt-0.15"
+  },
+  {
+   "type": "close",
+   "at": "So close-0.1"
+  }
+ ],
+ "keywords": [
+  "forty-seven",
+  "lazy",
+  "feelings",
+  "relief",
+  "repair",
+  "shrink",
+  "ugly",
+  "forgive",
+  "Kindness"
+ ],
+ "sfx": {
+  "pin": "A soft modern phone notification chime, gentle two-tone ding, one-shot",
+  "buzz": "A phone vibrating on a wooden desk, short buzz, one-shot",
+  "slap": "A soft phone screen tap, light click, one-shot",
+  "zip": "A message sent swoosh sound from a phone, soft, one-shot",
+  "type": "Typing on a phone touchscreen keyboard, soft clicks, continuous",
+  "whoosh": "A soft quick swipe whoosh, one-shot",
+  "stamp": "A short soft error thud, muted, one-shot",
+  "endhit": "A warm soft lo-fi chord swell with a gentle chime, one-shot"
+ }
+}

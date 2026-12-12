@@ -1,0 +1,458 @@
+{
+ "duration": 38.84,
+ "endHit": 37.04,
+ "drop": null,
+ "events": [
+  {
+   "kind": "waves",
+   "t": 0.05
+  },
+  {
+   "kind": "riser",
+   "t": 2.79
+  },
+  {
+   "kind": "stamp",
+   "t": 3.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.294
+  },
+  {
+   "kind": "blip",
+   "t": 4.844
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.094
+  },
+  {
+   "kind": "splash",
+   "t": 7.15
+  },
+  {
+   "kind": "thunk",
+   "t": 8.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.504
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.69
+  },
+  {
+   "kind": "blip",
+   "t": 13.19
+  },
+  {
+   "kind": "stamp",
+   "t": 14.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.59
+  },
+  {
+   "kind": "splash",
+   "t": 17.11
+  },
+  {
+   "kind": "blip",
+   "t": 18.87
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.07
+  },
+  {
+   "kind": "splash",
+   "t": 21.03
+  },
+  {
+   "kind": "splash",
+   "t": 21.63,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.53
+  },
+  {
+   "kind": "thunk",
+   "t": 22.93
+  },
+  {
+   "kind": "thunk",
+   "t": 23.43
+  },
+  {
+   "kind": "thunk",
+   "t": 23.83
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.43
+  },
+  {
+   "kind": "boat",
+   "t": 25.29
+  },
+  {
+   "kind": "waves",
+   "t": 25.79,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.43
+  },
+  {
+   "kind": "ding",
+   "t": 27.21
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.95
+  },
+  {
+   "kind": "stamp",
+   "t": 29.39
+  },
+  {
+   "kind": "stamp",
+   "t": 28.39
+  },
+  {
+   "kind": "blip",
+   "t": 31.031
+  },
+  {
+   "kind": "ding",
+   "t": 32.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.631
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.17
+  },
+  {
+   "kind": "ding",
+   "t": 35.83
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.97
+  },
+  {
+   "kind": "endhit",
+   "t": 37.04
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.2940000000000005,
+  "finaleAt": 37.04
+ },
+ "captions": [
+  {
+   "s": 0.41,
+   "e": 1.13,
+   "text": "Why do countries"
+  },
+  {
+   "s": 1.13,
+   "e": 2.25,
+   "text": "trade, even"
+  },
+  {
+   "s": 2.25,
+   "e": 2.95,
+   "text": "when one is"
+  },
+  {
+   "s": 2.95,
+   "e": 3.39,
+   "text": "better at"
+  },
+  {
+   "s": 3.39,
+   "e": 4.39,
+   "text": "everything?"
+  },
+  {
+   "s": 4.394,
+   "e": 4.97,
+   "text": "Picture two"
+  },
+  {
+   "s": 4.97,
+   "e": 5.804,
+   "text": "islands."
+  },
+  {
+   "s": 5.804,
+   "e": 6.51,
+   "text": "Big Island is"
+  },
+  {
+   "s": 6.51,
+   "e": 7.15,
+   "text": "faster at"
+  },
+  {
+   "s": 7.15,
+   "e": 7.98,
+   "text": "catching fish,"
+  },
+  {
+   "s": 8.33,
+   "e": 9.03,
+   "text": "and at picking"
+  },
+  {
+   "s": 9.03,
+   "e": 9.92,
+   "text": "coconuts."
+  },
+  {
+   "s": 9.99,
+   "e": 10.87,
+   "text": "So why would"
+  },
+  {
+   "s": 10.87,
+   "e": 11.89,
+   "text": "it ever trade?"
+  },
+  {
+   "s": 11.89,
+   "e": 12.53,
+   "text": "Because every"
+  },
+  {
+   "s": 12.53,
+   "e": 13.19,
+   "text": "hour spent"
+  },
+  {
+   "s": 13.19,
+   "e": 13.99,
+   "text": "climbing trees"
+  },
+  {
+   "s": 13.99,
+   "e": 14.99,
+   "text": "is an hour"
+  },
+  {
+   "s": 14.99,
+   "e": 15.65,
+   "text": "not spent"
+  },
+  {
+   "s": 15.65,
+   "e": 16.37,
+   "text": "fishing."
+  },
+  {
+   "s": 16.37,
+   "e": 17.01,
+   "text": "Big Island is"
+  },
+  {
+   "s": 17.01,
+   "e": 17.83,
+   "text": "amazing at"
+  },
+  {
+   "s": 17.83,
+   "e": 18.87,
+   "text": "fish, but only"
+  },
+  {
+   "s": 18.87,
+   "e": 19.37,
+   "text": "a little"
+  },
+  {
+   "s": 19.37,
+   "e": 19.89,
+   "text": "better at"
+  },
+  {
+   "s": 19.89,
+   "e": 20.74,
+   "text": "coconuts."
+  },
+  {
+   "s": 20.83,
+   "e": 21.55,
+   "text": "So Big Island"
+  },
+  {
+   "s": 21.55,
+   "e": 22.13,
+   "text": "fishes all"
+  },
+  {
+   "s": 22.13,
+   "e": 22.73,
+   "text": "day."
+  },
+  {
+   "s": 22.73,
+   "e": 23.27,
+   "text": "Small Island"
+  },
+  {
+   "s": 23.27,
+   "e": 23.99,
+   "text": "picks coconuts"
+  },
+  {
+   "s": 23.99,
+   "e": 24.73,
+   "text": "all day."
+  },
+  {
+   "s": 24.73,
+   "e": 25.19,
+   "text": "Then they"
+  },
+  {
+   "s": 25.19,
+   "e": 26.25,
+   "text": "swap."
+  },
+  {
+   "s": 26.25,
+   "e": 26.71,
+   "text": "Together, they"
+  },
+  {
+   "s": 26.71,
+   "e": 27.21,
+   "text": "end up with"
+  },
+  {
+   "s": 27.21,
+   "e": 28.419999999999998,
+   "text": "more of both."
+  },
+  {
+   "s": 28.69,
+   "e": 29.29,
+   "text": "Economists call this"
+  },
+  {
+   "s": 29.29,
+   "e": 29.87,
+   "text": "comparative"
+  },
+  {
+   "s": 29.87,
+   "e": 30.56,
+   "text": "advantage."
+  },
+  {
+   "s": 30.931,
+   "e": 31.57,
+   "text": "David Ricardo"
+  },
+  {
+   "s": 31.57,
+   "e": 32.17,
+   "text": "explained it"
+  },
+  {
+   "s": 32.17,
+   "e": 34.040000000000006,
+   "text": "back in 1817."
+  },
+  {
+   "s": 34.27,
+   "e": 34.69,
+   "text": "It's why your"
+  },
+  {
+   "s": 34.69,
+   "e": 35.55,
+   "text": "phone is built"
+  },
+  {
+   "s": 35.55,
+   "e": 36.45,
+   "text": "by half the"
+  },
+  {
+   "s": 36.45,
+   "e": 37.49,
+   "text": "planet."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.2940000000000005,
+   4.694000000000001
+  ],
+  [
+   5.704000000000001,
+   6.104000000000001
+  ],
+  [
+   9.89,
+   10.290000000000001
+  ],
+  [
+   11.790000000000001,
+   12.190000000000001
+  ],
+  [
+   16.27,
+   16.669999999999998
+  ],
+  [
+   20.729999999999997,
+   21.129999999999995
+  ],
+  [
+   22.63,
+   23.029999999999998
+  ],
+  [
+   24.63,
+   25.029999999999998
+  ],
+  [
+   26.15,
+   26.549999999999997
+  ],
+  [
+   28.59,
+   28.99
+  ],
+  [
+   30.831,
+   31.230999999999998
+  ],
+  [
+   34.17,
+   34.57
+  ]
+ ]
+}

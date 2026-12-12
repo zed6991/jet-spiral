@@ -1,0 +1,384 @@
+{
+ "duration": 35.57,
+ "endHit": 33.77,
+ "drop": null,
+ "events": [
+  {
+   "kind": "firework",
+   "t": 0.3
+  },
+  {
+   "kind": "stamp",
+   "t": 1.4
+  },
+  {
+   "kind": "firework",
+   "t": 3.477
+  },
+  {
+   "kind": "firework",
+   "t": 4.577
+  },
+  {
+   "kind": "firework",
+   "t": 5.777
+  },
+  {
+   "kind": "stamp",
+   "t": 6.9
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.977
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.1
+  },
+  {
+   "kind": "wind",
+   "t": 10.79
+  },
+  {
+   "kind": "blip",
+   "t": 11.64
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.22
+  },
+  {
+   "kind": "ding",
+   "t": 15.7
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.07
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.93
+  },
+  {
+   "kind": "paper",
+   "t": 19.63
+  },
+  {
+   "kind": "stamp",
+   "t": 21.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.83
+  },
+  {
+   "kind": "car",
+   "t": 23.04
+  },
+  {
+   "kind": "fire",
+   "t": 24
+  },
+  {
+   "kind": "firework",
+   "t": 24.82
+  },
+  {
+   "kind": "stamp",
+   "t": 25.68
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.452
+  },
+  {
+   "kind": "riser",
+   "t": 27.114
+  },
+  {
+   "kind": "ding",
+   "t": 28.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.714
+  },
+  {
+   "kind": "stamp",
+   "t": 32.1
+  },
+  {
+   "kind": "ding",
+   "t": 32.92
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.69
+  },
+  {
+   "kind": "endhit",
+   "t": 33.77
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.077,
+  "finaleAt": 33.77
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.51,
+   "text": "Why does"
+  },
+  {
+   "s": 0.51,
+   "e": 1.15,
+   "text": "Delhi's air"
+  },
+  {
+   "s": 1.15,
+   "e": 1.55,
+   "text": "get trapped"
+  },
+  {
+   "s": 1.55,
+   "e": 1.89,
+   "text": "every"
+  },
+  {
+   "s": 1.89,
+   "e": 2.8400000000000003,
+   "text": "November?"
+  },
+  {
+   "s": 3.177,
+   "e": 3.61,
+   "text": "On the night"
+  },
+  {
+   "s": 3.61,
+   "e": 4.57,
+   "text": "before Diwali,"
+  },
+  {
+   "s": 4.57,
+   "e": 5.17,
+   "text": "the city had"
+  },
+  {
+   "s": 5.17,
+   "e": 5.77,
+   "text": "its dirtiest"
+  },
+  {
+   "s": 5.77,
+   "e": 6.61,
+   "text": "festival eve"
+  },
+  {
+   "s": 6.61,
+   "e": 7.94,
+   "text": "in ten years."
+  },
+  {
+   "s": 8.15,
+   "e": 9,
+   "text": "Here's the trick."
+  },
+  {
+   "s": 9.43,
+   "e": 9.89,
+   "text": "Normally, warm"
+  },
+  {
+   "s": 9.89,
+   "e": 10.65,
+   "text": "air near the"
+  },
+  {
+   "s": 10.65,
+   "e": 11.21,
+   "text": "ground rises,"
+  },
+  {
+   "s": 11.21,
+   "e": 11.85,
+   "text": "and carries"
+  },
+  {
+   "s": 11.85,
+   "e": 13.18,
+   "text": "smoke away."
+  },
+  {
+   "s": 13.27,
+   "e": 14.379999999999999,
+   "text": "But on cold,"
+  },
+  {
+   "s": 14.45,
+   "e": 15.33,
+   "text": "still nights,"
+  },
+  {
+   "s": 15.33,
+   "e": 15.65,
+   "text": "the ground"
+  },
+  {
+   "s": 15.65,
+   "e": 17.03,
+   "text": "cools fast."
+  },
+  {
+   "s": 17.03,
+   "e": 17.51,
+   "text": "Now the cold"
+  },
+  {
+   "s": 17.51,
+   "e": 18.13,
+   "text": "air sits at"
+  },
+  {
+   "s": 18.13,
+   "e": 18.93,
+   "text": "the bottom,"
+  },
+  {
+   "s": 18.93,
+   "e": 19.63,
+   "text": "with warm air"
+  },
+  {
+   "s": 19.63,
+   "e": 20.57,
+   "text": "on top."
+  },
+  {
+   "s": 20.57,
+   "e": 20.89,
+   "text": "That warm"
+  },
+  {
+   "s": 20.89,
+   "e": 21.63,
+   "text": "layer acts"
+  },
+  {
+   "s": 21.63,
+   "e": 22.652,
+   "text": "like a lid."
+  },
+  {
+   "s": 22.652,
+   "e": 23.09,
+   "text": "Smoke from"
+  },
+  {
+   "s": 23.09,
+   "e": 24.13,
+   "text": "cars, farm"
+  },
+  {
+   "s": 24.13,
+   "e": 24.77,
+   "text": "fires and"
+  },
+  {
+   "s": 24.77,
+   "e": 25.63,
+   "text": "fireworks has"
+  },
+  {
+   "s": 25.63,
+   "e": 26.914,
+   "text": "nowhere to go."
+  },
+  {
+   "s": 26.914,
+   "e": 27.39,
+   "text": "And with no"
+  },
+  {
+   "s": 27.39,
+   "e": 28.37,
+   "text": "wind, it just"
+  },
+  {
+   "s": 28.37,
+   "e": 28.99,
+   "text": "keeps piling"
+  },
+  {
+   "s": 28.99,
+   "e": 29.89,
+   "text": "up."
+  },
+  {
+   "s": 29.89,
+   "e": 30.89,
+   "text": "Same city,"
+  },
+  {
+   "s": 30.89,
+   "e": 31.89,
+   "text": "same smoke."
+  },
+  {
+   "s": 31.89,
+   "e": 32.35,
+   "text": "It's the lid"
+  },
+  {
+   "s": 32.35,
+   "e": 32.87,
+   "text": "that makes it"
+  },
+  {
+   "s": 32.87,
+   "e": 34.220000000000006,
+   "text": "so bad."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.077,
+   3.477
+  ],
+  [
+   8.05,
+   8.450000000000001
+  ],
+  [
+   13.17,
+   13.57
+  ],
+  [
+   16.93,
+   17.33
+  ],
+  [
+   22.552,
+   22.951999999999998
+  ],
+  [
+   26.814,
+   27.214
+  ],
+  [
+   29.79,
+   30.189999999999998
+  ]
+ ]
+}

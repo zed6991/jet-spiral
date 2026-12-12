@@ -1,0 +1,556 @@
+{
+ "text": " Ever wonder how a kettle knows when to turn itself off? Hidden under the floor is a flat heating coil. Press the switch, and electricity makes the coil red hot. The water touching it heats up, rises, and cooler water sinks to take its place. Soon the whole kettle is bubbling. Then comes the clever part. Steam rushes down a little tube to a metal disc near the switch. The disc is made of two metals stuck together. When it gets hot, one side grows more than the other, so the disc suddenly snaps. Click. The switch pops up and cuts the power. No brain needed, just a bendy disc.",
+ "words": [
+  {
+   "word": "Ever",
+   "start": 0.18,
+   "end": 0.18
+  },
+  {
+   "word": "wonder",
+   "start": 0.18,
+   "end": 0.44
+  },
+  {
+   "word": "how",
+   "start": 0.44,
+   "end": 0.7
+  },
+  {
+   "word": "a",
+   "start": 0.7,
+   "end": 1.0
+  },
+  {
+   "word": "kettle",
+   "start": 1.0,
+   "end": 1.18
+  },
+  {
+   "word": "knows",
+   "start": 1.18,
+   "end": 1.66
+  },
+  {
+   "word": "when",
+   "start": 1.66,
+   "end": 2.12
+  },
+  {
+   "word": "to",
+   "start": 2.12,
+   "end": 2.3
+  },
+  {
+   "word": "turn",
+   "start": 2.3,
+   "end": 2.48
+  },
+  {
+   "word": "itself",
+   "start": 2.48,
+   "end": 2.78
+  },
+  {
+   "word": "off?",
+   "start": 2.78,
+   "end": 3.43
+  },
+  {
+   "word": "Hidden",
+   "start": 3.72,
+   "end": 3.8
+  },
+  {
+   "word": "under",
+   "start": 3.8,
+   "end": 4.14
+  },
+  {
+   "word": "the",
+   "start": 4.14,
+   "end": 4.3
+  },
+  {
+   "word": "floor",
+   "start": 4.38,
+   "end": 4.56
+  },
+  {
+   "word": "is",
+   "start": 4.56,
+   "end": 4.92
+  },
+  {
+   "word": "a",
+   "start": 4.92,
+   "end": 5.08
+  },
+  {
+   "word": "flat",
+   "start": 5.16,
+   "end": 5.38
+  },
+  {
+   "word": "heating",
+   "start": 5.62,
+   "end": 5.8
+  },
+  {
+   "word": "coil.",
+   "start": 5.8,
+   "end": 6.14
+  },
+  {
+   "word": "Press",
+   "start": 6.54,
+   "end": 6.62
+  },
+  {
+   "word": "the",
+   "start": 6.62,
+   "end": 6.8
+  },
+  {
+   "word": "switch,",
+   "start": 6.8,
+   "end": 7.24
+  },
+  {
+   "word": "and",
+   "start": 7.58,
+   "end": 7.64
+  },
+  {
+   "word": "electricity",
+   "start": 7.64,
+   "end": 8.18
+  },
+  {
+   "word": "makes",
+   "start": 8.18,
+   "end": 8.6
+  },
+  {
+   "word": "the",
+   "start": 8.6,
+   "end": 8.82
+  },
+  {
+   "word": "coil",
+   "start": 8.9,
+   "end": 9.14
+  },
+  {
+   "word": "red",
+   "start": 9.14,
+   "end": 9.7
+  },
+  {
+   "word": "hot.",
+   "start": 9.7,
+   "end": 10.16
+  },
+  {
+   "word": "The",
+   "start": 11.1,
+   "end": 11.2
+  },
+  {
+   "word": "water",
+   "start": 11.2,
+   "end": 11.4
+  },
+  {
+   "word": "touching",
+   "start": 11.4,
+   "end": 11.7
+  },
+  {
+   "word": "it",
+   "start": 11.7,
+   "end": 12.06
+  },
+  {
+   "word": "heats",
+   "start": 12.06,
+   "end": 12.34
+  },
+  {
+   "word": "up,",
+   "start": 12.34,
+   "end": 12.64
+  },
+  {
+   "word": "rises,",
+   "start": 13.48,
+   "end": 13.8
+  },
+  {
+   "word": "and",
+   "start": 14.16,
+   "end": 14.16
+  },
+  {
+   "word": "cooler",
+   "start": 14.16,
+   "end": 14.46
+  },
+  {
+   "word": "water",
+   "start": 14.46,
+   "end": 14.8
+  },
+  {
+   "word": "sinks",
+   "start": 14.8,
+   "end": 15.1
+  },
+  {
+   "word": "to",
+   "start": 15.1,
+   "end": 15.38
+  },
+  {
+   "word": "take",
+   "start": 15.38,
+   "end": 15.56
+  },
+  {
+   "word": "its",
+   "start": 15.56,
+   "end": 15.7
+  },
+  {
+   "word": "place.",
+   "start": 15.7,
+   "end": 16.45
+  },
+  {
+   "word": "Soon",
+   "start": 16.58,
+   "end": 16.66
+  },
+  {
+   "word": "the",
+   "start": 16.66,
+   "end": 16.86
+  },
+  {
+   "word": "whole",
+   "start": 16.86,
+   "end": 17.2
+  },
+  {
+   "word": "kettle",
+   "start": 17.2,
+   "end": 17.5
+  },
+  {
+   "word": "is",
+   "start": 17.5,
+   "end": 17.76
+  },
+  {
+   "word": "bubbling.",
+   "start": 17.76,
+   "end": 17.94
+  },
+  {
+   "word": "Then",
+   "start": 18.88,
+   "end": 19.08
+  },
+  {
+   "word": "comes",
+   "start": 19.08,
+   "end": 19.44
+  },
+  {
+   "word": "the",
+   "start": 19.44,
+   "end": 19.62
+  },
+  {
+   "word": "clever",
+   "start": 19.62,
+   "end": 19.8
+  },
+  {
+   "word": "part.",
+   "start": 19.8,
+   "end": 20.3
+  },
+  {
+   "word": "Steam",
+   "start": 20.52,
+   "end": 20.74
+  },
+  {
+   "word": "rushes",
+   "start": 20.74,
+   "end": 21.34
+  },
+  {
+   "word": "down",
+   "start": 21.34,
+   "end": 21.64
+  },
+  {
+   "word": "a",
+   "start": 21.64,
+   "end": 21.82
+  },
+  {
+   "word": "little",
+   "start": 21.82,
+   "end": 22.02
+  },
+  {
+   "word": "tube",
+   "start": 22.02,
+   "end": 22.42
+  },
+  {
+   "word": "to",
+   "start": 22.42,
+   "end": 22.64
+  },
+  {
+   "word": "a",
+   "start": 22.64,
+   "end": 22.8
+  },
+  {
+   "word": "metal",
+   "start": 22.8,
+   "end": 23.0
+  },
+  {
+   "word": "disc",
+   "start": 23.0,
+   "end": 23.4
+  },
+  {
+   "word": "near",
+   "start": 23.4,
+   "end": 23.6
+  },
+  {
+   "word": "the",
+   "start": 23.6,
+   "end": 23.78
+  },
+  {
+   "word": "switch.",
+   "start": 23.78,
+   "end": 24.02
+  },
+  {
+   "word": "The",
+   "start": 24.48,
+   "end": 24.58
+  },
+  {
+   "word": "disc",
+   "start": 24.58,
+   "end": 24.76
+  },
+  {
+   "word": "is",
+   "start": 24.76,
+   "end": 24.94
+  },
+  {
+   "word": "made",
+   "start": 24.94,
+   "end": 25.1
+  },
+  {
+   "word": "of",
+   "start": 25.1,
+   "end": 25.32
+  },
+  {
+   "word": "two",
+   "start": 25.52,
+   "end": 25.62
+  },
+  {
+   "word": "metals",
+   "start": 25.86,
+   "end": 25.96
+  },
+  {
+   "word": "stuck",
+   "start": 25.96,
+   "end": 26.28
+  },
+  {
+   "word": "together.",
+   "start": 26.28,
+   "end": 26.38
+  },
+  {
+   "word": "When",
+   "start": 27.12,
+   "end": 27.12
+  },
+  {
+   "word": "it",
+   "start": 27.12,
+   "end": 27.24
+  },
+  {
+   "word": "gets",
+   "start": 27.24,
+   "end": 27.36
+  },
+  {
+   "word": "hot,",
+   "start": 27.36,
+   "end": 27.64
+  },
+  {
+   "word": "one",
+   "start": 28.22,
+   "end": 28.28
+  },
+  {
+   "word": "side",
+   "start": 28.28,
+   "end": 28.56
+  },
+  {
+   "word": "grows",
+   "start": 28.56,
+   "end": 28.88
+  },
+  {
+   "word": "more",
+   "start": 28.88,
+   "end": 29.2
+  },
+  {
+   "word": "than",
+   "start": 29.2,
+   "end": 29.38
+  },
+  {
+   "word": "the",
+   "start": 29.38,
+   "end": 29.5
+  },
+  {
+   "word": "other,",
+   "start": 29.5,
+   "end": 29.74
+  },
+  {
+   "word": "so",
+   "start": 30.2,
+   "end": 30.24
+  },
+  {
+   "word": "the",
+   "start": 30.24,
+   "end": 30.52
+  },
+  {
+   "word": "disc",
+   "start": 30.52,
+   "end": 30.76
+  },
+  {
+   "word": "suddenly",
+   "start": 30.76,
+   "end": 31.26
+  },
+  {
+   "word": "snaps.",
+   "start": 31.26,
+   "end": 31.9
+  },
+  {
+   "word": "Click.",
+   "start": 32.18,
+   "end": 32.36
+  },
+  {
+   "word": "The",
+   "start": 32.78,
+   "end": 32.8
+  },
+  {
+   "word": "switch",
+   "start": 32.8,
+   "end": 32.98
+  },
+  {
+   "word": "pops",
+   "start": 33.24,
+   "end": 33.38
+  },
+  {
+   "word": "up",
+   "start": 33.38,
+   "end": 33.66
+  },
+  {
+   "word": "and",
+   "start": 33.76,
+   "end": 33.9
+  },
+  {
+   "word": "cuts",
+   "start": 33.9,
+   "end": 34.14
+  },
+  {
+   "word": "the",
+   "start": 34.14,
+   "end": 34.3
+  },
+  {
+   "word": "power.",
+   "start": 34.3,
+   "end": 34.68
+  },
+  {
+   "word": "No",
+   "start": 35.38,
+   "end": 35.54
+  },
+  {
+   "word": "brain",
+   "start": 35.54,
+   "end": 35.76
+  },
+  {
+   "word": "needed,",
+   "start": 35.76,
+   "end": 36.26
+  },
+  {
+   "word": "just",
+   "start": 36.48,
+   "end": 36.56
+  },
+  {
+   "word": "a",
+   "start": 36.56,
+   "end": 36.78
+  },
+  {
+   "word": "bendy",
+   "start": 37.02,
+   "end": 37.12
+  },
+  {
+   "word": "disc.",
+   "start": 37.12,
+   "end": 37.36
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

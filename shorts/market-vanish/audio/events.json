@@ -1,0 +1,498 @@
+{
+ "duration": 36.88,
+ "endHit": 35.08,
+ "drop": null,
+ "events": [
+  {
+   "kind": "blip",
+   "t": 0.33
+  },
+  {
+   "kind": "riser",
+   "t": 0.59
+  },
+  {
+   "kind": "boom",
+   "t": 2.01
+  },
+  {
+   "kind": "stamp",
+   "t": 2.87
+  },
+  {
+   "kind": "blip",
+   "t": 4.41
+  },
+  {
+   "kind": "ding",
+   "t": 4.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.567
+  },
+  {
+   "kind": "whooshDown",
+   "t": 5.33
+  },
+  {
+   "kind": "stamp",
+   "t": 6.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.99
+  },
+  {
+   "kind": "blip",
+   "t": 8.11,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 8.24,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 8.37,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 8.5,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 8.63,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 8.76,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 8.89,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 9.02,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 9.15,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 9.28,
+   "gain": -18
+  },
+  {
+   "kind": "ding",
+   "t": 8.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.55
+  },
+  {
+   "kind": "blip",
+   "t": 10.35
+  },
+  {
+   "kind": "ding",
+   "t": 10.97
+  },
+  {
+   "kind": "blip",
+   "t": 13.35
+  },
+  {
+   "kind": "stamp",
+   "t": 15.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.05
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.17
+  },
+  {
+   "kind": "ding",
+   "t": 18.13
+  },
+  {
+   "kind": "riser",
+   "t": 18.87
+  },
+  {
+   "kind": "glitch",
+   "t": 20.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.75
+  },
+  {
+   "kind": "boom",
+   "t": 22.65
+  },
+  {
+   "kind": "blip",
+   "t": 24.05
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.11
+  },
+  {
+   "kind": "ding",
+   "t": 25.61
+  },
+  {
+   "kind": "stamp",
+   "t": 26.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.008
+  },
+  {
+   "kind": "blip",
+   "t": 29.17
+  },
+  {
+   "kind": "ding",
+   "t": 30.41
+  },
+  {
+   "kind": "stamp",
+   "t": 32.01
+  },
+  {
+   "kind": "riser",
+   "t": 33.47
+  },
+  {
+   "kind": "stamp",
+   "t": 34.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.25
+  },
+  {
+   "kind": "endhit",
+   "t": 35.08
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.667,
+  "finaleAt": 35.08
+ },
+ "captions": [
+  {
+   "s": 0.15000000000000002,
+   "e": 0.63,
+   "text": "On November"
+  },
+  {
+   "s": 0.63,
+   "e": 1.39,
+   "text": "fifth,"
+  },
+  {
+   "s": 1.39,
+   "e": 1.71,
+   "text": "trillions of"
+  },
+  {
+   "s": 1.71,
+   "e": 2.01,
+   "text": "dollars"
+  },
+  {
+   "s": 2.01,
+   "e": 2.67,
+   "text": "vanished from"
+  },
+  {
+   "s": 2.67,
+   "e": 3.03,
+   "text": "the stock"
+  },
+  {
+   "s": 3.03,
+   "e": 3.767,
+   "text": "market."
+  },
+  {
+   "s": 3.767,
+   "e": 4.13,
+   "text": "So where did"
+  },
+  {
+   "s": 4.13,
+   "e": 4.61,
+   "text": "all that money"
+  },
+  {
+   "s": 4.61,
+   "e": 5.19,
+   "text": "go?"
+  },
+  {
+   "s": 5.19,
+   "e": 5.53,
+   "text": "Here's the"
+  },
+  {
+   "s": 5.53,
+   "e": 6.26,
+   "text": "strange part."
+  },
+  {
+   "s": 6.381,
+   "e": 6.81,
+   "text": "It didn't go"
+  },
+  {
+   "s": 6.81,
+   "e": 7.75,
+   "text": "anywhere."
+  },
+  {
+   "s": 7.75,
+   "e": 8.11,
+   "text": "Imagine a"
+  },
+  {
+   "s": 8.11,
+   "e": 8.63,
+   "text": "company with"
+  },
+  {
+   "s": 8.63,
+   "e": 9.25,
+   "text": "one thousand"
+  },
+  {
+   "s": 9.25,
+   "e": 10.219999999999999,
+   "text": "shares."
+  },
+  {
+   "s": 10.25,
+   "e": 10.63,
+   "text": "The last"
+  },
+  {
+   "s": 10.63,
+   "e": 11.29,
+   "text": "person paid"
+  },
+  {
+   "s": 11.29,
+   "e": 11.95,
+   "text": "one hundred"
+  },
+  {
+   "s": 11.95,
+   "e": 12.73,
+   "text": "dollars for a"
+  },
+  {
+   "s": 12.73,
+   "e": 13.35,
+   "text": "share."
+  },
+  {
+   "s": 13.35,
+   "e": 13.87,
+   "text": "So the whole"
+  },
+  {
+   "s": 13.87,
+   "e": 14.63,
+   "text": "company gets"
+  },
+  {
+   "s": 14.63,
+   "e": 15.39,
+   "text": "called worth"
+  },
+  {
+   "s": 15.39,
+   "e": 16.07,
+   "text": "one hundred"
+  },
+  {
+   "s": 16.07,
+   "e": 16.919999999999998,
+   "text": "thousand."
+  },
+  {
+   "s": 16.95,
+   "e": 17.27,
+   "text": "Then one"
+  },
+  {
+   "s": 17.27,
+   "e": 17.85,
+   "text": "nervous seller"
+  },
+  {
+   "s": 17.85,
+   "e": 18.68,
+   "text": "takes ninety."
+  },
+  {
+   "s": 18.99,
+   "e": 19.53,
+   "text": "Now every"
+  },
+  {
+   "s": 19.53,
+   "e": 20.29,
+   "text": "share gets the"
+  },
+  {
+   "s": 20.29,
+   "e": 21,
+   "text": "new price."
+  },
+  {
+   "s": 21.31,
+   "e": 21.79,
+   "text": "Ten thousand"
+  },
+  {
+   "s": 21.79,
+   "e": 22.65,
+   "text": "dollars just"
+  },
+  {
+   "s": 22.65,
+   "e": 23.95,
+   "text": "disappeared,"
+  },
+  {
+   "s": 23.95,
+   "e": 24.35,
+   "text": "after one"
+  },
+  {
+   "s": 24.35,
+   "e": 25.208,
+   "text": "sale."
+  },
+  {
+   "s": 25.208,
+   "e": 25.61,
+   "text": "But only"
+  },
+  {
+   "s": 25.61,
+   "e": 26.63,
+   "text": "ninety dollars"
+  },
+  {
+   "s": 26.63,
+   "e": 28.32,
+   "text": "changed hands."
+  },
+  {
+   "s": 28.45,
+   "e": 29.07,
+   "text": "Nobody took"
+  },
+  {
+   "s": 29.07,
+   "e": 29.89,
+   "text": "the rest."
+  },
+  {
+   "s": 29.89,
+   "e": 30.41,
+   "text": "It was never"
+  },
+  {
+   "s": 30.41,
+   "e": 31.29,
+   "text": "cash."
+  },
+  {
+   "s": 31.29,
+   "e": 31.75,
+   "text": "It was just"
+  },
+  {
+   "s": 31.75,
+   "e": 32.97,
+   "text": "a price tag."
+  },
+  {
+   "s": 32.97,
+   "e": 33.69,
+   "text": "And price tags"
+  },
+  {
+   "s": 33.69,
+   "e": 34.49,
+   "text": "can change in"
+  },
+  {
+   "s": 34.49,
+   "e": 35.53,
+   "text": "a second."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.667,
+   4.067
+  ],
+  [
+   5.090000000000001,
+   5.490000000000001
+  ],
+  [
+   7.65,
+   8.05
+  ],
+  [
+   10.15,
+   10.55
+  ],
+  [
+   16.849999999999998,
+   17.249999999999996
+  ],
+  [
+   21.209999999999997,
+   21.609999999999996
+  ],
+  [
+   25.107999999999997,
+   25.507999999999996
+  ],
+  [
+   28.349999999999998,
+   28.749999999999996
+  ]
+ ]
+}

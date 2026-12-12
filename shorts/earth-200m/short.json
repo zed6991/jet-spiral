@@ -1,0 +1,756 @@
+{
+ "title": "What If You Went Back 200 Million Years?",
+ "style": "epic",
+ "kit": "whatif",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, resonant adult male narrator with a calm American accent, like a prestige nature documentary or a cinematic movie trailer voice. Intimate and awe-struck, clear and gripping, never rushed.",
+ "direction": "Awe and wonder, like stepping into an alien world. Hushed and curious on the opening question, amazed on 'no grass. Not one blade', sweeping and grand on 'one giant continent: Pangaea', heavy and hot on 'a vast, scorching desert', tense and quiet on 'Then you hear footsteps', rising dread on 'the ground is tearing apart', grave on 'mass extinctions', a wry warning on 'Don't stay long.'",
+ "tts_seed": 44,
+ "tempo": 1.12,
+ "captionSize": 76,
+ "captionWords": 3,
+ "captionChars": 18,
+ "tail": 2.0,
+ "xf": 0.6,
+ "plates": {
+  "vista": {
+   "seed": 7,
+   "prompt": "Wide aerial landscape, Earth 200 million years ago in the early Jurassic: a vast red rock plain under a hazy amber sky, a winding river lined with tall conifers, tree ferns and palm-like cycads, a smoking volcano on the horizon, warm golden hour sunlight, no grass anywhere, no people"
+  },
+  "ground": {
+   "seed": 11,
+   "prompt": "Low angle view of bare red earth at the edge of a prehistoric forest 200 million years ago, ferns, horsetails and young cycads growing from bare soil, mossy rocks, absolutely no grass and no flowers, morning mist, sun rays through conifers"
+  },
+  "forest": {
+   "seed": 12,
+   "prompt": "Inside a dense early Jurassic forest, towering monkey-puzzle conifers, giant tree ferns, ginkgo trees and palm-like cycads, misty shafts of sunlight, humid green atmosphere, no flowers, no grass"
+  },
+  "pangaea": {
+   "seed": 5,
+   "prompt": "Photograph of the whole Earth from space showing the ancient supercontinent Pangaea, one single enormous C-shaped landmass, a vast dry orange-brown desert interior with green coastal fringes, surrounded by one global deep blue ocean, swirling white clouds, black space around the planet, the planet centred and filling most of the frame"
+  },
+  "desert": {
+   "seed": 21,
+   "prompt": "Scorching interior desert of the supercontinent Pangaea, endless red sand dunes and cracked salt flats under a blinding white sun, heat shimmer, the bleached skeleton of a large reptile in the foreground, no plants"
+  },
+  "dusk": {
+   "seed": 8,
+   "prompt": "Prehistoric coastline at sunset 200 million years ago, a huge orange sun sinking into a calm sea, silhouettes of cycads and conifers on a headland, thick humid haze, dramatic sky"
+  },
+  "dinos": {
+   "seed": 32,
+   "prompt": "A herd of huge long-necked sauropodomorph dinosaurs walking through a misty conifer and fern forest in the early Jurassic, dust and sunbeams, sense of enormous scale, documentary wildlife photography, the forest floor is bare soil, ferns, horsetails and moss, absolutely no grass"
+  },
+  "rift": {
+   "seed": 14,
+   "prompt": "A massive volcanic fissure eruption splitting the ground open, curtains of lava fountains erupting from a long crack across a prehistoric landscape, rivers of glowing lava, towering ash clouds lit orange from below, night"
+  },
+  "ash": {
+   "seed": 9,
+   "prompt": "A dying prehistoric world after volcanic eruptions, grey ash covering fallen conifers, a dim blood-red sun behind thick dark ash clouds, lava glow on the horizon, desolate"
+  }
+ },
+ "scenes": [
+  {
+   "type": "plate",
+   "at": "start",
+   "plate": "vista",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -1.0,
+      -0.5
+     ],
+     "look": [
+      0,
+      -0.6,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "dust"
+    }
+   ],
+   "rays": {
+    "at": [
+     0.1,
+     0.85,
+     1
+    ],
+    "k": 0.25
+   },
+   "fog": [
+    {
+     "pos": [
+      0,
+      -6,
+      -45
+     ],
+     "w": 120,
+     "h": 30,
+     "col": 16767400,
+     "alpha": 0.25
+    }
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "200,000,000",
+       "size": 150
+      },
+      {
+       "text": "YEARS AGO",
+       "size": 96
+      }
+     ],
+     "at": 0.15,
+     "until": "First thing",
+     "y": 520,
+     "hit": true
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "First thing-0.1",
+   "plate": "ground",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.4499999999999997
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "rays": {
+    "at": [
+     0.4,
+     0.9,
+     1
+    ],
+    "k": 0.3
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "GRASS",
+      "value": "NOT EVOLVED YET",
+      "at": "no grass",
+      "until": "end",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "No flowers-0.1",
+   "plate": "forest",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -0.6666666666666666,
+      -0.5
+     ],
+     "look": [
+      0,
+      -0.6,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      0.6666666666666666,
+      -2.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "rays": {
+    "at": [
+     0.2,
+     1,
+     1
+    ],
+    "k": 0.45
+   },
+   "fog": [
+    {
+     "pos": [
+      0,
+      -3,
+      -30
+     ],
+     "w": 80,
+     "h": 25,
+     "col": 14674128,
+     "alpha": 0.3
+    }
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "FLOWERS",
+      "value": "NONE",
+      "at": "No flowers",
+      "until": "Just ferns",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Almost all-0.1",
+   "plate": "pangaea",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0,
+      0
+     ],
+     "look": [
+      0,
+      0,
+      -40
+     ],
+     "fov": 48
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0,
+      -4.199999999999999
+     ],
+     "look": [
+      0,
+      0,
+      -40
+     ],
+     "fov": 40
+    }
+   },
+   "hand": 0.02,
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "PANGAEA",
+       "size": 170
+      }
+     ],
+     "at": "continent Pangaea",
+     "until": "end",
+     "y": 330,
+     "hit": true
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Its heart-0.1",
+   "plate": "desert",
+   "hot": 0.25,
+   "cam": {
+    "from": {
+     "pos": [
+      -0.6666666666666666,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.6666666666666666,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ramps": {
+    "shimmer": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "fx": [
+    {
+     "kind": "dust",
+     "vel": [
+      1.2,
+      0.1,
+      0
+     ]
+    }
+   ],
+   "grade": {
+    "tint": 16773340
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "PANGAEA'S INTERIOR",
+      "value": "SCORCHING DESERT",
+      "at": "vast",
+      "until": "end",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "The air holds-0.1",
+   "plate": "dusk",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "rays": {
+    "at": [
+     0,
+     0.15,
+     1
+    ],
+    "k": 0.5
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "CARBON DIOXIDE",
+      "value": "SEVERAL \u00d7 TODAY",
+      "at": "carbon dioxide",
+      "until": "a day lasts",
+      "y": 320
+     }
+    ],
+    "counters": [
+     {
+      "label": "ONE DAY",
+      "from": 24,
+      "to": 23,
+      "dur": 1.2,
+      "suf": " HOURS",
+      "at": "twenty-three",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Then you hear-0.1",
+   "plate": "dinos",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "dust"
+    }
+   ],
+   "rays": {
+    "at": [
+     0.3,
+     0.9,
+     1
+    ],
+    "k": 0.35
+   },
+   "ramps": {
+    "shake": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      0.08
+     ],
+     [
+      0.9,
+      0
+     ],
+     [
+      1.4,
+      0.08
+     ],
+     [
+      1.7,
+      0
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "stomp",
+     0.5
+    ],
+    [
+     "stomp",
+     1.3
+    ],
+    [
+     "roar",
+     "Dinosaurs are"
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "LEDUMAHADI",
+      "value": "12 TONNES",
+      "at": "twelve tonnes",
+      "until": "end",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "But the ground-0.1",
+   "plate": "rift",
+   "trans": "flash",
+   "near": 14,
+   "far": 60,
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.4
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "embers"
+    }
+   ],
+   "ramps": {
+    "shake": [
+     [
+      0,
+      0.15
+     ],
+     [
+      1.5,
+      0.35
+     ],
+     [
+      "end",
+      0.2
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "rumble",
+     0
+    ],
+    [
+     "eruption",
+     "Giant volcanic"
+    ]
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "PANGAEA",
+       "size": 120
+      },
+      {
+       "text": "SPLITS OPEN",
+       "size": 96
+      }
+     ],
+     "at": "splitting",
+     "until": "end",
+     "y": 360
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "and they've just-0.1",
+   "plate": "ash",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.4499999999999997
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "ash"
+    },
+    {
+     "kind": "embers",
+     "n": 300
+    }
+   ],
+   "ui": {
+    "title": [
+     {
+      "lines": [
+       {
+        "text": "MASS EXTINCTION",
+        "size": 120
+       }
+      ],
+      "at": "mass extinctions",
+      "until": "Welcome",
+      "y": 360,
+      "hit": true
+     },
+     {
+      "lines": [
+       {
+        "text": "WELCOME TO",
+        "size": 90
+       },
+       {
+        "text": "THE PAST",
+        "size": 150
+       }
+      ],
+      "at": "Welcome",
+      "until": "end",
+      "y": 420,
+      "hit": "boom"
+     }
+    ]
+   }
+  }
+ ],
+ "keywords": [
+  "grass",
+  "flowers",
+  "Pangaea",
+  "desert",
+  "carbon",
+  "twenty-three",
+  "Dinosaurs",
+  "twelve",
+  "tearing",
+  "volcanic",
+  "extinctions",
+  "past"
+ ],
+ "sfx": {
+  "trans": [
+   "Deep cinematic whoosh transition, airy swoosh with low sub tail",
+   1.0
+  ],
+  "impact": [
+   "Huge cinematic trailer impact hit with deep boom and metallic shimmer tail",
+   2.0
+  ],
+  "boom": "Deep cinematic trailer boom hit, one-shot",
+  "riser": "Cinematic tension riser, swelling strings and noise, ends abruptly",
+  "stomp": [
+   "Giant dinosaur footstep, deep heavy ground thud with debris rattle",
+   1.2
+  ],
+  "roar": [
+   "Distant deep prehistoric dinosaur bellow echoing across a valley",
+   2.5
+  ],
+  "rumble": [
+   "Deep earthquake rumble, ground cracking and rocks shifting",
+   2.5
+  ],
+  "eruption": [
+   "Massive volcanic eruption blast, lava fountains roaring, deep explosion",
+   3.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "jungle",
+   "prompt": "Prehistoric humid forest ambience, insects buzzing, distant strange bird calls, gentle wind in conifers, continuous",
+   "db": -27
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 2001,
+  "file": "audio/music/score.mp3",
+  "drop": "Then you hear footsteps",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 90,
+  "key": "D minor",
+  "prompt": "instrumental, epic cinematic orchestral documentary score, wonder and awe, soaring strings, french horns, deep taiko drums, primal tribal percussion, mysterious ancient world, builds to a powerful thunderous climax, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 2,
+  "shutter": 0.5
+ }
+}

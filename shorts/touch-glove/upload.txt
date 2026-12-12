@@ -1,0 +1,10 @@
+Title: Your Phone Can't Feel Your Finger ⚡ #shorts
+
+Description:
+Phone touchscreens are capacitive. Under the glass is a grid of see-through electrodes holding a small electric charge. Your body conducts electricity, so when your finger comes close it changes the charge at that spot and the phone works out exactly where you touched. Wool gloves are insulators, so nothing happens, but something moist and salty like a sausage can work.
+
+Every frame is animation drawn by code.
+#touchscreen #tech #science #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- Capacitive screens sense the change your conductive finger makes to the electrode grid; insulating gloves block it ([Gear Patrol](https://www.gearpatrol.com/outdoors/smartphone-compatible-gloves-explained/), [Wells Lamont](https://wellslamont.com/resources/the-technology-behind-touch-screen-gloves/))

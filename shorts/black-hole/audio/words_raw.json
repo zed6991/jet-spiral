@@ -1,0 +1,461 @@
+{
+ "text": " Fall into a black hole, and you'd be stretched into spaghetti. Feet first. Gravity gets stronger the closer you get. So your feet get pulled way harder than your head. You stretch. Longer. Thinner. Into a noodle of atoms. Scientists really call it spaghettification. But here's the twist. Pick a giant black hole, and the stretch is gentle. You'd float right past the edge, and feel nothing. Meanwhile, your friend watching from far away sees you slow down, turn red, and freeze at the edge. Forever. Like spaghetti on a fork.",
+ "words": [
+  {
+   "word": "Fall",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": "into",
+   "start": 0.34,
+   "end": 0.7
+  },
+  {
+   "word": "a",
+   "start": 0.7,
+   "end": 0.86
+  },
+  {
+   "word": "black",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "word": "hole,",
+   "start": 1.02,
+   "end": 1.42
+  },
+  {
+   "word": "and",
+   "start": 1.94,
+   "end": 1.96
+  },
+  {
+   "word": "you'd",
+   "start": 1.96,
+   "end": 2.28
+  },
+  {
+   "word": "be",
+   "start": 2.28,
+   "end": 2.38
+  },
+  {
+   "word": "stretched",
+   "start": 2.38,
+   "end": 2.62
+  },
+  {
+   "word": "into",
+   "start": 2.62,
+   "end": 2.96
+  },
+  {
+   "word": "spaghetti.",
+   "start": 2.96,
+   "end": 3.5
+  },
+  {
+   "word": "Feet",
+   "start": 3.98,
+   "end": 4.1
+  },
+  {
+   "word": "first.",
+   "start": 4.1,
+   "end": 5.28
+  },
+  {
+   "word": "Gravity",
+   "start": 5.28,
+   "end": 5.28
+  },
+  {
+   "word": "gets",
+   "start": 5.28,
+   "end": 5.48
+  },
+  {
+   "word": "stronger",
+   "start": 5.48,
+   "end": 5.84
+  },
+  {
+   "word": "the",
+   "start": 5.84,
+   "end": 6.18
+  },
+  {
+   "word": "closer",
+   "start": 6.18,
+   "end": 6.4
+  },
+  {
+   "word": "you",
+   "start": 6.4,
+   "end": 6.68
+  },
+  {
+   "word": "get.",
+   "start": 6.68,
+   "end": 7.02
+  },
+  {
+   "word": "So",
+   "start": 7.34,
+   "end": 7.44
+  },
+  {
+   "word": "your",
+   "start": 7.44,
+   "end": 7.56
+  },
+  {
+   "word": "feet",
+   "start": 7.56,
+   "end": 7.86
+  },
+  {
+   "word": "get",
+   "start": 7.86,
+   "end": 8.02
+  },
+  {
+   "word": "pulled",
+   "start": 8.16,
+   "end": 8.26
+  },
+  {
+   "word": "way",
+   "start": 8.26,
+   "end": 8.58
+  },
+  {
+   "word": "harder",
+   "start": 8.58,
+   "end": 9.06
+  },
+  {
+   "word": "than",
+   "start": 9.06,
+   "end": 9.3
+  },
+  {
+   "word": "your",
+   "start": 9.3,
+   "end": 9.44
+  },
+  {
+   "word": "head.",
+   "start": 9.44,
+   "end": 10.04
+  },
+  {
+   "word": "You",
+   "start": 10.24,
+   "end": 10.34
+  },
+  {
+   "word": "stretch.",
+   "start": 10.34,
+   "end": 11.5
+  },
+  {
+   "word": "Longer.",
+   "start": 11.5,
+   "end": 11.96
+  },
+  {
+   "word": "Thinner.",
+   "start": 12.54,
+   "end": 13.38
+  },
+  {
+   "word": "Into",
+   "start": 13.38,
+   "end": 13.4
+  },
+  {
+   "word": "a",
+   "start": 13.4,
+   "end": 13.58
+  },
+  {
+   "word": "noodle",
+   "start": 13.58,
+   "end": 13.96
+  },
+  {
+   "word": "of",
+   "start": 13.96,
+   "end": 14.06
+  },
+  {
+   "word": "atoms.",
+   "start": 14.06,
+   "end": 14.51
+  },
+  {
+   "word": "Scientists",
+   "start": 15.52,
+   "end": 15.52
+  },
+  {
+   "word": "really",
+   "start": 15.52,
+   "end": 16.0
+  },
+  {
+   "word": "call",
+   "start": 16.0,
+   "end": 16.46
+  },
+  {
+   "word": "it",
+   "start": 16.46,
+   "end": 16.7
+  },
+  {
+   "word": "spaghettification.",
+   "start": 16.7,
+   "end": 17.82
+  },
+  {
+   "word": "But",
+   "start": 18.3,
+   "end": 18.38
+  },
+  {
+   "word": "here's",
+   "start": 18.62,
+   "end": 18.8
+  },
+  {
+   "word": "the",
+   "start": 18.8,
+   "end": 18.92
+  },
+  {
+   "word": "twist.",
+   "start": 18.92,
+   "end": 19.37
+  },
+  {
+   "word": "Pick",
+   "start": 19.74,
+   "end": 19.76
+  },
+  {
+   "word": "a",
+   "start": 19.76,
+   "end": 19.86
+  },
+  {
+   "word": "giant",
+   "start": 19.86,
+   "end": 20.12
+  },
+  {
+   "word": "black",
+   "start": 20.12,
+   "end": 20.68
+  },
+  {
+   "word": "hole,",
+   "start": 20.68,
+   "end": 21.04
+  },
+  {
+   "word": "and",
+   "start": 21.42,
+   "end": 21.52
+  },
+  {
+   "word": "the",
+   "start": 21.52,
+   "end": 21.6
+  },
+  {
+   "word": "stretch",
+   "start": 21.6,
+   "end": 21.86
+  },
+  {
+   "word": "is",
+   "start": 21.86,
+   "end": 22.16
+  },
+  {
+   "word": "gentle.",
+   "start": 22.16,
+   "end": 22.81
+  },
+  {
+   "word": "You'd",
+   "start": 23.26,
+   "end": 23.4
+  },
+  {
+   "word": "float",
+   "start": 23.48,
+   "end": 23.58
+  },
+  {
+   "word": "right",
+   "start": 23.58,
+   "end": 24.04
+  },
+  {
+   "word": "past",
+   "start": 24.04,
+   "end": 24.4
+  },
+  {
+   "word": "the",
+   "start": 24.4,
+   "end": 24.64
+  },
+  {
+   "word": "edge,",
+   "start": 24.64,
+   "end": 24.94
+  },
+  {
+   "word": "and",
+   "start": 25.3,
+   "end": 25.32
+  },
+  {
+   "word": "feel",
+   "start": 25.32,
+   "end": 25.6
+  },
+  {
+   "word": "nothing.",
+   "start": 25.6,
+   "end": 26.3
+  },
+  {
+   "word": "Meanwhile,",
+   "start": 26.74,
+   "end": 26.92
+  },
+  {
+   "word": "your",
+   "start": 27.46,
+   "end": 27.54
+  },
+  {
+   "word": "friend",
+   "start": 27.54,
+   "end": 27.9
+  },
+  {
+   "word": "watching",
+   "start": 27.9,
+   "end": 28.28
+  },
+  {
+   "word": "from",
+   "start": 28.28,
+   "end": 28.66
+  },
+  {
+   "word": "far",
+   "start": 28.66,
+   "end": 28.94
+  },
+  {
+   "word": "away",
+   "start": 28.94,
+   "end": 29.26
+  },
+  {
+   "word": "sees",
+   "start": 29.26,
+   "end": 29.66
+  },
+  {
+   "word": "you",
+   "start": 29.66,
+   "end": 30.0
+  },
+  {
+   "word": "slow",
+   "start": 30.0,
+   "end": 30.34
+  },
+  {
+   "word": "down,",
+   "start": 30.34,
+   "end": 31.08
+  },
+  {
+   "word": "turn",
+   "start": 31.36,
+   "end": 31.56
+  },
+  {
+   "word": "red,",
+   "start": 31.56,
+   "end": 32.06
+  },
+  {
+   "word": "and",
+   "start": 32.34,
+   "end": 32.44
+  },
+  {
+   "word": "freeze",
+   "start": 32.44,
+   "end": 32.72
+  },
+  {
+   "word": "at",
+   "start": 32.72,
+   "end": 33.18
+  },
+  {
+   "word": "the",
+   "start": 33.2,
+   "end": 33.3
+  },
+  {
+   "word": "edge.",
+   "start": 33.3,
+   "end": 33.62
+  },
+  {
+   "word": "Forever.",
+   "start": 34.14,
+   "end": 34.58
+  },
+  {
+   "word": "Like",
+   "start": 34.86,
+   "end": 34.96
+  },
+  {
+   "word": "spaghetti",
+   "start": 34.96,
+   "end": 35.22
+  },
+  {
+   "word": "on",
+   "start": 35.22,
+   "end": 35.68
+  },
+  {
+   "word": "a",
+   "start": 35.68,
+   "end": 35.76
+  },
+  {
+   "word": "fork.",
+   "start": 35.76,
+   "end": 36.1
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

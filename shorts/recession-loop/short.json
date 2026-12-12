@@ -1,0 +1,100 @@
+{
+ "style": "real",
+ "voice": "Puck",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "title": "Why Recessions Feed Themselves",
+ "kit": "loop",
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seconds": 48,
+  "db": -16,
+  "seed": 9024,
+  "bpm": 100,
+  "key": "E minor",
+  "prompt": "instrumental, gentle bittersweet documentary, felt piano, soft strings, light pulsing music-box, warm then wistful, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "pop": "Small cork pop, one-shot",
+  "coin": "Single coin rolling and spinning on a wooden table, short",
+  "bell": "Shop door bell jingle, one-shot",
+  "lightsoff": "Light switch click and electrical hum fading out, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "pay",
+   "at": "Your spending-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "coffee",
+   "at": "You buy-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "barista",
+   "at": "pays its barista-0.6",
+   "tr": "whip"
+  },
+  {
+   "type": "shoes",
+   "at": "The barista buys-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "staff",
+   "at": "shoe shop pays-0.2",
+   "tr": "whip"
+  },
+  {
+   "type": "round",
+   "at": "And round-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "scared",
+   "at": "Now imagine-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "cut",
+   "at": "earns less-0.6",
+   "tr": "zoom"
+  },
+  {
+   "type": "quiet",
+   "at": "So the barista stops-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "smart",
+   "at": "Saving is-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "paradox",
+   "at": "Economists-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "end",
+   "at": "It's how-0.1",
+   "tr": "whip"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Title: Why Can't a Country Just Print More Money? 💰🍞 #shorts
+Category: 27
+
+Description:
+Printing more money doesn't make more bread. On a tiny island with ten loaves and ten coins, a loaf costs one coin. Double the coins without baking any more bread, and more money is chasing the same goods, so prices rise: each coin just buys less. That's inflation. In Zimbabwe's hyperinflation, at its 2008 peak, prices were estimated to be doubling about every day (Steve Hanke's estimate; official data had largely stopped). Real wealth is the stuff money buys.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The island is a simplified illustration.
+#economics #inflation #money #howtheworldworks #shorts
+
+Sources (checked 30 Nov 2026):
+- Bank of England, What is inflation?: https://www.bankofengland.co.uk/explainers/what-is-inflation
+- Steve Hanke (Cato Institute), Zimbabwe hyperinflation, prices doubling every 24.7 hours: https://www.cato.org/commentary/zimbabwe-inflates-again
+- Johns Hopkins Magazine, What hyperinflation looks like: https://magazine.jhu.edu/2009/08/27/what-hyperinflation-looks-like

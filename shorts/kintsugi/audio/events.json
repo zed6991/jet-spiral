@@ -1,0 +1,474 @@
+{
+ "duration": 66.66,
+ "endHit": 64.26,
+ "drop": 45.51,
+ "events": [
+  {
+   "kind": "type",
+   "t": 0,
+   "dur": 6,
+   "gain": -24
+  },
+  {
+   "kind": "stamp",
+   "t": 1.03,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 1.2,
+   "gain": -8
+  },
+  {
+   "kind": "whooshDown",
+   "t": 4.85,
+   "gain": -16
+  },
+  {
+   "kind": "buzz",
+   "t": 11.87,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 12.62,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 12.97,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 13.72,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.75,
+   "gain": -16
+  },
+  {
+   "kind": "zip",
+   "t": 22.29,
+   "gain": -10
+  },
+  {
+   "kind": "marker",
+   "t": 22.51,
+   "dur": 2.6,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 23.81,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 35.51,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 40.71,
+   "gain": -15
+  },
+  {
+   "kind": "boom",
+   "t": 44.282,
+   "gain": -13
+  },
+  {
+   "kind": "riser",
+   "t": 49.47,
+   "dur": 3.740000000000002,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 53.21,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 54.79,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 55.83,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 61.83,
+   "gain": -13
+  },
+  {
+   "kind": "endhit",
+   "t": 64.26
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 64.26
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 1.03,
+   "text": "You remember the night"
+  },
+  {
+   "s": 1.03,
+   "e": 1.942,
+   "text": "it broke."
+  },
+  {
+   "s": 1.942,
+   "e": 2.77,
+   "text": "The message you read"
+  },
+  {
+   "s": 2.77,
+   "e": 3.9200000000000004,
+   "text": "twice."
+  },
+  {
+   "s": 4.03,
+   "e": 4.85,
+   "text": "The door you heard"
+  },
+  {
+   "s": 4.85,
+   "e": 5.939,
+   "text": "close."
+  },
+  {
+   "s": 5.939,
+   "e": 7.03,
+   "text": "When scientists scanned"
+  },
+  {
+   "s": 7.03,
+   "e": 8.13,
+   "text": "people looking at a"
+  },
+  {
+   "s": 8.13,
+   "e": 9.13,
+   "text": "photo of the person"
+  },
+  {
+   "s": 9.13,
+   "e": 10.04,
+   "text": "who left them..."
+  },
+  {
+   "s": 10.51,
+   "e": 11.09,
+   "text": "some of the same"
+  },
+  {
+   "s": 11.09,
+   "e": 12.33,
+   "text": "brain areas lit up"
+  },
+  {
+   "s": 12.33,
+   "e": 13.569999999999999,
+   "text": "as physical pain."
+  },
+  {
+   "s": 13.79,
+   "e": 14.639999999999999,
+   "text": "So no."
+  },
+  {
+   "s": 14.77,
+   "e": 15.77,
+   "text": "It wasn't just in"
+  },
+  {
+   "s": 15.77,
+   "e": 16.759999999999998,
+   "text": "your head."
+  },
+  {
+   "s": 16.95,
+   "e": 18.027,
+   "text": "In Japan,"
+  },
+  {
+   "s": 18.027,
+   "e": 18.83,
+   "text": "when a precious bowl"
+  },
+  {
+   "s": 18.83,
+   "e": 20.33,
+   "text": "shatters, they don't throw"
+  },
+  {
+   "s": 20.33,
+   "e": 21.11,
+   "text": "it away."
+  },
+  {
+   "s": 21.11,
+   "e": 21.79,
+   "text": "They mend it with"
+  },
+  {
+   "s": 21.79,
+   "e": 22.56,
+   "text": "lacquer..."
+  },
+  {
+   "s": 22.61,
+   "e": 23.53,
+   "text": "and gold."
+  },
+  {
+   "s": 23.53,
+   "e": 24.509999999999998,
+   "text": "It's called kintsugi."
+  },
+  {
+   "s": 24.983,
+   "e": 25.97,
+   "text": "The cracks become the"
+  },
+  {
+   "s": 25.97,
+   "e": 27.785,
+   "text": "most beautiful part."
+  },
+  {
+   "s": 27.896,
+   "e": 28.57,
+   "text": "And it's not just"
+  },
+  {
+   "s": 28.57,
+   "e": 29.47,
+   "text": "pottery."
+  },
+  {
+   "s": 29.989,
+   "e": 31.11,
+   "text": "Researchers followed young"
+  },
+  {
+   "s": 31.11,
+   "e": 32.91,
+   "text": "scientists who just missed"
+  },
+  {
+   "s": 32.91,
+   "e": 33.75,
+   "text": "out on a major"
+  },
+  {
+   "s": 33.75,
+   "e": 34.7,
+   "text": "grant."
+  },
+  {
+   "s": 34.87,
+   "e": 36.285,
+   "text": "The ones who failed,"
+  },
+  {
+   "s": 36.285,
+   "e": 37.45,
+   "text": "and kept going,"
+  },
+  {
+   "s": 37.71,
+   "e": 38.59,
+   "text": "went on to publish"
+  },
+  {
+   "s": 38.59,
+   "e": 39.81,
+   "text": "more breakthrough papers"
+  },
+  {
+   "s": 39.81,
+   "e": 40.71,
+   "text": "than the ones who"
+  },
+  {
+   "s": 40.71,
+   "e": 42.040000000000006,
+   "text": "barely won."
+  },
+  {
+   "s": 42.19,
+   "e": 43.43,
+   "text": "The setback didn't end"
+  },
+  {
+   "s": 43.43,
+   "e": 44.032,
+   "text": "them."
+  },
+  {
+   "s": 44.032,
+   "e": 45.160000000000004,
+   "text": "It sharpened them."
+  },
+  {
+   "s": 45.51,
+   "e": 46.35,
+   "text": "So don't bury the"
+  },
+  {
+   "s": 46.35,
+   "e": 47.300000000000004,
+   "text": "pain."
+  },
+  {
+   "s": 47.33,
+   "e": 48.29,
+   "text": "Don't pretend it never"
+  },
+  {
+   "s": 48.29,
+   "e": 49.300000000000004,
+   "text": "happened."
+  },
+  {
+   "s": 49.47,
+   "e": 50.25,
+   "text": "Ask what it taught"
+  },
+  {
+   "s": 50.25,
+   "e": 51.080000000000005,
+   "text": "you..."
+  },
+  {
+   "s": 51.17,
+   "e": 52.03,
+   "text": "and pour it into"
+  },
+  {
+   "s": 52.03,
+   "e": 53.21,
+   "text": "the work."
+  },
+  {
+   "s": 53.21,
+   "e": 54.79,
+   "text": "Every early morning."
+  },
+  {
+   "s": 54.79,
+   "e": 55.83,
+   "text": "Every rep."
+  },
+  {
+   "s": 55.83,
+   "e": 57.11,
+   "text": "Every page."
+  },
+  {
+   "s": 57.11,
+   "e": 58.1,
+   "text": "One day,"
+  },
+  {
+   "s": 58.11,
+   "e": 59.05,
+   "text": "someone will ask how"
+  },
+  {
+   "s": 59.05,
+   "e": 59.99,
+   "text": "you got so strong."
+  },
+  {
+   "s": 59.99,
+   "e": 61.82,
+   "text": "And you'll know."
+  },
+  {
+   "s": 61.83,
+   "e": 63.080000000000005,
+   "text": "It was the cracks."
+  },
+  {
+   "s": 63.25,
+   "e": 64.71000000000001,
+   "text": "Filled with gold."
+  }
+ ],
+ "moves": [
+  [
+   1.15,
+   5.1499999999999995
+  ],
+  [
+   5.25,
+   11.77
+  ],
+  [
+   11.87,
+   16.450000000000003
+  ],
+  [
+   16.55,
+   21.689999999999998
+  ],
+  [
+   21.79,
+   23.709999999999997
+  ],
+  [
+   23.81,
+   24.883
+  ],
+  [
+   24.983,
+   29.889000000000003
+  ],
+  [
+   29.989,
+   46.01
+  ],
+  [
+   46.11,
+   53.11
+  ],
+  [
+   53.21,
+   54.69
+  ],
+  [
+   54.79,
+   55.73
+  ],
+  [
+   55.83,
+   57.01
+  ],
+  [
+   57.11,
+   62.629999999999995
+  ],
+  [
+   62.73,
+   66.56
+  ],
+  [
+   0,
+   1
+  ]
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Your Phone Never Talks to GPS Satellites",
+ "style": "screen",
+ "kit": "gps",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A warm, friendly young adult female narrator with a relaxed, wry, relatable American voice, like a big sister giving honest advice late at night. Natural and conversational.",
+ "direction": "Wry, friendly and conversational, like telling a friend a cool secret. Intriguing on the first line, clear and quick through the steps, satisfied on the payoff, and a knowing finish on the last line.",
+ "tts_seed": 5,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 3922,
+  "file": "audio/music/score.mp3",
+  "drop": "Four satellites",
+  "drop_fill": true,
+  "seconds": 50,
+  "bpm": 84,
+  "key": "F major",
+  "prompt": "instrumental, spacey modern lo-fi beat, dreamy synth pads, twinkling arpeggios, soft boom bap drums, warm bass, curious and wondrous, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "sfx": {
+  "pin": "A soft modern phone notification chime, gentle two-tone ding, one-shot",
+  "buzz": "A phone vibrating on a wooden desk, short buzz, one-shot",
+  "slap": "A soft phone screen tap, light click, one-shot",
+  "zip": "A message sent swoosh sound from a phone, soft, one-shot",
+  "type": "Soft fast clock ticking with gentle electronic blips, continuous",
+  "whoosh": "A soft quick swipe whoosh, one-shot",
+  "stamp": "A short soft error thud, muted, one-shot",
+  "endhit": "A warm soft lo-fi chord swell with a gentle chime, one-shot",
+  "riser": "A soft rising synth swell, building, ends abruptly"
+ },
+ "keywords": [
+  "never",
+  "listens",
+  "thirty",
+  "atomic",
+  "clock",
+  "shouting",
+  "late",
+  "far",
+  "four",
+  "one"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "sats",
+   "at": "About thirty-0.1"
+  },
+  {
+   "type": "shout",
+   "at": "Every one-0.1"
+  },
+  {
+   "type": "late",
+   "at": "The signal-0.1"
+  },
+  {
+   "type": "fix",
+   "at": "Four satellites-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That's why-0.1"
+  }
+ ]
+}

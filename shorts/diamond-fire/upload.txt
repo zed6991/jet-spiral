@@ -1,0 +1,13 @@
+Title: Why Do Diamonds Sparkle (But Glass Doesn't)? 💎 #shorts
+Category: 27
+
+Description:
+A diamond's refractive index is about 2.42 (glass is about 1.5), so light inside it slows to roughly 41% of its speed in air and bends sharply. Its critical angle is only about 24 degrees, so light hitting the angled back (pavilion) facets of a well-cut stone is totally internally reflected and sent back up through the top: that's brilliance, the sparkle. Diamond also has high dispersion (about 0.044), so each colour bends by a slightly different amount and white light splits into flashes of colour, which jewellers call fire. A glass copy with the same cut has a much larger critical angle (about 42 degrees), so much of the light leaks out of the back instead.
+
+Rendered entirely in code (a physically based raymarcher with real refraction and spectral dispersion, no AI video). AI-generated narration.
+#diamond #science #physics #light #shorts
+
+Sources (checked 8 Nov 2026):
+- GIA, diamond cut (brilliance, fire, scintillation): https://4cs.gia.edu/en-us/diamond-cut/
+- Wikipedia, Diamond: optical properties (refractive index 2.417, dispersion 0.044): https://en.wikipedia.org/wiki/Diamond#Optical
+- Wikipedia, Total internal reflection: https://en.wikipedia.org/wiki/Total_internal_reflection

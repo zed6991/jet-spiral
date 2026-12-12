@@ -1,0 +1,465 @@
+{
+ "duration": 36.94,
+ "endHit": 35.14,
+ "drop": null,
+ "events": [
+  {
+   "kind": "press",
+   "t": 0.05
+  },
+  {
+   "kind": "coins",
+   "t": 0.25
+  },
+  {
+   "kind": "ding",
+   "t": 3.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.315
+  },
+  {
+   "kind": "blip",
+   "t": 6.39
+  },
+  {
+   "kind": "coins",
+   "t": 7.824,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.115
+  },
+  {
+   "kind": "cash",
+   "t": 10.05
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.51
+  },
+  {
+   "kind": "press",
+   "t": 11.33
+  },
+  {
+   "kind": "coins",
+   "t": 11.73
+  },
+  {
+   "kind": "coins",
+   "t": 12.65,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.79
+  },
+  {
+   "kind": "ding",
+   "t": 13.55
+  },
+  {
+   "kind": "stamp",
+   "t": 13.3
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.89
+  },
+  {
+   "kind": "blip",
+   "t": 16.17
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.69
+  },
+  {
+   "kind": "coins",
+   "t": 18.71,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.65
+  },
+  {
+   "kind": "riser",
+   "t": 20.53
+  },
+  {
+   "kind": "cash",
+   "t": 21.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.05
+  },
+  {
+   "kind": "stamp",
+   "t": 23.23
+  },
+  {
+   "kind": "blip",
+   "t": 25.09
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.73
+  },
+  {
+   "kind": "stamp",
+   "t": 26.71
+  },
+  {
+   "kind": "stamp",
+   "t": 26.36
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.555
+  },
+  {
+   "kind": "coins",
+   "t": 27.955
+  },
+  {
+   "kind": "stamp",
+   "t": 28.75
+  },
+  {
+   "kind": "ding",
+   "t": 30.634
+  },
+  {
+   "kind": "riser",
+   "t": 30.81
+  },
+  {
+   "kind": "blip",
+   "t": 31.31
+  },
+  {
+   "kind": "blip",
+   "t": 31.61
+  },
+  {
+   "kind": "blip",
+   "t": 31.91
+  },
+  {
+   "kind": "blip",
+   "t": 32.21
+  },
+  {
+   "kind": "blip",
+   "t": 32.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.355
+  },
+  {
+   "kind": "ding",
+   "t": 34.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.81
+  },
+  {
+   "kind": "endhit",
+   "t": 35.14
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.315,
+  "finaleAt": 35.14
+ },
+ "captions": [
+  {
+   "s": 0.43,
+   "e": 0.89,
+   "text": "Why can't a"
+  },
+  {
+   "s": 0.89,
+   "e": 1.83,
+   "text": "country just"
+  },
+  {
+   "s": 1.83,
+   "e": 2.19,
+   "text": "print more"
+  },
+  {
+   "s": 2.19,
+   "e": 3.001,
+   "text": "money, and"
+  },
+  {
+   "s": 3.001,
+   "e": 3.61,
+   "text": "make everyone"
+  },
+  {
+   "s": 3.61,
+   "e": 4.415,
+   "text": "rich?"
+  },
+  {
+   "s": 4.415,
+   "e": 5.39,
+   "text": "Picture a tiny"
+  },
+  {
+   "s": 5.39,
+   "e": 6.140000000000001,
+   "text": "island."
+  },
+  {
+   "s": 6.16,
+   "e": 6.67,
+   "text": "It has ten"
+  },
+  {
+   "s": 6.67,
+   "e": 7.09,
+   "text": "loaves of"
+  },
+  {
+   "s": 7.09,
+   "e": 7.99,
+   "text": "bread, and ten"
+  },
+  {
+   "s": 7.99,
+   "e": 8.81,
+   "text": "coins."
+  },
+  {
+   "s": 8.81,
+   "e": 9.65,
+   "text": "So each loaf"
+  },
+  {
+   "s": 9.65,
+   "e": 10.45,
+   "text": "costs one"
+  },
+  {
+   "s": 10.45,
+   "e": 11,
+   "text": "coin."
+  },
+  {
+   "s": 11.09,
+   "e": 11.61,
+   "text": "Now the king"
+  },
+  {
+   "s": 11.61,
+   "e": 12.45,
+   "text": "prints ten"
+  },
+  {
+   "s": 12.45,
+   "e": 13.55,
+   "text": "more coins."
+  },
+  {
+   "s": 13.55,
+   "e": 14.23,
+   "text": "Everyone feels"
+  },
+  {
+   "s": 14.23,
+   "e": 14.99,
+   "text": "richer!"
+  },
+  {
+   "s": 14.99,
+   "e": 15.81,
+   "text": "But the bakery"
+  },
+  {
+   "s": 15.81,
+   "e": 16.49,
+   "text": "still only"
+  },
+  {
+   "s": 16.49,
+   "e": 17.09,
+   "text": "makes ten"
+  },
+  {
+   "s": 17.09,
+   "e": 17.9,
+   "text": "loaves."
+  },
+  {
+   "s": 17.95,
+   "e": 18.81,
+   "text": "More coins are"
+  },
+  {
+   "s": 18.81,
+   "e": 19.43,
+   "text": "chasing the"
+  },
+  {
+   "s": 19.43,
+   "e": 20.35,
+   "text": "same bread."
+  },
+  {
+   "s": 20.35,
+   "e": 21.03,
+   "text": "So the price"
+  },
+  {
+   "s": 21.03,
+   "e": 21.85,
+   "text": "goes up,"
+  },
+  {
+   "s": 21.85,
+   "e": 23.03,
+   "text": "to two coins."
+  },
+  {
+   "s": 23.03,
+   "e": 23.59,
+   "text": "Nobody is"
+  },
+  {
+   "s": 23.59,
+   "e": 24.14,
+   "text": "richer."
+  },
+  {
+   "s": 24.23,
+   "e": 25.09,
+   "text": "Each coin just"
+  },
+  {
+   "s": 25.09,
+   "e": 26.61,
+   "text": "buys less."
+  },
+  {
+   "s": 26.61,
+   "e": 27.655,
+   "text": "That's inflation."
+  },
+  {
+   "s": 27.655,
+   "e": 28.09,
+   "text": "Zimbabwe"
+  },
+  {
+   "s": 28.09,
+   "e": 28.75,
+   "text": "printed money"
+  },
+  {
+   "s": 28.75,
+   "e": 29.54,
+   "text": "like this."
+  },
+  {
+   "s": 29.747,
+   "e": 30.634,
+   "text": "In 2008,"
+  },
+  {
+   "s": 30.634,
+   "e": 31.21,
+   "text": "prices were"
+  },
+  {
+   "s": 31.21,
+   "e": 31.81,
+   "text": "doubling about"
+  },
+  {
+   "s": 31.81,
+   "e": 33.11,
+   "text": "every day."
+  },
+  {
+   "s": 33.11,
+   "e": 33.83,
+   "text": "Money isn't"
+  },
+  {
+   "s": 33.83,
+   "e": 34.46,
+   "text": "wealth."
+  },
+  {
+   "s": 34.51,
+   "e": 35.59,
+   "text": "The bread is."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.315,
+   4.715000000000001
+  ],
+  [
+   8.71,
+   9.110000000000001
+  ],
+  [
+   10.99,
+   11.39
+  ],
+  [
+   13.5,
+   13.9
+  ],
+  [
+   14.89,
+   15.290000000000001
+  ],
+  [
+   17.849999999999998,
+   18.249999999999996
+  ],
+  [
+   20.25,
+   20.65
+  ],
+  [
+   22.93,
+   23.33
+  ],
+  [
+   26.56,
+   26.959999999999997
+  ],
+  [
+   27.555,
+   27.955
+  ],
+  [
+   33.01,
+   33.41
+  ]
+ ]
+}

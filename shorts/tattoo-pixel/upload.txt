@@ -1,0 +1,11 @@
+Title: Your Tattoo Is Being Eaten Right Now 🎮 #shorts
+
+Description:
+Why doesn't your tattoo fade? The needle pushes ink below the top layer of your skin, which falls off every few weeks. Down there, your body treats the ink like a bad guy, and tiny cleaner cells (macrophages) gobble it up. But the ink is too big to break down, so they just hold it. When a cleaner cell dies, it spits the ink out and a new one gobbles it up, again and again. That's why your tattoo stays.
+
+Every frame is 8-bit pixel art drawn by code.
+#tattoo #science #biology #howitworks #shorts
+
+Facts (checked 16 Oct 2026):
+- Macrophages capture tattoo ink; when they die, they release it and new macrophages recapture it (shown in mice, thought to be similar in humans): Baranska et al., J Exp Med 2018, doi 10.1084/jem.20171608 ([Institut Curie](https://institut-curie.org/publications/unveiling-skin-macrophage-dynamics-explains-both-tattoo-persistence-and-strenuous-removal), [Medical Xpress](https://m.medicalxpress.com/news/2018-03-tattoos-macrophages-key.html), [Popular Science](https://www.popsci.com/how-tattoos-work/))
+- Needles put ink about 1-2 mm deep into the dermis; machines run at about 80-150 strokes a second ([US9452281B2](https://patents.google.com/patent/US9452281)); the epidermis renews itself in roughly 4-6 weeks.

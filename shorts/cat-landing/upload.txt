@@ -1,0 +1,10 @@
+Title: How Cats Always Land on Their Feet 🐱 #shorts
+
+Description:
+A falling cat has nothing to push against, so how does it turn over? It uses the righting reflex: the head turns first, the body bends in the middle, then the front half tucks its legs and twists while the back half stretches out and barely moves. Then they swap. Turning each half with a different spread of mass lets the cat rotate without breaking physics, in about a third of a second.
+
+Every frame is a 3D voxel world built by code.
+#cats #catsofyoutube #physics #animals #science #shorts
+
+Facts (checked 24 Oct 2026):
+- The cat righting reflex and the 'tuck and turn' model: front and back halves rotate in turns, with legs tucked and extended to change each half's moment of inertia ([Wikipedia: Cat righting reflex](https://en.wikipedia.org/wiki/Cat_righting_reflex))

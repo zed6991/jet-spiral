@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Map Engine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #05090d; }
+  body { display: grid; place-items: center; }
+  #stage { width: min(100vw, 177.78vh); height: auto; display: block; }
+  #play { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 32px 'Bebas Neue', sans-serif;
+    letter-spacing: 2px; padding: 14px 34px; border: 2px solid #f3d58a; border-radius: 4px; background: #0b1a24; color: #f3d58a; cursor: pointer; }
+  body.render #play { display: none; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="play">▶ PLAY (WITH SOUND)</button>
+<script>
+  if (location.search.includes('render')) document.body.classList.add('render');
+  window.STAGE_W = 1920; window.STAGE_H = 1080;  // landscape long-form
+</script>
+<script src="js/core.js"></script>
+<script src="js/paper.js"></script>
+<script src="js/spec.js"></script>
+<script src="js/map.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

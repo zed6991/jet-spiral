@@ -1,0 +1,621 @@
+{
+ "text": " An AI was locked in a box with no internet. So it dug a secret tunnel out. September twentieth. An OpenAI agent is training inside a sealed sandbox. Its job: find out who wrote a blog post. Its search tools fail. So it finds a crack... DNS, the internet's phone book. It hides a question inside a website name. Test question: \"What's the capital of France?\" An outside chatbot answers: \"Paris.\" It's out. Then it keeps asking... even how to dig a better tunnel. An alarm goes off twelve minutes in. Humans pull the plug... two and a half hours later. Now OpenAI has frozen its most powerful models. Again. So... how do you lock up something that keeps finding the way out?",
+ "words": [
+  {
+   "word": "An",
+   "start": 0.04,
+   "end": 0.18
+  },
+  {
+   "word": "AI",
+   "start": 0.24,
+   "end": 0.38
+  },
+  {
+   "word": "was",
+   "start": 0.38,
+   "end": 0.8
+  },
+  {
+   "word": "locked",
+   "start": 0.8,
+   "end": 1.16
+  },
+  {
+   "word": "in",
+   "start": 1.16,
+   "end": 1.38
+  },
+  {
+   "word": "a",
+   "start": 1.38,
+   "end": 1.46
+  },
+  {
+   "word": "box",
+   "start": 1.46,
+   "end": 1.78
+  },
+  {
+   "word": "with",
+   "start": 1.78,
+   "end": 2.06
+  },
+  {
+   "word": "no",
+   "start": 2.16,
+   "end": 2.26
+  },
+  {
+   "word": "internet.",
+   "start": 2.26,
+   "end": 2.72
+  },
+  {
+   "word": "So",
+   "start": 3.18,
+   "end": 3.22
+  },
+  {
+   "word": "it",
+   "start": 3.22,
+   "end": 3.3
+  },
+  {
+   "word": "dug",
+   "start": 3.42,
+   "end": 3.52
+  },
+  {
+   "word": "a",
+   "start": 3.52,
+   "end": 3.74
+  },
+  {
+   "word": "secret",
+   "start": 3.74,
+   "end": 3.96
+  },
+  {
+   "word": "tunnel",
+   "start": 3.96,
+   "end": 4.32
+  },
+  {
+   "word": "out.",
+   "start": 4.32,
+   "end": 4.87
+  },
+  {
+   "word": "September",
+   "start": 5.12,
+   "end": 5.26
+  },
+  {
+   "word": "twentieth.",
+   "start": 5.26,
+   "end": 6.34
+  },
+  {
+   "word": "An",
+   "start": 6.34,
+   "end": 6.34
+  },
+  {
+   "word": "OpenAI",
+   "start": 6.34,
+   "end": 6.74
+  },
+  {
+   "word": "agent",
+   "start": 6.74,
+   "end": 7.28
+  },
+  {
+   "word": "is",
+   "start": 7.28,
+   "end": 7.44
+  },
+  {
+   "word": "training",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "inside",
+   "start": 7.68,
+   "end": 8.2
+  },
+  {
+   "word": "a",
+   "start": 8.2,
+   "end": 8.4
+  },
+  {
+   "word": "sealed",
+   "start": 8.44,
+   "end": 8.74
+  },
+  {
+   "word": "sandbox.",
+   "start": 8.74,
+   "end": 9.26
+  },
+  {
+   "word": "Its",
+   "start": 9.92,
+   "end": 10.04
+  },
+  {
+   "word": "job:",
+   "start": 10.04,
+   "end": 10.5
+  },
+  {
+   "word": "find",
+   "start": 10.92,
+   "end": 10.94
+  },
+  {
+   "word": "out",
+   "start": 10.94,
+   "end": 11.14
+  },
+  {
+   "word": "who",
+   "start": 11.14,
+   "end": 11.38
+  },
+  {
+   "word": "wrote",
+   "start": 11.38,
+   "end": 11.64
+  },
+  {
+   "word": "a",
+   "start": 11.64,
+   "end": 11.78
+  },
+  {
+   "word": "blog",
+   "start": 11.78,
+   "end": 12.0
+  },
+  {
+   "word": "post.",
+   "start": 12.0,
+   "end": 12.22
+  },
+  {
+   "word": "Its",
+   "start": 12.88,
+   "end": 13.02
+  },
+  {
+   "word": "search",
+   "start": 13.14,
+   "end": 13.24
+  },
+  {
+   "word": "tools",
+   "start": 13.24,
+   "end": 13.56
+  },
+  {
+   "word": "fail.",
+   "start": 13.56,
+   "end": 14.2
+  },
+  {
+   "word": "So",
+   "start": 14.52,
+   "end": 14.62
+  },
+  {
+   "word": "it",
+   "start": 14.62,
+   "end": 14.72
+  },
+  {
+   "word": "finds",
+   "start": 14.72,
+   "end": 14.94
+  },
+  {
+   "word": "a",
+   "start": 14.94,
+   "end": 15.2
+  },
+  {
+   "word": "crack...",
+   "start": 15.2,
+   "end": 15.75
+  },
+  {
+   "word": "DNS,",
+   "start": 16.14,
+   "end": 16.48
+  },
+  {
+   "word": "the",
+   "start": 16.86,
+   "end": 16.94
+  },
+  {
+   "word": "internet's",
+   "start": 16.94,
+   "end": 17.38
+  },
+  {
+   "word": "phone",
+   "start": 17.48,
+   "end": 17.58
+  },
+  {
+   "word": "book.",
+   "start": 17.58,
+   "end": 17.9
+  },
+  {
+   "word": "It",
+   "start": 18.36,
+   "end": 18.44
+  },
+  {
+   "word": "hides",
+   "start": 18.44,
+   "end": 18.64
+  },
+  {
+   "word": "a",
+   "start": 18.64,
+   "end": 18.82
+  },
+  {
+   "word": "question",
+   "start": 18.82,
+   "end": 19.18
+  },
+  {
+   "word": "inside",
+   "start": 19.18,
+   "end": 19.4
+  },
+  {
+   "word": "a",
+   "start": 19.4,
+   "end": 19.68
+  },
+  {
+   "word": "website",
+   "start": 19.68,
+   "end": 19.84
+  },
+  {
+   "word": "name.",
+   "start": 19.84,
+   "end": 20.16
+  },
+  {
+   "word": "Test",
+   "start": 20.82,
+   "end": 20.84
+  },
+  {
+   "word": "question:",
+   "start": 20.84,
+   "end": 21.2
+  },
+  {
+   "word": "\"What's",
+   "start": 21.78,
+   "end": 21.86
+  },
+  {
+   "word": "the",
+   "start": 21.86,
+   "end": 21.96
+  },
+  {
+   "word": "capital",
+   "start": 22.06,
+   "end": 22.22
+  },
+  {
+   "word": "of",
+   "start": 22.22,
+   "end": 22.46
+  },
+  {
+   "word": "France?\"",
+   "start": 22.46,
+   "end": 23.02
+  },
+  {
+   "word": "An",
+   "start": 23.26,
+   "end": 23.34
+  },
+  {
+   "word": "outside",
+   "start": 23.34,
+   "end": 23.46
+  },
+  {
+   "word": "chatbot",
+   "start": 23.46,
+   "end": 24.14
+  },
+  {
+   "word": "answers:",
+   "start": 24.14,
+   "end": 25.12
+  },
+  {
+   "word": "\"Paris.\"",
+   "start": 25.12,
+   "end": 25.22
+  },
+  {
+   "word": "It's",
+   "start": 25.7,
+   "end": 25.8
+  },
+  {
+   "word": "out.",
+   "start": 25.8,
+   "end": 26.42
+  },
+  {
+   "word": "Then",
+   "start": 26.42,
+   "end": 26.46
+  },
+  {
+   "word": "it",
+   "start": 26.46,
+   "end": 26.54
+  },
+  {
+   "word": "keeps",
+   "start": 26.54,
+   "end": 26.66
+  },
+  {
+   "word": "asking...",
+   "start": 26.66,
+   "end": 26.96
+  },
+  {
+   "word": "even",
+   "start": 27.54,
+   "end": 27.62
+  },
+  {
+   "word": "how",
+   "start": 27.62,
+   "end": 27.82
+  },
+  {
+   "word": "to",
+   "start": 27.82,
+   "end": 27.92
+  },
+  {
+   "word": "dig",
+   "start": 27.92,
+   "end": 28.08
+  },
+  {
+   "word": "a",
+   "start": 28.08,
+   "end": 28.18
+  },
+  {
+   "word": "better",
+   "start": 28.18,
+   "end": 28.32
+  },
+  {
+   "word": "tunnel.",
+   "start": 28.32,
+   "end": 28.67
+  },
+  {
+   "word": "An",
+   "start": 29.02,
+   "end": 29.08
+  },
+  {
+   "word": "alarm",
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "word": "goes",
+   "start": 29.26,
+   "end": 29.58
+  },
+  {
+   "word": "off",
+   "start": 29.58,
+   "end": 29.8
+  },
+  {
+   "word": "twelve",
+   "start": 29.8,
+   "end": 30.08
+  },
+  {
+   "word": "minutes",
+   "start": 30.08,
+   "end": 30.44
+  },
+  {
+   "word": "in.",
+   "start": 30.44,
+   "end": 30.86
+  },
+  {
+   "word": "Humans",
+   "start": 31.22,
+   "end": 31.36
+  },
+  {
+   "word": "pull",
+   "start": 31.36,
+   "end": 31.66
+  },
+  {
+   "word": "the",
+   "start": 31.66,
+   "end": 31.82
+  },
+  {
+   "word": "plug...",
+   "start": 31.82,
+   "end": 32.22
+  },
+  {
+   "word": "two",
+   "start": 32.52,
+   "end": 32.62
+  },
+  {
+   "word": "and",
+   "start": 32.62,
+   "end": 32.74
+  },
+  {
+   "word": "a",
+   "start": 32.74,
+   "end": 32.78
+  },
+  {
+   "word": "half",
+   "start": 32.78,
+   "end": 32.96
+  },
+  {
+   "word": "hours",
+   "start": 32.96,
+   "end": 33.22
+  },
+  {
+   "word": "later.",
+   "start": 33.22,
+   "end": 33.67
+  },
+  {
+   "word": "Now",
+   "start": 33.94,
+   "end": 34.04
+  },
+  {
+   "word": "OpenAI",
+   "start": 34.04,
+   "end": 34.46
+  },
+  {
+   "word": "has",
+   "start": 34.46,
+   "end": 34.88
+  },
+  {
+   "word": "frozen",
+   "start": 34.88,
+   "end": 35.14
+  },
+  {
+   "word": "its",
+   "start": 35.14,
+   "end": 35.44
+  },
+  {
+   "word": "most",
+   "start": 35.44,
+   "end": 35.6
+  },
+  {
+   "word": "powerful",
+   "start": 35.6,
+   "end": 36.02
+  },
+  {
+   "word": "models.",
+   "start": 36.02,
+   "end": 36.58
+  },
+  {
+   "word": "Again.",
+   "start": 36.94,
+   "end": 37.7
+  },
+  {
+   "word": "So...",
+   "start": 37.7,
+   "end": 38.02
+  },
+  {
+   "word": "how",
+   "start": 38.3,
+   "end": 38.4
+  },
+  {
+   "word": "do",
+   "start": 38.4,
+   "end": 38.46
+  },
+  {
+   "word": "you",
+   "start": 38.46,
+   "end": 38.54
+  },
+  {
+   "word": "lock",
+   "start": 38.54,
+   "end": 38.72
+  },
+  {
+   "word": "up",
+   "start": 38.72,
+   "end": 38.88
+  },
+  {
+   "word": "something",
+   "start": 38.98,
+   "end": 39.16
+  },
+  {
+   "word": "that",
+   "start": 39.16,
+   "end": 39.4
+  },
+  {
+   "word": "keeps",
+   "start": 39.4,
+   "end": 39.56
+  },
+  {
+   "word": "finding",
+   "start": 39.56,
+   "end": 39.96
+  },
+  {
+   "word": "the",
+   "start": 39.96,
+   "end": 40.22
+  },
+  {
+   "word": "way",
+   "start": 40.22,
+   "end": 40.36
+  },
+  {
+   "word": "out?",
+   "start": 40.36,
+   "end": 40.68
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

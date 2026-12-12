@@ -1,0 +1,414 @@
+{
+ "duration": 30.58,
+ "endHit": 28.58,
+ "drop": 2.21,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 2.19,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.06,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 7.59,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.46,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 12.03,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.9,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 17.47,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.34,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 19.35,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.22,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 23.971,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.841,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 25.652,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.522,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 0.1,
+   "name": "spaceEngineLow",
+   "gain": -24,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 24.091,
+   "name": "spaceEngineLow",
+   "gain": -24,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 9.83,
+   "name": "slime",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 12.25,
+   "name": "error",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 13.87,
+   "name": "lowFrequency_explosion",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 17.99,
+   "name": "forceField",
+   "gain": -22,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 20.73,
+   "name": "slime",
+   "gain": -20,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 24.491,
+   "name": "confirmation",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 4.31,
+   "name": "confirmation",
+   "gain": -18,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 6.59,
+   "name": "impactPunch_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 22.468,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 26.19,
+   "name": "error",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 26.59,
+   "name": "lowFrequency_explosion",
+   "gain": -22
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   7.61
+  ],
+  [
+   7.61,
+   null
+  ]
+ ],
+ "board": {
+  "start": 0,
+  "finaleAt": 28.58
+ },
+ "captions": [
+  {
+   "s": 0.25,
+   "e": 0.81,
+   "text": "Why do tyres"
+  },
+  {
+   "s": 0.81,
+   "e": 2.21,
+   "text": "have grooves?"
+  },
+  {
+   "s": 2.21,
+   "e": 2.51,
+   "text": "On a dry"
+  },
+  {
+   "s": 2.51,
+   "e": 3.53,
+   "text": "road, a smooth"
+  },
+  {
+   "s": 3.53,
+   "e": 4.31,
+   "text": "tyre actually"
+  },
+  {
+   "s": 4.31,
+   "e": 5.37,
+   "text": "grips best..."
+  },
+  {
+   "s": 5.37,
+   "e": 5.71,
+   "text": "that's why"
+  },
+  {
+   "s": 5.71,
+   "e": 6.59,
+   "text": "racing cars use"
+  },
+  {
+   "s": 6.59,
+   "e": 7.4,
+   "text": "slicks."
+  },
+  {
+   "s": 7.61,
+   "e": 8.85,
+   "text": "But add rain,"
+  },
+  {
+   "s": 8.85,
+   "e": 9.29,
+   "text": "and a smooth"
+  },
+  {
+   "s": 9.29,
+   "e": 10.01,
+   "text": "tyre can ride"
+  },
+  {
+   "s": 10.01,
+   "e": 10.69,
+   "text": "up onto a"
+  },
+  {
+   "s": 10.69,
+   "e": 11.31,
+   "text": "thin film of"
+  },
+  {
+   "s": 11.31,
+   "e": 12.05,
+   "text": "water."
+  },
+  {
+   "s": 12.05,
+   "e": 12.31,
+   "text": "That's"
+  },
+  {
+   "s": 12.31,
+   "e": 13.04,
+   "text": "aquaplaning."
+  },
+  {
+   "s": 13.23,
+   "e": 13.87,
+   "text": "The rubber isn't"
+  },
+  {
+   "s": 13.87,
+   "e": 14.31,
+   "text": "touching the"
+  },
+  {
+   "s": 14.31,
+   "e": 15.34,
+   "text": "road anymore,"
+  },
+  {
+   "s": 15.41,
+   "e": 16.03,
+   "text": "so steering and"
+  },
+  {
+   "s": 16.03,
+   "e": 16.73,
+   "text": "braking stop"
+  },
+  {
+   "s": 16.73,
+   "e": 17.49,
+   "text": "working."
+  },
+  {
+   "s": 17.49,
+   "e": 17.99,
+   "text": "The grooves are"
+  },
+  {
+   "s": 17.99,
+   "e": 18.23,
+   "text": "drainage"
+  },
+  {
+   "s": 18.23,
+   "e": 18.96,
+   "text": "channels."
+  },
+  {
+   "s": 19.37,
+   "e": 19.75,
+   "text": "As the tyre"
+  },
+  {
+   "s": 19.75,
+   "e": 20.73,
+   "text": "rolls, they"
+  },
+  {
+   "s": 20.73,
+   "e": 21.13,
+   "text": "squeeze the"
+  },
+  {
+   "s": 21.13,
+   "e": 21.83,
+   "text": "water out from"
+  },
+  {
+   "s": 21.83,
+   "e": 22.468,
+   "text": "under it..."
+  },
+  {
+   "s": 22.468,
+   "e": 23.21,
+   "text": "litres of it,"
+  },
+  {
+   "s": 23.21,
+   "e": 23.97,
+   "text": "every second."
+  },
+  {
+   "s": 23.991,
+   "e": 24.33,
+   "text": "So the rubber"
+  },
+  {
+   "s": 24.33,
+   "e": 24.97,
+   "text": "stays on the"
+  },
+  {
+   "s": 24.97,
+   "e": 25.672,
+   "text": "road."
+  },
+  {
+   "s": 25.672,
+   "e": 26.19,
+   "text": "And that's why"
+  },
+  {
+   "s": 26.19,
+   "e": 26.83,
+   "text": "worn-out tread"
+  },
+  {
+   "s": 26.83,
+   "e": 27.77,
+   "text": "is so dangerous"
+  },
+  {
+   "s": 27.77,
+   "e": 29.029999999999998,
+   "text": "in the rain."
+  }
+ ],
+ "moves": [
+  [
+   2.21,
+   2.61
+  ],
+  [
+   7.61,
+   8.01
+  ],
+  [
+   12.05,
+   12.450000000000001
+  ],
+  [
+   17.49,
+   17.889999999999997
+  ],
+  [
+   19.37,
+   19.77
+  ],
+  [
+   23.991,
+   24.391
+  ],
+  [
+   25.672,
+   26.072
+  ]
+ ]
+}

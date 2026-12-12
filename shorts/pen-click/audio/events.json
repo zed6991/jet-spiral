@@ -1,0 +1,423 @@
+{
+ "duration": 34.24,
+ "endHit": 32.44,
+ "drop": null,
+ "events": [
+  {
+   "kind": "click",
+   "t": 0.41
+  },
+  {
+   "kind": "click",
+   "t": 1.21
+  },
+  {
+   "kind": "click",
+   "t": 1.86
+  },
+  {
+   "kind": "stamp",
+   "t": 1.52
+  },
+  {
+   "kind": "paper",
+   "t": 2.86
+  },
+  {
+   "kind": "click",
+   "t": 4.43
+  },
+  {
+   "kind": "spring",
+   "t": 4.49
+  },
+  {
+   "kind": "ding",
+   "t": 7.34
+  },
+  {
+   "kind": "blip",
+   "t": 4.92
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.3
+  },
+  {
+   "kind": "paper",
+   "t": 8.5
+  },
+  {
+   "kind": "zip",
+   "t": 8.6
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.679
+  },
+  {
+   "kind": "blip",
+   "t": 11.36
+  },
+  {
+   "kind": "blip",
+   "t": 12.82
+  },
+  {
+   "kind": "ding",
+   "t": 14.3
+  },
+  {
+   "kind": "ding",
+   "t": 15.36
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.529
+  },
+  {
+   "kind": "click",
+   "t": 16.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.86
+  },
+  {
+   "kind": "spring",
+   "t": 20.53
+  },
+  {
+   "kind": "thud",
+   "t": 21.94
+  },
+  {
+   "kind": "stamp",
+   "t": 23.26
+  },
+  {
+   "kind": "ding",
+   "t": 23.849
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.29
+  },
+  {
+   "kind": "click",
+   "t": 24.511
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.68
+  },
+  {
+   "kind": "riser",
+   "t": 26.73
+  },
+  {
+   "kind": "spring",
+   "t": 28.28
+  },
+  {
+   "kind": "stamp",
+   "t": 29.54
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.331
+  },
+  {
+   "kind": "click",
+   "t": 30.65
+  },
+  {
+   "kind": "click",
+   "t": 31.4
+  },
+  {
+   "kind": "click",
+   "t": 32.15
+  },
+  {
+   "kind": "click",
+   "t": 32.9
+  },
+  {
+   "kind": "click",
+   "t": 33.65
+  },
+  {
+   "kind": "ding",
+   "t": 31.54
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.09
+  },
+  {
+   "kind": "endhit",
+   "t": 32.44
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.81,
+  "finaleAt": 32.44
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.55,
+   "text": "How does a"
+  },
+  {
+   "s": 0.55,
+   "e": 1.01,
+   "text": "clicky pen"
+  },
+  {
+   "s": 1.01,
+   "e": 1.47,
+   "text": "know when to"
+  },
+  {
+   "s": 1.47,
+   "e": 2.58,
+   "text": "stay out?"
+  },
+  {
+   "s": 2.91,
+   "e": 3.57,
+   "text": "Inside, a"
+  },
+  {
+   "s": 3.57,
+   "e": 4.05,
+   "text": "spring is"
+  },
+  {
+   "s": 4.05,
+   "e": 4.87,
+   "text": "always pushing"
+  },
+  {
+   "s": 4.87,
+   "e": 5.43,
+   "text": "the ink back"
+  },
+  {
+   "s": 5.43,
+   "e": 5.98,
+   "text": "up."
+  },
+  {
+   "s": 6.21,
+   "e": 6.73,
+   "text": "On top of"
+  },
+  {
+   "s": 6.73,
+   "e": 7.29,
+   "text": "it sits a"
+  },
+  {
+   "s": 7.29,
+   "e": 8.31,
+   "text": "little spinner."
+  },
+  {
+   "s": 8.35,
+   "e": 8.75,
+   "text": "Let's unroll"
+  },
+  {
+   "s": 8.75,
+   "e": 9.13,
+   "text": "the tube,"
+  },
+  {
+   "s": 9.13,
+   "e": 9.81,
+   "text": "so we can"
+  },
+  {
+   "s": 9.81,
+   "e": 10.729,
+   "text": "see it flat."
+  },
+  {
+   "s": 10.729,
+   "e": 11.31,
+   "text": "The wall has"
+  },
+  {
+   "s": 11.31,
+   "e": 12.19,
+   "text": "slanted teeth,"
+  },
+  {
+   "s": 12.19,
+   "e": 12.77,
+   "text": "with gaps"
+  },
+  {
+   "s": 12.77,
+   "e": 13.84,
+   "text": "between them."
+  },
+  {
+   "s": 14.25,
+   "e": 15.139999999999999,
+   "text": "Short gaps,"
+  },
+  {
+   "s": 15.21,
+   "e": 16.16,
+   "text": "and long gaps."
+  },
+  {
+   "s": 16.49,
+   "e": 17.023,
+   "text": "Click."
+  },
+  {
+   "s": 17.023,
+   "e": 17.81,
+   "text": "The button pushes the"
+  },
+  {
+   "s": 17.81,
+   "e": 18.37,
+   "text": "spinner down,"
+  },
+  {
+   "s": 18.37,
+   "e": 19.43,
+   "text": "and the slants"
+  },
+  {
+   "s": 19.43,
+   "e": 19.77,
+   "text": "twist it"
+  },
+  {
+   "s": 19.77,
+   "e": 20.45,
+   "text": "along."
+  },
+  {
+   "s": 20.45,
+   "e": 21.225,
+   "text": "Let go,"
+  },
+  {
+   "s": 21.225,
+   "e": 21.63,
+   "text": "and it lands"
+  },
+  {
+   "s": 21.63,
+   "e": 22.21,
+   "text": "in a short"
+  },
+  {
+   "s": 22.21,
+   "e": 23.21,
+   "text": "gap."
+  },
+  {
+   "s": 23.21,
+   "e": 23.799,
+   "text": "Stuck."
+  },
+  {
+   "s": 23.799,
+   "e": 24.531,
+   "text": "Pen out."
+  },
+  {
+   "s": 24.531,
+   "e": 25.49,
+   "text": "Click again."
+  },
+  {
+   "s": 25.49,
+   "e": 25.97,
+   "text": "It twists to"
+  },
+  {
+   "s": 25.97,
+   "e": 26.779999999999998,
+   "text": "the next gap,"
+  },
+  {
+   "s": 26.95,
+   "e": 28.23,
+   "text": "a long one. The spring"
+  },
+  {
+   "s": 28.23,
+   "e": 29.49,
+   "text": "shoots it up."
+  },
+  {
+   "s": 29.49,
+   "e": 30.29,
+   "text": "Pen in."
+  },
+  {
+   "s": 30.29,
+   "e": 31.49,
+   "text": "One little spinner,"
+  },
+  {
+   "s": 31.49,
+   "e": 32.89,
+   "text": "taking turns."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.81,
+   3.21
+  ],
+  [
+   8.25,
+   8.65
+  ],
+  [
+   10.629,
+   11.029
+  ],
+  [
+   16.389999999999997,
+   16.789999999999996
+  ],
+  [
+   24.430999999999997,
+   24.830999999999996
+  ],
+  [
+   30.189999999999998,
+   30.589999999999996
+  ]
+ ]
+}

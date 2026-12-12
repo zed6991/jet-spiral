@@ -1,0 +1,13 @@
+Title: Why Do Prices Keep Going Up? 🍞 #shorts
+Category: 27
+
+Description:
+Around 320,000 people marched in France on 31 Oct 2026 (government estimate), with youth-led protests in Germany too, over the cost of living, schools and public services. One big driver of higher prices: energy. Everything you buy, like bread, needs farms, ovens and trucks, and they all run on energy. In September 2026 euro-area energy prices were 18.9% higher than a year earlier (Eurostat), partly because the war with Iran disrupted oil shipping through the Strait of Hormuz. Businesses pay more, so shoppers pay more. That's inflation (euro area 3.8% in September). When wages don't keep up, life gets harder.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#inflation #costofliving #economy #europe #news #shorts
+
+Sources (checked 1 Nov 2026):
+- NPR, 31 Oct 2026: https://www.npr.org/2026/10/31/g-s1-151121/france-seethes-again-as-youth-led-protests-sweep-europe
+- BBC, 1 Nov 2026: https://www.bbc.co.uk/news/articles/cqj34gnd3n30o
+- Eurostat HICP September 2026 (euro area 3.8%, energy +18.9%), 16 Oct 2026 release

@@ -1,0 +1,263 @@
+{
+ "title": "Chili Peppers Trick Your Brain Into Feeling Fire",
+ "style": "collage",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 92,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "kit": "spicy",
+ "direction": "Fun, punchy storytelling for a scrolling audience. A sly reveal on 'It's lying to you', curious on the alarms, sneaky and conspiratorial on 'like a stolen key', a crisp 'Click.', loud and comic on 'fire!', funny on 'but nothing is burning', dismissive on 'Water won't help', helpful on 'Milk works better', intrigued on 'here's the twist', then a playful sting on 'It was meant for you.'",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "lie",
+   "at": "It's lying-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "alarms",
+   "at": "Your tongue-0.1"
+  },
+  {
+   "type": "key",
+   "at": "Chili peppers-0.1"
+  },
+  {
+   "type": "fire",
+   "at": "Your brain-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "wash",
+   "at": "Water-0.1"
+  },
+  {
+   "type": "birds",
+   "at": "And here's-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That fire-0.1",
+   "tr": "slide"
+  }
+ ],
+ "keywords": [
+  "hot",
+  "lying",
+  "alarms",
+  "burn",
+  "capsaicin",
+  "key",
+  "Click",
+  "fire!",
+  "sweat",
+  "red",
+  "burning",
+  "Water",
+  "Milk",
+  "twist",
+  "Birds",
+  "seeds",
+  "you"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4303,
+  "file": "audio/music/score.mp3",
+  "drop": "Click",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 124,
+  "key": "A minor",
+  "prompt": "instrumental, spicy latin video game soundtrack, flamenco guitar strums, trumpet stabs, congas and shakers, punchy modern drums, mischievous and fiery, energetic hook, no vocals",
+  "db": -15
+ },
+ "sfx": {
+  "whoosh": "Quick paper swish, a sheet of paper swiped fast through the air, one-shot",
+  "pin": "Bright cheerful bell ding, one-shot",
+  "stamp": "A heavy rubber stamp slammed hard onto paper on a wooden desk, one-shot thud",
+  "boom": "Fiery whoomph fireball ignition, one-shot",
+  "endhit": "Spicy latin guitar strum flourish ending with a trumpet stab, one-shot",
+  "flame": [
+   "Roaring fire breath, flamethrower whoosh, continuous",
+   2.5
+  ],
+  "sly": [
+   "Sneaky cartoon pizzicato tiptoe sting, mischievous, short",
+   1.0
+  ],
+  "sizzle": [
+   "Hot coal sizzling, short hiss",
+   0.8
+  ],
+  "beep": [
+   "Cartoon alarm beeping rapidly, video game warning, short",
+   0.8
+  ],
+  "hop": [
+   "Tiny cartoon hop boing, cute, one-shot",
+   0.3
+  ],
+  "sneak": [
+   "Sneaky cartoon tiptoe footsteps, comedic",
+   1.2
+  ],
+  "keyS": [
+   "Key sliding into a lock, metallic scrape, one-shot",
+   0.5
+  ],
+  "clickS": [
+   "Loud lock click, crisp mechanical clack, one-shot",
+   0.4
+  ],
+  "siren": [
+   "Many cartoon alarm bells and sirens going off at once, chaos",
+   2.0
+  ],
+  "steamS": [
+   "Steam whistle hiss blowing out, cartoon, short",
+   1.0
+  ],
+  "splash": [
+   "Water splashing and splattering, cartoon",
+   0.8
+  ],
+  "wave": [
+   "Big whoosh of liquid wave washing over, frothy",
+   1.2
+  ],
+  "chirp": [
+   "Happy little bird chirping tweet, cute",
+   0.8
+  ],
+  "munch": [
+   "Crunchy munching bite, cartoon nom nom",
+   0.6
+  ],
+  "buzzer": [
+   "Wrong answer buzzer, game show, short",
+   0.6
+  ],
+  "flap": [
+   "Bird wings flapping as it takes off, flutter",
+   1.2
+  ],
+  "popS": [
+   "Plant sprouting pop, bouncy magical bloop, one-shot",
+   0.5
+  ],
+  "pop": [
+   "Short cartoon pop, bubbly and bright, one-shot",
+   0.4
+  ],
+  "snip": [
+   "Big steel scissors snipping shut, sharp metallic snip, one-shot",
+   0.5
+  ],
+  "click": [
+   "Mechanical latch click, crisp metal trip, one-shot",
+   0.4
+  ],
+  "scream": [
+   "Comedic 1950s B-movie woman scream, short",
+   1.0
+  ]
+ },
+ "cutouts": {
+  "man_chili": {
+   "prompt": "head and shoulders portrait of a man in a plaid flannel shirt who just ate a very hot chili, flushed red cheeks, sweat beads on his forehead, watery eyes, mouth wide open gasping, holding a red chili pepper up next to his face, facing camera",
+   "seed": 141,
+   "w": 896,
+   "h": 1152
+  },
+  "chili": {
+   "prompt": "a single glossy red chili pepper with green stem",
+   "seed": 3
+  },
+  "glasses": {
+   "prompt": "a novelty disguise glasses with big plastic nose and bushy black mustache and eyebrows, front view",
+   "seed": 42
+  },
+  "tongue": {
+   "prompt": "close-up of a person's open mouth sticking their pink tongue far out, lips and chin only",
+   "seed": 43
+  },
+  "bell": {
+   "prompt": "a red vintage fire alarm bell, round metal dome, front view",
+   "seed": 44
+  },
+  "key": {
+   "prompt": "an antique brass skeleton key, side view, horizontal",
+   "seed": 45,
+   "w": 1216,
+   "h": 640
+  },
+  "molecule": {
+   "prompt": "a ball and stick molecular model made of black, white and red plastic balls, long chain molecule",
+   "seed": 46,
+   "w": 1216,
+   "h": 768
+  },
+  "brain": {
+   "prompt": "a realistic pink human brain anatomical model, side view",
+   "seed": 5
+  },
+  "scream": {
+   "prompt": "a woman screaming in panic with both hands on her cheeks, 1950s hairdo, waist-up. vintage black and white photograph, 1950s, high contrast, film grain",
+   "seed": 47,
+   "w": 832,
+   "h": 1216
+  },
+  "water": {
+   "prompt": "a clear drinking glass full of water",
+   "seed": 48,
+   "w": 768,
+   "h": 1152
+  },
+  "milk": {
+   "prompt": "a vintage glass milk bottle full of milk with a foil cap",
+   "seed": 49,
+   "w": 768,
+   "h": 1152
+  },
+  "bird": {
+   "prompt": "a small grey mockingbird perched, holding a red chili pepper in its beak, side view",
+   "seed": 50
+  },
+  "sprout": {
+   "prompt": "a small chili pepper plant with green leaves and two red chilies growing out of a mound of soil",
+   "seed": 51
+  },
+  "point": {
+   "prompt": "a man's hand pointing the index finger straight at the camera, foreshortened, wearing a suit sleeve",
+   "seed": 52
+  },
+  "thermo": {
+   "prompt": "a vintage glass mercury thermometer, vertical, with red liquid",
+   "seed": 13,
+   "w": 512,
+   "h": 1280
+  },
+  "sunglasses": {
+   "prompt": "a pair of black retro sunglasses, front view",
+   "seed": 53,
+   "w": 1024,
+   "h": 640
+  }
+ },
+ "prints": {
+  "capsicum": {
+   "src": "pd/capsicum.jpg",
+   "max": 1200
+  }
+ }
+}

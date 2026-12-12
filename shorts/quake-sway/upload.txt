@@ -1,0 +1,13 @@
+Title: Why Japan's Skyscrapers Sway But Don't Fall 🏙️ #shorts
+Category: 27
+
+Description:
+On 8 November 2026 (JST) a magnitude 5.7 earthquake (JMA; USGS 5.5) shook central Japan, shattering store windows and injuring at least 22 people. Japan's tall buildings are designed to move with quakes instead of resisting them rigidly. Base isolation puts a building on layered rubber-and-steel bearings, so the ground can jolt sideways while the building above moves slowly. Dampers absorb the energy of the sway. Tokyo Skytree uses a concrete centre column (shinbashira) connected to its steel frame by oil dampers, an idea borrowed from traditional wooden pagodas, cutting sway by up to about half.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#japan #earthquake #engineering #skytree #shorts
+
+Sources (checked 8 Nov 2026):
+- AP via Washington Post, "Strong earthquake shakes central Japan, shattering store windows and injuring at least 22": https://www.washingtonpost.com/world/2026/11/07/earthquake-japan/7208075c-db03-11f1-930a-e08f8086f5ac_story.html
+- Tokyo Metropolitan Government, "The Japanese Earthquake Resistance Technologies that Support TOKYO SKYTREE": https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-1153
+- nippon.com, Tokyo Skytree: https://www.nippon.com/en/articles/-/12382

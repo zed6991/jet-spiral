@@ -1,0 +1,12 @@
+Title: Motivation Is a Liar #shorts
+
+Description:
+Motivation shows up loud on day one, then quietly leaves. People with strong self-control don't fight temptation more; they fight it less, because their habits do the work. Picture a path through tall grass: walk it every day and it becomes automatic.
+
+Every frame is drawn by code: a line of light and a field of about a million 3D grass blades rendered in WebGL.
+#discipline #motivation #habits #shorts
+
+Facts (checked 11 Oct 2026):
+- Strava's "Quitter's Day": activity drop-off in mid-January (date varies by year; chart on screen is illustrative) ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says))
+- People higher in self-control use less effortful inhibition and rely on beneficial habits: Galla & Duckworth 2015 ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731333))
+- Habits took around 66 days on average to plateau in automaticity, with wide variation: Lally et al. 2009 ([summary](https://www.spring.org.uk/2023/01/form-a-habit.php))

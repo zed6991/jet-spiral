@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voxel Engine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #0d1426; }
+  body { display: grid; place-items: center; }
+  #stage { height: min(100vh, 177.78vw); width: auto; display: block; }
+  #play { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 34px 'Archivo Black', sans-serif;
+    padding: 18px 40px 22px; border: 0; border-radius: 22px; background: #ffd23f; color: #241a4a; cursor: pointer;
+    box-shadow: 0 10px 0 #c8901a, 0 18px 30px rgba(0,0,0,0.4); }
+  body.render #play { display: none; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="play">▶ PLAY</button>
+<script>
+  if (location.search.includes('render')) document.body.classList.add('render');
+  window.STAGE_W = 1080; window.STAGE_H = 1920;
+</script>
+<script src="js/core.js"></script>
+<script src="js/spec.js"></script>
+<script src="js/shortkit.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="js/voxel.js"></script>
+<script src="js/vxlib.js"></script>
+<!-- the film's kit (js/vx-<kit>.js, short.json "kit") is loaded by boot() -->
+</body>
+</html>

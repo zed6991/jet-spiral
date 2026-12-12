@@ -1,0 +1,88 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/winter-sky
+37.44s -> 32.62s -> 32.60s (15 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/winter-sky
+Align:   0%|          | 0/32.6 [00:00<?, ?sec/s]Align:  67%|██████▋   | 21.68/32.6 [00:00<00:00, 23.67sec/s]Align: 100%|█████████▉| 32.58/32.6 [00:01<00:00, 33.14sec/s]Align: 100%|██████████| 32.6/32.6 [00:01<00:00, 30.70sec/s] 
+Adjustment:   0%|          | 0/32.58 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 32.58/32.58 [00:00<00:00, 29406.16sec/s]
+103 words, narration ends 32.16s (4 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/winter-sky score
+  ACE-Step 1.5: 32s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 9555)
+   music done in 32s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/winter-sky
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+29 events, duration 34.21s, end hit 32.41s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/winter-sky
+  Stable Audio 3: blip: 10s in ComfyUI
+  Stable Audio 3: chime: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: drops: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: frost: 4s in ComfyUI
+  Stable Audio 3: riser: 2s in ComfyUI
+  Stable Audio 3: scan: 4s in ComfyUI
+  Stable Audio 3: stamp: 4s in ComfyUI
+  Stable Audio 3: thrum: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+  Stable Audio 3: whooshUp: 4s in ComfyUI
+  Stable Audio 3: wind: 4s in ComfyUI
+AI sfx pack: 37 files in /Users/zaeed/one-shot-video-local/shorts/winter-sky/audio/sfx
+   sfx done in 58s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/winter-sky
+music: drops [6.02, 12.01, 18.02]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 28.2 dB
+29 sound events; measured -14.02 LUFS -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/audio/mix.wav
+   mix done in 6s
+== check
+WARN  dead moment 15.85-18.81s (3.0s with no camera move or sound): add a stamp, note or focus
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 1 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/winter-sky
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+16 stills (0.7 2.1 4.9 5.5 7.5 8.8 11.4 13.1 16.1 18.5 22.2 23.8 26.8 27.1 28.8 31.1) -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/out/sheet.jpg 
+   snaps done in 6s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/winter-sky 1080 /Users/zaeed/one-shot-video-local/shorts/winter-sky/out/winter-sky.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1026  44s  eta 709s
+frame 120/1026  85s  eta 641s
+frame 180/1026  125s  eta 587s
+frame 240/1026  165s  eta 542s
+frame 300/1026  208s  eta 503s
+frame 360/1026  250s  eta 462s
+frame 420/1026  292s  eta 421s
+frame 480/1026  332s  eta 378s
+frame 540/1026  375s  eta 337s
+frame 600/1026  415s  eta 295s
+frame 660/1026  453s  eta 251s
+frame 720/1026  490s  eta 208s
+frame 780/1026  528s  eta 166s
+frame 840/1026  565s  eta 125s
+frame 900/1026  602s  eta 84s
+frame 960/1026  639s  eta 44s
+frame 1020/1026  680s  eta 4s
+done 1080px x 1026 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/out/winter-sky.mp4 in 691s
+   render done in 691s
+all done in 799s

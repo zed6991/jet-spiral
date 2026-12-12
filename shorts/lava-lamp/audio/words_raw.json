@@ -1,0 +1,526 @@
+{
+ "text": " A lava lamp has no motor and no pump. Just a light bulb. So how does the wax keep moving? Cold wax is a tiny bit heavier than the liquid around it, so it sits at the bottom. The bulb warms it up. Warm wax swells, gets lighter, and starts to rise. Up at the top, far from the heat, it cools down. It gets heavier again, and sinks. Then the bulb heats it again. Rise, cool, sink, repeat. The same trick moves the air in our sky, and the hot rock deep inside the Earth. It's a tiny weather system on your desk.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.02,
+   "end": 0.12
+  },
+  {
+   "word": "lava",
+   "start": 0.12,
+   "end": 0.34
+  },
+  {
+   "word": "lamp",
+   "start": 0.34,
+   "end": 0.7
+  },
+  {
+   "word": "has",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "word": "no",
+   "start": 0.9,
+   "end": 1.18
+  },
+  {
+   "word": "motor",
+   "start": 1.18,
+   "end": 1.62
+  },
+  {
+   "word": "and",
+   "start": 1.62,
+   "end": 1.82
+  },
+  {
+   "word": "no",
+   "start": 1.82,
+   "end": 2.04
+  },
+  {
+   "word": "pump.",
+   "start": 2.04,
+   "end": 2.46
+  },
+  {
+   "word": "Just",
+   "start": 2.88,
+   "end": 2.94
+  },
+  {
+   "word": "a",
+   "start": 2.94,
+   "end": 3.06
+  },
+  {
+   "word": "light",
+   "start": 3.06,
+   "end": 3.24
+  },
+  {
+   "word": "bulb.",
+   "start": 3.24,
+   "end": 3.34
+  },
+  {
+   "word": "So",
+   "start": 4.06,
+   "end": 4.08
+  },
+  {
+   "word": "how",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "word": "does",
+   "start": 4.32,
+   "end": 4.5
+  },
+  {
+   "word": "the",
+   "start": 4.5,
+   "end": 4.62
+  },
+  {
+   "word": "wax",
+   "start": 4.62,
+   "end": 4.82
+  },
+  {
+   "word": "keep",
+   "start": 4.82,
+   "end": 5.24
+  },
+  {
+   "word": "moving?",
+   "start": 5.24,
+   "end": 5.74
+  },
+  {
+   "word": "Cold",
+   "start": 6.14,
+   "end": 6.26
+  },
+  {
+   "word": "wax",
+   "start": 6.26,
+   "end": 6.48
+  },
+  {
+   "word": "is",
+   "start": 6.48,
+   "end": 6.76
+  },
+  {
+   "word": "a",
+   "start": 6.76,
+   "end": 6.86
+  },
+  {
+   "word": "tiny",
+   "start": 6.98,
+   "end": 7.1
+  },
+  {
+   "word": "bit",
+   "start": 7.1,
+   "end": 7.42
+  },
+  {
+   "word": "heavier",
+   "start": 7.42,
+   "end": 7.74
+  },
+  {
+   "word": "than",
+   "start": 7.74,
+   "end": 8.0
+  },
+  {
+   "word": "the",
+   "start": 8.0,
+   "end": 8.08
+  },
+  {
+   "word": "liquid",
+   "start": 8.1,
+   "end": 8.36
+  },
+  {
+   "word": "around",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "word": "it,",
+   "start": 8.72,
+   "end": 8.9
+  },
+  {
+   "word": "so",
+   "start": 9.14,
+   "end": 9.22
+  },
+  {
+   "word": "it",
+   "start": 9.22,
+   "end": 9.32
+  },
+  {
+   "word": "sits",
+   "start": 9.32,
+   "end": 9.56
+  },
+  {
+   "word": "at",
+   "start": 9.56,
+   "end": 9.8
+  },
+  {
+   "word": "the",
+   "start": 9.8,
+   "end": 9.86
+  },
+  {
+   "word": "bottom.",
+   "start": 9.86,
+   "end": 10.2
+  },
+  {
+   "word": "The",
+   "start": 10.68,
+   "end": 10.7
+  },
+  {
+   "word": "bulb",
+   "start": 10.7,
+   "end": 10.9
+  },
+  {
+   "word": "warms",
+   "start": 10.9,
+   "end": 11.5
+  },
+  {
+   "word": "it",
+   "start": 11.5,
+   "end": 11.64
+  },
+  {
+   "word": "up.",
+   "start": 11.64,
+   "end": 11.88
+  },
+  {
+   "word": "Warm",
+   "start": 12.28,
+   "end": 12.32
+  },
+  {
+   "word": "wax",
+   "start": 12.32,
+   "end": 12.62
+  },
+  {
+   "word": "swells,",
+   "start": 12.62,
+   "end": 13.37
+  },
+  {
+   "word": "gets",
+   "start": 13.46,
+   "end": 13.54
+  },
+  {
+   "word": "lighter,",
+   "start": 13.54,
+   "end": 14.18
+  },
+  {
+   "word": "and",
+   "start": 14.42,
+   "end": 14.46
+  },
+  {
+   "word": "starts",
+   "start": 14.58,
+   "end": 14.68
+  },
+  {
+   "word": "to",
+   "start": 14.68,
+   "end": 14.9
+  },
+  {
+   "word": "rise.",
+   "start": 14.9,
+   "end": 15.45
+  },
+  {
+   "word": "Up",
+   "start": 15.82,
+   "end": 15.88
+  },
+  {
+   "word": "at",
+   "start": 15.88,
+   "end": 16.02
+  },
+  {
+   "word": "the",
+   "start": 16.02,
+   "end": 16.08
+  },
+  {
+   "word": "top,",
+   "start": 16.08,
+   "end": 16.5
+  },
+  {
+   "word": "far",
+   "start": 16.82,
+   "end": 16.9
+  },
+  {
+   "word": "from",
+   "start": 16.9,
+   "end": 17.18
+  },
+  {
+   "word": "the",
+   "start": 17.18,
+   "end": 17.3
+  },
+  {
+   "word": "heat,",
+   "start": 17.3,
+   "end": 17.62
+  },
+  {
+   "word": "it",
+   "start": 17.86,
+   "end": 18.04
+  },
+  {
+   "word": "cools",
+   "start": 18.16,
+   "end": 18.4
+  },
+  {
+   "word": "down.",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "word": "It",
+   "start": 19.16,
+   "end": 19.18
+  },
+  {
+   "word": "gets",
+   "start": 19.18,
+   "end": 19.32
+  },
+  {
+   "word": "heavier",
+   "start": 19.32,
+   "end": 19.6
+  },
+  {
+   "word": "again,",
+   "start": 19.6,
+   "end": 20.3
+  },
+  {
+   "word": "and",
+   "start": 20.54,
+   "end": 20.64
+  },
+  {
+   "word": "sinks.",
+   "start": 20.64,
+   "end": 21.24
+  },
+  {
+   "word": "Then",
+   "start": 21.56,
+   "end": 21.58
+  },
+  {
+   "word": "the",
+   "start": 21.58,
+   "end": 21.68
+  },
+  {
+   "word": "bulb",
+   "start": 21.68,
+   "end": 21.86
+  },
+  {
+   "word": "heats",
+   "start": 21.86,
+   "end": 22.16
+  },
+  {
+   "word": "it",
+   "start": 22.16,
+   "end": 22.4
+  },
+  {
+   "word": "again.",
+   "start": 22.4,
+   "end": 23.0
+  },
+  {
+   "word": "Rise,",
+   "start": 23.22,
+   "end": 23.64
+  },
+  {
+   "word": "cool,",
+   "start": 24.04,
+   "end": 24.44
+  },
+  {
+   "word": "sink,",
+   "start": 24.58,
+   "end": 25.02
+  },
+  {
+   "word": "repeat.",
+   "start": 25.22,
+   "end": 25.66
+  },
+  {
+   "word": "The",
+   "start": 26.1,
+   "end": 26.1
+  },
+  {
+   "word": "same",
+   "start": 26.12,
+   "end": 26.34
+  },
+  {
+   "word": "trick",
+   "start": 26.34,
+   "end": 26.6
+  },
+  {
+   "word": "moves",
+   "start": 26.6,
+   "end": 26.92
+  },
+  {
+   "word": "the",
+   "start": 26.92,
+   "end": 27.16
+  },
+  {
+   "word": "air",
+   "start": 27.16,
+   "end": 27.36
+  },
+  {
+   "word": "in",
+   "start": 27.36,
+   "end": 27.52
+  },
+  {
+   "word": "our",
+   "start": 27.52,
+   "end": 27.6
+  },
+  {
+   "word": "sky,",
+   "start": 27.6,
+   "end": 28.1
+  },
+  {
+   "word": "and",
+   "start": 28.44,
+   "end": 28.5
+  },
+  {
+   "word": "the",
+   "start": 28.5,
+   "end": 28.58
+  },
+  {
+   "word": "hot",
+   "start": 28.58,
+   "end": 28.8
+  },
+  {
+   "word": "rock",
+   "start": 28.8,
+   "end": 29.1
+  },
+  {
+   "word": "deep",
+   "start": 29.38,
+   "end": 29.48
+  },
+  {
+   "word": "inside",
+   "start": 29.48,
+   "end": 29.8
+  },
+  {
+   "word": "the",
+   "start": 29.8,
+   "end": 30.16
+  },
+  {
+   "word": "Earth.",
+   "start": 30.16,
+   "end": 30.36
+  },
+  {
+   "word": "It's",
+   "start": 30.8,
+   "end": 30.9
+  },
+  {
+   "word": "a",
+   "start": 30.9,
+   "end": 30.98
+  },
+  {
+   "word": "tiny",
+   "start": 30.98,
+   "end": 31.22
+  },
+  {
+   "word": "weather",
+   "start": 31.22,
+   "end": 31.54
+  },
+  {
+   "word": "system",
+   "start": 31.54,
+   "end": 31.92
+  },
+  {
+   "word": "on",
+   "start": 31.92,
+   "end": 32.14
+  },
+  {
+   "word": "your",
+   "start": 32.14,
+   "end": 32.26
+  },
+  {
+   "word": "desk.",
+   "start": 32.26,
+   "end": 32.56
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

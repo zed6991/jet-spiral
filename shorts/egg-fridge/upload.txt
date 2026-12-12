@@ -1,0 +1,13 @@
+Title: Why America Refrigerates Eggs (and Europe Doesn't) 🥚 #shorts
+Category: 27
+
+Description:
+Eggs are laid with a thin natural coating called the cuticle that helps keep germs out. In the US every commercial egg is washed to remove Salmonella from the shell, but washing also removes the cuticle, so US rules require washed eggs to be kept refrigerated. In the EU, Class A eggs must not be washed, so the cuticle stays on and eggs are usually not refrigerated in shops. Same egg, two different safety systems.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#eggs #food #science #usa #europe #shorts
+
+Sources (checked 1 Nov 2026):
+- USDA Agricultural Research Service, "How We Store Our Eggs—and Why": https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/how-we-store-our-eggs-and-why
+- ANSI blog, eggs refrigeration US vs Europe: https://blog.ansi.org/ansi/eggs-refrigeration-us-vs-europe/
+- EU Regulation (EC) No 589/2008 (Class A eggs shall not be washed)

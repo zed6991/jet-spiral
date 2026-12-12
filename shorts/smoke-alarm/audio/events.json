@@ -1,0 +1,413 @@
+{
+ "duration": 43.42,
+ "endHit": 41.42,
+ "drop": 25.29,
+ "events": [
+  {
+   "kind": "type",
+   "t": 1.27,
+   "dur": 2.2,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 2.77,
+   "gain": -15
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.93,
+   "gain": -17
+  },
+  {
+   "kind": "pin",
+   "t": 22.93,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.287,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 6.69,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 8.71,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 10.91,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.25,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 14.15,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 16.25,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.34,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.43,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.52,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.61,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.7,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.79,
+   "gain": -21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.88,
+   "gain": -21
+  },
+  {
+   "kind": "vibrate",
+   "t": 18.83,
+   "dur": 6.460000000000001,
+   "gain": -24
+  },
+  {
+   "kind": "pin",
+   "t": 20.99,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 24.03,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.29,
+   "gain": -14
+  },
+  {
+   "kind": "riser",
+   "t": 27.69,
+   "dur": 3.099999999999998,
+   "gain": -16
+  },
+  {
+   "kind": "boom",
+   "t": 29.694,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 30.79,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.84,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 32.078,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.47,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 34.79,
+   "gain": -15
+  },
+  {
+   "kind": "stamp",
+   "t": 35.04,
+   "gain": -15
+  },
+  {
+   "kind": "stamp",
+   "t": 35.29,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 36.35,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 37.49,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 38.57,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 40.75,
+   "gain": -11
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 41.42
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.77,
+   "text": "There might be"
+  },
+  {
+   "s": 0.77,
+   "e": 2.07,
+   "text": "something radioactive"
+  },
+  {
+   "s": 2.07,
+   "e": 3.57,
+   "text": "on your ceiling right"
+  },
+  {
+   "s": 3.57,
+   "e": 4.387,
+   "text": "now."
+  },
+  {
+   "s": 4.387,
+   "e": 5.47,
+   "text": "Many smoke alarms hide"
+  },
+  {
+   "s": 5.47,
+   "e": 6.59,
+   "text": "a tiny speck of"
+  },
+  {
+   "s": 6.59,
+   "e": 7.5,
+   "text": "americium..."
+  },
+  {
+   "s": 7.59,
+   "e": 8.71,
+   "text": "a metal made inside"
+  },
+  {
+   "s": 8.71,
+   "e": 10.139999999999999,
+   "text": "nuclear reactors."
+  },
+  {
+   "s": 10.35,
+   "e": 10.91,
+   "text": "It's less than a"
+  },
+  {
+   "s": 10.91,
+   "e": 12.35,
+   "text": "millionth of a gram."
+  },
+  {
+   "s": 12.35,
+   "e": 12.87,
+   "text": "So why is it"
+  },
+  {
+   "s": 12.87,
+   "e": 13.562,
+   "text": "there?"
+  },
+  {
+   "s": 13.562,
+   "e": 14.51,
+   "text": "The americium fires"
+  },
+  {
+   "s": 14.51,
+   "e": 15.69,
+   "text": "out tiny particles"
+  },
+  {
+   "s": 15.69,
+   "e": 16.91,
+   "text": "that knock electrons"
+  },
+  {
+   "s": 16.91,
+   "e": 18.01,
+   "text": "off the air."
+  },
+  {
+   "s": 18.01,
+   "e": 18.83,
+   "text": "That lets a tiny"
+  },
+  {
+   "s": 18.83,
+   "e": 20.37,
+   "text": "electric current flow"
+  },
+  {
+   "s": 20.37,
+   "e": 21.11,
+   "text": "between two metal"
+  },
+  {
+   "s": 21.11,
+   "e": 21.939999999999998,
+   "text": "plates."
+  },
+  {
+   "s": 22.03,
+   "e": 23.038,
+   "text": "Day and night,"
+  },
+  {
+   "s": 23.038,
+   "e": 24.03,
+   "text": "that current never"
+  },
+  {
+   "s": 24.03,
+   "e": 24.939999999999998,
+   "text": "stops."
+  },
+  {
+   "s": 25.29,
+   "e": 27.021,
+   "text": "Until smoke drifts in."
+  },
+  {
+   "s": 27.021,
+   "e": 28.07,
+   "text": "Smoke particles grab"
+  },
+  {
+   "s": 28.07,
+   "e": 29.477,
+   "text": "the charged air,"
+  },
+  {
+   "s": 29.477,
+   "e": 30.34,
+   "text": "the current drops..."
+  },
+  {
+   "s": 30.59,
+   "e": 32.078,
+   "text": "and the alarm screams."
+  },
+  {
+   "s": 32.078,
+   "e": 33.07,
+   "text": "And don't worry."
+  },
+  {
+   "s": 33.07,
+   "e": 34.05,
+   "text": "Those particles can't"
+  },
+  {
+   "s": 34.05,
+   "e": 34.69,
+   "text": "even get through"
+  },
+  {
+   "s": 34.69,
+   "e": 36.35,
+   "text": "paper, so they stay"
+  },
+  {
+   "s": 36.35,
+   "e": 37.49,
+   "text": "sealed inside."
+  },
+  {
+   "s": 37.49,
+   "e": 38.57,
+   "text": "Your smoke alarm isn't"
+  },
+  {
+   "s": 38.57,
+   "e": 39.93,
+   "text": "smelling for smoke."
+  },
+  {
+   "s": 39.93,
+   "e": 40.75,
+   "text": "It's listening for"
+  },
+  {
+   "s": 40.75,
+   "e": 41.870000000000005,
+   "text": "silence."
+  }
+ ],
+ "moves": [
+  [
+   4.287,
+   5.686999999999999
+  ],
+  [
+   12.25,
+   13.85
+  ],
+  [
+   30.79,
+   31.59
+  ],
+  [
+   32.178000000000004,
+   33.778000000000006
+  ],
+  [
+   37.49,
+   40.49
+  ],
+  [
+   2.77,
+   3.27
+  ],
+  [
+   22.03,
+   22.630000000000003
+  ]
+ ]
+}

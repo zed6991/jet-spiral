@@ -1,0 +1,146 @@
+{
+ "title": "Turkey Doesn't Make You Sleepy",
+ "style": "clay",
+ "kit": "turkey",
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Myth-busting confidence on the opening line, sceptical on 'Everyone blames the tryptophan', comic on 'Nobody naps after a chicken sandwich', sporty on 'fight a crowd', a sly reveal on 'The rest of the plate', relishing the food list, deadpan punchline on the last line.",
+ "tts_seed": 21,
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.6
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "blame",
+   "at": "Everyone blames-0.1"
+  },
+  {
+   "type": "compare",
+   "at": "But chicken-0.1"
+  },
+  {
+   "type": "gate",
+   "at": "And on-0.1"
+  },
+  {
+   "type": "feast",
+   "at": "So what-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Turkey's just-0.1"
+  }
+ ],
+ "keywords": [
+  "Turkey",
+  "sleepy",
+  "tryptophan",
+  "serotonin",
+  "melatonin",
+  "sleep",
+  "chicken",
+  "beef",
+  "naps",
+  "barely",
+  "fight",
+  "crowd",
+  "plate",
+  "stuffing",
+  "potatoes",
+  "pie",
+  "wine",
+  "drowsy",
+  "blamed"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 9533,
+  "file": "audio/music/score.mp3",
+  "drop": "The rest of",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 116,
+  "key": "C major",
+  "prompt": "instrumental, cosy autumn harvest video game soundtrack, banjo and fiddle, bouncy acoustic guitar, plucky pizzicato, warm brass, punchy modern drums, playful and mischievous, catchy hook, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Quick cartoon whoosh swipe, video game menu transition, one-shot",
+  "whooshDown": "Cartoon dive whoosh with descending pitch, video game zoom in, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Punchy rubber stamp slam on paper, one-shot thud",
+  "buzz": "Cartoon wrong answer buzzer, game show, short",
+  "endhit": "Cosy video game level complete sting, banjo flourish, one-shot",
+  "yawn": [
+   "Big comedic sleepy man yawn",
+   1.2
+  ],
+  "snore": [
+   "Cartoon snore, single long snore",
+   1.2
+  ],
+  "craft": [
+   "Video game crafting sound, magical item combine sparkle",
+   0.8
+  ],
+  "lullaby": [
+   "Gentle music box lullaby twinkle, short",
+   1.2
+  ],
+  "pop": [
+   "Short cartoon pop, bubbly and bright, one-shot",
+   0.4
+  ],
+  "fill": [
+   "Rising bar fill sound, ascending blips, video game",
+   0.8
+  ],
+  "ding": [
+   "Bright correct answer ding, game show",
+   0.8
+  ],
+  "crowd": [
+   "Cartoon crowd shoving and jostling, comedic grunts and murmurs",
+   1.5
+  ],
+  "boing": [
+   "Cartoon bounce boing, comedic rejection",
+   0.5
+  ],
+  "plop": [
+   "Big wet food plop onto a plate, comedic",
+   0.5
+  ],
+  "clink": [
+   "Wine glass clink, single bright clink",
+   0.6
+  ],
+  "gobble": [
+   "Turkey gobble, comedic",
+   0.8
+  ]
+ },
+ "ambience": [
+  {
+   "name": "dinner",
+   "prompt": "Cosy dinner party room tone, faint distant cutlery and murmur, continuous",
+   "db": -34
+  }
+ ]
+}

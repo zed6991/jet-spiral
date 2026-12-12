@@ -1,0 +1,19 @@
+Title: You've Been Wishing on Dust ☄️ #shorts
+Category: 27
+
+Description:
+Most shooting stars are made by a speck of space dust about the size of a grain of sand, usually a millimetre or smaller. It doesn't burn up from friction. It slams into the upper air so fast (Geminids arrive at about 35 km/s, roughly 78,000 mph and about 40 times faster than a rifle bullet) that the air in front can't get out of the way. That air is compressed and heated to thousands of degrees, the grain's surface boils away, and the vapour and air around it glow. Most Geminids burn up 40 to 55 miles (65 to 90 km) up.
+
+Every December, Earth passes through a stream of debris from 3200 Phaethon, a rocky "active asteroid" (possibly a dead "rock comet"). That's the Geminid meteor shower. In 2026 it peaks on the night of 13–14 December, with up to about 120 meteors an hour from a dark site and far fewer under city lights. The Moon is only a thin crescent at the peak, so the sky should be dark. It's best after midnight and before dawn.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). Artistic rendering: the grain, the shock glow and the trail are not to scale. AI-generated narration: voice cloned from a LibriTTS-R reader (speaker 3000, CC BY 4.0). On-screen counters are illustrative.
+#geminids #meteorshower #space #astronomy #howitworks #shorts
+
+Sources (checked 2 Dec 2026):
+- NASA Science, Geminids: https://science.nasa.gov/solar-system/meteors-meteorites/geminids/
+- NASA Watch the Skies, Geminids: how low do they go?: https://www.nasa.gov/blogs/watch-the-skies/2012/12/13/geminids-how-low-do-they-go
+- Encyclopaedia Britannica, Meteor and meteoroid: https://www.britannica.com/science/meteor/Introduction
+- Wikipedia, Meteor (ram pressure, not friction): https://en.wikipedia.org/wiki/Meteor
+- Scientific American, The science of shooting stars: https://www.scientificamerican.com/article/the-science-of-shooting-stars/
+- EarthSky, Geminid meteor shower 2026 guide: https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/
+- Royal Museums Greenwich, Geminid meteor shower: https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see

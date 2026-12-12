@@ -1,0 +1,1028 @@
+{
+ "duration": 172,
+ "endHit": 170.2,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.1
+  },
+  {
+   "kind": "ding",
+   "t": 1.17
+  },
+  {
+   "kind": "blip",
+   "t": 3.25
+  },
+  {
+   "kind": "blip",
+   "t": 4.63
+  },
+  {
+   "kind": "stamp",
+   "t": 8.49
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.027
+  },
+  {
+   "kind": "blip",
+   "t": 11.73
+  },
+  {
+   "kind": "blip",
+   "t": 12.08
+  },
+  {
+   "kind": "blip",
+   "t": 12.43
+  },
+  {
+   "kind": "blip",
+   "t": 12.78
+  },
+  {
+   "kind": "blip",
+   "t": 13.13
+  },
+  {
+   "kind": "blip",
+   "t": 13.48
+  },
+  {
+   "kind": "stamp",
+   "t": 13.13
+  },
+  {
+   "kind": "ding",
+   "t": 14.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.429
+  },
+  {
+   "kind": "blip",
+   "t": 18.75
+  },
+  {
+   "kind": "ding",
+   "t": 21.45
+  },
+  {
+   "kind": "stamp",
+   "t": 23.85
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.3
+  },
+  {
+   "kind": "riser",
+   "t": 30.01
+  },
+  {
+   "kind": "stamp",
+   "t": 31.21
+  },
+  {
+   "kind": "blip",
+   "t": 35.27
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.781
+  },
+  {
+   "kind": "blip",
+   "t": 40.37
+  },
+  {
+   "kind": "blip",
+   "t": 43.61
+  },
+  {
+   "kind": "blip",
+   "t": 47.91
+  },
+  {
+   "kind": "ding",
+   "t": 50.63
+  },
+  {
+   "kind": "stamp",
+   "t": 55.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 36.42
+  },
+  {
+   "kind": "blip",
+   "t": 60.09
+  },
+  {
+   "kind": "buzz",
+   "t": 64.15
+  },
+  {
+   "kind": "ding",
+   "t": 66.89
+  },
+  {
+   "kind": "ding",
+   "t": 71.67
+  },
+  {
+   "kind": "stamp",
+   "t": 73.53
+  },
+  {
+   "kind": "blip",
+   "t": 74.822
+  },
+  {
+   "kind": "blip",
+   "t": 76.91
+  },
+  {
+   "kind": "whoosh",
+   "t": 56.48
+  },
+  {
+   "kind": "stamp",
+   "t": 81.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 79.24
+  },
+  {
+   "kind": "whoosh",
+   "t": 84.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 87.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 82.84
+  },
+  {
+   "kind": "whooshDown",
+   "t": 94.21
+  },
+  {
+   "kind": "stamp",
+   "t": 99.49
+  },
+  {
+   "kind": "whoosh",
+   "t": 90.453
+  },
+  {
+   "kind": "riser",
+   "t": 100.87
+  },
+  {
+   "kind": "buzz",
+   "t": 102.68
+  },
+  {
+   "kind": "blip",
+   "t": 105.15
+  },
+  {
+   "kind": "blip",
+   "t": 110.29
+  },
+  {
+   "kind": "blip",
+   "t": 115.596
+  },
+  {
+   "kind": "whooshDown",
+   "t": 121.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 100.24
+  },
+  {
+   "kind": "stamp",
+   "t": 128.67
+  },
+  {
+   "kind": "blip",
+   "t": 130.83
+  },
+  {
+   "kind": "ding",
+   "t": 140.21
+  },
+  {
+   "kind": "whoosh",
+   "t": 124.02
+  },
+  {
+   "kind": "riser",
+   "t": 144.61
+  },
+  {
+   "kind": "ding",
+   "t": 146.89
+  },
+  {
+   "kind": "ding",
+   "t": 147.87
+  },
+  {
+   "kind": "whooshDown",
+   "t": 151.85
+  },
+  {
+   "kind": "whoosh",
+   "t": 141.32
+  },
+  {
+   "kind": "ding",
+   "t": 162.83
+  },
+  {
+   "kind": "stamp",
+   "t": 169.56
+  },
+  {
+   "kind": "whoosh",
+   "t": 161.82
+  },
+  {
+   "kind": "endhit",
+   "t": 170.2
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.1270000000000002,
+  "finaleAt": 170.2
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 1.55,
+   "text": "Where does money actually come"
+  },
+  {
+   "s": 1.55,
+   "e": 2.277,
+   "text": "from?"
+  },
+  {
+   "s": 2.277,
+   "e": 3.53,
+   "text": "Most people think the government"
+  },
+  {
+   "s": 3.53,
+   "e": 4.63,
+   "text": "prints it."
+  },
+  {
+   "s": 4.63,
+   "e": 5.71,
+   "text": "Others think banks just lend"
+  },
+  {
+   "s": 5.71,
+   "e": 6.85,
+   "text": "out the savings that other"
+  },
+  {
+   "s": 6.85,
+   "e": 8.15,
+   "text": "people deposit."
+  },
+  {
+   "s": 8.15,
+   "e": 9.679,
+   "text": "Both are mostly wrong."
+  },
+  {
+   "s": 9.679,
+   "e": 10.51,
+   "text": "Most of the money you"
+  },
+  {
+   "s": 10.51,
+   "e": 11.73,
+   "text": "use was created by an"
+  },
+  {
+   "s": 11.73,
+   "e": 12.957,
+   "text": "ordinary bank,"
+  },
+  {
+   "s": 12.957,
+   "e": 13.915,
+   "text": "out of nothing,"
+  },
+  {
+   "s": 13.915,
+   "e": 14.89,
+   "text": "the moment someone took out"
+  },
+  {
+   "s": 14.89,
+   "e": 15.71,
+   "text": "a loan."
+  },
+  {
+   "s": 15.71,
+   "e": 16.55,
+   "text": "Here's how."
+  },
+  {
+   "s": 16.55,
+   "e": 17.31,
+   "text": "Think about the money you"
+  },
+  {
+   "s": 17.31,
+   "e": 17.99,
+   "text": "have."
+  },
+  {
+   "s": 17.99,
+   "e": 19.07,
+   "text": "A little might be cash"
+  },
+  {
+   "s": 19.07,
+   "e": 20.279999999999998,
+   "text": "in your wallet."
+  },
+  {
+   "s": 20.37,
+   "e": 21.11,
+   "text": "But most of it is"
+  },
+  {
+   "s": 21.11,
+   "e": 22.11,
+   "text": "just a number in your"
+  },
+  {
+   "s": 22.11,
+   "e": 23.077,
+   "text": "bank account."
+  },
+  {
+   "s": 23.077,
+   "e": 24.09,
+   "text": "That number is called a"
+  },
+  {
+   "s": 24.09,
+   "e": 25.031,
+   "text": "deposit."
+  },
+  {
+   "s": 25.031,
+   "e": 26.65,
+   "text": "And deposits are almost all"
+  },
+  {
+   "s": 26.65,
+   "e": 27.49,
+   "text": "of the money in the"
+  },
+  {
+   "s": 27.49,
+   "e": 28.332,
+   "text": "economy."
+  },
+  {
+   "s": 28.332,
+   "e": 29.279999999999998,
+   "text": "In the UK,"
+  },
+  {
+   "s": 29.516,
+   "e": 30.41,
+   "text": "the Bank of England says"
+  },
+  {
+   "s": 30.41,
+   "e": 31.89,
+   "text": "about ninety seven percent of"
+  },
+  {
+   "s": 31.89,
+   "e": 33.81,
+   "text": "money is bank deposits."
+  },
+  {
+   "s": 33.81,
+   "e": 35.05,
+   "text": "Notes and coins are only"
+  },
+  {
+   "s": 35.05,
+   "e": 36.56,
+   "text": "about three percent."
+  },
+  {
+   "s": 36.67,
+   "e": 37.71,
+   "text": "So where do deposits come"
+  },
+  {
+   "s": 37.71,
+   "e": 38.32,
+   "text": "from?"
+  },
+  {
+   "s": 38.45,
+   "e": 39.915,
+   "text": "Here's the textbook story."
+  },
+  {
+   "s": 39.915,
+   "e": 41.05,
+   "text": "You put a hundred dollars"
+  },
+  {
+   "s": 41.05,
+   "e": 42.02,
+   "text": "in the bank."
+  },
+  {
+   "s": 42.15,
+   "e": 43.55,
+   "text": "The bank keeps ten,"
+  },
+  {
+   "s": 43.55,
+   "e": 45.040000000000006,
+   "text": "and lends out ninety."
+  },
+  {
+   "s": 45.05,
+   "e": 45.97,
+   "text": "That ninety gets deposited"
+  },
+  {
+   "s": 45.97,
+   "e": 47.42,
+   "text": "somewhere else,"
+  },
+  {
+   "s": 47.42,
+   "e": 49.017,
+   "text": "which lends out eighty one,"
+  },
+  {
+   "s": 49.017,
+   "e": 49.969,
+   "text": "and so on."
+  },
+  {
+   "s": 49.969,
+   "e": 51.71,
+   "text": "It's called the money multiplier."
+  },
+  {
+   "s": 51.906,
+   "e": 52.93,
+   "text": "But in 2014,"
+  },
+  {
+   "s": 53.56,
+   "e": 54.45,
+   "text": "the Bank of England said"
+  },
+  {
+   "s": 54.45,
+   "e": 55.71,
+   "text": "that's not how it really"
+  },
+  {
+   "s": 55.71,
+   "e": 56.61,
+   "text": "works."
+  },
+  {
+   "s": 56.73,
+   "e": 58.52,
+   "text": "The real version is simpler,"
+  },
+  {
+   "s": 58.53,
+   "e": 59.87,
+   "text": "and stranger."
+  },
+  {
+   "s": 59.87,
+   "e": 60.99,
+   "text": "Say you borrow two hundred"
+  },
+  {
+   "s": 60.99,
+   "e": 62.27,
+   "text": "thousand dollars to buy a"
+  },
+  {
+   "s": 62.27,
+   "e": 63.02,
+   "text": "house."
+  },
+  {
+   "s": 63.15,
+   "e": 64.15,
+   "text": "The bank doesn't open a"
+  },
+  {
+   "s": 64.15,
+   "e": 65.31,
+   "text": "vault and hand you other"
+  },
+  {
+   "s": 65.31,
+   "e": 66.78,
+   "text": "people's savings."
+  },
+  {
+   "s": 66.79,
+   "e": 68.07,
+   "text": "It types two hundred thousand"
+  },
+  {
+   "s": 68.07,
+   "e": 69.58,
+   "text": "into your account."
+  },
+  {
+   "s": 69.59,
+   "e": 70.819,
+   "text": "At the same moment,"
+  },
+  {
+   "s": 70.819,
+   "e": 71.67,
+   "text": "it writes down that you"
+  },
+  {
+   "s": 71.67,
+   "e": 73.53,
+   "text": "owe it two hundred thousand."
+  },
+  {
+   "s": 73.53,
+   "e": 74.74000000000001,
+   "text": "Two new entries."
+  },
+  {
+   "s": 74.822,
+   "e": 75.63,
+   "text": "Your loan,"
+  },
+  {
+   "s": 75.63,
+   "e": 76.91,
+   "text": "which the bank owns."
+  },
+  {
+   "s": 76.91,
+   "e": 78.23,
+   "text": "And your deposit,"
+  },
+  {
+   "s": 78.23,
+   "e": 79.49,
+   "text": "which is brand new money."
+  },
+  {
+   "s": 79.49,
+   "e": 81.45,
+   "text": "Nobody else's balance went down."
+  },
+  {
+   "s": 81.45,
+   "e": 83,
+   "text": "The money just appeared."
+  },
+  {
+   "s": 83.09,
+   "e": 84.25,
+   "text": "You pay the seller,"
+  },
+  {
+   "s": 84.25,
+   "e": 85.57,
+   "text": "and that deposit moves to"
+  },
+  {
+   "s": 85.57,
+   "e": 86.48,
+   "text": "their bank."
+  },
+  {
+   "s": 86.53,
+   "e": 87.355,
+   "text": "From there,"
+  },
+  {
+   "s": 87.355,
+   "e": 88.35000000000001,
+   "text": "it keeps circulating,"
+  },
+  {
+   "s": 88.41,
+   "e": 89.53,
+   "text": "as real money,"
+  },
+  {
+   "s": 89.53,
+   "e": 90.28,
+   "text": "for years."
+  },
+  {
+   "s": 90.703,
+   "e": 92.58,
+   "text": "It also works in reverse."
+  },
+  {
+   "s": 92.73,
+   "e": 94.186,
+   "text": "When you repay a loan,"
+  },
+  {
+   "s": 94.186,
+   "e": 95.61,
+   "text": "that money disappears."
+  },
+  {
+   "s": 95.7,
+   "e": 97.12,
+   "text": "Pay off the whole mortgage,"
+  },
+  {
+   "s": 97.15,
+   "e": 98.19,
+   "text": "and the two hundred thousand"
+  },
+  {
+   "s": 98.19,
+   "e": 100.38000000000001,
+   "text": "that was created is gone."
+  },
+  {
+   "s": 100.49,
+   "e": 101.77,
+   "text": "So can banks create unlimited"
+  },
+  {
+   "s": 101.77,
+   "e": 102.68,
+   "text": "money?"
+  },
+  {
+   "s": 102.68,
+   "e": 103.276,
+   "text": "No."
+  },
+  {
+   "s": 103.276,
+   "e": 105.15,
+   "text": "Three things hold them back."
+  },
+  {
+   "s": 105.15,
+   "e": 106.49,
+   "text": "First, a bank needs borrowers"
+  },
+  {
+   "s": 106.49,
+   "e": 108.03,
+   "text": "who will pay it back,"
+  },
+  {
+   "s": 108.03,
+   "e": 109.23,
+   "text": "because bad loans eat its"
+  },
+  {
+   "s": 109.23,
+   "e": 110.29,
+   "text": "profits."
+  },
+  {
+   "s": 110.29,
+   "e": 111.83,
+   "text": "Second, the rules make banks"
+  },
+  {
+   "s": 111.83,
+   "e": 112.39,
+   "text": "hold capital,"
+  },
+  {
+   "s": 112.39,
+   "e": 113.893,
+   "text": "their own money,"
+  },
+  {
+   "s": 113.893,
+   "e": 114.94,
+   "text": "to absorb losses."
+  },
+  {
+   "s": 115.346,
+   "e": 116.267,
+   "text": "And third,"
+  },
+  {
+   "s": 116.267,
+   "e": 117.51,
+   "text": "the central bank sets interest"
+  },
+  {
+   "s": 117.51,
+   "e": 118.5,
+   "text": "rates."
+  },
+  {
+   "s": 118.5,
+   "e": 119.89,
+   "text": "When rates rise,"
+  },
+  {
+   "s": 119.91,
+   "e": 121.13,
+   "text": "loans cost more,"
+  },
+  {
+   "s": 121.13,
+   "e": 122.37,
+   "text": "people borrow less,"
+  },
+  {
+   "s": 122.37,
+   "e": 124.26,
+   "text": "and less money gets created."
+  },
+  {
+   "s": 124.27,
+   "e": 125.19,
+   "text": "And the cash banks must"
+  },
+  {
+   "s": 125.19,
+   "e": 126.56,
+   "text": "keep in reserve?"
+  },
+  {
+   "s": 126.57,
+   "e": 127.47,
+   "text": "In the US,"
+  },
+  {
+   "s": 127.68,
+   "e": 129.03,
+   "text": "that requirement has been zero"
+  },
+  {
+   "s": 129.03,
+   "e": 130.79999999999998,
+   "text": "since March 2020."
+  },
+  {
+   "s": 130.83,
+   "e": 132.19,
+   "text": "Central banks do create money"
+  },
+  {
+   "s": 132.19,
+   "e": 132.99,
+   "text": "too."
+  },
+  {
+   "s": 132.99,
+   "e": 134.31,
+   "text": "It's called reserves,"
+  },
+  {
+   "s": 134.31,
+   "e": 135.65,
+   "text": "and banks mostly use it"
+  },
+  {
+   "s": 135.65,
+   "e": 136.88,
+   "text": "to pay each other."
+  },
+  {
+   "s": 136.89,
+   "e": 137.81,
+   "text": "But the money you actually"
+  },
+  {
+   "s": 137.81,
+   "e": 138.642,
+   "text": "spend?"
+  },
+  {
+   "s": 138.642,
+   "e": 140.21,
+   "text": "That almost always starts as"
+  },
+  {
+   "s": 140.21,
+   "e": 141.5,
+   "text": "somebody's loan."
+  },
+  {
+   "s": 141.57,
+   "e": 142.59,
+   "text": "Here's why it matters to"
+  },
+  {
+   "s": 142.59,
+   "e": 143.416,
+   "text": "you."
+  },
+  {
+   "s": 143.416,
+   "e": 144.846,
+   "text": "When banks lend a lot,"
+  },
+  {
+   "s": 144.846,
+   "e": 146.19,
+   "text": "new money floods in,"
+  },
+  {
+   "s": 146.19,
+   "e": 146.89,
+   "text": "and it can push up"
+  },
+  {
+   "s": 146.89,
+   "e": 148.82,
+   "text": "house prices and inflation."
+  },
+  {
+   "s": 148.91,
+   "e": 150.15,
+   "text": "When they stop lending,"
+  },
+  {
+   "s": 150.15,
+   "e": 151.691,
+   "text": "and people pay down debt,"
+  },
+  {
+   "s": 151.691,
+   "e": 153.11,
+   "text": "the money supply shrinks,"
+  },
+  {
+   "s": 153.11,
+   "e": 154.65,
+   "text": "and the economy slows."
+  },
+  {
+   "s": 154.65,
+   "e": 155.87,
+   "text": "That's why central banks watch"
+  },
+  {
+   "s": 155.87,
+   "e": 157.717,
+   "text": "bank lending so closely."
+  },
+  {
+   "s": 157.717,
+   "e": 158.35,
+   "text": "It's one of the biggest"
+  },
+  {
+   "s": 158.35,
+   "e": 159.78,
+   "text": "forces in the economy,"
+  },
+  {
+   "s": 159.89,
+   "e": 161.15,
+   "text": "and most people have never"
+  },
+  {
+   "s": 161.15,
+   "e": 162.07,
+   "text": "heard of it."
+  },
+  {
+   "s": 162.07,
+   "e": 162.83,
+   "text": "So next time you check"
+  },
+  {
+   "s": 162.83,
+   "e": 163.83999999999997,
+   "text": "your balance,"
+  },
+  {
+   "s": 163.91,
+   "e": 164.54,
+   "text": "remember."
+  },
+  {
+   "s": 164.54,
+   "e": 165.59,
+   "text": "That number didn't come out"
+  },
+  {
+   "s": 165.59,
+   "e": 166.51999999999998,
+   "text": "of a vault."
+  },
+  {
+   "s": 166.57,
+   "e": 167.89,
+   "text": "Somewhere, someone took out a"
+  },
+  {
+   "s": 167.89,
+   "e": 169.1,
+   "text": "loan, and a bank typed"
+  },
+  {
+   "s": 169.1,
+   "e": 170.64999999999998,
+   "text": "it into existence."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.1270000000000002,
+   2.527
+  ],
+  [
+   9.529,
+   9.929
+  ],
+  [
+   16.400000000000002,
+   16.8
+  ],
+  [
+   24.881,
+   25.281
+  ],
+  [
+   36.52,
+   36.92
+  ],
+  [
+   56.58,
+   56.98
+  ],
+  [
+   79.33999999999999,
+   79.74
+  ],
+  [
+   82.94,
+   83.34
+  ],
+  [
+   90.553,
+   90.953
+  ],
+  [
+   100.33999999999999,
+   100.74
+  ],
+  [
+   124.11999999999999,
+   124.52
+  ],
+  [
+   141.42,
+   141.82
+  ],
+  [
+   161.92,
+   162.32
+  ]
+ ]
+}

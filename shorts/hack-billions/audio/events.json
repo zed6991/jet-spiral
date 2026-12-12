@@ -1,0 +1,365 @@
+{
+ "duration": 30.19,
+ "endHit": 28.39,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.1
+  },
+  {
+   "kind": "stamp",
+   "t": 1.89
+  },
+  {
+   "kind": "whooshDown",
+   "t": 3.35
+  },
+  {
+   "kind": "blip",
+   "t": 5.95
+  },
+  {
+   "kind": "ding",
+   "t": 7.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.274
+  },
+  {
+   "kind": "stamp",
+   "t": 9.75
+  },
+  {
+   "kind": "blip",
+   "t": 10.81
+  },
+  {
+   "kind": "ding",
+   "t": 12.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.589
+  },
+  {
+   "kind": "buzz",
+   "t": 14.97
+  },
+  {
+   "kind": "ding",
+   "t": 15.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.69
+  },
+  {
+   "kind": "glitch",
+   "t": 17.31
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.339
+  },
+  {
+   "kind": "riser",
+   "t": 21.21
+  },
+  {
+   "kind": "stamp",
+   "t": 22.33
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.01
+  },
+  {
+   "kind": "stamp",
+   "t": 23.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.009
+  },
+  {
+   "kind": "riser",
+   "t": 25.93
+  },
+  {
+   "kind": "stamp",
+   "t": 26.53
+  },
+  {
+   "kind": "blip",
+   "t": 27.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.354
+  },
+  {
+   "kind": "endhit",
+   "t": 28.39
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.3740000000000006,
+  "finaleAt": 28.39
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.69,
+   "text": "Hackers just"
+  },
+  {
+   "s": 0.69,
+   "e": 1.23,
+   "text": "stole six"
+  },
+  {
+   "s": 1.23,
+   "e": 1.89,
+   "text": "point three"
+  },
+  {
+   "s": 1.89,
+   "e": 2.43,
+   "text": "billion"
+  },
+  {
+   "s": 2.43,
+   "e": 3.43,
+   "text": "dollars."
+  },
+  {
+   "s": 3.43,
+   "e": 3.67,
+   "text": "And nobody"
+  },
+  {
+   "s": 3.67,
+   "e": 4.27,
+   "text": "touched a"
+  },
+  {
+   "s": 4.27,
+   "e": 5.474,
+   "text": "single coin."
+  },
+  {
+   "s": 5.474,
+   "e": 5.95,
+   "text": "It happened at"
+  },
+  {
+   "s": 5.95,
+   "e": 7.099,
+   "text": "Binance, the"
+  },
+  {
+   "s": 7.099,
+   "e": 7.47,
+   "text": "world's"
+  },
+  {
+   "s": 7.47,
+   "e": 7.97,
+   "text": "biggest crypto"
+  },
+  {
+   "s": 7.97,
+   "e": 8.789,
+   "text": "app."
+  },
+  {
+   "s": 8.789,
+   "e": 9.31,
+   "text": "Crypto isn't"
+  },
+  {
+   "s": 9.31,
+   "e": 9.75,
+   "text": "kept in a"
+  },
+  {
+   "s": 9.75,
+   "e": 10.52,
+   "text": "vault."
+  },
+  {
+   "s": 10.55,
+   "e": 10.81,
+   "text": "It's just"
+  },
+  {
+   "s": 10.81,
+   "e": 11.43,
+   "text": "numbers on"
+  },
+  {
+   "s": 11.43,
+   "e": 12.31,
+   "text": "computers,"
+  },
+  {
+   "s": 12.31,
+   "e": 12.71,
+   "text": "guarded by"
+  },
+  {
+   "s": 12.71,
+   "e": 13.52,
+   "text": "secret codes."
+  },
+  {
+   "s": 13.89,
+   "e": 14.35,
+   "text": "So the thieves"
+  },
+  {
+   "s": 14.35,
+   "e": 14.97,
+   "text": "didn't need a"
+  },
+  {
+   "s": 14.97,
+   "e": 15.719999999999999,
+   "text": "gun."
+  },
+  {
+   "s": 15.757,
+   "e": 15.99,
+   "text": "They needed"
+  },
+  {
+   "s": 15.99,
+   "e": 17.21,
+   "text": "one laptop."
+  },
+  {
+   "s": 17.21,
+   "e": 17.47,
+   "text": "They hacked"
+  },
+  {
+   "s": 17.47,
+   "e": 18.39,
+   "text": "into it,"
+  },
+  {
+   "s": 18.39,
+   "e": 18.47,
+   "text": "slipped"
+  },
+  {
+   "s": 18.47,
+   "e": 19.539,
+   "text": "inside, and"
+  },
+  {
+   "s": 19.539,
+   "e": 19.89,
+   "text": "moved the"
+  },
+  {
+   "s": 19.89,
+   "e": 20.79,
+   "text": "money out."
+  },
+  {
+   "s": 20.79,
+   "e": 21.21,
+   "text": "Most of it"
+  },
+  {
+   "s": 21.21,
+   "e": 21.85,
+   "text": "was gone in"
+  },
+  {
+   "s": 21.85,
+   "e": 22.33,
+   "text": "about twenty"
+  },
+  {
+   "s": 22.33,
+   "e": 23.209,
+   "text": "minutes."
+  },
+  {
+   "s": 23.209,
+   "e": 23.97,
+   "text": "The FBI says"
+  },
+  {
+   "s": 23.97,
+   "e": 24.47,
+   "text": "North Korea"
+  },
+  {
+   "s": 24.47,
+   "e": 25.4,
+   "text": "did it."
+  },
+  {
+   "s": 25.554,
+   "e": 25.77,
+   "text": "The biggest"
+  },
+  {
+   "s": 25.77,
+   "e": 26.53,
+   "text": "crypto theft"
+  },
+  {
+   "s": 26.53,
+   "e": 27.427,
+   "text": "ever, done"
+  },
+  {
+   "s": 27.427,
+   "e": 27.69,
+   "text": "from a"
+  },
+  {
+   "s": 27.69,
+   "e": 28.84,
+   "text": "keyboard."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   5.3740000000000006,
+   5.774000000000001
+  ],
+  [
+   8.689,
+   9.089
+  ],
+  [
+   13.790000000000001,
+   14.190000000000001
+  ],
+  [
+   17.11,
+   17.509999999999998
+  ],
+  [
+   23.108999999999998,
+   23.508999999999997
+  ],
+  [
+   25.453999999999997,
+   25.853999999999996
+  ]
+ ]
+}

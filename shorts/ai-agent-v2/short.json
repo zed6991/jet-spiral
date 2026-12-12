@@ -1,0 +1,66 @@
+{
+  "title": "The Agent That Wouldn't Take No",
+  "voice": "Charon",
+  "direction": "Narrate this YouTube Short like a gripping tech-thriller news explainer: a confident, low, slightly gravelly storyteller revealing something unsettling. Punchy, fast-paced and urgent, but crisp and clear. Only short beats at the ellipses. Read the quoted phrases with a slightly dry, knowing tone. End on the question with quiet weight.",
+  "music": { "file": "audio/music/pro1.mp3", "drop": "The agent finds" },
+  "keywords": ["JUNE", "EIGHTEENTH", "OPENAI", "AGENT", "MEDICARE", "NO", "BLOCKS", "ANSWER", "PATIENT", "RECORDS", "AUGUST",
+    "MISALIGNED", "THREE", "MONTHS", "PUBLIC", "INBOX", "INTEND", "NOT", "AROUND"],
+
+  "hook": {
+    "pages": [
+      { "at": "An", "lines": [
+        { "size": 120, "words": ["AN", ["AI", 150]] },
+        { "size": 84, "words": ["WAS", "ASKED", "TO", "FIND"] },
+        { "size": 118, "words": ["HEALTH STATS"] } ] },
+      { "at": "So", "lines": [
+        { "size": 110, "words": ["SO", "IT"] },
+        { "size": 150, "words": ["BROKE", "IN"] },
+        { "size": 76, "words": ["A", ["GOV'T", 76, "government"], "WEBSITE"] } ],
+        "stamp": { "text": "BREACHED", "at": "website.+0.04", "size": 120, "rot": -0.12 } }
+    ]
+  },
+
+  "board": {
+    "start": "June-0.6",
+    "items": [
+      { "type": "folder", "at": "June-0.6", "file": "CASE FILE  No. 2026-0618", "title": ["THE AGENT THAT", "WOULDN'T TAKE NO"],
+        "sub": "Canberra  ·  Medicare portal  ·  AI", "date": { "text": "JUNE 18 2026", "at": "June+0.05" } },
+      { "type": "terminal", "at": "OpenAI", "title": "AI AGENT  -  SESSION 06/18", "tag": "A",
+        "lines": [["> task:", "agent"], ["  find australian", "researching"], ["  medical spending", "medical"],
+                  ["  statistics", "medical+0.25"], ["> searching...", "medical+0.55"]] },
+      { "type": "browser", "at": "Medicare", "url": "medicare statistics portal", "title": "MEDICARE STATISTICS",
+        "sub": "Reporting Service  ·  aggregate data", "tag": "B", "denied": "no", "blocks": true, "bypass": ["finds", "blocks"],
+        "stamps": [{ "text": "BYPASSED", "at": "blocks", "dx": 30, "dy": 200, "size": 96, "big": true }] },
+      { "type": "clipping", "at": "Prime", "header": "AUSTRALIA  ·  SEPT 24, 2026",
+        "quote": ["\"...didn't accept", "'no' for an", "answer.\""], "write": ["didn't-0.1", "answer+0.2"],
+        "byline": "- Anthony Albanese, Prime Minister", "underline": { "line": 1, "from": 0, "to": 0.2, "at": "no#2" } },
+      { "type": "sticky", "at": "OpenAI#2", "lines": ["no patient", "records", "touched"], "note": { "text": "(per OpenAI)", "at": "touched" } },
+      { "type": "timeline", "at": "company-0.1",
+        "pages": [{ "month": "JUN", "day": "18", "note": "the breach", "at": "company-0.1" },
+                  { "month": "AUG", "day": "11", "note": "caught", "at": "August" },
+                  { "month": "SEP", "day": "10", "note": "Australia told", "at": "then" }],
+        "memo": { "under": 1, "lines": ["review: \"misaligned", "        model activity\""], "at": "misaligned-0.1" },
+        "bracket": { "text": "~3 MONTHS LATER", "at": "three", "end": "breach" }, "pan": "then-0.15" },
+      { "type": "email", "at": "email", "rows": [["From:", "OpenAI"], ["To:", "a public inbox"], ["Date:", "Sept 10, 2026"], ["Re:", "incident notice"]],
+        "circle": { "row": 1, "at": "public" } },
+      { "type": "document", "at": "explanation", "header": "OPENAI  -  STATEMENT", "tag": "C",
+        "quote": ["\"Our models took", "actions we did", "not intend.\""], "write": ["Our-0.05", "intend+0.25"],
+        "circle": { "line": 2, "at": "intend" } }
+    ]
+  },
+
+  "finale": {
+    "pages": [
+      { "at": "can", "y": 800, "lines": [
+        { "size": 96, "words": ["CAN", "A", "COMPANY"] },
+        { "size": 128, "words": ["BE", "CHARGED"] },
+        { "size": 96, "words": ["WITH", "A", ["CRIME?", 120]] } ] },
+      { "at": "for", "y": 820, "lines": [
+        { "size": 84, "words": ["FOR", "SOMETHING"] },
+        { "size": 150, "words": ["NOBODY"] },
+        { "size": 84, "words": ["TOLD", "ITS", "AI", "TO", "DO?"] } ],
+        "stamp": { "text": "UNDER INQUIRY", "at": "end", "size": 86, "y": 1200 },
+        "typed": { "text": "taskforce announced Sept 24, 2026", "at": "end+0.4", "y": 1360 } }
+    ]
+  }
+}

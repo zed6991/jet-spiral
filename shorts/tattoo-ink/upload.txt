@@ -1,0 +1,12 @@
+Title: Your Tattoo Is Being Eaten Right Now 🦠 #shorts
+
+Description:
+Why don't tattoos fade? The needle puts ink below the top layer of your skin, which replaces itself every few weeks. Down in the dermis, guard cells called macrophages swallow the ink but can't break it down, so they hold on to it. When one dies, it releases the ink and a fresh macrophage swallows it again (shown in mice in 2018). Some ink even travels to your lymph nodes and stains them.
+
+Every frame is real-time 3D made with code.
+#tattoo #science #biology #immunesystem #shorts
+
+Facts (checked 16 Oct 2026):
+- Macrophage capture-release-recapture keeps tattoos in place; shown in mice, thought to be similar in humans: Baranska et al., J Exp Med 2018, doi 10.1084/jem.20171608 ([Institut Curie](https://institut-curie.org/publications/unveiling-skin-macrophage-dynamics-explains-both-tattoo-persistence-and-strenuous-removal), [Medical Xpress](https://m.medicalxpress.com/news/2018-03-tattoos-macrophages-key.html), [Popular Science](https://www.popsci.com/how-tattoos-work/))
+- Tattoo pigment nanoparticles travel to and stay in lymph nodes: Schreiver et al., Sci Rep 2017, doi 10.1038/s41598-017-11721-z ([ESRF](https://www.esrf.fr/home/news/general/content-news/general/scientists-find-that-nanoparticles-from-tattoos-travel-inside-the-body.html))
+- Machines move the needle about 80-150 times a second, about 1-2 mm deep into the dermis (tattoo machine patent [US9452281B2](https://patents.google.com/patent/US9452281)); the epidermis renews itself in roughly 4-6 weeks.

@@ -1,0 +1,130 @@
+{
+ "stories": [
+  {
+   "headline": "Trump announces deal to buy Russian diesel; Zelensky furious, Ukraine strikes Russian fuel site",
+   "region": "US/Russia/Ukraine",
+   "item_ids": [
+    0,
+    1,
+    39,
+    63,
+    91,
+    107,
+    130,
+    67,
+    58,
+    125
+   ],
+   "why": "Major reversal of US pressure on Russia ahead of midterms, with global fuel-price and war implications.",
+   "ids": [
+    0,
+    1,
+    39,
+    63,
+    91,
+    107,
+    130,
+    67,
+    58,
+    125
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World",
+    "NPR World"
+   ]
+  },
+  {
+   "headline": "Navi Pillay wins 2026 Nobel Peace Prize; Trump slams Norway",
+   "region": "Global",
+   "item_ids": [
+    7,
+    35,
+    38,
+    42,
+    55,
+    74,
+    90,
+    128,
+    134,
+    139,
+    142,
+    148
+   ],
+   "why": "The year's top peace honour, with a political reaction from Trump and a global audience.",
+   "ids": [
+    7,
+    35,
+    38,
+    42,
+    55,
+    74,
+    90,
+    128,
+    134,
+    139,
+    142,
+    148
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World",
+    "NPR World",
+    "Sky News World"
+   ]
+  },
+  {
+   "headline": "Magnitude 7.7 earthquake hits Panama, tsunami warnings issued",
+   "region": "Central America",
+   "item_ids": [
+    6,
+    69,
+    80,
+    132
+   ],
+   "why": "Breaking natural disaster with building damage and regional tsunami alerts.",
+   "ids": [
+    6,
+    69,
+    80,
+    132
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World"
+   ]
+  },
+  {
+   "headline": "Hurricane Isaias makes landfall on US Gulf coast",
+   "region": "North America",
+   "item_ids": [
+    4,
+    47,
+    75,
+    106,
+    108,
+    109
+   ],
+   "why": "First Atlantic hurricane of the season, with evacuations and emergency declarations affecting millions.",
+   "ids": [
+    4,
+    47,
+    75,
+    106,
+    108,
+    109
+   ],
+   "outlets": [
+    "BBC World",
+    "Guardian World",
+    "NPR World"
+   ]
+  }
+ ]
+}

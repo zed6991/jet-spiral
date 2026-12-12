@@ -1,0 +1,686 @@
+{
+ "text": " In September fifteen nineteen, five ships left the coast of Spain with about two hundred and seventy men. Their captain, Ferdinand Magellan, had promised the king a western route to the Spice Islands. They sailed south, down the coast of South America, searching for a gap in the continent. A year later, they found it... a cold, twisting strait at the bottom of the world. Beyond it lay an ocean no European had ever crossed. They thought it would be short. It took more than three months. The crew ate leather and sawdust. Then, in the Philippines, Magellan was killed in battle. But one ship, the Victoria, kept sailing west... across the Indian Ocean, around Africa, and home. In September fifteen twenty-two, eighteen men stepped ashore. They were the first people to sail around the world.",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "September",
+   "start": 0.34,
+   "end": 0.44
+  },
+  {
+   "word": "fifteen",
+   "start": 0.44,
+   "end": 0.88
+  },
+  {
+   "word": "nineteen,",
+   "start": 0.88,
+   "end": 1.68
+  },
+  {
+   "word": "five",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "word": "ships",
+   "start": 2.22,
+   "end": 2.46
+  },
+  {
+   "word": "left",
+   "start": 2.46,
+   "end": 2.8
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 3.0
+  },
+  {
+   "word": "coast",
+   "start": 3.0,
+   "end": 3.22
+  },
+  {
+   "word": "of",
+   "start": 3.22,
+   "end": 3.42
+  },
+  {
+   "word": "Spain",
+   "start": 3.42,
+   "end": 3.7
+  },
+  {
+   "word": "with",
+   "start": 3.7,
+   "end": 3.94
+  },
+  {
+   "word": "about",
+   "start": 3.94,
+   "end": 4.14
+  },
+  {
+   "word": "two",
+   "start": 4.14,
+   "end": 4.48
+  },
+  {
+   "word": "hundred",
+   "start": 4.72,
+   "end": 4.82
+  },
+  {
+   "word": "and",
+   "start": 4.82,
+   "end": 4.98
+  },
+  {
+   "word": "seventy",
+   "start": 4.98,
+   "end": 5.32
+  },
+  {
+   "word": "men.",
+   "start": 5.32,
+   "end": 5.72
+  },
+  {
+   "word": "Their",
+   "start": 6.06,
+   "end": 6.12
+  },
+  {
+   "word": "captain,",
+   "start": 6.12,
+   "end": 7.02
+  },
+  {
+   "word": "Ferdinand",
+   "start": 7.02,
+   "end": 7.34
+  },
+  {
+   "word": "Magellan,",
+   "start": 7.34,
+   "end": 7.84
+  },
+  {
+   "word": "had",
+   "start": 8.18,
+   "end": 8.26
+  },
+  {
+   "word": "promised",
+   "start": 8.26,
+   "end": 8.58
+  },
+  {
+   "word": "the",
+   "start": 8.58,
+   "end": 8.8
+  },
+  {
+   "word": "king",
+   "start": 8.88,
+   "end": 8.98
+  },
+  {
+   "word": "a",
+   "start": 8.98,
+   "end": 9.12
+  },
+  {
+   "word": "western",
+   "start": 9.12,
+   "end": 9.38
+  },
+  {
+   "word": "route",
+   "start": 9.38,
+   "end": 9.8
+  },
+  {
+   "word": "to",
+   "start": 9.8,
+   "end": 10.0
+  },
+  {
+   "word": "the",
+   "start": 10.0,
+   "end": 10.06
+  },
+  {
+   "word": "Spice",
+   "start": 10.06,
+   "end": 10.28
+  },
+  {
+   "word": "Islands.",
+   "start": 10.28,
+   "end": 10.83
+  },
+  {
+   "word": "They",
+   "start": 11.36,
+   "end": 11.46
+  },
+  {
+   "word": "sailed",
+   "start": 11.46,
+   "end": 11.7
+  },
+  {
+   "word": "south,",
+   "start": 11.7,
+   "end": 12.3
+  },
+  {
+   "word": "down",
+   "start": 12.62,
+   "end": 12.74
+  },
+  {
+   "word": "the",
+   "start": 12.74,
+   "end": 12.88
+  },
+  {
+   "word": "coast",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "word": "of",
+   "start": 13.12,
+   "end": 13.34
+  },
+  {
+   "word": "South",
+   "start": 13.34,
+   "end": 13.52
+  },
+  {
+   "word": "America,",
+   "start": 13.52,
+   "end": 14.07
+  },
+  {
+   "word": "searching",
+   "start": 14.46,
+   "end": 14.68
+  },
+  {
+   "word": "for",
+   "start": 14.68,
+   "end": 15.02
+  },
+  {
+   "word": "a",
+   "start": 15.02,
+   "end": 15.14
+  },
+  {
+   "word": "gap",
+   "start": 15.14,
+   "end": 15.32
+  },
+  {
+   "word": "in",
+   "start": 15.32,
+   "end": 15.52
+  },
+  {
+   "word": "the",
+   "start": 15.52,
+   "end": 15.62
+  },
+  {
+   "word": "continent.",
+   "start": 15.62,
+   "end": 16.04
+  },
+  {
+   "word": "A",
+   "start": 16.48,
+   "end": 16.56
+  },
+  {
+   "word": "year",
+   "start": 16.56,
+   "end": 16.76
+  },
+  {
+   "word": "later,",
+   "start": 16.76,
+   "end": 17.3
+  },
+  {
+   "word": "they",
+   "start": 17.54,
+   "end": 17.64
+  },
+  {
+   "word": "found",
+   "start": 17.64,
+   "end": 17.94
+  },
+  {
+   "word": "it...",
+   "start": 17.94,
+   "end": 18.18
+  },
+  {
+   "word": "a",
+   "start": 18.38,
+   "end": 18.48
+  },
+  {
+   "word": "cold,",
+   "start": 18.48,
+   "end": 18.92
+  },
+  {
+   "word": "twisting",
+   "start": 19.22,
+   "end": 19.34
+  },
+  {
+   "word": "strait",
+   "start": 19.34,
+   "end": 19.92
+  },
+  {
+   "word": "at",
+   "start": 19.92,
+   "end": 20.0
+  },
+  {
+   "word": "the",
+   "start": 20.0,
+   "end": 20.1
+  },
+  {
+   "word": "bottom",
+   "start": 20.1,
+   "end": 20.3
+  },
+  {
+   "word": "of",
+   "start": 20.3,
+   "end": 20.58
+  },
+  {
+   "word": "the",
+   "start": 20.58,
+   "end": 20.68
+  },
+  {
+   "word": "world.",
+   "start": 20.68,
+   "end": 20.98
+  },
+  {
+   "word": "Beyond",
+   "start": 21.48,
+   "end": 21.68
+  },
+  {
+   "word": "it",
+   "start": 21.68,
+   "end": 21.82
+  },
+  {
+   "word": "lay",
+   "start": 21.82,
+   "end": 21.98
+  },
+  {
+   "word": "an",
+   "start": 21.98,
+   "end": 22.14
+  },
+  {
+   "word": "ocean",
+   "start": 22.14,
+   "end": 22.36
+  },
+  {
+   "word": "no",
+   "start": 22.36,
+   "end": 22.7
+  },
+  {
+   "word": "European",
+   "start": 22.7,
+   "end": 23.06
+  },
+  {
+   "word": "had",
+   "start": 23.06,
+   "end": 23.52
+  },
+  {
+   "word": "ever",
+   "start": 23.52,
+   "end": 23.72
+  },
+  {
+   "word": "crossed.",
+   "start": 23.72,
+   "end": 24.27
+  },
+  {
+   "word": "They",
+   "start": 24.62,
+   "end": 24.68
+  },
+  {
+   "word": "thought",
+   "start": 24.68,
+   "end": 24.92
+  },
+  {
+   "word": "it",
+   "start": 24.92,
+   "end": 25.06
+  },
+  {
+   "word": "would",
+   "start": 25.06,
+   "end": 25.18
+  },
+  {
+   "word": "be",
+   "start": 25.18,
+   "end": 25.34
+  },
+  {
+   "word": "short.",
+   "start": 25.34,
+   "end": 25.72
+  },
+  {
+   "word": "It",
+   "start": 26.16,
+   "end": 26.18
+  },
+  {
+   "word": "took",
+   "start": 26.24,
+   "end": 26.34
+  },
+  {
+   "word": "more",
+   "start": 26.34,
+   "end": 26.56
+  },
+  {
+   "word": "than",
+   "start": 26.56,
+   "end": 26.72
+  },
+  {
+   "word": "three",
+   "start": 26.72,
+   "end": 26.98
+  },
+  {
+   "word": "months.",
+   "start": 26.98,
+   "end": 27.42
+  },
+  {
+   "word": "The",
+   "start": 27.94,
+   "end": 27.96
+  },
+  {
+   "word": "crew",
+   "start": 27.96,
+   "end": 28.14
+  },
+  {
+   "word": "ate",
+   "start": 28.14,
+   "end": 28.4
+  },
+  {
+   "word": "leather",
+   "start": 28.4,
+   "end": 28.72
+  },
+  {
+   "word": "and",
+   "start": 28.72,
+   "end": 28.92
+  },
+  {
+   "word": "sawdust.",
+   "start": 28.92,
+   "end": 29.57
+  },
+  {
+   "word": "Then,",
+   "start": 30.02,
+   "end": 30.32
+  },
+  {
+   "word": "in",
+   "start": 30.58,
+   "end": 30.6
+  },
+  {
+   "word": "the",
+   "start": 30.6,
+   "end": 30.7
+  },
+  {
+   "word": "Philippines,",
+   "start": 30.7,
+   "end": 30.95
+  },
+  {
+   "word": "Magellan",
+   "start": 31.7,
+   "end": 31.96
+  },
+  {
+   "word": "was",
+   "start": 31.96,
+   "end": 32.2
+  },
+  {
+   "word": "killed",
+   "start": 32.2,
+   "end": 32.46
+  },
+  {
+   "word": "in",
+   "start": 32.46,
+   "end": 32.68
+  },
+  {
+   "word": "battle.",
+   "start": 32.68,
+   "end": 33.22
+  },
+  {
+   "word": "But",
+   "start": 33.44,
+   "end": 33.54
+  },
+  {
+   "word": "one",
+   "start": 33.54,
+   "end": 33.72
+  },
+  {
+   "word": "ship,",
+   "start": 33.72,
+   "end": 34.14
+  },
+  {
+   "word": "the",
+   "start": 34.46,
+   "end": 34.56
+  },
+  {
+   "word": "Victoria,",
+   "start": 34.56,
+   "end": 35.26
+  },
+  {
+   "word": "kept",
+   "start": 35.56,
+   "end": 35.64
+  },
+  {
+   "word": "sailing",
+   "start": 35.64,
+   "end": 36.0
+  },
+  {
+   "word": "west...",
+   "start": 36.0,
+   "end": 36.5
+  },
+  {
+   "word": "across",
+   "start": 36.84,
+   "end": 36.94
+  },
+  {
+   "word": "the",
+   "start": 36.94,
+   "end": 37.26
+  },
+  {
+   "word": "Indian",
+   "start": 37.26,
+   "end": 37.44
+  },
+  {
+   "word": "Ocean,",
+   "start": 37.44,
+   "end": 38.18
+  },
+  {
+   "word": "around",
+   "start": 38.32,
+   "end": 38.6
+  },
+  {
+   "word": "Africa,",
+   "start": 38.6,
+   "end": 38.94
+  },
+  {
+   "word": "and",
+   "start": 39.42,
+   "end": 39.52
+  },
+  {
+   "word": "home.",
+   "start": 39.52,
+   "end": 39.92
+  },
+  {
+   "word": "In",
+   "start": 40.24,
+   "end": 40.34
+  },
+  {
+   "word": "September",
+   "start": 40.34,
+   "end": 40.6
+  },
+  {
+   "word": "fifteen",
+   "start": 40.68,
+   "end": 41.1
+  },
+  {
+   "word": "twenty-two,",
+   "start": 41.1,
+   "end": 42.15
+  },
+  {
+   "word": "eighteen",
+   "start": 42.5,
+   "end": 42.74
+  },
+  {
+   "word": "men",
+   "start": 42.74,
+   "end": 43.0
+  },
+  {
+   "word": "stepped",
+   "start": 43.0,
+   "end": 43.3
+  },
+  {
+   "word": "ashore.",
+   "start": 43.3,
+   "end": 43.96
+  },
+  {
+   "word": "They",
+   "start": 44.28,
+   "end": 44.38
+  },
+  {
+   "word": "were",
+   "start": 44.38,
+   "end": 44.5
+  },
+  {
+   "word": "the",
+   "start": 44.5,
+   "end": 44.6
+  },
+  {
+   "word": "first",
+   "start": 44.6,
+   "end": 44.86
+  },
+  {
+   "word": "people",
+   "start": 44.86,
+   "end": 45.12
+  },
+  {
+   "word": "to",
+   "start": 45.12,
+   "end": 45.38
+  },
+  {
+   "word": "sail",
+   "start": 45.38,
+   "end": 45.6
+  },
+  {
+   "word": "around",
+   "start": 45.6,
+   "end": 45.98
+  },
+  {
+   "word": "the",
+   "start": 45.98,
+   "end": 46.22
+  },
+  {
+   "word": "world.",
+   "start": 46.22,
+   "end": 46.54
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

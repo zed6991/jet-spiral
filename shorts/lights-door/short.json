@@ -1,0 +1,113 @@
+{
+ "title": "Why Christmas Lights Have a Tiny Door in the Plug",
+ "style": "real",
+ "kit": "lights",
+ "tts": "clone",
+ "voice": "L3000",
+ "voice_ref": "L3000",
+ "voice_fx": "natural",
+ "tts_takes": 3,
+ "tts_seed": 4127,
+ "tts_temperature": 0.8,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seed": 6241,
+  "seconds": 46,
+  "bpm": 104,
+  "key": "F major",
+  "db": -16,
+  "prompt": "instrumental, warm cosy winter documentary, soft celesta and sleigh bells, plucky pizzicato strings, round synth bass, light brushed percussion, curious then satisfying, cinematic, no vocals"
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "door": "Small plastic battery door sliding open with a click, close up, one-shot",
+  "glass": "Tiny glass tube clinking, delicate, one-shot",
+  "hum": "Low electric hum swelling, one-shot",
+  "plugin": "Electrical plug pushed firmly into a wall socket, one-shot",
+  "pop": "Small electric fuse pop with a tiny spark crackle, one-shot",
+  "powerdown": "Soft electrical power down, hum falling to silence, one-shot",
+  "twinkle": "Christmas lights switching on, soft magical twinkle, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "nobatt",
+   "at": "It's not-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "open",
+   "at": "Slide it-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "tubes",
+   "at": "Inside are-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "wire",
+   "at": "Each fuse-0.1",
+   "tr": "zoom",
+   "fill": 12
+  },
+  {
+   "type": "power",
+   "at": "All the power-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "many",
+   "at": "Plug in-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "hot",
+   "at": "and the wire-0.1",
+   "tr": "zoom",
+   "fill": 12
+  },
+  {
+   "type": "stop",
+   "at": "The power stops-0.1",
+   "tr": "whip",
+   "fill": 12
+  },
+  {
+   "type": "dark",
+   "at": "Your lights go-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "spare",
+   "at": "And many-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "unplug",
+   "at": "So if-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "end",
+   "at": "Then check-0.1"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "tts": "clone",
+ "voice": "Narrator",
+ "tts_temperature": 0.75,
+ "tts_cfg": 0.32,
+ "tts_gap": 0.45,
+ "voice_fx": "natural",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "style": "real",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  40
+ ],
+ "title": "That Tiny Hole Under Your Padlock Isn't a Keyhole",
+ "kit": "padlock",
+ "tts_seed": 2419,
+ "music": {
+  "engine": "ace",
+  "seed": 5307,
+  "file": "audio/music/score.mp3",
+  "seconds": 46,
+  "bpm": 100,
+  "key": "E minor",
+  "db": -16,
+  "prompt": "instrumental, curious modern science documentary, plucky muted synth, soft rain-like percussion, warm pads, light and clever, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "click": "Single crisp metal padlock click, one-shot",
+  "rain": "Light rain pattering on metal, short, one-shot",
+  "seep": "Small trickle of water seeping, one-shot",
+  "creak": "Rusty metal creak, short, one-shot",
+  "freeze": "Ice crackling as it forms, short, one-shot",
+  "jam": "Key jiggling stuck in a frozen lock, one-shot",
+  "drill": "Small hand drill on metal, half a second, one-shot",
+  "drip": "Single water drop falling into a puddle, one-shot",
+  "oil": "Oil can squirt, short, one-shot",
+  "wind": "Cold winter wind gust, short, one-shot",
+  "keyin": "Metal key sliding into a padlock, one-shot"
+ },
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "deco",
+   "at": "Most people-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "story",
+   "at": "Picture a-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "jam",
+   "at": "The key slides-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "rain",
+   "at": "Here's why-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "soak",
+   "at": "soaks the-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "rust",
+   "at": "Then it rusts-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "drain",
+   "at": "that tiny hole#2-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "drip",
+   "at": "Gravity-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "low",
+   "at": "So hang-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "myth",
+   "at": "Some people-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "end",
+   "at": "But its real-0.1"
+  }
+ ],
+ "voice_ref": "L3000",
+ "tts_exaggeration": 0.55,
+ "naturalPauses": true,
+ "maxGap": 0.32
+}

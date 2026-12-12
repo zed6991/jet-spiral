@@ -1,0 +1,416 @@
+{
+ "text": " Your ears pop on a plane because of a tiny secret tube in your head. Behind your eardrum is a little pocket of air. As the plane climbs, the air in the cabin gets thinner. But the air behind your eardrum doesn't change... so it pushes your eardrum outward. Everything sounds muffled. Then you swallow or yawn. A tiny tube to your throat opens, the air rushes out... pop! The pressure is even again. That's why your ears pop on a plane.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.67,
+   "end": 1.12
+  },
+  {
+   "word": "ears",
+   "start": 1.12,
+   "end": 1.34
+  },
+  {
+   "word": "pop",
+   "start": 1.34,
+   "end": 1.66
+  },
+  {
+   "word": "on",
+   "start": 1.66,
+   "end": 1.9
+  },
+  {
+   "word": "a",
+   "start": 1.9,
+   "end": 1.98
+  },
+  {
+   "word": "plane",
+   "start": 1.98,
+   "end": 2.24
+  },
+  {
+   "word": "because",
+   "start": 2.24,
+   "end": 2.68
+  },
+  {
+   "word": "of",
+   "start": 2.68,
+   "end": 2.84
+  },
+  {
+   "word": "a",
+   "start": 2.84,
+   "end": 2.92
+  },
+  {
+   "word": "tiny",
+   "start": 3.04,
+   "end": 3.14
+  },
+  {
+   "word": "secret",
+   "start": 3.14,
+   "end": 3.58
+  },
+  {
+   "word": "tube",
+   "start": 3.76,
+   "end": 3.86
+  },
+  {
+   "word": "in",
+   "start": 3.86,
+   "end": 4.04
+  },
+  {
+   "word": "your",
+   "start": 4.04,
+   "end": 4.14
+  },
+  {
+   "word": "head.",
+   "start": 4.14,
+   "end": 4.24
+  },
+  {
+   "word": "Behind",
+   "start": 4.88,
+   "end": 4.98
+  },
+  {
+   "word": "your",
+   "start": 4.98,
+   "end": 5.22
+  },
+  {
+   "word": "eardrum",
+   "start": 5.22,
+   "end": 5.62
+  },
+  {
+   "word": "is",
+   "start": 5.62,
+   "end": 5.82
+  },
+  {
+   "word": "a",
+   "start": 5.82,
+   "end": 5.94
+  },
+  {
+   "word": "little",
+   "start": 5.94,
+   "end": 6.06
+  },
+  {
+   "word": "pocket",
+   "start": 6.06,
+   "end": 6.42
+  },
+  {
+   "word": "of",
+   "start": 6.42,
+   "end": 6.64
+  },
+  {
+   "word": "air.",
+   "start": 6.64,
+   "end": 6.94
+  },
+  {
+   "word": "As",
+   "start": 7.28,
+   "end": 7.38
+  },
+  {
+   "word": "the",
+   "start": 7.38,
+   "end": 7.46
+  },
+  {
+   "word": "plane",
+   "start": 7.46,
+   "end": 7.7
+  },
+  {
+   "word": "climbs,",
+   "start": 7.7,
+   "end": 8.3
+  },
+  {
+   "word": "the",
+   "start": 8.8,
+   "end": 8.82
+  },
+  {
+   "word": "air",
+   "start": 8.82,
+   "end": 8.96
+  },
+  {
+   "word": "in",
+   "start": 8.96,
+   "end": 9.1
+  },
+  {
+   "word": "the",
+   "start": 9.1,
+   "end": 9.18
+  },
+  {
+   "word": "cabin",
+   "start": 9.18,
+   "end": 9.4
+  },
+  {
+   "word": "gets",
+   "start": 9.4,
+   "end": 9.7
+  },
+  {
+   "word": "thinner.",
+   "start": 9.7,
+   "end": 10.05
+  },
+  {
+   "word": "But",
+   "start": 10.42,
+   "end": 10.46
+  },
+  {
+   "word": "the",
+   "start": 10.46,
+   "end": 10.56
+  },
+  {
+   "word": "air",
+   "start": 10.64,
+   "end": 10.76
+  },
+  {
+   "word": "behind",
+   "start": 10.96,
+   "end": 11.06
+  },
+  {
+   "word": "your",
+   "start": 11.06,
+   "end": 11.36
+  },
+  {
+   "word": "eardrum",
+   "start": 11.36,
+   "end": 11.82
+  },
+  {
+   "word": "doesn't",
+   "start": 11.82,
+   "end": 12.2
+  },
+  {
+   "word": "change...",
+   "start": 12.2,
+   "end": 12.62
+  },
+  {
+   "word": "so",
+   "start": 13.06,
+   "end": 13.16
+  },
+  {
+   "word": "it",
+   "start": 13.16,
+   "end": 13.26
+  },
+  {
+   "word": "pushes",
+   "start": 13.26,
+   "end": 13.46
+  },
+  {
+   "word": "your",
+   "start": 13.46,
+   "end": 13.76
+  },
+  {
+   "word": "eardrum",
+   "start": 13.76,
+   "end": 14.18
+  },
+  {
+   "word": "outward.",
+   "start": 14.18,
+   "end": 14.52
+  },
+  {
+   "word": "Everything",
+   "start": 15.34,
+   "end": 15.72
+  },
+  {
+   "word": "sounds",
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "word": "muffled.",
+   "start": 16.08,
+   "end": 16.28
+  },
+  {
+   "word": "Then",
+   "start": 16.98,
+   "end": 17.06
+  },
+  {
+   "word": "you",
+   "start": 17.06,
+   "end": 17.14
+  },
+  {
+   "word": "swallow",
+   "start": 17.14,
+   "end": 17.38
+  },
+  {
+   "word": "or",
+   "start": 17.38,
+   "end": 17.92
+  },
+  {
+   "word": "yawn.",
+   "start": 17.92,
+   "end": 18.36
+  },
+  {
+   "word": "A",
+   "start": 18.58,
+   "end": 18.66
+  },
+  {
+   "word": "tiny",
+   "start": 18.74,
+   "end": 18.84
+  },
+  {
+   "word": "tube",
+   "start": 18.84,
+   "end": 19.24
+  },
+  {
+   "word": "to",
+   "start": 19.24,
+   "end": 19.46
+  },
+  {
+   "word": "your",
+   "start": 19.46,
+   "end": 19.6
+  },
+  {
+   "word": "throat",
+   "start": 19.68,
+   "end": 19.78
+  },
+  {
+   "word": "opens,",
+   "start": 19.78,
+   "end": 20.13
+  },
+  {
+   "word": "the",
+   "start": 20.7,
+   "end": 20.84
+  },
+  {
+   "word": "air",
+   "start": 20.9,
+   "end": 21.04
+  },
+  {
+   "word": "rushes",
+   "start": 21.04,
+   "end": 21.38
+  },
+  {
+   "word": "out...",
+   "start": 21.38,
+   "end": 21.8
+  },
+  {
+   "word": "pop!",
+   "start": 22.18,
+   "end": 22.38
+  },
+  {
+   "word": "The",
+   "start": 22.72,
+   "end": 22.72
+  },
+  {
+   "word": "pressure",
+   "start": 22.82,
+   "end": 22.92
+  },
+  {
+   "word": "is",
+   "start": 22.92,
+   "end": 23.18
+  },
+  {
+   "word": "even",
+   "start": 23.18,
+   "end": 23.36
+  },
+  {
+   "word": "again.",
+   "start": 23.36,
+   "end": 23.8
+  },
+  {
+   "word": "That's",
+   "start": 24.2,
+   "end": 24.28
+  },
+  {
+   "word": "why",
+   "start": 24.28,
+   "end": 24.38
+  },
+  {
+   "word": "your",
+   "start": 24.38,
+   "end": 24.54
+  },
+  {
+   "word": "ears",
+   "start": 24.54,
+   "end": 24.74
+  },
+  {
+   "word": "pop",
+   "start": 24.74,
+   "end": 25.1
+  },
+  {
+   "word": "on",
+   "start": 25.2,
+   "end": 25.3
+  },
+  {
+   "word": "a",
+   "start": 25.3,
+   "end": 25.42
+  },
+  {
+   "word": "plane.",
+   "start": 25.42,
+   "end": 25.52
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,79 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "title": "Scientists Found Blood in a Dinosaur?",
+ "style": "real",
+ "kit": "dino",
+ "voice_design": "A calm, warm, intelligent adult male narrator, like a premium nature documentary voice. Clear, intimate, slightly amazed, never shouty.",
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "tts_seed": 109,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "music": {
+  "engine": "ace",
+  "seed": 7845,
+  "file": "audio/music/score.mp3",
+  "seconds": 45,
+  "bpm": 86,
+  "key": "C minor",
+  "prompt": "instrumental, mysterious discovery documentary, low cello ostinato, soft prehistoric percussion, glassy lab synths, sense of wonder, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "endhit": "Warm cinematic final boom with soft shimmer tail, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "whooshDown": "Soft descending airy whoosh, one-shot",
+  "buzz": "Short low digital error buzz, one-shot",
+  "glitch": "Short digital glitch stutter, electronic, one-shot",
+  "scan": "Soft sci-fi scanner sweep, one-shot",
+  "drip": "Single liquid drip in a quiet lab, one-shot",
+  "roar": "Distant deep dinosaur roar, soft, one-shot",
+  "zoom": "Microscope zoom-in whoosh with soft click, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "arata",
+   "at": "It came from-0.1"
+  },
+  {
+   "type": "tunnels",
+   "at": "Inside its bones-0.1"
+  },
+  {
+   "type": "cells",
+   "at": "In those tunnels-0.1"
+  },
+  {
+   "type": "heme",
+   "at": "Then they tested-0.1"
+  },
+  {
+   "type": "red",
+   "at": "That's the part-0.1"
+  },
+  {
+   "type": "caveat",
+   "at": "This isn't-0.1"
+  },
+  {
+   "type": "outro",
+   "at": "But if it-0.1"
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "text": " The Titanic is being eaten. Right now. It lies almost four kilometres down, in freezing, pitch-black water. But look closer. See those rusty icicles hanging off the hull? They're called rusticles. They're built by bacteria that feed on the ship's iron. One kind was brand new to science. So it was named after the Titanic. Together, they may carry off more than a hundred kilos of iron every single day. In 2024, a piece of the famous bow railing was found lying on the seabed. Nobody knows exactly how long is left. But one day, the Titanic will be gone. Just a rust stain on the ocean floor.",
+ "words": [
+  {
+   "word": "The",
+   "start": 0.48,
+   "end": 0.48
+  },
+  {
+   "word": "Titanic",
+   "start": 0.48,
+   "end": 0.48
+  },
+  {
+   "word": "is",
+   "start": 0.48,
+   "end": 0.74
+  },
+  {
+   "word": "being",
+   "start": 0.74,
+   "end": 0.92
+  },
+  {
+   "word": "eaten.",
+   "start": 0.92,
+   "end": 1.37
+  },
+  {
+   "word": "Right",
+   "start": 1.8,
+   "end": 1.86
+  },
+  {
+   "word": "now.",
+   "start": 1.86,
+   "end": 2.22
+  },
+  {
+   "word": "It",
+   "start": 2.82,
+   "end": 2.84
+  },
+  {
+   "word": "lies",
+   "start": 2.84,
+   "end": 3.06
+  },
+  {
+   "word": "almost",
+   "start": 3.06,
+   "end": 3.42
+  },
+  {
+   "word": "four",
+   "start": 3.42,
+   "end": 3.72
+  },
+  {
+   "word": "kilometres",
+   "start": 3.72,
+   "end": 4.14
+  },
+  {
+   "word": "down,",
+   "start": 4.14,
+   "end": 4.74
+  },
+  {
+   "word": "in",
+   "start": 5.0,
+   "end": 5.02
+  },
+  {
+   "word": "freezing,",
+   "start": 5.02,
+   "end": 5.36
+  },
+  {
+   "word": "pitch-black",
+   "start": 5.66,
+   "end": 5.94
+  },
+  {
+   "word": "water.",
+   "start": 5.94,
+   "end": 6.36
+  },
+  {
+   "word": "But",
+   "start": 6.68,
+   "end": 6.78
+  },
+  {
+   "word": "look",
+   "start": 6.78,
+   "end": 6.94
+  },
+  {
+   "word": "closer.",
+   "start": 6.94,
+   "end": 7.34
+  },
+  {
+   "word": "See",
+   "start": 8.02,
+   "end": 8.14
+  },
+  {
+   "word": "those",
+   "start": 8.14,
+   "end": 8.34
+  },
+  {
+   "word": "rusty",
+   "start": 8.34,
+   "end": 8.72
+  },
+  {
+   "word": "icicles",
+   "start": 8.72,
+   "end": 9.14
+  },
+  {
+   "word": "hanging",
+   "start": 9.14,
+   "end": 9.42
+  },
+  {
+   "word": "off",
+   "start": 9.42,
+   "end": 9.66
+  },
+  {
+   "word": "the",
+   "start": 9.66,
+   "end": 9.82
+  },
+  {
+   "word": "hull?",
+   "start": 9.82,
+   "end": 10.12
+  },
+  {
+   "word": "They're",
+   "start": 10.34,
+   "end": 10.48
+  },
+  {
+   "word": "called",
+   "start": 10.48,
+   "end": 10.68
+  },
+  {
+   "word": "rusticles.",
+   "start": 10.68,
+   "end": 11.14
+  },
+  {
+   "word": "They're",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "word": "built",
+   "start": 11.92,
+   "end": 12.1
+  },
+  {
+   "word": "by",
+   "start": 12.1,
+   "end": 12.36
+  },
+  {
+   "word": "bacteria",
+   "start": 12.36,
+   "end": 12.8
+  },
+  {
+   "word": "that",
+   "start": 12.8,
+   "end": 13.24
+  },
+  {
+   "word": "feed",
+   "start": 13.42,
+   "end": 13.54
+  },
+  {
+   "word": "on",
+   "start": 13.54,
+   "end": 13.8
+  },
+  {
+   "word": "the",
+   "start": 13.8,
+   "end": 13.94
+  },
+  {
+   "word": "ship's",
+   "start": 13.94,
+   "end": 14.28
+  },
+  {
+   "word": "iron.",
+   "start": 14.28,
+   "end": 14.72
+  },
+  {
+   "word": "One",
+   "start": 15.04,
+   "end": 15.24
+  },
+  {
+   "word": "kind",
+   "start": 15.24,
+   "end": 15.56
+  },
+  {
+   "word": "was",
+   "start": 15.56,
+   "end": 15.9
+  },
+  {
+   "word": "brand",
+   "start": 15.9,
+   "end": 16.22
+  },
+  {
+   "word": "new",
+   "start": 16.22,
+   "end": 16.42
+  },
+  {
+   "word": "to",
+   "start": 16.42,
+   "end": 16.66
+  },
+  {
+   "word": "science.",
+   "start": 16.66,
+   "end": 17.02
+  },
+  {
+   "word": "So",
+   "start": 17.42,
+   "end": 17.52
+  },
+  {
+   "word": "it",
+   "start": 17.52,
+   "end": 17.64
+  },
+  {
+   "word": "was",
+   "start": 17.64,
+   "end": 17.72
+  },
+  {
+   "word": "named",
+   "start": 17.72,
+   "end": 18.04
+  },
+  {
+   "word": "after",
+   "start": 18.04,
+   "end": 18.3
+  },
+  {
+   "word": "the",
+   "start": 18.3,
+   "end": 18.54
+  },
+  {
+   "word": "Titanic.",
+   "start": 18.54,
+   "end": 19.1
+  },
+  {
+   "word": "Together,",
+   "start": 19.9,
+   "end": 20.0
+  },
+  {
+   "word": "they",
+   "start": 20.42,
+   "end": 20.42
+  },
+  {
+   "word": "may",
+   "start": 20.42,
+   "end": 20.6
+  },
+  {
+   "word": "carry",
+   "start": 20.6,
+   "end": 20.92
+  },
+  {
+   "word": "off",
+   "start": 20.92,
+   "end": 21.12
+  },
+  {
+   "word": "more",
+   "start": 21.22,
+   "end": 21.38
+  },
+  {
+   "word": "than",
+   "start": 21.38,
+   "end": 21.56
+  },
+  {
+   "word": "a",
+   "start": 21.56,
+   "end": 21.66
+  },
+  {
+   "word": "hundred",
+   "start": 21.66,
+   "end": 21.92
+  },
+  {
+   "word": "kilos",
+   "start": 21.92,
+   "end": 22.4
+  },
+  {
+   "word": "of",
+   "start": 22.4,
+   "end": 22.56
+  },
+  {
+   "word": "iron",
+   "start": 22.56,
+   "end": 22.8
+  },
+  {
+   "word": "every",
+   "start": 22.8,
+   "end": 23.24
+  },
+  {
+   "word": "single",
+   "start": 23.24,
+   "end": 23.52
+  },
+  {
+   "word": "day.",
+   "start": 23.52,
+   "end": 24.04
+  },
+  {
+   "word": "In",
+   "start": 24.26,
+   "end": 24.34
+  },
+  {
+   "word": "2024,",
+   "start": 24.34,
+   "end": 25.38
+  },
+  {
+   "word": "a",
+   "start": 25.82,
+   "end": 25.82
+  },
+  {
+   "word": "piece",
+   "start": 25.82,
+   "end": 26.0
+  },
+  {
+   "word": "of",
+   "start": 26.0,
+   "end": 26.18
+  },
+  {
+   "word": "the",
+   "start": 26.18,
+   "end": 26.3
+  },
+  {
+   "word": "famous",
+   "start": 26.36,
+   "end": 26.58
+  },
+  {
+   "word": "bow",
+   "start": 26.58,
+   "end": 26.9
+  },
+  {
+   "word": "railing",
+   "start": 26.9,
+   "end": 27.2
+  },
+  {
+   "word": "was",
+   "start": 27.2,
+   "end": 27.38
+  },
+  {
+   "word": "found",
+   "start": 27.38,
+   "end": 27.7
+  },
+  {
+   "word": "lying",
+   "start": 27.7,
+   "end": 27.96
+  },
+  {
+   "word": "on",
+   "start": 27.96,
+   "end": 28.18
+  },
+  {
+   "word": "the",
+   "start": 28.18,
+   "end": 28.3
+  },
+  {
+   "word": "seabed.",
+   "start": 28.3,
+   "end": 28.4
+  },
+  {
+   "word": "Nobody",
+   "start": 29.32,
+   "end": 29.46
+  },
+  {
+   "word": "knows",
+   "start": 29.46,
+   "end": 29.76
+  },
+  {
+   "word": "exactly",
+   "start": 29.76,
+   "end": 30.2
+  },
+  {
+   "word": "how",
+   "start": 30.2,
+   "end": 30.62
+  },
+  {
+   "word": "long",
+   "start": 30.62,
+   "end": 30.84
+  },
+  {
+   "word": "is",
+   "start": 30.84,
+   "end": 31.02
+  },
+  {
+   "word": "left.",
+   "start": 31.02,
+   "end": 31.3
+  },
+  {
+   "word": "But",
+   "start": 31.82,
+   "end": 31.94
+  },
+  {
+   "word": "one",
+   "start": 32.0,
+   "end": 32.16
+  },
+  {
+   "word": "day,",
+   "start": 32.16,
+   "end": 32.58
+  },
+  {
+   "word": "the",
+   "start": 32.84,
+   "end": 32.9
+  },
+  {
+   "word": "Titanic",
+   "start": 32.98,
+   "end": 33.28
+  },
+  {
+   "word": "will",
+   "start": 33.28,
+   "end": 33.54
+  },
+  {
+   "word": "be",
+   "start": 33.54,
+   "end": 33.66
+  },
+  {
+   "word": "gone.",
+   "start": 33.66,
+   "end": 34.1
+  },
+  {
+   "word": "Just",
+   "start": 34.44,
+   "end": 34.56
+  },
+  {
+   "word": "a",
+   "start": 34.56,
+   "end": 34.74
+  },
+  {
+   "word": "rust",
+   "start": 34.74,
+   "end": 34.94
+  },
+  {
+   "word": "stain",
+   "start": 34.94,
+   "end": 35.28
+  },
+  {
+   "word": "on",
+   "start": 35.28,
+   "end": 35.48
+  },
+  {
+   "word": "the",
+   "start": 35.48,
+   "end": 35.58
+  },
+  {
+   "word": "ocean",
+   "start": 35.58,
+   "end": 35.84
+  },
+  {
+   "word": "floor.",
+   "start": 35.84,
+   "end": 36.32
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

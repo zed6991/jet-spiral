@@ -1,0 +1,456 @@
+{
+ "duration": 47.08,
+ "endHit": 44.68,
+ "drop": 4.43,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0,
+   "dur": 1.2
+  },
+  {
+   "kind": "slap",
+   "t": 1.27
+  },
+  {
+   "kind": "slap",
+   "t": 1.47
+  },
+  {
+   "kind": "sample",
+   "t": 2.616,
+   "name": "select"
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.93,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 4.67,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.488,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 5.038
+  },
+  {
+   "kind": "type",
+   "t": 8.73,
+   "dur": 0.7
+  },
+  {
+   "kind": "stamp",
+   "t": 14.85
+  },
+  {
+   "kind": "boom",
+   "t": 14.85
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.99,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 16.73,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.658,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 17.208
+  },
+  {
+   "kind": "stamp",
+   "t": 19.89
+  },
+  {
+   "kind": "boom",
+   "t": 19.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.05,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 25.79,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.702,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 26.252
+  },
+  {
+   "kind": "type",
+   "t": 26.41,
+   "dur": 0.7
+  },
+  {
+   "kind": "stamp",
+   "t": 30.69
+  },
+  {
+   "kind": "boom",
+   "t": 30.69
+  },
+  {
+   "kind": "sample",
+   "t": 29.52,
+   "name": "select"
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.03,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 32.77,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.618,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 33.168
+  },
+  {
+   "kind": "stamp",
+   "t": 35.717
+  },
+  {
+   "kind": "boom",
+   "t": 35.717
+  },
+  {
+   "kind": "whooshDown",
+   "t": 41.91
+  },
+  {
+   "kind": "whoosh",
+   "t": 45.38,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 45.68
+  },
+  {
+   "kind": "endhit",
+   "t": 44.68
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.43,
+  "finaleAt": 44.68
+ },
+ "captions": [
+  {
+   "s": 0.25,
+   "e": 0.69,
+   "text": "Here's what's"
+  },
+  {
+   "s": 0.69,
+   "e": 1.27,
+   "text": "happening in the"
+  },
+  {
+   "s": 1.27,
+   "e": 2.616,
+   "text": "world right now..."
+  },
+  {
+   "s": 2.616,
+   "e": 3.57,
+   "text": "in under a"
+  },
+  {
+   "s": 3.57,
+   "e": 4.43,
+   "text": "minute."
+  },
+  {
+   "s": 4.43,
+   "e": 4.888,
+   "text": "One."
+  },
+  {
+   "s": 4.888,
+   "e": 5.79,
+   "text": "President Trump says"
+  },
+  {
+   "s": 5.79,
+   "e": 6.71,
+   "text": "America will buy"
+  },
+  {
+   "s": 6.71,
+   "e": 7.89,
+   "text": "Russian diesel."
+  },
+  {
+   "s": 7.89,
+   "e": 8.73,
+   "text": "Putin agreed to"
+  },
+  {
+   "s": 8.73,
+   "e": 9.45,
+   "text": "send five hundred"
+  },
+  {
+   "s": 9.45,
+   "e": 10.37,
+   "text": "thousand tonnes in"
+  },
+  {
+   "s": 10.37,
+   "e": 11.39,
+   "text": "November, and a"
+  },
+  {
+   "s": 11.39,
+   "e": 13.1,
+   "text": "million after that."
+  },
+  {
+   "s": 13.15,
+   "e": 13.79,
+   "text": "Ukraine's president"
+  },
+  {
+   "s": 13.79,
+   "e": 14.85,
+   "text": "Zelensky calls it"
+  },
+  {
+   "s": 14.85,
+   "e": 15.67,
+   "text": "a gift to"
+  },
+  {
+   "s": 15.67,
+   "e": 16.4,
+   "text": "Putin."
+  },
+  {
+   "s": 16.49,
+   "e": 17.058,
+   "text": "Two."
+  },
+  {
+   "s": 17.058,
+   "e": 18.03,
+   "text": "South African lawyer"
+  },
+  {
+   "s": 18.03,
+   "e": 19.51,
+   "text": "Navi Pillay has"
+  },
+  {
+   "s": 19.51,
+   "e": 20.11,
+   "text": "won the Nobel"
+  },
+  {
+   "s": 20.11,
+   "e": 21.608,
+   "text": "Peace Prize."
+  },
+  {
+   "s": 21.608,
+   "e": 22.17,
+   "text": "She is honored"
+  },
+  {
+   "s": 22.17,
+   "e": 23.09,
+   "text": "for defending human"
+  },
+  {
+   "s": 23.09,
+   "e": 23.93,
+   "text": "rights and"
+  },
+  {
+   "s": 23.93,
+   "e": 25.55,
+   "text": "international law."
+  },
+  {
+   "s": 25.55,
+   "e": 26.102,
+   "text": "Three."
+  },
+  {
+   "s": 26.102,
+   "e": 27.09,
+   "text": "A magnitude seven"
+  },
+  {
+   "s": 27.09,
+   "e": 27.77,
+   "text": "point seven"
+  },
+  {
+   "s": 27.77,
+   "e": 28.55,
+   "text": "earthquake hit"
+  },
+  {
+   "s": 28.55,
+   "e": 29.52,
+   "text": "Panama."
+  },
+  {
+   "s": 29.52,
+   "e": 30.59,
+   "text": "Buildings collapsed,"
+  },
+  {
+   "s": 30.59,
+   "e": 31.57,
+   "text": "and tsunami warnings"
+  },
+  {
+   "s": 31.57,
+   "e": 32.53,
+   "text": "went out."
+  },
+  {
+   "s": 32.53,
+   "e": 33.018,
+   "text": "Four."
+  },
+  {
+   "s": 33.018,
+   "e": 33.97,
+   "text": "In India,"
+  },
+  {
+   "s": 33.97,
+   "e": 34.83,
+   "text": "police locked down"
+  },
+  {
+   "s": 34.83,
+   "e": 35.604,
+   "text": "Delhi."
+  },
+  {
+   "s": 35.604,
+   "e": 35.83,
+   "text": "They detained"
+  },
+  {
+   "s": 35.83,
+   "e": 36.95,
+   "text": "thousands of young"
+  },
+  {
+   "s": 36.95,
+   "e": 38.19,
+   "text": "protesters who want"
+  },
+  {
+   "s": 38.19,
+   "e": 39.03,
+   "text": "the election chief"
+  },
+  {
+   "s": 39.03,
+   "e": 40.145,
+   "text": "to resign."
+  },
+  {
+   "s": 40.145,
+   "e": 40.79,
+   "text": "From fuel to"
+  },
+  {
+   "s": 40.79,
+   "e": 41.79,
+   "text": "justice to shaking"
+  },
+  {
+   "s": 41.79,
+   "e": 42.21,
+   "text": "ground..."
+  },
+  {
+   "s": 42.21,
+   "e": 43.51,
+   "text": "the world feels"
+  },
+  {
+   "s": 43.51,
+   "e": 45.13,
+   "text": "on edge."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   3.1
+  ],
+  [
+   4.4879999999999995,
+   5.787999999999999
+  ],
+  [
+   16.658,
+   17.958000000000002
+  ],
+  [
+   25.702,
+   27.002000000000002
+  ],
+  [
+   32.618,
+   33.918
+  ],
+  [
+   41.910000000000004,
+   43.31
+  ],
+  [
+   44.88,
+   47.080000000000005
+  ]
+ ]
+}

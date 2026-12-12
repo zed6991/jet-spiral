@@ -1,0 +1,48 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/winter-sky
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+31 events, duration 34.21s, end hit 32.41s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/winter-sky
+AI sfx pack: 37 files in /Users/zaeed/one-shot-video-local/shorts/winter-sky/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/winter-sky
+music: drops [6.02, 12.01, 18.02]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 28.1 dB
+31 sound events; measured -14.02 LUFS -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/audio/mix.wav
+   mix done in 6s
+== check
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 0 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/winter-sky 1080 /Users/zaeed/one-shot-video-local/shorts/winter-sky/out/winter-sky.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1026  45s  eta 731s
+frame 120/1026  86s  eta 652s
+frame 180/1026  128s  eta 601s
+frame 240/1026  169s  eta 554s
+frame 300/1026  211s  eta 512s
+frame 360/1026  253s  eta 468s
+frame 420/1026  294s  eta 424s
+frame 480/1026  333s  eta 379s
+frame 540/1026  373s  eta 336s
+frame 600/1026  411s  eta 292s
+frame 660/1026  450s  eta 249s
+frame 720/1026  486s  eta 207s
+frame 780/1026  522s  eta 165s
+frame 840/1026  558s  eta 123s
+frame 900/1026  593s  eta 83s
+frame 960/1026  628s  eta 43s
+frame 1020/1026  672s  eta 4s
+done 1080px x 1026 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/winter-sky/out/winter-sky.mp4 in 682s
+   render done in 683s
+all done in 690s

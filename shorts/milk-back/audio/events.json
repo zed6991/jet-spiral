@@ -1,0 +1,367 @@
+{
+ "duration": 34.56,
+ "endHit": 32.76,
+ "drop": null,
+ "events": [
+  {
+   "kind": "blip",
+   "t": 1.01
+  },
+  {
+   "kind": "ding",
+   "t": 2.33
+  },
+  {
+   "kind": "stamp",
+   "t": 3.11
+  },
+  {
+   "kind": "stamp",
+   "t": 6.35
+  },
+  {
+   "kind": "buzz",
+   "t": 7.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.11
+  },
+  {
+   "kind": "stamp",
+   "t": 9.37
+  },
+  {
+   "kind": "ding",
+   "t": 10.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.95
+  },
+  {
+   "kind": "ding",
+   "t": 14.65
+  },
+  {
+   "kind": "stamp",
+   "t": 17.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.85
+  },
+  {
+   "kind": "buzz",
+   "t": 21.57
+  },
+  {
+   "kind": "blip",
+   "t": 22.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.47
+  },
+  {
+   "kind": "ding",
+   "t": 25.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.072
+  },
+  {
+   "kind": "riser",
+   "t": 28.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.057
+  },
+  {
+   "kind": "stamp",
+   "t": 31.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.29
+  },
+  {
+   "kind": "endhit",
+   "t": 32.76
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.21,
+  "finaleAt": 32.76
+ },
+ "captions": [
+  {
+   "s": 0.18,
+   "e": 0.79,
+   "text": "Ever run in"
+  },
+  {
+   "s": 0.79,
+   "e": 1.63,
+   "text": "for milk and"
+  },
+  {
+   "s": 1.63,
+   "e": 2.33,
+   "text": "walk out with"
+  },
+  {
+   "s": 2.33,
+   "e": 2.85,
+   "text": "forty dollars"
+  },
+  {
+   "s": 2.85,
+   "e": 4.16,
+   "text": "of snacks?"
+  },
+  {
+   "s": 4.31,
+   "e": 4.77,
+   "text": "Most people"
+  },
+  {
+   "s": 4.77,
+   "e": 5.63,
+   "text": "think milk is"
+  },
+  {
+   "s": 5.63,
+   "e": 6.09,
+   "text": "at the back"
+  },
+  {
+   "s": 6.09,
+   "e": 7.19,
+   "text": "to trap you."
+  },
+  {
+   "s": 7.19,
+   "e": 7.63,
+   "text": "That's only"
+  },
+  {
+   "s": 7.63,
+   "e": 8.97,
+   "text": "half true."
+  },
+  {
+   "s": 8.97,
+   "e": 10.108,
+   "text": "Milk is heavy,"
+  },
+  {
+   "s": 10.108,
+   "e": 10.55,
+   "text": "and it has"
+  },
+  {
+   "s": 10.55,
+   "e": 11.92,
+   "text": "to stay cold."
+  },
+  {
+   "s": 12.05,
+   "e": 12.61,
+   "text": "Trucks drop it"
+  },
+  {
+   "s": 12.61,
+   "e": 12.99,
+   "text": "off at the"
+  },
+  {
+   "s": 12.99,
+   "e": 13.39,
+   "text": "back of the"
+  },
+  {
+   "s": 13.39,
+   "e": 14.39,
+   "text": "store, right"
+  },
+  {
+   "s": 14.39,
+   "e": 15.03,
+   "text": "into giant"
+  },
+  {
+   "s": 15.03,
+   "e": 16.01,
+   "text": "fridges behind"
+  },
+  {
+   "s": 16.01,
+   "e": 17.01,
+   "text": "the wall."
+  },
+  {
+   "s": 17.01,
+   "e": 17.25,
+   "text": "So the"
+  },
+  {
+   "s": 17.25,
+   "e": 17.91,
+   "text": "shortest,"
+  },
+  {
+   "s": 17.91,
+   "e": 18.45,
+   "text": "coldest trip"
+  },
+  {
+   "s": 18.45,
+   "e": 18.99,
+   "text": "is to the"
+  },
+  {
+   "s": 18.99,
+   "e": 19.67,
+   "text": "back."
+  },
+  {
+   "s": 19.67,
+   "e": 20.21,
+   "text": "Those huge"
+  },
+  {
+   "s": 20.21,
+   "e": 20.95,
+   "text": "fridges also"
+  },
+  {
+   "s": 20.95,
+   "e": 21.57,
+   "text": "need big"
+  },
+  {
+   "s": 21.57,
+   "e": 22.23,
+   "text": "machines and"
+  },
+  {
+   "s": 22.23,
+   "e": 23.11,
+   "text": "pipes, and"
+  },
+  {
+   "s": 23.11,
+   "e": 23.69,
+   "text": "they fit best"
+  },
+  {
+   "s": 23.69,
+   "e": 24.43,
+   "text": "along the back"
+  },
+  {
+   "s": 24.43,
+   "e": 25.257,
+   "text": "wall."
+  },
+  {
+   "s": 25.257,
+   "e": 25.69,
+   "text": "But stores"
+  },
+  {
+   "s": 25.69,
+   "e": 26.13,
+   "text": "noticed"
+  },
+  {
+   "s": 26.13,
+   "e": 27.05,
+   "text": "something."
+  },
+  {
+   "s": 27.05,
+   "e": 27.47,
+   "text": "To reach the"
+  },
+  {
+   "s": 27.47,
+   "e": 28.53,
+   "text": "milk, you walk"
+  },
+  {
+   "s": 28.53,
+   "e": 28.75,
+   "text": "past"
+  },
+  {
+   "s": 28.75,
+   "e": 29.13,
+   "text": "everything"
+  },
+  {
+   "s": 29.13,
+   "e": 29.9,
+   "text": "else."
+  },
+  {
+   "s": 30.49,
+   "e": 30.89,
+   "text": "So they built"
+  },
+  {
+   "s": 30.89,
+   "e": 31.25,
+   "text": "the whole"
+  },
+  {
+   "s": 31.25,
+   "e": 31.89,
+   "text": "store around"
+  },
+  {
+   "s": 31.89,
+   "e": 33.21,
+   "text": "that walk."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.21,
+   4.61
+  ],
+  [
+   8.870000000000001,
+   9.270000000000001
+  ],
+  [
+   11.950000000000001,
+   12.350000000000001
+  ],
+  [
+   19.57,
+   19.97
+  ],
+  [
+   25.157,
+   25.557
+  ],
+  [
+   30.389999999999997,
+   30.789999999999996
+  ]
+ ]
+}

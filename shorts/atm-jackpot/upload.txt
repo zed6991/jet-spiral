@@ -1,0 +1,16 @@
+Title: How Thieves Make ATMs Spit Out Cash 💵 #shorts
+Category: 27
+
+Description:
+"Jackpotting" is a crime where thieves make an ATM pay out its cash with no card at all. It works because an ATM is really two boxes. The bottom is a heavy steel safe holding the cash cassettes. The top is an ordinary computer in a much less protected cabinet, and the cash dispenser does whatever that computer tells it.
+
+In a February 2026 warning, the FBI said criminals often open the top cabinet with widely available generic keys, then load malware (or swap in an infected hard drive) so the machine dispenses cash. The FBI counted more than 700 jackpotting incidents in 2025 alone, with losses over $20 million. Banks and operators are fighting back with better locks, monitoring for unknown software and locked-down ports.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration: voice cloned from a LibriTTS-R reader (speaker 3000, CC BY 4.0). The ATM is a generic illustration, not any real model.
+#cybersecurity #atm #technology #howitworks #shorts
+
+Sources (checked 16 Nov 2026):
+- Security Affairs, FBI warns of surge in ATM jackpotting, $20 million lost in 2025: https://securityaffairs.com/188281/cyber-crime/fbi-warns-of-surge-in-atm-jackpotting-20-million-lost-in-2025.html
+- Notebookcheck, FBI warns of rising malware-enabled ATM jackpotting attacks: https://www.notebookcheck.net/FBI-warns-of-rising-malware-enabled-ATM-jackpotting-attacks.1232564.0.html
+- PaymentsJournal, FBI warns ATM jackpotting fraud attempts are back on the rise: https://www.paymentsjournal.com/fbi-warns-atm-jackpotting-fraud-attempts-are-back-on-the-rise/
+- Bitdefender, Cybercriminals stole $20 million forcing ATMs to spit out cash, FBI says: https://www.bitdefender.com/en-us/blog/hotforsecurity/cybercriminals-stole-20-million-forcing-atm-spit-out-cash-fbi

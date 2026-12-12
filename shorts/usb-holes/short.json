@@ -1,0 +1,109 @@
+{
+ "title": "Why USB Plugs Have Two Square Holes",
+ "style": "real",
+ "kit": "usb",
+ "tts": "clone",
+ "voice": "L3000",
+ "voice_ref": "L3000",
+ "voice_fx": "natural",
+ "tts_takes": 3,
+ "tts_seed": 5231,
+ "tts_temperature": 0.8,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seed": 7319,
+  "seconds": 46,
+  "bpm": 106,
+  "key": "A minor",
+  "db": -16,
+  "prompt": "instrumental, sleek curious tech documentary, muted plucky synth, warm round bass, crisp light percussion with soft clicks, glassy accents, playful then satisfying, cinematic, no vocals"
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "slide": "Metal USB plug sliding into a port, smooth short scrape, close up, one-shot",
+  "click": "Crisp small metal spring click, USB plug seating, close up, one-shot",
+  "tug": "Small metal connector wiggling in its socket, tight rattle, one-shot",
+  "pullout": "USB plug pulled out of a port, short metallic slide and snap, one-shot",
+  "zap": "Tiny static electricity spark, one-shot",
+  "power": "Soft electronic power on swell, one-shot",
+  "data": "Fast light digital data chirps, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "deco",
+   "at": "They're not-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "port",
+   "at": "Look inside-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "ride",
+   "at": "Push the-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "click",
+   "at": "Then they drop-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "hold",
+   "at": "That's what-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "free",
+   "at": "But the springs-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "trick",
+   "at": "And there's-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "shell",
+   "at": "The metal shell-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "power",
+   "at": "Then the two-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "data",
+   "at": "The middle-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "push",
+   "at": "All that-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "end",
+   "at": "So those-0.1"
+  }
+ ]
+}

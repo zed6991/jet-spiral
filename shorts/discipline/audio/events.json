@@ -1,0 +1,493 @@
+{
+ "duration": 61.26,
+ "endHit": 59.06,
+ "drop": 48.75,
+ "events": [
+  {
+   "kind": "whoosh",
+   "t": 0.2,
+   "gain": -14
+  },
+  {
+   "kind": "boom",
+   "t": 2.79,
+   "gain": -13
+  },
+  {
+   "kind": "whooshDown",
+   "t": 6.61,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 8.11,
+   "gain": -14
+  },
+  {
+   "kind": "boom",
+   "t": 14.25,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.81,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 19.13,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.92,
+   "gain": -10
+  },
+  {
+   "kind": "boom",
+   "t": 28.33,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 29.14,
+   "gain": -13
+  },
+  {
+   "kind": "type",
+   "t": 29.83,
+   "dur": 5.8,
+   "gain": -17
+  },
+  {
+   "kind": "marker",
+   "t": 32.552,
+   "dur": 2.6,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 32.602,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 36.01,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 37.05,
+   "gain": -14
+  },
+  {
+   "kind": "riser",
+   "t": 38.13,
+   "dur": 3.559999999999995,
+   "gain": -15
+  },
+  {
+   "kind": "boom",
+   "t": 41.69,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 43.29,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 44.25,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 44.65,
+   "dur": 4.2,
+   "gain": -18
+  },
+  {
+   "kind": "marker",
+   "t": 44.85,
+   "dur": 3.8,
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 46.75,
+   "dur": 2,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 48.8,
+   "gain": -10
+  },
+  {
+   "kind": "boom",
+   "t": 48.75,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 52.17,
+   "gain": -13
+  },
+  {
+   "kind": "whooshDown",
+   "t": 54.71,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 55.51,
+   "dur": 5.5,
+   "gain": -19
+  },
+  {
+   "kind": "pin",
+   "t": 56.612,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 57.67,
+   "gain": -13
+  },
+  {
+   "kind": "endhit",
+   "t": 59.06
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 30.23,
+  "finaleAt": 59.06
+ },
+ "captions": [
+  {
+   "s": 0.27,
+   "e": 2.106,
+   "text": "Motivation is a liar."
+  },
+  {
+   "s": 2.106,
+   "e": 2.79,
+   "text": "It shows up on"
+  },
+  {
+   "s": 2.79,
+   "e": 3.79,
+   "text": "day one..."
+  },
+  {
+   "s": 3.79,
+   "e": 5.25,
+   "text": "loud, certain,"
+  },
+  {
+   "s": 5.25,
+   "e": 6.26,
+   "text": "unstoppable."
+  },
+  {
+   "s": 6.413,
+   "e": 7.83,
+   "text": "Then it quietly leaves."
+  },
+  {
+   "s": 8.11,
+   "e": 8.97,
+   "text": "Strava looked at millions"
+  },
+  {
+   "s": 8.97,
+   "e": 10.139999999999999,
+   "text": "of workouts."
+  },
+  {
+   "s": 10.364,
+   "e": 11.29,
+   "text": "The drop-off hits by"
+  },
+  {
+   "s": 11.29,
+   "e": 12.7,
+   "text": "the middle of January."
+  },
+  {
+   "s": 12.71,
+   "e": 13.39,
+   "text": "They even gave it"
+  },
+  {
+   "s": 13.39,
+   "e": 14.25,
+   "text": "a name:"
+  },
+  {
+   "s": 14.25,
+   "e": 15.08,
+   "text": "Quitter's Day."
+  },
+  {
+   "s": 15.23,
+   "e": 16.869,
+   "text": "Motivation is a feeling."
+  },
+  {
+   "s": 16.869,
+   "e": 18.725,
+   "text": "And feelings are weather."
+  },
+  {
+   "s": 18.725,
+   "e": 19.45,
+   "text": "So what do disciplined"
+  },
+  {
+   "s": 19.45,
+   "e": 20.57,
+   "text": "people have that the"
+  },
+  {
+   "s": 20.57,
+   "e": 21.79,
+   "text": "rest of us don't?"
+  },
+  {
+   "s": 21.79,
+   "e": 22.97,
+   "text": "Here's the surprise."
+  },
+  {
+   "s": 23.293,
+   "e": 24.35,
+   "text": "Researchers found people"
+  },
+  {
+   "s": 24.35,
+   "e": 25.61,
+   "text": "with strong self-control"
+  },
+  {
+   "s": 25.61,
+   "e": 26.85,
+   "text": "don't fight temptation"
+  },
+  {
+   "s": 26.85,
+   "e": 27.939,
+   "text": "more."
+  },
+  {
+   "s": 27.939,
+   "e": 29.14,
+   "text": "They fight it less."
+  },
+  {
+   "s": 29.14,
+   "e": 29.87,
+   "text": "Their habits do the"
+  },
+  {
+   "s": 29.87,
+   "e": 30.419999999999998,
+   "text": "work."
+  },
+  {
+   "s": 30.63,
+   "e": 31.41,
+   "text": "Picture a field of"
+  },
+  {
+   "s": 31.41,
+   "e": 32.552,
+   "text": "tall grass."
+  },
+  {
+   "s": 32.552,
+   "e": 33.43,
+   "text": "Day one,"
+  },
+  {
+   "s": 33.43,
+   "e": 34.19,
+   "text": "every step is a"
+  },
+  {
+   "s": 34.19,
+   "e": 34.97,
+   "text": "struggle."
+  },
+  {
+   "s": 34.97,
+   "e": 35.71,
+   "text": "But walk the same"
+  },
+  {
+   "s": 35.71,
+   "e": 36.95,
+   "text": "line tomorrow..."
+  },
+  {
+   "s": 36.95,
+   "e": 37.93,
+   "text": "and the next day..."
+  },
+  {
+   "s": 37.93,
+   "e": 38.75,
+   "text": "and the grass begins"
+  },
+  {
+   "s": 38.75,
+   "e": 39.725,
+   "text": "to give."
+  },
+  {
+   "s": 39.725,
+   "e": 40.764,
+   "text": "In one study,"
+  },
+  {
+   "s": 40.764,
+   "e": 41.69,
+   "text": "new habits took around"
+  },
+  {
+   "s": 41.69,
+   "e": 43.19,
+   "text": "sixty-six days to feel"
+  },
+  {
+   "s": 43.19,
+   "e": 44.290000000000006,
+   "text": "automatic."
+  },
+  {
+   "s": 44.35,
+   "e": 45.11,
+   "text": "After that,"
+  },
+  {
+   "s": 45.11,
+   "e": 45.91,
+   "text": "you don't decide to"
+  },
+  {
+   "s": 45.91,
+   "e": 46.74,
+   "text": "go."
+  },
+  {
+   "s": 46.798,
+   "e": 47.89,
+   "text": "Your feet already know"
+  },
+  {
+   "s": 47.89,
+   "e": 48.75,
+   "text": "the way."
+  },
+  {
+   "s": 48.75,
+   "e": 49.747,
+   "text": "That's discipline."
+  },
+  {
+   "s": 49.747,
+   "e": 50.97,
+   "text": "Not forcing yourself every"
+  },
+  {
+   "s": 50.97,
+   "e": 52,
+   "text": "morning."
+  },
+  {
+   "s": 52.17,
+   "e": 53.37,
+   "text": "Building a path..."
+  },
+  {
+   "s": 53.37,
+   "e": 54.21,
+   "text": "so you don't have"
+  },
+  {
+   "s": 54.21,
+   "e": 54.78,
+   "text": "to."
+  },
+  {
+   "s": 54.91,
+   "e": 55.73,
+   "text": "So don't wait to"
+  },
+  {
+   "s": 55.73,
+   "e": 56.612,
+   "text": "feel ready."
+  },
+  {
+   "s": 56.612,
+   "e": 57.57,
+   "text": "Pick your line."
+  },
+  {
+   "s": 57.57,
+   "e": 58.440000000000005,
+   "text": "And walk it."
+  },
+  {
+   "s": 58.51,
+   "e": 59.510000000000005,
+   "text": "Today."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   1
+  ],
+  [
+   32.252,
+   33.152
+  ],
+  [
+   35.91,
+   38.03
+  ],
+  [
+   38.13,
+   41.69
+  ],
+  [
+   44.1,
+   44.9
+  ],
+  [
+   44.9,
+   48.599999999999994
+  ],
+  [
+   48.6,
+   50.35
+  ],
+  [
+   50.35,
+   54.61
+  ],
+  [
+   54.61,
+   55.71
+  ],
+  [
+   30.23,
+   31.63
+  ]
+ ]
+}

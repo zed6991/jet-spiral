@@ -1,0 +1,1321 @@
+{
+ "text": " A young scientist in Siberia is dead... and nearly two hundred people have been locked away in hospital. Everyone is asking one question. Was it the plague?  Her name was Darya Shipilova. She was twenty-eight, and she worked at the Irkutsk Anti-Plague Institute... a lab that studies some of the most dangerous germs on Earth. Russian media report that on September twenty-fifth... she broke a test tube holding plague bacteria. Five days later, she fell ill. On October second... she died.  One hundred and ninety-seven people who had been near her were put under watch. Five hospitals went into quarantine.  But Russia's health watchdog says its tests found no plague... only pneumonia, from an unknown cause. The Kremlin calls the reports rumours. The World Health Organization is still waiting for answers... and the White House is watching.  So why is the world so nervous? Plague is a germ carried by fleas, which live on rats and wild rodents. And in Siberia, it still lives in the wild.  Seven hundred years ago, it became the Black Death. In just seven years, it killed between a third and half of everyone in Europe.  The worst kind is pneumonic plague. It gets into the lungs... and spreads through coughs, from one person to the next. Without treatment, it can kill in a single day.  The good news? Today, antibiotics cure it, if they're given fast. And the WHO says the risk to the rest of the world is very low.  But until Russia shows its test results... one question hangs over Siberia. What really killed Darya?",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "word": "young",
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "word": "scientist",
+   "start": 0.26,
+   "end": 0.82
+  },
+  {
+   "word": "in",
+   "start": 0.82,
+   "end": 1.08
+  },
+  {
+   "word": "Siberia",
+   "start": 1.08,
+   "end": 1.46
+  },
+  {
+   "word": "is",
+   "start": 1.46,
+   "end": 1.84
+  },
+  {
+   "word": "dead...",
+   "start": 1.84,
+   "end": 2.6
+  },
+  {
+   "word": "and",
+   "start": 2.6,
+   "end": 2.64
+  },
+  {
+   "word": "nearly",
+   "start": 2.64,
+   "end": 2.84
+  },
+  {
+   "word": "two",
+   "start": 2.84,
+   "end": 3.12
+  },
+  {
+   "word": "hundred",
+   "start": 3.12,
+   "end": 3.42
+  },
+  {
+   "word": "people",
+   "start": 3.42,
+   "end": 3.82
+  },
+  {
+   "word": "have",
+   "start": 3.82,
+   "end": 3.96
+  },
+  {
+   "word": "been",
+   "start": 3.96,
+   "end": 4.08
+  },
+  {
+   "word": "locked",
+   "start": 4.08,
+   "end": 4.28
+  },
+  {
+   "word": "away",
+   "start": 4.28,
+   "end": 4.56
+  },
+  {
+   "word": "in",
+   "start": 4.56,
+   "end": 4.76
+  },
+  {
+   "word": "hospital.",
+   "start": 4.76,
+   "end": 5.26
+  },
+  {
+   "word": "Everyone",
+   "start": 5.68,
+   "end": 5.84
+  },
+  {
+   "word": "is",
+   "start": 5.84,
+   "end": 6.12
+  },
+  {
+   "word": "asking",
+   "start": 6.12,
+   "end": 6.42
+  },
+  {
+   "word": "one",
+   "start": 6.46,
+   "end": 6.66
+  },
+  {
+   "word": "question.",
+   "start": 6.66,
+   "end": 7.06
+  },
+  {
+   "word": "Was",
+   "start": 7.66,
+   "end": 7.68
+  },
+  {
+   "word": "it",
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "word": "the",
+   "start": 7.8,
+   "end": 7.92
+  },
+  {
+   "word": "plague?",
+   "start": 7.92,
+   "end": 8.22
+  },
+  {
+   "word": "Her",
+   "start": 8.68,
+   "end": 8.74
+  },
+  {
+   "word": "name",
+   "start": 8.74,
+   "end": 8.94
+  },
+  {
+   "word": "was",
+   "start": 8.94,
+   "end": 9.12
+  },
+  {
+   "word": "Darya",
+   "start": 9.12,
+   "end": 9.46
+  },
+  {
+   "word": "Shipilova.",
+   "start": 9.46,
+   "end": 9.96
+  },
+  {
+   "word": "She",
+   "start": 10.58,
+   "end": 10.66
+  },
+  {
+   "word": "was",
+   "start": 10.66,
+   "end": 10.78
+  },
+  {
+   "word": "twenty-eight,",
+   "start": 10.78,
+   "end": 11.08
+  },
+  {
+   "word": "and",
+   "start": 11.68,
+   "end": 11.76
+  },
+  {
+   "word": "she",
+   "start": 11.76,
+   "end": 11.9
+  },
+  {
+   "word": "worked",
+   "start": 11.9,
+   "end": 12.08
+  },
+  {
+   "word": "at",
+   "start": 12.08,
+   "end": 12.28
+  },
+  {
+   "word": "the",
+   "start": 12.28,
+   "end": 12.38
+  },
+  {
+   "word": "Irkutsk",
+   "start": 12.38,
+   "end": 13.0
+  },
+  {
+   "word": "Anti-Plague",
+   "start": 13.08,
+   "end": 13.74
+  },
+  {
+   "word": "Institute...",
+   "start": 13.74,
+   "end": 14.02
+  },
+  {
+   "word": "a",
+   "start": 14.7,
+   "end": 14.8
+  },
+  {
+   "word": "lab",
+   "start": 14.8,
+   "end": 15.0
+  },
+  {
+   "word": "that",
+   "start": 15.0,
+   "end": 15.2
+  },
+  {
+   "word": "studies",
+   "start": 15.2,
+   "end": 15.54
+  },
+  {
+   "word": "some",
+   "start": 15.54,
+   "end": 15.74
+  },
+  {
+   "word": "of",
+   "start": 15.74,
+   "end": 15.86
+  },
+  {
+   "word": "the",
+   "start": 15.86,
+   "end": 15.94
+  },
+  {
+   "word": "most",
+   "start": 15.94,
+   "end": 16.1
+  },
+  {
+   "word": "dangerous",
+   "start": 16.1,
+   "end": 16.52
+  },
+  {
+   "word": "germs",
+   "start": 16.52,
+   "end": 17.14
+  },
+  {
+   "word": "on",
+   "start": 17.14,
+   "end": 17.28
+  },
+  {
+   "word": "Earth.",
+   "start": 17.28,
+   "end": 17.64
+  },
+  {
+   "word": "Russian",
+   "start": 18.08,
+   "end": 18.26
+  },
+  {
+   "word": "media",
+   "start": 18.26,
+   "end": 18.54
+  },
+  {
+   "word": "report",
+   "start": 18.54,
+   "end": 18.9
+  },
+  {
+   "word": "that",
+   "start": 18.9,
+   "end": 19.16
+  },
+  {
+   "word": "on",
+   "start": 19.16,
+   "end": 19.3
+  },
+  {
+   "word": "September",
+   "start": 19.3,
+   "end": 19.46
+  },
+  {
+   "word": "twenty-fifth...",
+   "start": 19.46,
+   "end": 20.11
+  },
+  {
+   "word": "she",
+   "start": 20.86,
+   "end": 20.96
+  },
+  {
+   "word": "broke",
+   "start": 20.96,
+   "end": 21.14
+  },
+  {
+   "word": "a",
+   "start": 21.14,
+   "end": 21.32
+  },
+  {
+   "word": "test",
+   "start": 21.32,
+   "end": 21.52
+  },
+  {
+   "word": "tube",
+   "start": 21.52,
+   "end": 21.82
+  },
+  {
+   "word": "holding",
+   "start": 21.82,
+   "end": 22.2
+  },
+  {
+   "word": "plague",
+   "start": 22.2,
+   "end": 22.44
+  },
+  {
+   "word": "bacteria.",
+   "start": 22.44,
+   "end": 23.04
+  },
+  {
+   "word": "Five",
+   "start": 23.66,
+   "end": 23.7
+  },
+  {
+   "word": "days",
+   "start": 23.7,
+   "end": 23.96
+  },
+  {
+   "word": "later,",
+   "start": 23.96,
+   "end": 24.3
+  },
+  {
+   "word": "she",
+   "start": 24.54,
+   "end": 24.54
+  },
+  {
+   "word": "fell",
+   "start": 24.54,
+   "end": 24.76
+  },
+  {
+   "word": "ill.",
+   "start": 24.76,
+   "end": 25.41
+  },
+  {
+   "word": "On",
+   "start": 25.6,
+   "end": 25.62
+  },
+  {
+   "word": "October",
+   "start": 25.62,
+   "end": 25.8
+  },
+  {
+   "word": "second...",
+   "start": 25.8,
+   "end": 25.9
+  },
+  {
+   "word": "she",
+   "start": 26.9,
+   "end": 26.96
+  },
+  {
+   "word": "died.",
+   "start": 26.96,
+   "end": 27.78
+  },
+  {
+   "word": "One",
+   "start": 27.78,
+   "end": 27.86
+  },
+  {
+   "word": "hundred",
+   "start": 27.86,
+   "end": 28.12
+  },
+  {
+   "word": "and",
+   "start": 28.12,
+   "end": 28.28
+  },
+  {
+   "word": "ninety-seven",
+   "start": 28.28,
+   "end": 28.86
+  },
+  {
+   "word": "people",
+   "start": 28.86,
+   "end": 29.22
+  },
+  {
+   "word": "who",
+   "start": 29.22,
+   "end": 29.38
+  },
+  {
+   "word": "had",
+   "start": 29.38,
+   "end": 29.48
+  },
+  {
+   "word": "been",
+   "start": 29.48,
+   "end": 29.62
+  },
+  {
+   "word": "near",
+   "start": 29.62,
+   "end": 29.84
+  },
+  {
+   "word": "her",
+   "start": 29.84,
+   "end": 30.06
+  },
+  {
+   "word": "were",
+   "start": 30.06,
+   "end": 30.22
+  },
+  {
+   "word": "put",
+   "start": 30.22,
+   "end": 30.4
+  },
+  {
+   "word": "under",
+   "start": 30.4,
+   "end": 30.6
+  },
+  {
+   "word": "watch.",
+   "start": 30.6,
+   "end": 31.0
+  },
+  {
+   "word": "Five",
+   "start": 31.44,
+   "end": 31.64
+  },
+  {
+   "word": "hospitals",
+   "start": 31.64,
+   "end": 31.88
+  },
+  {
+   "word": "went",
+   "start": 31.88,
+   "end": 32.38
+  },
+  {
+   "word": "into",
+   "start": 32.38,
+   "end": 32.56
+  },
+  {
+   "word": "quarantine.",
+   "start": 32.56,
+   "end": 32.92
+  },
+  {
+   "word": "But",
+   "start": 32.92,
+   "end": 33.72
+  },
+  {
+   "word": "Russia's",
+   "start": 33.78,
+   "end": 34.1
+  },
+  {
+   "word": "health",
+   "start": 34.1,
+   "end": 34.26
+  },
+  {
+   "word": "watchdog",
+   "start": 34.26,
+   "end": 34.54
+  },
+  {
+   "word": "says",
+   "start": 34.54,
+   "end": 35.04
+  },
+  {
+   "word": "its",
+   "start": 35.04,
+   "end": 35.24
+  },
+  {
+   "word": "tests",
+   "start": 35.38,
+   "end": 35.48
+  },
+  {
+   "word": "found",
+   "start": 35.48,
+   "end": 35.86
+  },
+  {
+   "word": "no",
+   "start": 35.86,
+   "end": 36.1
+  },
+  {
+   "word": "plague...",
+   "start": 36.1,
+   "end": 36.54
+  },
+  {
+   "word": "only",
+   "start": 36.94,
+   "end": 37.08
+  },
+  {
+   "word": "pneumonia,",
+   "start": 37.08,
+   "end": 37.64
+  },
+  {
+   "word": "from",
+   "start": 37.96,
+   "end": 38.02
+  },
+  {
+   "word": "an",
+   "start": 38.02,
+   "end": 38.16
+  },
+  {
+   "word": "unknown",
+   "start": 38.16,
+   "end": 38.34
+  },
+  {
+   "word": "cause.",
+   "start": 38.34,
+   "end": 38.79
+  },
+  {
+   "word": "The",
+   "start": 39.7,
+   "end": 39.7
+  },
+  {
+   "word": "Kremlin",
+   "start": 39.7,
+   "end": 39.7
+  },
+  {
+   "word": "calls",
+   "start": 39.7,
+   "end": 40.0
+  },
+  {
+   "word": "the",
+   "start": 40.0,
+   "end": 40.22
+  },
+  {
+   "word": "reports",
+   "start": 40.22,
+   "end": 40.46
+  },
+  {
+   "word": "rumours.",
+   "start": 40.46,
+   "end": 41.02
+  },
+  {
+   "word": "The",
+   "start": 41.5,
+   "end": 41.56
+  },
+  {
+   "word": "World",
+   "start": 41.56,
+   "end": 41.7
+  },
+  {
+   "word": "Health",
+   "start": 41.7,
+   "end": 41.98
+  },
+  {
+   "word": "Organization",
+   "start": 41.98,
+   "end": 42.34
+  },
+  {
+   "word": "is",
+   "start": 42.34,
+   "end": 42.92
+  },
+  {
+   "word": "still",
+   "start": 42.92,
+   "end": 43.1
+  },
+  {
+   "word": "waiting",
+   "start": 43.1,
+   "end": 43.38
+  },
+  {
+   "word": "for",
+   "start": 43.38,
+   "end": 43.64
+  },
+  {
+   "word": "answers...",
+   "start": 43.64,
+   "end": 43.9
+  },
+  {
+   "word": "and",
+   "start": 43.97,
+   "end": 44.62
+  },
+  {
+   "word": "the",
+   "start": 44.62,
+   "end": 44.7
+  },
+  {
+   "word": "White",
+   "start": 44.7,
+   "end": 44.86
+  },
+  {
+   "word": "House",
+   "start": 44.86,
+   "end": 45.12
+  },
+  {
+   "word": "is",
+   "start": 45.12,
+   "end": 45.3
+  },
+  {
+   "word": "watching.",
+   "start": 45.3,
+   "end": 45.76
+  },
+  {
+   "word": "So",
+   "start": 46.18,
+   "end": 46.18
+  },
+  {
+   "word": "why",
+   "start": 46.18,
+   "end": 46.38
+  },
+  {
+   "word": "is",
+   "start": 46.38,
+   "end": 46.54
+  },
+  {
+   "word": "the",
+   "start": 46.54,
+   "end": 46.64
+  },
+  {
+   "word": "world",
+   "start": 46.64,
+   "end": 46.82
+  },
+  {
+   "word": "so",
+   "start": 46.82,
+   "end": 47.08
+  },
+  {
+   "word": "nervous?",
+   "start": 47.08,
+   "end": 47.48
+  },
+  {
+   "word": "Plague",
+   "start": 48.02,
+   "end": 48.14
+  },
+  {
+   "word": "is",
+   "start": 48.14,
+   "end": 48.28
+  },
+  {
+   "word": "a",
+   "start": 48.28,
+   "end": 48.4
+  },
+  {
+   "word": "germ",
+   "start": 48.4,
+   "end": 48.6
+  },
+  {
+   "word": "carried",
+   "start": 48.6,
+   "end": 49.06
+  },
+  {
+   "word": "by",
+   "start": 49.06,
+   "end": 49.26
+  },
+  {
+   "word": "fleas,",
+   "start": 49.26,
+   "end": 49.76
+  },
+  {
+   "word": "which",
+   "start": 50.16,
+   "end": 50.16
+  },
+  {
+   "word": "live",
+   "start": 50.16,
+   "end": 50.34
+  },
+  {
+   "word": "on",
+   "start": 50.34,
+   "end": 50.52
+  },
+  {
+   "word": "rats",
+   "start": 50.52,
+   "end": 50.76
+  },
+  {
+   "word": "and",
+   "start": 50.76,
+   "end": 51.0
+  },
+  {
+   "word": "wild",
+   "start": 51.0,
+   "end": 51.2
+  },
+  {
+   "word": "rodents.",
+   "start": 51.2,
+   "end": 51.68
+  },
+  {
+   "word": "And",
+   "start": 52.18,
+   "end": 52.24
+  },
+  {
+   "word": "in",
+   "start": 52.24,
+   "end": 52.38
+  },
+  {
+   "word": "Siberia,",
+   "start": 52.38,
+   "end": 53.02
+  },
+  {
+   "word": "it",
+   "start": 53.34,
+   "end": 53.44
+  },
+  {
+   "word": "still",
+   "start": 53.44,
+   "end": 53.64
+  },
+  {
+   "word": "lives",
+   "start": 53.64,
+   "end": 53.9
+  },
+  {
+   "word": "in",
+   "start": 53.9,
+   "end": 54.04
+  },
+  {
+   "word": "the",
+   "start": 54.04,
+   "end": 54.14
+  },
+  {
+   "word": "wild.",
+   "start": 54.14,
+   "end": 54.49
+  },
+  {
+   "word": "Seven",
+   "start": 54.94,
+   "end": 55.16
+  },
+  {
+   "word": "hundred",
+   "start": 55.16,
+   "end": 55.38
+  },
+  {
+   "word": "years",
+   "start": 55.38,
+   "end": 55.62
+  },
+  {
+   "word": "ago,",
+   "start": 55.62,
+   "end": 55.88
+  },
+  {
+   "word": "it",
+   "start": 55.88,
+   "end": 56.06
+  },
+  {
+   "word": "became",
+   "start": 56.06,
+   "end": 56.3
+  },
+  {
+   "word": "the",
+   "start": 56.3,
+   "end": 56.46
+  },
+  {
+   "word": "Black",
+   "start": 56.46,
+   "end": 56.66
+  },
+  {
+   "word": "Death.",
+   "start": 56.66,
+   "end": 57.04
+  },
+  {
+   "word": "In",
+   "start": 57.34,
+   "end": 57.44
+  },
+  {
+   "word": "just",
+   "start": 57.44,
+   "end": 57.58
+  },
+  {
+   "word": "seven",
+   "start": 57.58,
+   "end": 57.9
+  },
+  {
+   "word": "years,",
+   "start": 57.9,
+   "end": 58.4
+  },
+  {
+   "word": "it",
+   "start": 58.58,
+   "end": 58.74
+  },
+  {
+   "word": "killed",
+   "start": 58.84,
+   "end": 58.94
+  },
+  {
+   "word": "between",
+   "start": 58.94,
+   "end": 59.14
+  },
+  {
+   "word": "a",
+   "start": 59.14,
+   "end": 59.42
+  },
+  {
+   "word": "third",
+   "start": 59.42,
+   "end": 59.66
+  },
+  {
+   "word": "and",
+   "start": 59.66,
+   "end": 59.84
+  },
+  {
+   "word": "half",
+   "start": 59.84,
+   "end": 60.04
+  },
+  {
+   "word": "of",
+   "start": 60.12,
+   "end": 60.22
+  },
+  {
+   "word": "everyone",
+   "start": 60.22,
+   "end": 60.52
+  },
+  {
+   "word": "in",
+   "start": 60.52,
+   "end": 60.74
+  },
+  {
+   "word": "Europe.",
+   "start": 60.74,
+   "end": 60.9
+  },
+  {
+   "word": "The",
+   "start": 60.9,
+   "end": 61.48
+  },
+  {
+   "word": "worst",
+   "start": 61.48,
+   "end": 61.62
+  },
+  {
+   "word": "kind",
+   "start": 61.62,
+   "end": 62.0
+  },
+  {
+   "word": "is",
+   "start": 62.0,
+   "end": 62.24
+  },
+  {
+   "word": "pneumonic",
+   "start": 62.24,
+   "end": 62.62
+  },
+  {
+   "word": "plague.",
+   "start": 62.62,
+   "end": 63.1
+  },
+  {
+   "word": "It",
+   "start": 63.36,
+   "end": 63.5
+  },
+  {
+   "word": "gets",
+   "start": 63.52,
+   "end": 63.62
+  },
+  {
+   "word": "into",
+   "start": 63.62,
+   "end": 63.82
+  },
+  {
+   "word": "the",
+   "start": 63.82,
+   "end": 64.0
+  },
+  {
+   "word": "lungs...",
+   "start": 64.0,
+   "end": 64.18
+  },
+  {
+   "word": "and",
+   "start": 64.72,
+   "end": 64.8
+  },
+  {
+   "word": "spreads",
+   "start": 64.8,
+   "end": 65.06
+  },
+  {
+   "word": "through",
+   "start": 65.24,
+   "end": 65.34
+  },
+  {
+   "word": "coughs,",
+   "start": 65.34,
+   "end": 65.74
+  },
+  {
+   "word": "from",
+   "start": 65.92,
+   "end": 65.94
+  },
+  {
+   "word": "one",
+   "start": 65.94,
+   "end": 66.1
+  },
+  {
+   "word": "person",
+   "start": 66.1,
+   "end": 66.4
+  },
+  {
+   "word": "to",
+   "start": 66.4,
+   "end": 66.66
+  },
+  {
+   "word": "the",
+   "start": 66.66,
+   "end": 66.76
+  },
+  {
+   "word": "next.",
+   "start": 66.76,
+   "end": 67.41
+  },
+  {
+   "word": "Without",
+   "start": 67.64,
+   "end": 67.64
+  },
+  {
+   "word": "treatment,",
+   "start": 67.64,
+   "end": 68.2
+  },
+  {
+   "word": "it",
+   "start": 68.5,
+   "end": 68.56
+  },
+  {
+   "word": "can",
+   "start": 68.58,
+   "end": 68.68
+  },
+  {
+   "word": "kill",
+   "start": 68.68,
+   "end": 68.94
+  },
+  {
+   "word": "in",
+   "start": 68.94,
+   "end": 69.12
+  },
+  {
+   "word": "a",
+   "start": 69.12,
+   "end": 69.2
+  },
+  {
+   "word": "single",
+   "start": 69.2,
+   "end": 69.38
+  },
+  {
+   "word": "day.",
+   "start": 69.38,
+   "end": 69.83
+  },
+  {
+   "word": "The",
+   "start": 70.28,
+   "end": 70.3
+  },
+  {
+   "word": "good",
+   "start": 70.34,
+   "end": 70.44
+  },
+  {
+   "word": "news?",
+   "start": 70.44,
+   "end": 70.69
+  },
+  {
+   "word": "Today,",
+   "start": 71.18,
+   "end": 71.68
+  },
+  {
+   "word": "antibiotics",
+   "start": 71.68,
+   "end": 72.2
+  },
+  {
+   "word": "cure",
+   "start": 72.2,
+   "end": 72.58
+  },
+  {
+   "word": "it,",
+   "start": 72.58,
+   "end": 72.78
+  },
+  {
+   "word": "if",
+   "start": 73.1,
+   "end": 73.2
+  },
+  {
+   "word": "they're",
+   "start": 73.2,
+   "end": 73.36
+  },
+  {
+   "word": "given",
+   "start": 73.36,
+   "end": 73.56
+  },
+  {
+   "word": "fast.",
+   "start": 73.56,
+   "end": 74.06
+  },
+  {
+   "word": "And",
+   "start": 74.4,
+   "end": 74.46
+  },
+  {
+   "word": "the",
+   "start": 74.46,
+   "end": 74.56
+  },
+  {
+   "word": "WHO",
+   "start": 74.56,
+   "end": 74.92
+  },
+  {
+   "word": "says",
+   "start": 74.92,
+   "end": 75.44
+  },
+  {
+   "word": "the",
+   "start": 75.44,
+   "end": 75.68
+  },
+  {
+   "word": "risk",
+   "start": 75.68,
+   "end": 75.92
+  },
+  {
+   "word": "to",
+   "start": 75.92,
+   "end": 76.16
+  },
+  {
+   "word": "the",
+   "start": 76.16,
+   "end": 76.24
+  },
+  {
+   "word": "rest",
+   "start": 76.24,
+   "end": 76.42
+  },
+  {
+   "word": "of",
+   "start": 76.42,
+   "end": 76.62
+  },
+  {
+   "word": "the",
+   "start": 76.62,
+   "end": 76.7
+  },
+  {
+   "word": "world",
+   "start": 76.7,
+   "end": 76.92
+  },
+  {
+   "word": "is",
+   "start": 76.92,
+   "end": 77.14
+  },
+  {
+   "word": "very",
+   "start": 77.14,
+   "end": 77.36
+  },
+  {
+   "word": "low.",
+   "start": 77.36,
+   "end": 77.78
+  },
+  {
+   "word": "But",
+   "start": 78.06,
+   "end": 78.16
+  },
+  {
+   "word": "until",
+   "start": 78.16,
+   "end": 78.32
+  },
+  {
+   "word": "Russia",
+   "start": 78.32,
+   "end": 78.6
+  },
+  {
+   "word": "shows",
+   "start": 78.6,
+   "end": 79.02
+  },
+  {
+   "word": "its",
+   "start": 79.02,
+   "end": 79.2
+  },
+  {
+   "word": "test",
+   "start": 79.2,
+   "end": 79.38
+  },
+  {
+   "word": "results...",
+   "start": 79.38,
+   "end": 79.83
+  },
+  {
+   "word": "one",
+   "start": 80.3,
+   "end": 80.42
+  },
+  {
+   "word": "question",
+   "start": 80.42,
+   "end": 80.78
+  },
+  {
+   "word": "hangs",
+   "start": 80.78,
+   "end": 81.14
+  },
+  {
+   "word": "over",
+   "start": 81.14,
+   "end": 81.46
+  },
+  {
+   "word": "Siberia.",
+   "start": 81.46,
+   "end": 82.16
+  },
+  {
+   "word": "What",
+   "start": 82.5,
+   "end": 82.6
+  },
+  {
+   "word": "really",
+   "start": 82.6,
+   "end": 82.82
+  },
+  {
+   "word": "killed",
+   "start": 82.82,
+   "end": 83.28
+  },
+  {
+   "word": "Darya?",
+   "start": 83.28,
+   "end": 83.72
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

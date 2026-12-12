@@ -1,0 +1,146 @@
+{
+ "title": "Goosebumps Are a Ghost",
+ "style": "voxel",
+ "kit": "goosebumps",
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Spooky reveal on 'Goosebumps are a ghost', playful on 'pulls it upright', a quick 'Scared? Same trick.', funny on the cat puffing up, a little sad on 'We lost the fur', impressed on the mice, warm and amused on the final line.",
+ "tts_seed": 21,
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.75
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "section",
+   "at": "Get cold-0.1"
+  },
+  {
+   "type": "cat",
+   "at": "On a-0.1"
+  },
+  {
+   "type": "human",
+   "at": "We lost-0.1"
+  },
+  {
+   "type": "lab",
+   "at": "In mice-0.1"
+  },
+  {
+   "type": "end",
+   "at": "So when-0.1"
+  }
+ ],
+ "keywords": [
+  "ghost",
+  "leftover",
+  "fur",
+  "cold",
+  "muscle",
+  "upright",
+  "furry",
+  "warm",
+  "Scared",
+  "cat",
+  "twice",
+  "lost",
+  "kept",
+  "muscles",
+  "mice",
+  "nerves",
+  "thicker",
+  "song",
+  "coat"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 7307,
+  "file": "audio/music/score.mp3",
+  "drop": "Scared",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 120,
+  "key": "D minor",
+  "prompt": "instrumental, playful spooky video game soundtrack, pizzicato strings and harpsichord, theremin-like synth lead, bouncy bass, punchy modern drums, cheeky and curious, a little haunted, catchy hook, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Quick cartoon whoosh swipe, video game menu transition, one-shot",
+  "whooshDown": "Cartoon dive whoosh with descending pitch, video game zoom in, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Punchy video game title slam thud, one-shot",
+  "buzz": "Cartoon wrong answer buzzer, short",
+  "endhit": "Spooky playful video game level complete sting, harpsichord flourish, one-shot",
+  "bumps": [
+   "Tiny bubbly pops rising quickly, cartoon goosebumps popping up",
+   0.8
+  ],
+  "ghostS": [
+   "Cartoon ghost whooo, playful spooky wail, short",
+   1.2
+  ],
+  "fluff": [
+   "Fluffy fur puffing up, soft whoompf, cartoon",
+   0.6
+  ],
+  "wind": [
+   "Cold winter wind gust, chilly",
+   1.5
+  ],
+  "zap": [
+   "Small electric nerve zap, quick spark",
+   0.4
+  ],
+  "pull": [
+   "Rubber band stretching and snapping taut, cartoon",
+   0.6
+  ],
+  "warmS": [
+   "Warm cozy shimmer, soft crackle",
+   1.0
+  ],
+  "hiss": [
+   "Angry cat hiss, startled, short",
+   0.8
+  ],
+  "shed": [
+   "Fur falling off, soft fluttery rustle, comedic",
+   1.2
+  ],
+  "squeak": [
+   "Cute mouse squeak",
+   0.4
+  ],
+  "power": [
+   "Video game power-up sound, magical sparkle ascending",
+   1.0
+  ],
+  "chord": [
+   "Epic emotional orchestral chord swell, goosebump moment",
+   1.6
+  ]
+ },
+ "ambience": [
+  {
+   "name": "wind",
+   "prompt": "Gentle winter wind ambience, soft and chilly, continuous",
+   "db": -32
+  }
+ ]
+}

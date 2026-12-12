@@ -1,0 +1,35 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 26s in ComfyUI
+Narrator_s1301.wav: 37.60s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1301)
+  seed 1301: score 88.5 (words 99.0%, long pauses 7, 37.6s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s1302.wav: 34.64s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1302)
+  seed 1302: score 95.0 (words 98.0%, long pauses 2, 34.6s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1303.wav: 39.68s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1303)
+  seed 1303: score 95.0 (words 98.0%, long pauses 2, 39.7s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1304.wav: 39.60s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1304)
+  seed 1304: score 99.0 (words 99.0%, long pauses 0, 39.6s)
+best take: seed 1304 (score 99.0) -> Narrator.wav
+   voice done in 108s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+39.60s -> 37.42s -> 37.40s (12 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+Align:   0%|          | 0/37.4 [00:00<?, ?sec/s]Align:  61%|██████    | 22.68/37.4 [00:00<00:00, 25.74sec/s]Align: 100%|█████████▉| 37.38/37.4 [00:01<00:00, 40.50sec/s]Align: 100%|██████████| 37.4/37.4 [00:01<00:00, 36.69sec/s] 
+Adjustment:   0%|          | 0/37.38 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 37.38/37.38 [00:00<00:00, 36292.38sec/s]
+100 words, narration ends 37.33s (7 zero-length words snapped to pauses)
+   align done in 3s
+all done in 111s

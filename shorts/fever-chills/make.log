@@ -1,0 +1,113 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+35.92s -> 31.93s -> 31.91s (16 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+Align:   0%|          | 0/31.91 [00:00<?, ?sec/s]Align:  65%|██████▍   | 20.72/31.91 [00:00<00:00, 22.32sec/s]Align:  94%|█████████▍| 30.0/31.91 [00:01<00:00, 30.13sec/s] Align: 100%|██████████| 31.91/31.91 [00:01<00:00, 26.63sec/s]
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/alignment.py:211: UserWarning: Failed to align the last 7/104 words after 00:29.420.
+  result = aligner.align(audio, text)
+Adjustment:   0%|          | 0/31.91 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 31.91/31.91 [00:00<00:00, 33875.03sec/s]
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/alignment.py:211: UserWarning: 1/17 segments failed to align.
+  result = aligner.align(audio, text)
+104 words, narration ends 32.30s (16 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/fever-chills score
+  ACE-Step 1.5: 35s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 9311)
+   music done in 35s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/fever-chills
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+45 events, duration 34.355s, end hit 32.55s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+  Stable Audio 3: blip: 10s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: drip: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: frost: 4s in ComfyUI
+  Stable Audio 3: glass: 4s in ComfyUI
+  Stable Audio 3: knob: 4s in ComfyUI
+  Stable Audio 3: riser: 2s in ComfyUI
+  Stable Audio 3: rumble: 4s in ComfyUI
+  Stable Audio 3: shiver: 4s in ComfyUI
+  Stable Audio 3: sizzle: 4s in ComfyUI
+  Stable Audio 3: squeeze: 4s in ComfyUI
+  Stable Audio 3: squish: 4s in ComfyUI
+  Stable Audio 3: stamp: 4s in ComfyUI
+  Stable Audio 3: thud: 4s in ComfyUI
+  Stable Audio 3: tick: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+  Stable Audio 3: whooshDown: 2s in ComfyUI
+  Stable Audio 3: wind: 4s in ComfyUI
+AI sfx pack: 54 files in /Users/zaeed/one-shot-video-local/shorts/fever-chills/audio/sfx
+   sfx done in 80s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+music: drops [11.84, 22.27]; track starts at 0.00s
+narration over bed: min -1.5 dB, median 18.1 dB
+45 sound events; measured -15.16 LUFS -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/audio/mix.wav
+   mix done in 6s
+== check
+FAIL  narration buried at 32.05s 'drops,': only -0.5 dB over music+sfx (want 6.0)
+FAIL  narration buried at 32.05s 'and': only -0.5 dB over music+sfx (want 6.0)
+FAIL  narration buried at 32.05s 'you': only -0.5 dB over music+sfx (want 6.0)
+FAIL  narration buried at 32.05s 'sweat': only -0.5 dB over music+sfx (want 6.0)
+FAIL  narration buried at 32.05s 'it': only -0.5 dB over music+sfx (want 6.0)
+FAIL  narration buried at 32.05s 'all': only -0.5 dB over music+sfx (want 6.0)
+FAIL  narration buried at 32.05s 'out.': only -1.5 dB over music+sfx (want 6.0)
+FAIL  word 'a' at 7.23s has a 0.06s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'the' at 28.11s has a 0.06s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'drops,' at 32.05s has a 0.05s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'and' at 32.05s has a 0.05s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'you' at 32.05s has a 0.05s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'sweat' at 32.05s has a 0.05s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'it' at 32.05s has a 0.05s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'all' at 32.05s has a 0.05s timing: the aligner guessed, so cues near it may drift
+WARN  caption 'and you sweat' at 32.05s is on screen for only 0.00s
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+15 failure(s), 1 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/fever-chills
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+24 stills (0.7 1.6 4.0 4.1 5.6 6.6 9.1 10.5 13.3 14.2 16.5 17.0 18.9 20.1 22.7 22.9 24.6 24.6 26.1 26.6 28.6 29.9 32.7 33.2) -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/out/sheet.jpg 
+   snaps done in 7s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/fever-chills 1080 /Users/zaeed/one-shot-video-local/shorts/fever-chills/out/fever-chills.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1031  19s  eta 311s
+frame 120/1031  36s  eta 275s
+frame 180/1031  52s  eta 248s
+frame 240/1031  71s  eta 233s
+frame 300/1031  84s  eta 204s
+frame 360/1031  98s  eta 183s
+frame 420/1031  113s  eta 165s
+frame 480/1031  127s  eta 146s
+frame 540/1031  141s  eta 129s
+frame 600/1031  157s  eta 113s
+frame 660/1031  175s  eta 98s
+frame 720/1031  193s  eta 83s
+frame 780/1031  210s  eta 68s
+frame 840/1031  228s  eta 52s
+frame 900/1031  246s  eta 36s
+frame 960/1031  263s  eta 19s
+frame 1020/1031  282s  eta 3s
+done 1080px x 1031 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/out/fever-chills.mp4 in 291s
+   render done in 292s
+all done in 424s

@@ -1,0 +1,133 @@
+{
+ "style": "mograph",
+ "kit": "fz",
+ "title": "Flight 1073: The Cockpit Attack",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, authoritative adult male American documentary narrator.",
+ "direction": "Measured, clear and serious, like a premium aviation documentary. Not rushed: let each fact land, with short beats at the ellipses. A respectful tone, real people were hurt. Read the numbers clearly. End on the question quietly.",
+ "tts_seed": 7,
+ "tempo": 1.0,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seconds": 90,
+  "bpm": 90,
+  "key": "C minor",
+  "prompt": "instrumental, cinematic documentary tension underscore, deep sub bass pulses, slow ticking percussion, dark airy pads, distant jet-engine drone textures, restrained and serious, gradual build to a powerful climax then a calm resolve, high-end aviation documentary, no vocals"
+ },
+ "sfx_ai": true,
+ "scenes": [
+  {
+   "type": "fzHook",
+   "at": "start",
+   "saudi": "Saudi",
+   "falls": "falls",
+   "three": "three"
+  },
+  {
+   "type": "fzTitle",
+   "at": "This is"
+  },
+  {
+   "type": "fzRoute",
+   "at": "September",
+   "leaves": "leaves",
+   "dubai": "Dubai",
+   "tel": "Tel",
+   "people": "more than one",
+   "hours": "two hours",
+   "border": "border"
+  },
+  {
+   "type": "fzCockpit",
+   "at": "UAE",
+   "copilot": "co-pilot",
+   "attacks": "attacks",
+   "axe": "emergency",
+   "controls": "tries"
+  },
+  {
+   "type": "fzPlunge",
+   "at": "The jet plunges",
+   "from": "from",
+   "seventeen": "seventeen",
+   "under": "under"
+  },
+  {
+   "type": "fzSquawk",
+   "at": "Its transponder",
+   "transponder": "transponder",
+   "code": "seven-five-hundred",
+   "hijack": "hijack"
+  },
+  {
+   "type": "fzDoor",
+   "at": "Wounded",
+   "unlock": "unlock",
+   "rush": "rush",
+   "pin": "pin",
+   "down": "down"
+  },
+  {
+   "type": "fzLand",
+   "at": "Two off-duty",
+   "take": "take the controls#2",
+   "land": "land safely",
+   "tabuk": "Tabuk",
+   "everyone": "Everyone"
+  },
+  {
+   "type": "fzProbe",
+   "at": "Now six",
+   "six": "six",
+   "oman": "Oman",
+   "banned": "banned",
+   "extremist": "extremist"
+  },
+  {
+   "type": "fzOutro",
+   "at": "So how"
+  }
+ ],
+ "keywords": [
+  "34,000",
+  "thirty-four",
+  "three",
+  "1073",
+  "seventy-three",
+  "axe",
+  "seventeen",
+  "seven-five-hundred",
+  "hijack",
+  "unlock",
+  "Tabuk",
+  "survives",
+  "six",
+  "Oman",
+  "banned"
+ ],
+ "tail": 3.0,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.5
+ },
+ "ambience": [
+  {
+   "name": "cabin",
+   "from": 0,
+   "to": 56,
+   "db": -32
+  }
+ ],
+ "sfx": {
+  "slap": "A tight, punchy cinematic UI hit: short deep thump with a crisp digital click, one-shot",
+  "type": "Soft fast digital data readout chirps and tiny computer beeps, continuous",
+  "stamp": "A heavy cinematic impact hit with a metallic ring and short sub boom, one-shot",
+  "buzz": "An aircraft cockpit master warning alarm, urgent repeating electronic chime, one-shot",
+  "whoosh": "A fast clean cinematic air whoosh transition, one-shot",
+  "whooshDown": "A deep descending jet-engine whoosh falling in pitch, dive sound, one-shot",
+  "riser": "A cinematic tension riser, dark rising synth swell and air, building to a peak",
+  "boom": "A deep cinematic boom impact with sub bass and a short rumble tail, one-shot"
+ }
+}

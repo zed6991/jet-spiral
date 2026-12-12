@@ -1,0 +1,446 @@
+{
+ "duration": 34.6,
+ "endHit": 32.8,
+ "drop": 23.338,
+ "events": [
+  {
+   "kind": "yawn",
+   "t": 0.05
+  },
+  {
+   "kind": "stamp",
+   "t": 0.1
+  },
+  {
+   "kind": "gobble",
+   "t": 0.33
+  },
+  {
+   "kind": "pop",
+   "t": 0.28
+  },
+  {
+   "kind": "stamp",
+   "t": 1.16
+  },
+  {
+   "kind": "crowd",
+   "t": 2.03
+  },
+  {
+   "kind": "pin",
+   "t": 2.7
+  },
+  {
+   "kind": "craft",
+   "t": 3.75
+  },
+  {
+   "kind": "pop",
+   "t": 5.59
+  },
+  {
+   "kind": "pop",
+   "t": 6.49
+  },
+  {
+   "kind": "lullaby",
+   "t": 7.487
+  },
+  {
+   "kind": "whoosh",
+   "t": 1.653
+  },
+  {
+   "kind": "fill",
+   "t": 10.89
+  },
+  {
+   "kind": "ding",
+   "t": 11.37
+  },
+  {
+   "kind": "fill",
+   "t": 12.27
+  },
+  {
+   "kind": "ding",
+   "t": 12.67
+  },
+  {
+   "kind": "pop",
+   "t": 13.229
+  },
+  {
+   "kind": "stamp",
+   "t": 14.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.17
+  },
+  {
+   "kind": "pin",
+   "t": 17.07
+  },
+  {
+   "kind": "crowd",
+   "t": 19.19
+  },
+  {
+   "kind": "boing",
+   "t": 19.49
+  },
+  {
+   "kind": "boing",
+   "t": 20.87
+  },
+  {
+   "kind": "buzz",
+   "t": 21.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.328
+  },
+  {
+   "kind": "pin",
+   "t": 22.29
+  },
+  {
+   "kind": "ding",
+   "t": 24.17
+  },
+  {
+   "kind": "plop",
+   "t": 25.15
+  },
+  {
+   "kind": "plop",
+   "t": 25.77
+  },
+  {
+   "kind": "plop",
+   "t": 26.01
+  },
+  {
+   "kind": "clink",
+   "t": 27.47
+  },
+  {
+   "kind": "fill",
+   "t": 28.83
+  },
+  {
+   "kind": "snore",
+   "t": 30.23
+  },
+  {
+   "kind": "stamp",
+   "t": 29.03
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.69
+  },
+  {
+   "kind": "gobble",
+   "t": 31.04
+  },
+  {
+   "kind": "stamp",
+   "t": 32.23
+  },
+  {
+   "kind": "snore",
+   "t": 32.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.82
+  },
+  {
+   "kind": "endhit",
+   "t": 32.8
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 1.773,
+  "finaleAt": 32.8
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.75,
+   "text": "Turkey doesn't"
+  },
+  {
+   "s": 0.75,
+   "e": 1.11,
+   "text": "make you"
+  },
+  {
+   "s": 1.11,
+   "e": 1.873,
+   "text": "sleepy."
+  },
+  {
+   "s": 1.873,
+   "e": 2.13,
+   "text": "Everyone"
+  },
+  {
+   "s": 2.13,
+   "e": 2.75,
+   "text": "blames the"
+  },
+  {
+   "s": 2.75,
+   "e": 3.64,
+   "text": "tryptophan."
+  },
+  {
+   "s": 3.75,
+   "e": 4.03,
+   "text": "It's an amino"
+  },
+  {
+   "s": 4.03,
+   "e": 4.61,
+   "text": "acid your"
+  },
+  {
+   "s": 4.61,
+   "e": 5.43,
+   "text": "brain uses to"
+  },
+  {
+   "s": 5.43,
+   "e": 5.93,
+   "text": "make serotonin"
+  },
+  {
+   "s": 5.93,
+   "e": 7.443,
+   "text": "and melatonin,"
+  },
+  {
+   "s": 7.443,
+   "e": 7.73,
+   "text": "the sleep"
+  },
+  {
+   "s": 7.73,
+   "e": 8.78,
+   "text": "chemical."
+  },
+  {
+   "s": 9.39,
+   "e": 10.05,
+   "text": "But chicken"
+  },
+  {
+   "s": 10.05,
+   "e": 11.19,
+   "text": "has about the"
+  },
+  {
+   "s": 11.19,
+   "e": 12.18,
+   "text": "same amount."
+  },
+  {
+   "s": 12.19,
+   "e": 13.229,
+   "text": "So does beef."
+  },
+  {
+   "s": 13.229,
+   "e": 13.89,
+   "text": "Nobody naps"
+  },
+  {
+   "s": 13.89,
+   "e": 14.29,
+   "text": "after a"
+  },
+  {
+   "s": 14.29,
+   "e": 14.51,
+   "text": "chicken"
+  },
+  {
+   "s": 14.51,
+   "e": 15.42,
+   "text": "sandwich."
+  },
+  {
+   "s": 15.548,
+   "e": 15.91,
+   "text": "And on its"
+  },
+  {
+   "s": 15.91,
+   "e": 16.75,
+   "text": "own,"
+  },
+  {
+   "s": 16.75,
+   "e": 17.07,
+   "text": "tryptophan"
+  },
+  {
+   "s": 17.07,
+   "e": 18.07,
+   "text": "barely reaches"
+  },
+  {
+   "s": 18.07,
+   "e": 18.913,
+   "text": "your brain."
+  },
+  {
+   "s": 18.913,
+   "e": 19.29,
+   "text": "It has to"
+  },
+  {
+   "s": 19.29,
+   "e": 19.67,
+   "text": "fight a crowd"
+  },
+  {
+   "s": 19.67,
+   "e": 20.29,
+   "text": "of other amino"
+  },
+  {
+   "s": 20.29,
+   "e": 21.01,
+   "text": "acids to get"
+  },
+  {
+   "s": 21.01,
+   "e": 21.759999999999998,
+   "text": "in."
+  },
+  {
+   "s": 21.91,
+   "e": 22.51,
+   "text": "So what knocks"
+  },
+  {
+   "s": 22.51,
+   "e": 23.338,
+   "text": "you out?"
+  },
+  {
+   "s": 23.338,
+   "e": 24.05,
+   "text": "The rest of"
+  },
+  {
+   "s": 24.05,
+   "e": 24.929,
+   "text": "the plate."
+  },
+  {
+   "s": 24.929,
+   "e": 25.25,
+   "text": "Mountains of"
+  },
+  {
+   "s": 25.25,
+   "e": 25.87,
+   "text": "stuffing,"
+  },
+  {
+   "s": 25.87,
+   "e": 26.11,
+   "text": "potatoes and"
+  },
+  {
+   "s": 26.11,
+   "e": 27.01,
+   "text": "pie, and maybe"
+  },
+  {
+   "s": 27.01,
+   "e": 27.57,
+   "text": "a glass of"
+  },
+  {
+   "s": 27.57,
+   "e": 28.21,
+   "text": "wine."
+  },
+  {
+   "s": 28.21,
+   "e": 29.03,
+   "text": "A huge,"
+  },
+  {
+   "s": 29.03,
+   "e": 29.41,
+   "text": "carb-heavy"
+  },
+  {
+   "s": 29.41,
+   "e": 30.13,
+   "text": "meal makes you"
+  },
+  {
+   "s": 30.13,
+   "e": 30.96,
+   "text": "drowsy."
+  },
+  {
+   "s": 31.04,
+   "e": 31.67,
+   "text": "Turkey's just"
+  },
+  {
+   "s": 31.67,
+   "e": 32.09,
+   "text": "the one that"
+  },
+  {
+   "s": 32.09,
+   "e": 33.25,
+   "text": "gets blamed."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   1.773,
+   2.173
+  ],
+  [
+   9.290000000000001,
+   9.690000000000001
+  ],
+  [
+   15.448,
+   15.848
+  ],
+  [
+   21.81,
+   22.209999999999997
+  ],
+  [
+   30.939999999999998,
+   31.339999999999996
+  ]
+ ]
+}

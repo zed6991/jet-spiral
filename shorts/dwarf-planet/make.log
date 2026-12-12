@@ -1,0 +1,65 @@
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet score
+  ACE-Step 1.5: 64s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 7523)
+   music done in 65s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+33 events, duration 34.34s, end hit 32.54s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/audio/events.json
+   events done in 2s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+  Stable Audio 3: blip: 10s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: pop: 4s in ComfyUI
+  Stable Audio 3: riser: 4s in ComfyUI
+  Stable Audio 3: squish: 4s in ComfyUI
+  Stable Audio 3: stamp: 4s in ComfyUI
+  Stable Audio 3: sweep: 4s in ComfyUI
+  Stable Audio 3: thud: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+AI sfx pack: 28 files in /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/audio/sfx
+   sfx done in 48s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+music: drops []; track starts at 0.00s
+narration over bed: min 8.3 dB, median 29.9 dB
+33 sound events; measured -12.79 LUFS -> /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/audio/mix.wav
+   mix done in 5s
+== check
+WARN  dead moment 11.52-14.34s (2.8s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 22.29-25.24s (2.9s with no camera move or sound): add a stamp, note or focus
+info  loudness -13.8 LUFS, true peak -2.1 dBFS
+0 failure(s), 2 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/dwarf-planet 1080 /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/out/dwarf-planet.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1030  29s  eta 472s
+frame 120/1030  53s  eta 401s
+frame 180/1030  78s  eta 366s
+frame 240/1030  102s  eta 336s
+frame 300/1030  126s  eta 307s
+frame 360/1030  151s  eta 280s
+frame 420/1030  176s  eta 255s
+frame 480/1030  200s  eta 229s
+frame 540/1030  224s  eta 203s
+frame 600/1030  251s  eta 180s
+frame 660/1030  278s  eta 156s
+frame 720/1030  305s  eta 131s
+frame 780/1030  334s  eta 107s
+frame 840/1030  363s  eta 82s
+frame 900/1030  393s  eta 57s
+frame 960/1030  423s  eta 31s
+frame 1020/1030  453s  eta 4s
+done 1080px x 1030 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/out/dwarf-planet.mp4 in 463s
+   render done in 464s
+all done in 583s

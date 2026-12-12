@@ -1,0 +1,448 @@
+{
+ "duration": 36.44,
+ "endHit": 34.64,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05,
+   "gain": -6
+  },
+  {
+   "kind": "twinkle",
+   "t": 0.1,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 0.65
+  },
+  {
+   "kind": "stamp",
+   "t": 3.33
+  },
+  {
+   "kind": "stamp",
+   "t": 2.61
+  },
+  {
+   "kind": "door",
+   "t": 4.38
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.938
+  },
+  {
+   "kind": "glass",
+   "t": 6.29
+  },
+  {
+   "kind": "ding",
+   "t": 7.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.045
+  },
+  {
+   "kind": "glass",
+   "t": 8.65,
+   "gain": -5
+  },
+  {
+   "kind": "riser",
+   "t": 9.85,
+   "gain": -5
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.35
+  },
+  {
+   "kind": "twinkle",
+   "t": 11.65
+  },
+  {
+   "kind": "hum",
+   "t": 12.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.35
+  },
+  {
+   "kind": "plugin",
+   "t": 15.116,
+   "gain": 0
+  },
+  {
+   "kind": "plugin",
+   "t": 15.337,
+   "gain": -0.5
+  },
+  {
+   "kind": "plugin",
+   "t": 15.558,
+   "gain": -1
+  },
+  {
+   "kind": "plugin",
+   "t": 15.778,
+   "gain": -1.5
+  },
+  {
+   "kind": "plugin",
+   "t": 15.999,
+   "gain": -2
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.616
+  },
+  {
+   "kind": "hum",
+   "t": 16.63
+  },
+  {
+   "kind": "riser",
+   "t": 18.13
+  },
+  {
+   "kind": "pop",
+   "t": 19.65
+  },
+  {
+   "kind": "stamp",
+   "t": 20.59
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.33
+  },
+  {
+   "kind": "powerdown",
+   "t": 21.804
+  },
+  {
+   "kind": "ding",
+   "t": 23.47,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.504
+  },
+  {
+   "kind": "powerdown",
+   "t": 25.24
+  },
+  {
+   "kind": "ding",
+   "t": 27.07
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.69
+  },
+  {
+   "kind": "glass",
+   "t": 29.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.29
+  },
+  {
+   "kind": "plugin",
+   "t": 31.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.29
+  },
+  {
+   "kind": "door",
+   "t": 33.37
+  },
+  {
+   "kind": "twinkle",
+   "t": 34.54
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.07
+  },
+  {
+   "kind": "endhit",
+   "t": 34.64
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.81,
+  "finaleAt": 34.64
+ },
+ "captions": [
+  {
+   "s": 0.39,
+   "e": 0.85,
+   "text": "See that tiny"
+  },
+  {
+   "s": 0.85,
+   "e": 1.61,
+   "text": "door on your"
+  },
+  {
+   "s": 1.61,
+   "e": 2.91,
+   "text": "Christmas lights plug?"
+  },
+  {
+   "s": 2.91,
+   "e": 3.33,
+   "text": "It's not for"
+  },
+  {
+   "s": 3.33,
+   "e": 4.18,
+   "text": "batteries."
+  },
+  {
+   "s": 4.238,
+   "e": 5.345,
+   "text": "Slide it open."
+  },
+  {
+   "s": 5.345,
+   "e": 5.99,
+   "text": "Inside are"
+  },
+  {
+   "s": 5.99,
+   "e": 6.55,
+   "text": "tiny glass"
+  },
+  {
+   "s": 6.55,
+   "e": 7.45,
+   "text": "tubes, called"
+  },
+  {
+   "s": 7.45,
+   "e": 8.649999999999999,
+   "text": "fuses."
+  },
+  {
+   "s": 8.65,
+   "e": 9.41,
+   "text": "Each fuse has"
+  },
+  {
+   "s": 9.41,
+   "e": 10.15,
+   "text": "a thin wire"
+  },
+  {
+   "s": 10.15,
+   "e": 10.47,
+   "text": "running"
+  },
+  {
+   "s": 10.47,
+   "e": 11.399999999999999,
+   "text": "through it."
+  },
+  {
+   "s": 11.65,
+   "e": 12.15,
+   "text": "All the power"
+  },
+  {
+   "s": 12.15,
+   "e": 12.57,
+   "text": "for your"
+  },
+  {
+   "s": 12.57,
+   "e": 13.51,
+   "text": "lights squeezes"
+  },
+  {
+   "s": 13.51,
+   "e": 13.95,
+   "text": "through that"
+  },
+  {
+   "s": 13.95,
+   "e": 14.916,
+   "text": "wire."
+  },
+  {
+   "s": 14.916,
+   "e": 15.47,
+   "text": "Plug in too"
+  },
+  {
+   "s": 15.47,
+   "e": 16.63,
+   "text": "many strings,"
+  },
+  {
+   "s": 16.63,
+   "e": 17.03,
+   "text": "and the wire"
+  },
+  {
+   "s": 17.03,
+   "e": 18.22,
+   "text": "gets hot."
+  },
+  {
+   "s": 18.23,
+   "e": 19.3,
+   "text": "Really hot."
+  },
+  {
+   "s": 19.37,
+   "e": 20.41,
+   "text": "So it melts."
+  },
+  {
+   "s": 20.59,
+   "e": 22.05,
+   "text": "On purpose. The power"
+  },
+  {
+   "s": 22.05,
+   "e": 23.05,
+   "text": "stops, before"
+  },
+  {
+   "s": 23.05,
+   "e": 23.71,
+   "text": "the cord can"
+  },
+  {
+   "s": 23.71,
+   "e": 24.71,
+   "text": "overheat."
+  },
+  {
+   "s": 24.99,
+   "e": 25.53,
+   "text": "Your lights go"
+  },
+  {
+   "s": 25.53,
+   "e": 26.83,
+   "text": "dark, but that's the"
+  },
+  {
+   "s": 26.83,
+   "e": 27.65,
+   "text": "fuse doing its"
+  },
+  {
+   "s": 27.65,
+   "e": 28.2,
+   "text": "job."
+  },
+  {
+   "s": 28.59,
+   "e": 29.23,
+   "text": "And many sets"
+  },
+  {
+   "s": 29.23,
+   "e": 29.73,
+   "text": "come with a"
+  },
+  {
+   "s": 29.73,
+   "e": 30.59,
+   "text": "spare."
+  },
+  {
+   "s": 30.59,
+   "e": 31.83,
+   "text": "So if your lights die,"
+  },
+  {
+   "s": 31.83,
+   "e": 32.29,
+   "text": "unplug them"
+  },
+  {
+   "s": 32.29,
+   "e": 33.27,
+   "text": "first."
+  },
+  {
+   "s": 33.27,
+   "e": 33.83,
+   "text": "Then check the"
+  },
+  {
+   "s": 33.83,
+   "e": 35.09,
+   "text": "tiny door."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.81,
+   3.21
+  ],
+  [
+   4.138000000000001,
+   4.538000000000001
+  ],
+  [
+   5.245,
+   5.6450000000000005
+  ],
+  [
+   8.55,
+   8.950000000000001
+  ],
+  [
+   11.55,
+   11.950000000000001
+  ],
+  [
+   14.816,
+   15.216000000000001
+  ],
+  [
+   16.529999999999998,
+   16.929999999999996
+  ],
+  [
+   21.703999999999997,
+   22.103999999999996
+  ],
+  [
+   24.889999999999997,
+   25.289999999999996
+  ],
+  [
+   28.49,
+   28.889999999999997
+  ],
+  [
+   30.49,
+   30.889999999999997
+  ],
+  [
+   33.17,
+   33.57
+  ]
+ ]
+}

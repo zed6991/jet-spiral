@@ -1,0 +1,546 @@
+{
+ "text": " GTA 5 came out in twenty thirteen. GTA 6 is due on November nineteenth. That's thirteen years. Why so long? First, the studio was busy making Red Dead Redemption 2. The big push on GTA 6 only began in twenty eighteen. Then came a pandemic, and a huge leak. But the hardest part is math. In a game world, everything touches everything. Cars, weather, police, crowds. Ten systems make forty five pairs that have to work together. A hundred systems make almost five thousand. And any pair can break. So a game twice as big isn't twice as hard. It's four times harder. That's where thirteen years went.",
+ "words": [
+  {
+   "word": "GTA",
+   "start": 0.2,
+   "end": 0.2
+  },
+  {
+   "word": "5",
+   "start": 0.2,
+   "end": 0.62
+  },
+  {
+   "word": "came",
+   "start": 0.62,
+   "end": 0.86
+  },
+  {
+   "word": "out",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "word": "in",
+   "start": 1.04,
+   "end": 1.16
+  },
+  {
+   "word": "twenty",
+   "start": 1.16,
+   "end": 1.4
+  },
+  {
+   "word": "thirteen.",
+   "start": 1.4,
+   "end": 2.0
+  },
+  {
+   "word": "GTA",
+   "start": 2.6,
+   "end": 2.6
+  },
+  {
+   "word": "6",
+   "start": 2.6,
+   "end": 2.98
+  },
+  {
+   "word": "is",
+   "start": 3.0,
+   "end": 3.16
+  },
+  {
+   "word": "due",
+   "start": 3.16,
+   "end": 3.32
+  },
+  {
+   "word": "on",
+   "start": 3.32,
+   "end": 3.46
+  },
+  {
+   "word": "November",
+   "start": 3.46,
+   "end": 3.7
+  },
+  {
+   "word": "nineteenth.",
+   "start": 3.7,
+   "end": 4.1
+  },
+  {
+   "word": "That's",
+   "start": 4.92,
+   "end": 5.22
+  },
+  {
+   "word": "thirteen",
+   "start": 5.38,
+   "end": 5.8
+  },
+  {
+   "word": "years.",
+   "start": 5.8,
+   "end": 6.38
+  },
+  {
+   "word": "Why",
+   "start": 6.72,
+   "end": 6.8
+  },
+  {
+   "word": "so",
+   "start": 6.8,
+   "end": 7.02
+  },
+  {
+   "word": "long?",
+   "start": 7.02,
+   "end": 7.3
+  },
+  {
+   "word": "First,",
+   "start": 7.84,
+   "end": 7.94
+  },
+  {
+   "word": "the",
+   "start": 8.32,
+   "end": 8.32
+  },
+  {
+   "word": "studio",
+   "start": 8.32,
+   "end": 8.6
+  },
+  {
+   "word": "was",
+   "start": 8.6,
+   "end": 8.88
+  },
+  {
+   "word": "busy",
+   "start": 8.88,
+   "end": 9.14
+  },
+  {
+   "word": "making",
+   "start": 9.14,
+   "end": 9.42
+  },
+  {
+   "word": "Red",
+   "start": 9.42,
+   "end": 9.66
+  },
+  {
+   "word": "Dead",
+   "start": 9.66,
+   "end": 9.86
+  },
+  {
+   "word": "Redemption",
+   "start": 9.86,
+   "end": 10.2
+  },
+  {
+   "word": "2.",
+   "start": 10.2,
+   "end": 10.7
+  },
+  {
+   "word": "The",
+   "start": 10.98,
+   "end": 11.06
+  },
+  {
+   "word": "big",
+   "start": 11.06,
+   "end": 11.22
+  },
+  {
+   "word": "push",
+   "start": 11.22,
+   "end": 11.44
+  },
+  {
+   "word": "on",
+   "start": 11.44,
+   "end": 11.62
+  },
+  {
+   "word": "GTA",
+   "start": 11.62,
+   "end": 11.96
+  },
+  {
+   "word": "6",
+   "start": 11.96,
+   "end": 12.3
+  },
+  {
+   "word": "only",
+   "start": 12.32,
+   "end": 12.52
+  },
+  {
+   "word": "began",
+   "start": 12.52,
+   "end": 12.82
+  },
+  {
+   "word": "in",
+   "start": 12.82,
+   "end": 13.0
+  },
+  {
+   "word": "twenty",
+   "start": 13.0,
+   "end": 13.24
+  },
+  {
+   "word": "eighteen.",
+   "start": 13.24,
+   "end": 13.8
+  },
+  {
+   "word": "Then",
+   "start": 14.32,
+   "end": 14.46
+  },
+  {
+   "word": "came",
+   "start": 14.46,
+   "end": 14.66
+  },
+  {
+   "word": "a",
+   "start": 14.66,
+   "end": 14.82
+  },
+  {
+   "word": "pandemic,",
+   "start": 14.82,
+   "end": 15.32
+  },
+  {
+   "word": "and",
+   "start": 15.48,
+   "end": 15.48
+  },
+  {
+   "word": "a",
+   "start": 15.48,
+   "end": 15.66
+  },
+  {
+   "word": "huge",
+   "start": 15.68,
+   "end": 15.84
+  },
+  {
+   "word": "leak.",
+   "start": 15.84,
+   "end": 16.24
+  },
+  {
+   "word": "But",
+   "start": 16.58,
+   "end": 16.68
+  },
+  {
+   "word": "the",
+   "start": 16.68,
+   "end": 16.82
+  },
+  {
+   "word": "hardest",
+   "start": 16.82,
+   "end": 17.1
+  },
+  {
+   "word": "part",
+   "start": 17.1,
+   "end": 17.42
+  },
+  {
+   "word": "is",
+   "start": 17.42,
+   "end": 17.68
+  },
+  {
+   "word": "math.",
+   "start": 17.68,
+   "end": 18.12
+  },
+  {
+   "word": "In",
+   "start": 18.64,
+   "end": 18.74
+  },
+  {
+   "word": "a",
+   "start": 18.74,
+   "end": 18.86
+  },
+  {
+   "word": "game",
+   "start": 18.86,
+   "end": 19.02
+  },
+  {
+   "word": "world,",
+   "start": 19.02,
+   "end": 19.36
+  },
+  {
+   "word": "everything",
+   "start": 19.84,
+   "end": 20.04
+  },
+  {
+   "word": "touches",
+   "start": 20.04,
+   "end": 20.52
+  },
+  {
+   "word": "everything.",
+   "start": 20.52,
+   "end": 21.02
+  },
+  {
+   "word": "Cars,",
+   "start": 21.86,
+   "end": 22.32
+  },
+  {
+   "word": "weather,",
+   "start": 22.78,
+   "end": 23.1
+  },
+  {
+   "word": "police,",
+   "start": 23.68,
+   "end": 23.86
+  },
+  {
+   "word": "crowds.",
+   "start": 24.36,
+   "end": 24.6
+  },
+  {
+   "word": "Ten",
+   "start": 25.22,
+   "end": 25.22
+  },
+  {
+   "word": "systems",
+   "start": 25.22,
+   "end": 25.64
+  },
+  {
+   "word": "make",
+   "start": 25.64,
+   "end": 25.88
+  },
+  {
+   "word": "forty",
+   "start": 25.88,
+   "end": 26.2
+  },
+  {
+   "word": "five",
+   "start": 26.2,
+   "end": 26.6
+  },
+  {
+   "word": "pairs",
+   "start": 26.6,
+   "end": 26.88
+  },
+  {
+   "word": "that",
+   "start": 26.88,
+   "end": 27.1
+  },
+  {
+   "word": "have",
+   "start": 27.1,
+   "end": 27.22
+  },
+  {
+   "word": "to",
+   "start": 27.26,
+   "end": 27.36
+  },
+  {
+   "word": "work",
+   "start": 27.36,
+   "end": 27.54
+  },
+  {
+   "word": "together.",
+   "start": 27.54,
+   "end": 28.14
+  },
+  {
+   "word": "A",
+   "start": 28.72,
+   "end": 28.72
+  },
+  {
+   "word": "hundred",
+   "start": 28.72,
+   "end": 29.0
+  },
+  {
+   "word": "systems",
+   "start": 29.0,
+   "end": 29.52
+  },
+  {
+   "word": "make",
+   "start": 29.52,
+   "end": 29.78
+  },
+  {
+   "word": "almost",
+   "start": 29.78,
+   "end": 30.2
+  },
+  {
+   "word": "five",
+   "start": 30.2,
+   "end": 30.58
+  },
+  {
+   "word": "thousand.",
+   "start": 30.58,
+   "end": 31.24
+  },
+  {
+   "word": "And",
+   "start": 31.8,
+   "end": 31.92
+  },
+  {
+   "word": "any",
+   "start": 31.92,
+   "end": 32.24
+  },
+  {
+   "word": "pair",
+   "start": 32.24,
+   "end": 32.46
+  },
+  {
+   "word": "can",
+   "start": 32.46,
+   "end": 32.66
+  },
+  {
+   "word": "break.",
+   "start": 32.66,
+   "end": 32.98
+  },
+  {
+   "word": "So",
+   "start": 33.38,
+   "end": 33.48
+  },
+  {
+   "word": "a",
+   "start": 33.48,
+   "end": 33.6
+  },
+  {
+   "word": "game",
+   "start": 33.6,
+   "end": 33.78
+  },
+  {
+   "word": "twice",
+   "start": 33.78,
+   "end": 34.08
+  },
+  {
+   "word": "as",
+   "start": 34.08,
+   "end": 34.3
+  },
+  {
+   "word": "big",
+   "start": 34.3,
+   "end": 34.52
+  },
+  {
+   "word": "isn't",
+   "start": 34.52,
+   "end": 34.84
+  },
+  {
+   "word": "twice",
+   "start": 34.84,
+   "end": 35.0
+  },
+  {
+   "word": "as",
+   "start": 35.0,
+   "end": 35.18
+  },
+  {
+   "word": "hard.",
+   "start": 35.18,
+   "end": 35.44
+  },
+  {
+   "word": "It's",
+   "start": 36.0,
+   "end": 36.2
+  },
+  {
+   "word": "four",
+   "start": 36.28,
+   "end": 36.42
+  },
+  {
+   "word": "times",
+   "start": 36.42,
+   "end": 36.78
+  },
+  {
+   "word": "harder.",
+   "start": 36.78,
+   "end": 37.3
+  },
+  {
+   "word": "That's",
+   "start": 37.68,
+   "end": 37.78
+  },
+  {
+   "word": "where",
+   "start": 37.78,
+   "end": 37.9
+  },
+  {
+   "word": "thirteen",
+   "start": 37.9,
+   "end": 38.4
+  },
+  {
+   "word": "years",
+   "start": 38.4,
+   "end": 38.74
+  },
+  {
+   "word": "went.",
+   "start": 38.74,
+   "end": 39.02
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

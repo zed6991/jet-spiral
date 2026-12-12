@@ -1,0 +1,471 @@
+{
+ "text": " One man hiccupped for sixty-eight years. Straight. Charles Osborne started in 1922, and didn't stop until 1990. About four hundred million hics. So what is a hiccup? The muscle under your lungs, your diaphragm, suddenly twitches. You gulp air, and your voice box slams shut. Hic! But why would your body do that? Scientists think it's a leftover, from ancestors that breathed water. Tadpoles use the same move to push water over their gills. So every hiccup is a tiny echo, from millions of years ago. Charles just heard it for sixty-eight years.",
+ "words": [
+  {
+   "word": "One",
+   "start": 0.14,
+   "end": 0.26
+  },
+  {
+   "word": "man",
+   "start": 0.26,
+   "end": 0.52
+  },
+  {
+   "word": "hiccupped",
+   "start": 0.52,
+   "end": 0.94
+  },
+  {
+   "word": "for",
+   "start": 0.94,
+   "end": 1.08
+  },
+  {
+   "word": "sixty-eight",
+   "start": 1.08,
+   "end": 1.74
+  },
+  {
+   "word": "years.",
+   "start": 1.74,
+   "end": 2.79
+  },
+  {
+   "word": "Straight.",
+   "start": 2.82,
+   "end": 3.78
+  },
+  {
+   "word": "Charles",
+   "start": 3.78,
+   "end": 3.78
+  },
+  {
+   "word": "Osborne",
+   "start": 3.78,
+   "end": 3.92
+  },
+  {
+   "word": "started",
+   "start": 3.92,
+   "end": 4.52
+  },
+  {
+   "word": "in",
+   "start": 4.52,
+   "end": 4.68
+  },
+  {
+   "word": "1922,",
+   "start": 4.68,
+   "end": 5.08
+  },
+  {
+   "word": "and",
+   "start": 6.06,
+   "end": 6.08
+  },
+  {
+   "word": "didn't",
+   "start": 6.08,
+   "end": 6.36
+  },
+  {
+   "word": "stop",
+   "start": 6.36,
+   "end": 6.58
+  },
+  {
+   "word": "until",
+   "start": 6.58,
+   "end": 6.74
+  },
+  {
+   "word": "1990.",
+   "start": 6.74,
+   "end": 7.82
+  },
+  {
+   "word": "About",
+   "start": 8.22,
+   "end": 8.22
+  },
+  {
+   "word": "four",
+   "start": 8.22,
+   "end": 8.6
+  },
+  {
+   "word": "hundred",
+   "start": 8.6,
+   "end": 8.96
+  },
+  {
+   "word": "million",
+   "start": 8.96,
+   "end": 9.3
+  },
+  {
+   "word": "hics.",
+   "start": 9.3,
+   "end": 9.76
+  },
+  {
+   "word": "So",
+   "start": 10.4,
+   "end": 10.48
+  },
+  {
+   "word": "what",
+   "start": 10.48,
+   "end": 10.76
+  },
+  {
+   "word": "is",
+   "start": 10.76,
+   "end": 10.88
+  },
+  {
+   "word": "a",
+   "start": 10.88,
+   "end": 11.0
+  },
+  {
+   "word": "hiccup?",
+   "start": 11.0,
+   "end": 11.3
+  },
+  {
+   "word": "The",
+   "start": 11.62,
+   "end": 11.82
+  },
+  {
+   "word": "muscle",
+   "start": 11.96,
+   "end": 12.1
+  },
+  {
+   "word": "under",
+   "start": 12.4,
+   "end": 12.52
+  },
+  {
+   "word": "your",
+   "start": 12.52,
+   "end": 12.76
+  },
+  {
+   "word": "lungs,",
+   "start": 12.76,
+   "end": 13.32
+  },
+  {
+   "word": "your",
+   "start": 13.54,
+   "end": 13.62
+  },
+  {
+   "word": "diaphragm,",
+   "start": 13.62,
+   "end": 14.12
+  },
+  {
+   "word": "suddenly",
+   "start": 15.02,
+   "end": 15.12
+  },
+  {
+   "word": "twitches.",
+   "start": 15.12,
+   "end": 16.38
+  },
+  {
+   "word": "You",
+   "start": 16.38,
+   "end": 16.48
+  },
+  {
+   "word": "gulp",
+   "start": 16.48,
+   "end": 16.74
+  },
+  {
+   "word": "air,",
+   "start": 16.74,
+   "end": 17.34
+  },
+  {
+   "word": "and",
+   "start": 17.48,
+   "end": 17.58
+  },
+  {
+   "word": "your",
+   "start": 17.58,
+   "end": 17.7
+  },
+  {
+   "word": "voice",
+   "start": 17.7,
+   "end": 17.92
+  },
+  {
+   "word": "box",
+   "start": 17.92,
+   "end": 18.22
+  },
+  {
+   "word": "slams",
+   "start": 18.22,
+   "end": 18.66
+  },
+  {
+   "word": "shut.",
+   "start": 18.66,
+   "end": 19.31
+  },
+  {
+   "word": "Hic!",
+   "start": 19.9,
+   "end": 20.14
+  },
+  {
+   "word": "But",
+   "start": 20.42,
+   "end": 20.52
+  },
+  {
+   "word": "why",
+   "start": 20.52,
+   "end": 20.76
+  },
+  {
+   "word": "would",
+   "start": 20.76,
+   "end": 20.92
+  },
+  {
+   "word": "your",
+   "start": 20.92,
+   "end": 21.06
+  },
+  {
+   "word": "body",
+   "start": 21.06,
+   "end": 21.32
+  },
+  {
+   "word": "do",
+   "start": 21.32,
+   "end": 21.6
+  },
+  {
+   "word": "that?",
+   "start": 21.6,
+   "end": 22.1
+  },
+  {
+   "word": "Scientists",
+   "start": 22.56,
+   "end": 22.86
+  },
+  {
+   "word": "think",
+   "start": 22.86,
+   "end": 23.16
+  },
+  {
+   "word": "it's",
+   "start": 23.22,
+   "end": 23.38
+  },
+  {
+   "word": "a",
+   "start": 23.38,
+   "end": 23.44
+  },
+  {
+   "word": "leftover,",
+   "start": 23.44,
+   "end": 24.18
+  },
+  {
+   "word": "from",
+   "start": 24.94,
+   "end": 25.04
+  },
+  {
+   "word": "ancestors",
+   "start": 25.04,
+   "end": 25.04
+  },
+  {
+   "word": "that",
+   "start": 25.04,
+   "end": 25.38
+  },
+  {
+   "word": "breathed",
+   "start": 25.38,
+   "end": 25.56
+  },
+  {
+   "word": "water.",
+   "start": 25.56,
+   "end": 26.01
+  },
+  {
+   "word": "Tadpoles",
+   "start": 26.74,
+   "end": 27.02
+  },
+  {
+   "word": "use",
+   "start": 27.02,
+   "end": 27.22
+  },
+  {
+   "word": "the",
+   "start": 27.22,
+   "end": 27.42
+  },
+  {
+   "word": "same",
+   "start": 27.42,
+   "end": 27.72
+  },
+  {
+   "word": "move",
+   "start": 27.72,
+   "end": 28.0
+  },
+  {
+   "word": "to",
+   "start": 28.0,
+   "end": 28.2
+  },
+  {
+   "word": "push",
+   "start": 28.34,
+   "end": 28.44
+  },
+  {
+   "word": "water",
+   "start": 28.44,
+   "end": 28.76
+  },
+  {
+   "word": "over",
+   "start": 28.76,
+   "end": 29.06
+  },
+  {
+   "word": "their",
+   "start": 29.06,
+   "end": 29.2
+  },
+  {
+   "word": "gills.",
+   "start": 29.2,
+   "end": 29.66
+  },
+  {
+   "word": "So",
+   "start": 30.16,
+   "end": 30.26
+  },
+  {
+   "word": "every",
+   "start": 30.26,
+   "end": 30.68
+  },
+  {
+   "word": "hiccup",
+   "start": 30.68,
+   "end": 31.22
+  },
+  {
+   "word": "is",
+   "start": 31.22,
+   "end": 31.42
+  },
+  {
+   "word": "a",
+   "start": 31.42,
+   "end": 31.54
+  },
+  {
+   "word": "tiny",
+   "start": 31.54,
+   "end": 31.88
+  },
+  {
+   "word": "echo,",
+   "start": 31.88,
+   "end": 32.73
+  },
+  {
+   "word": "from",
+   "start": 33.1,
+   "end": 33.2
+  },
+  {
+   "word": "millions",
+   "start": 33.2,
+   "end": 33.42
+  },
+  {
+   "word": "of",
+   "start": 33.42,
+   "end": 33.82
+  },
+  {
+   "word": "years",
+   "start": 33.82,
+   "end": 34.02
+  },
+  {
+   "word": "ago.",
+   "start": 34.02,
+   "end": 34.57
+  },
+  {
+   "word": "Charles",
+   "start": 35.16,
+   "end": 35.2
+  },
+  {
+   "word": "just",
+   "start": 35.2,
+   "end": 35.58
+  },
+  {
+   "word": "heard",
+   "start": 35.58,
+   "end": 35.82
+  },
+  {
+   "word": "it",
+   "start": 35.82,
+   "end": 35.98
+  },
+  {
+   "word": "for",
+   "start": 35.98,
+   "end": 36.14
+  },
+  {
+   "word": "sixty-eight",
+   "start": 36.14,
+   "end": 36.86
+  },
+  {
+   "word": "years.",
+   "start": 36.86,
+   "end": 37.46
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

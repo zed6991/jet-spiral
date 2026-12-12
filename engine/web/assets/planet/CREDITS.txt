@@ -1,0 +1,5 @@
+Planet maps: NASA (public domain).
+earth_day.jpg: Blue Marble Next Generation, topography + bathymetry, Dec 2004 (NASA Earth Observatory, Reto Stockli).
+earth_clouds.jpg: NASA Visible Earth cloud composite.
+earth_night.jpg: NASA Earth Observatory Black Marble 2012 (Suomi NPP VIIRS).
+moon_2k.jpg: NASA SVS CGI Moon Kit (LRO LROC colour map).

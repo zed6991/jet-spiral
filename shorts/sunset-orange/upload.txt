@@ -1,0 +1,13 @@
+Title: Why Is the Sky Blue but Sunsets Orange? 🌅 #shorts
+Category: 27
+
+Description:
+Sunlight contains all visible colours. Air molecules scatter short wavelengths (blue) much more strongly than long ones (red), an effect called Rayleigh scattering, so blue light is scattered all over the sky and reaches your eyes from every direction. When the sun is low, its light crosses a much longer path through the atmosphere; most of the blue is scattered out along the way, so the light that arrives is mostly orange and red. The tank shows the classic home demo: a few drops of milk in water make the beam look bluish from the side and the light at the far end orange.
+
+Rendered entirely in code (a physically based raymarcher with a Rayleigh/Mie sky model, no AI video). AI-generated narration.
+#sunset #sky #science #physics #shorts
+
+Sources (checked 8 Nov 2026):
+- Scientific American, "Why is the sky blue?": https://www.scientificamerican.com/article/why-is-the-sky-blue
+- Royal Museums Greenwich, "Why is the sky blue?": https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue
+- NASA Goddard (archived), Science Question of the Week: https://webarchive.library.unt.edu/eot2008/20080916005802/http://www.gsfc.nasa.gov/scienceques2003/20030912.htm

@@ -1,0 +1,35 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s311.wav: 38.24s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 311)
+  seed 311: score 92.5 (words 98.5%, long pauses 4, 38.2s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s312.wav: 36.08s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 312)
+  seed 312: score 98.0 (words 98.0%, long pauses 0, 36.1s)
+  Qwen3-TTS (VoiceDesign 1.7B): 24s in ComfyUI
+Narrator_s313.wav: 42.56s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 313)
+  seed 313: score 77.3 (words 100.0%, long pauses 9, 42.6s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s314.wav: 38.64s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 314)
+  seed 314: score 97.5 (words 99.0%, long pauses 1, 38.6s)
+best take: seed 312 (score 98.0) -> Narrator.wav
+   voice done in 101s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+36.08s -> 32.36s -> 32.35s (16 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+Align:   0%|          | 0/32.35 [00:00<?, ?sec/s]Align:  63%|██████▎   | 20.38/32.35 [00:00<00:00, 20.69sec/s]Align: 100%|█████████▉| 32.34/32.35 [00:01<00:00, 26.68sec/s]Align: 100%|██████████| 32.35/32.35 [00:01<00:00, 25.30sec/s]
+Adjustment:   0%|          | 0/32.34 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 32.34/32.34 [00:00<00:00, 34514.96sec/s]
+100 words, narration ends 32.19s (7 zero-length words snapped to pauses)
+   align done in 3s
+all done in 104s

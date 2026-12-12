@@ -1,0 +1,466 @@
+{
+ "text": " One big sip of a slushie... and your head explodes. But your brain didn't freeze. The cold hit the roof of your mouth, right on top of a big nerve. Scientists think your body panics, and thinks your brain is getting cold. So a blood vessel behind your eyes swells up, fast, rushing in warm blood. But your skull has no room to spare. Pressure. Pain! It's your brain yelling: stop drinking that! The fix? Press your tongue on the roof of your mouth. Warm it back up. Then... take another sip.",
+ "words": [
+  {
+   "word": "One",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "big",
+   "start": 0.12,
+   "end": 0.3
+  },
+  {
+   "word": "sip",
+   "start": 0.3,
+   "end": 0.58
+  },
+  {
+   "word": "of",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "word": "a",
+   "start": 0.74,
+   "end": 0.8
+  },
+  {
+   "word": "slushie...",
+   "start": 0.8,
+   "end": 1.25
+  },
+  {
+   "word": "and",
+   "start": 1.58,
+   "end": 1.68
+  },
+  {
+   "word": "your",
+   "start": 1.68,
+   "end": 1.78
+  },
+  {
+   "word": "head",
+   "start": 1.78,
+   "end": 2.0
+  },
+  {
+   "word": "explodes.",
+   "start": 2.0,
+   "end": 2.55
+  },
+  {
+   "word": "But",
+   "start": 3.02,
+   "end": 3.1
+  },
+  {
+   "word": "your",
+   "start": 3.12,
+   "end": 3.22
+  },
+  {
+   "word": "brain",
+   "start": 3.22,
+   "end": 3.52
+  },
+  {
+   "word": "didn't",
+   "start": 3.52,
+   "end": 3.88
+  },
+  {
+   "word": "freeze.",
+   "start": 3.88,
+   "end": 4.63
+  },
+  {
+   "word": "The",
+   "start": 4.7,
+   "end": 4.72
+  },
+  {
+   "word": "cold",
+   "start": 4.72,
+   "end": 4.94
+  },
+  {
+   "word": "hit",
+   "start": 4.94,
+   "end": 5.14
+  },
+  {
+   "word": "the",
+   "start": 5.14,
+   "end": 5.28
+  },
+  {
+   "word": "roof",
+   "start": 5.28,
+   "end": 5.5
+  },
+  {
+   "word": "of",
+   "start": 5.5,
+   "end": 5.7
+  },
+  {
+   "word": "your",
+   "start": 5.72,
+   "end": 5.82
+  },
+  {
+   "word": "mouth,",
+   "start": 5.82,
+   "end": 6.16
+  },
+  {
+   "word": "right",
+   "start": 6.54,
+   "end": 6.62
+  },
+  {
+   "word": "on",
+   "start": 6.62,
+   "end": 6.78
+  },
+  {
+   "word": "top",
+   "start": 6.78,
+   "end": 7.0
+  },
+  {
+   "word": "of",
+   "start": 7.0,
+   "end": 7.16
+  },
+  {
+   "word": "a",
+   "start": 7.16,
+   "end": 7.24
+  },
+  {
+   "word": "big",
+   "start": 7.24,
+   "end": 7.42
+  },
+  {
+   "word": "nerve.",
+   "start": 7.42,
+   "end": 7.82
+  },
+  {
+   "word": "Scientists",
+   "start": 8.34,
+   "end": 8.62
+  },
+  {
+   "word": "think",
+   "start": 8.62,
+   "end": 8.9
+  },
+  {
+   "word": "your",
+   "start": 8.9,
+   "end": 9.06
+  },
+  {
+   "word": "body",
+   "start": 9.06,
+   "end": 9.3
+  },
+  {
+   "word": "panics,",
+   "start": 9.3,
+   "end": 9.86
+  },
+  {
+   "word": "and",
+   "start": 10.22,
+   "end": 10.3
+  },
+  {
+   "word": "thinks",
+   "start": 10.3,
+   "end": 10.48
+  },
+  {
+   "word": "your",
+   "start": 10.48,
+   "end": 10.7
+  },
+  {
+   "word": "brain",
+   "start": 10.7,
+   "end": 10.98
+  },
+  {
+   "word": "is",
+   "start": 10.98,
+   "end": 11.12
+  },
+  {
+   "word": "getting",
+   "start": 11.12,
+   "end": 11.32
+  },
+  {
+   "word": "cold.",
+   "start": 11.32,
+   "end": 11.82
+  },
+  {
+   "word": "So",
+   "start": 12.16,
+   "end": 12.26
+  },
+  {
+   "word": "a",
+   "start": 12.26,
+   "end": 12.38
+  },
+  {
+   "word": "blood",
+   "start": 12.38,
+   "end": 12.54
+  },
+  {
+   "word": "vessel",
+   "start": 12.54,
+   "end": 12.9
+  },
+  {
+   "word": "behind",
+   "start": 13.08,
+   "end": 13.18
+  },
+  {
+   "word": "your",
+   "start": 13.18,
+   "end": 13.48
+  },
+  {
+   "word": "eyes",
+   "start": 13.48,
+   "end": 13.82
+  },
+  {
+   "word": "swells",
+   "start": 13.82,
+   "end": 14.28
+  },
+  {
+   "word": "up,",
+   "start": 14.28,
+   "end": 14.62
+  },
+  {
+   "word": "fast,",
+   "start": 14.92,
+   "end": 15.76
+  },
+  {
+   "word": "rushing",
+   "start": 15.76,
+   "end": 15.86
+  },
+  {
+   "word": "in",
+   "start": 15.86,
+   "end": 16.2
+  },
+  {
+   "word": "warm",
+   "start": 16.2,
+   "end": 16.48
+  },
+  {
+   "word": "blood.",
+   "start": 16.48,
+   "end": 17.08
+  },
+  {
+   "word": "But",
+   "start": 17.22,
+   "end": 17.44
+  },
+  {
+   "word": "your",
+   "start": 17.52,
+   "end": 17.62
+  },
+  {
+   "word": "skull",
+   "start": 17.62,
+   "end": 17.86
+  },
+  {
+   "word": "has",
+   "start": 17.86,
+   "end": 18.2
+  },
+  {
+   "word": "no",
+   "start": 18.2,
+   "end": 18.56
+  },
+  {
+   "word": "room",
+   "start": 18.56,
+   "end": 18.9
+  },
+  {
+   "word": "to",
+   "start": 18.9,
+   "end": 19.18
+  },
+  {
+   "word": "spare.",
+   "start": 19.18,
+   "end": 20.03
+  },
+  {
+   "word": "Pressure.",
+   "start": 20.88,
+   "end": 20.92
+  },
+  {
+   "word": "Pain!",
+   "start": 20.92,
+   "end": 21.64
+  },
+  {
+   "word": "It's",
+   "start": 21.64,
+   "end": 21.74
+  },
+  {
+   "word": "your",
+   "start": 21.74,
+   "end": 21.82
+  },
+  {
+   "word": "brain",
+   "start": 21.82,
+   "end": 22.16
+  },
+  {
+   "word": "yelling:",
+   "start": 22.16,
+   "end": 22.74
+  },
+  {
+   "word": "stop",
+   "start": 23.18,
+   "end": 23.2
+  },
+  {
+   "word": "drinking",
+   "start": 23.2,
+   "end": 23.6
+  },
+  {
+   "word": "that!",
+   "start": 23.6,
+   "end": 24.22
+  },
+  {
+   "word": "The",
+   "start": 24.54,
+   "end": 24.56
+  },
+  {
+   "word": "fix?",
+   "start": 24.56,
+   "end": 24.94
+  },
+  {
+   "word": "Press",
+   "start": 25.46,
+   "end": 25.56
+  },
+  {
+   "word": "your",
+   "start": 25.56,
+   "end": 25.78
+  },
+  {
+   "word": "tongue",
+   "start": 25.78,
+   "end": 26.02
+  },
+  {
+   "word": "on",
+   "start": 26.02,
+   "end": 26.22
+  },
+  {
+   "word": "the",
+   "start": 26.22,
+   "end": 26.34
+  },
+  {
+   "word": "roof",
+   "start": 26.34,
+   "end": 26.5
+  },
+  {
+   "word": "of",
+   "start": 26.5,
+   "end": 26.72
+  },
+  {
+   "word": "your",
+   "start": 26.76,
+   "end": 26.86
+  },
+  {
+   "word": "mouth.",
+   "start": 26.86,
+   "end": 27.36
+  },
+  {
+   "word": "Warm",
+   "start": 27.84,
+   "end": 27.94
+  },
+  {
+   "word": "it",
+   "start": 27.94,
+   "end": 28.1
+  },
+  {
+   "word": "back",
+   "start": 28.1,
+   "end": 28.3
+  },
+  {
+   "word": "up.",
+   "start": 28.3,
+   "end": 28.8
+  },
+  {
+   "word": "Then...",
+   "start": 29.2,
+   "end": 29.6
+  },
+  {
+   "word": "take",
+   "start": 29.92,
+   "end": 29.94
+  },
+  {
+   "word": "another",
+   "start": 31.24,
+   "end": 31.24
+  },
+  {
+   "word": "sip.",
+   "start": 31.24,
+   "end": 31.24
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

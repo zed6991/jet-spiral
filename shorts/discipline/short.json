@@ -1,0 +1,63 @@
+{
+ "title": "Motivation Is a Liar",
+ "style": "lumen",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A warm, deep, calm adult male narrator with a soft, intimate, cinematic documentary voice. Unhurried and grounded, quietly confident, slight natural rasp.",
+ "direction": "Narrate like the voice-over of an award-winning short film: calm, intimate and unhurried, with weight on key words. Let the ellipses breathe. Build gently toward 'That's discipline', then finish quiet and certain.",
+ "tts_seed": 11,
+ "tempo": 1.0,
+ "music": {
+  "engine": "ace",
+  "seed": 2207,
+  "file": "audio/music/score.mp3",
+  "drop": "That's",
+  "seconds": 90,
+  "bpm": 76,
+  "key": "D major",
+  "prompt": "instrumental, cinematic ambient score, felt piano motif, warm analog synth pads, soft heartbeat pulse, airy strings, slow emotional build, big uplifting swell with deep drums and wide strings, hopeful, modern film soundtrack, polished, no vocals",
+  "db": -15,
+  "drop_fill": true
+ },
+ "sfx_ai": true,
+ "scenes": [
+  {
+   "type": "line",
+   "at": "start"
+  },
+  {
+   "type": "field",
+   "at": "Picture-0.4",
+   "xf": 1.4,
+   "xmode": "light"
+  }
+ ],
+ "kit": "discipline",
+ "keywords": [
+  "liar",
+  "Quitter's",
+  "weather",
+  "disciplined",
+  "less",
+  "habits",
+  "automatic",
+  "discipline",
+  "path",
+  "Today"
+ ],
+ "tail": 2.2,
+ "sfx": {
+  "type": "Gentle wind blowing through a wide field of tall dry grass, soft rustling stalks, calm continuous ambience",
+  "marker": "Slow footsteps walking through tall dry grass, stalks brushing and rustling, continuous",
+  "pin": "A single soft glassy chime, gentle bell ping with a short warm shimmer, one-shot",
+  "whoosh": "A soft airy cinematic whoosh, gentle wind swish passing by, one-shot",
+  "whooshDown": "A soft descending airy swoosh fading away, gentle, one-shot",
+  "boom": "A deep soft cinematic sub boom with a warm low rumble, one-shot",
+  "riser": "A slow soft cinematic swell, rising strings and airy shimmer building to a peak, ends abruptly",
+  "endhit": "A huge warm cinematic impact, deep boom with a soft orchestral hit and long reverb tail, one-shot"
+ },
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.5
+ }
+}

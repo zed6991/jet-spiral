@@ -1,0 +1,133 @@
+{
+ "title": "The Man Struck by Lightning 7 Times",
+ "style": "voxel",
+ "kit": "lightning",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Big storytelling energy. Amazed on 'And lived', building like a countdown through the strikes, each number punchy and a little funnier, comic disbelief on 'set his hair on fire', mock-serious on 'Doctors confirmed', a sly twist on 'struck his wife... while she was hanging laundry', triumphant on the final line.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "ranger",
+   "at": "Roy Sullivan-0.1"
+  },
+  {
+   "type": "path",
+   "at": "Lightning looks-0.1"
+  },
+  {
+   "type": "strikes",
+   "at": "Strike one-0.15"
+  },
+  {
+   "type": "doctors",
+   "at": "Doctors-0.1"
+  },
+  {
+   "type": "wife",
+   "at": "And lightning even-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Struck by#2-0.1"
+  }
+ ],
+ "keywords": [
+  "lightning",
+  "seven",
+  "lived",
+  "Roy",
+  "ranger",
+  "easiest",
+  "toenail",
+  "eyebrows",
+  "shoulder",
+  "fire",
+  "ankle",
+  "fishing",
+  "confirmed",
+  "wife",
+  "laundry"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 5120,
+  "file": "audio/music/score.mp3",
+  "drop": "Strike one",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 128,
+  "key": "E minor",
+  "prompt": "instrumental, energetic retro arcade adventure soundtrack, driving chiptune arpeggios layered with punchy modern drums, electric guitar stabs, rolling thunder toms, playful and dramatic, big triumphant hook, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Fast airy cinematic whoosh swipe, clean transition, one-shot",
+  "whooshDown": "Deep descending cinematic whoosh, dive transition, one-shot",
+  "pin": "Bright video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Heavy cinematic title slam hit, one-shot",
+  "riser": "Tense electric crackling riser, static building up, ends abruptly",
+  "zap": [
+   "Lightning strike electric zap crackle, sharp high voltage snap, one-shot",
+   0.6
+  ],
+  "thunder": [
+   "Huge close thunder clap crack followed by deep rumbling thunder",
+   2.5
+  ],
+  "rumble": [
+   "Distant rolling thunder rumble, low and ominous",
+   2.0
+  ],
+  "rain": [
+   "Heavy rain starting to pour",
+   2.0
+  ],
+  "ding": [
+   "Bright triumphant video game success jingle, short",
+   1.2
+  ],
+  "birds": [
+   "Peaceful forest birds chirping on a sunny mountain morning",
+   2.0
+  ],
+  "splash": [
+   "Fishing line and fish splashing in a lake, water splash",
+   0.8
+  ],
+  "fire": [
+   "Cartoon fire whoosh ignite, flames bursting on, crackling",
+   1.2
+  ],
+  "ouch": [
+   "Cartoon boing bounce hop sound, comedic spring, one-shot",
+   0.6
+  ],
+  "tick": [
+   "Pen ticking a checkbox, quick marker tick on paper, one-shot",
+   0.25
+  ]
+ },
+ "ambience": [
+  {
+   "name": "storm",
+   "prompt": "Heavy rain storm on a mountain forest, steady rainfall with distant rolling thunder, continuous ambience",
+   "db": -28
+  }
+ ]
+}

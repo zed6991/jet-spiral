@@ -1,0 +1,88 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+36.08s -> 32.36s -> 32.35s (16 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+Align:   0%|          | 0/32.35 [00:00<?, ?sec/s]Align:  63%|██████▎   | 20.38/32.35 [00:01<00:00, 18.33sec/s]Align: 100%|█████████▉| 32.34/32.35 [00:01<00:00, 25.00sec/s]Align: 100%|██████████| 32.35/32.35 [00:01<00:00, 23.39sec/s]
+Adjustment:   0%|          | 0/32.34 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 32.34/32.34 [00:00<00:00, 36670.40sec/s]
+100 words, narration ends 32.19s (7 zero-length words snapped to pauses)
+   align done in 4s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/pen-click score
+  ACE-Step 1.5: 32s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 6119)
+   music done in 32s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/pen-click
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+38 events, duration 34.24s, end hit 32.44s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/pen-click/audio/events.json
+   events done in 2s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+  Stable Audio 3: blip: 10s in ComfyUI
+  Stable Audio 3: click: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: paper: 4s in ComfyUI
+  Stable Audio 3: riser: 4s in ComfyUI
+  Stable Audio 3: spring: 4s in ComfyUI
+  Stable Audio 3: stamp: 4s in ComfyUI
+  Stable Audio 3: thud: 4s in ComfyUI
+  Stable Audio 3: whoosh: 2s in ComfyUI
+  Stable Audio 3: zip: 2s in ComfyUI
+AI sfx pack: 31 files in /Users/zaeed/one-shot-video-local/shorts/pen-click/audio/sfx
+   sfx done in 48s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/pen-click
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 21.6 dB
+38 sound events; measured -14.11 LUFS -> /Users/zaeed/one-shot-video-local/shorts/pen-click/audio/mix.wav
+   mix done in 6s
+== check
+FAIL  word 'a' at 3.41s has a 0.00s timing: the aligner guessed, so cues near it may drift
+WARN  dead moment 4.49-7.34s (2.8s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 11.36-14.30s (2.9s with no camera move or sound): add a stamp, note or focus
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+1 failure(s), 2 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/pen-click
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+19 stills (0.3 0.9 2.6 3.8 5.4 8.1 8.9 9.4 11.7 16.2 19.1 20.9 24.1 25.9 27.2 29.8 30.8 32.2 33.9) -> /Users/zaeed/one-shot-video-local/shorts/pen-click/out/sheet.jpg 
+   snaps done in 6s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/pen-click 1080 /Users/zaeed/one-shot-video-local/shorts/pen-click/out/pen-click.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1027  22s  eta 356s
+frame 120/1027  41s  eta 312s
+frame 180/1027  60s  eta 283s
+frame 240/1027  80s  eta 261s
+frame 300/1027  98s  eta 239s
+frame 360/1027  118s  eta 219s
+frame 420/1027  137s  eta 199s
+frame 480/1027  157s  eta 179s
+frame 540/1027  177s  eta 159s
+frame 600/1027  196s  eta 140s
+frame 660/1027  216s  eta 120s
+frame 720/1027  236s  eta 101s
+frame 780/1027  257s  eta 81s
+frame 840/1027  276s  eta 61s
+frame 900/1027  297s  eta 42s
+frame 960/1027  317s  eta 22s
+frame 1020/1027  344s  eta 2s
+done 1080px x 1027 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/pen-click/out/pen-click.mp4 in 351s
+   render done in 352s
+all done in 450s

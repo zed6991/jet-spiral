@@ -1,0 +1,54 @@
+{
+ "title": "ex-cartoon",
+ "voice": "Puck",
+ "tempo": 1.07,
+ "direction": "Narrate like a witty cartoon history YouTuber: playful, dry, comedic timing, mock-serious about absurd facts. Build up the setup, then land 'on emus' and 'The emus won.' as deadpan punchlines. Short beats at the ellipses.",
+ "style": "toon",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -15,
+  "drop": "with emus",
+  "prompt": "Instrumental only, no vocals. About 30 seconds. Playful comedic cartoon underscore: mock-heroic military march with snare drum, pizzicato strings, bassoon and tuba, cheeky and bouncy, 112 BPM, like an animated history comedy. Short pompous intro, then a bouncy march groove that kicks in around 3 seconds."
+ },
+ "scenes": [
+  {
+   "type": "stare",
+   "at": "start",
+   "stamp": "1932"
+  },
+  {
+   "type": "map",
+   "at": "Australia",
+   "aus": "Australia",
+   "war": "war"
+  },
+  {
+   "type": "stare",
+   "at": "with emus"
+  },
+  {
+   "type": "horde",
+   "at": "Twenty",
+   "farms": "farms"
+  },
+  {
+   "type": "army",
+   "at": "So",
+   "guns": "machine guns"
+  },
+  {
+   "type": "scatter",
+   "at": "The emus scattered",
+   "jam": "jammed"
+  },
+  {
+   "type": "retreat",
+   "at": "and a month"
+  },
+  {
+   "type": "victory",
+   "at": "The emus won",
+   "won": "won"
+  }
+ ]
+}

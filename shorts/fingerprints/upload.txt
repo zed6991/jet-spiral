@@ -1,0 +1,11 @@
+Title: Fingerprints Aren't for Grip 👆 #shorts
+
+Description:
+Fingerprints don't make you grip smooth things better. In 2009 Peter Warman and Roland Ennos (University of Manchester) found the ridges cut the skin's contact area with smooth Perspex by about a third, lowering friction. The same year a Paris team (Scheibert et al., Science) built a fingertip-sized sensor: with fingerprint-like ridges, sliding over a texture produced vibrations up to ~100x stronger, concentrated in the range our Pacinian touch receptors detect best. So fingerprints may work as tiny amplifiers for touch (shown with a sensor, not measured inside a human finger).
+
+Motion graphics animated in code. AI-generated narration.
+#fingerprints #science #touch #biology #shorts
+
+Facts (checked 31 Oct 2026):
+- Warman & Ennos, Journal of Experimental Biology 212 (2009): [EurekAlert](https://www.eurekalert.org/news-releases/527366), [ScienceDaily](https://www.sciencedaily.com/releases/2009/06/090612092729.htm)
+- Scheibert, Leurent, Prevost & Debrégeas, Science 323 (2009): [arXiv](https://arxiv.org/abs/0911.4885), [Discover](https://discovermagazine.com/technology/fingerprints-are-tuned-to-amplify-vibrations-and-send-info-to-the-brain), [Mental Floss](https://www.mentalfloss.com/science/body/why-do-we-have-fingerprints)

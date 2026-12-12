@@ -1,0 +1,501 @@
+{
+ "text": " Your toilet doesn't push anything away. It sucks it away. Hidden behind the bowl is a curvy pipe, shaped like a hump. When you flush, the tank dumps its water in all at once. The water climbs up and over the hump... and falls down the other side. Now that falling water pulls everything behind it, like a giant slurp through a straw. That's a siphon. Then air gets in. Gurgle. And it stops. The water left in the bowl isn't a mistake. It's a plug that keeps the sewer smell out. So every flush is one big slurp.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "word": "toilet",
+   "start": 0.18,
+   "end": 0.54
+  },
+  {
+   "word": "doesn't",
+   "start": 0.54,
+   "end": 0.98
+  },
+  {
+   "word": "push",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "word": "anything",
+   "start": 1.14,
+   "end": 1.4
+  },
+  {
+   "word": "away.",
+   "start": 1.4,
+   "end": 2.3
+  },
+  {
+   "word": "It",
+   "start": 2.48,
+   "end": 2.5
+  },
+  {
+   "word": "sucks",
+   "start": 2.5,
+   "end": 2.84
+  },
+  {
+   "word": "it",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "word": "away.",
+   "start": 3.14,
+   "end": 3.84
+  },
+  {
+   "word": "Hidden",
+   "start": 3.84,
+   "end": 3.9
+  },
+  {
+   "word": "behind",
+   "start": 3.9,
+   "end": 4.16
+  },
+  {
+   "word": "the",
+   "start": 4.16,
+   "end": 4.34
+  },
+  {
+   "word": "bowl",
+   "start": 4.34,
+   "end": 4.5
+  },
+  {
+   "word": "is",
+   "start": 4.5,
+   "end": 4.7
+  },
+  {
+   "word": "a",
+   "start": 4.7,
+   "end": 4.8
+  },
+  {
+   "word": "curvy",
+   "start": 4.8,
+   "end": 5.06
+  },
+  {
+   "word": "pipe,",
+   "start": 5.06,
+   "end": 5.44
+  },
+  {
+   "word": "shaped",
+   "start": 5.64,
+   "end": 5.72
+  },
+  {
+   "word": "like",
+   "start": 5.72,
+   "end": 5.96
+  },
+  {
+   "word": "a",
+   "start": 5.96,
+   "end": 6.1
+  },
+  {
+   "word": "hump.",
+   "start": 6.1,
+   "end": 6.32
+  },
+  {
+   "word": "When",
+   "start": 6.66,
+   "end": 6.72
+  },
+  {
+   "word": "you",
+   "start": 6.72,
+   "end": 6.84
+  },
+  {
+   "word": "flush,",
+   "start": 6.84,
+   "end": 7.14
+  },
+  {
+   "word": "the",
+   "start": 7.24,
+   "end": 7.32
+  },
+  {
+   "word": "tank",
+   "start": 7.4,
+   "end": 7.52
+  },
+  {
+   "word": "dumps",
+   "start": 7.52,
+   "end": 7.78
+  },
+  {
+   "word": "its",
+   "start": 7.78,
+   "end": 7.94
+  },
+  {
+   "word": "water",
+   "start": 7.94,
+   "end": 8.18
+  },
+  {
+   "word": "in",
+   "start": 8.18,
+   "end": 8.4
+  },
+  {
+   "word": "all",
+   "start": 8.4,
+   "end": 8.64
+  },
+  {
+   "word": "at",
+   "start": 8.64,
+   "end": 8.82
+  },
+  {
+   "word": "once.",
+   "start": 8.82,
+   "end": 9.08
+  },
+  {
+   "word": "The",
+   "start": 9.44,
+   "end": 9.52
+  },
+  {
+   "word": "water",
+   "start": 9.52,
+   "end": 9.7
+  },
+  {
+   "word": "climbs",
+   "start": 9.7,
+   "end": 10.02
+  },
+  {
+   "word": "up",
+   "start": 10.02,
+   "end": 10.38
+  },
+  {
+   "word": "and",
+   "start": 10.38,
+   "end": 10.52
+  },
+  {
+   "word": "over",
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "word": "the",
+   "start": 10.66,
+   "end": 10.84
+  },
+  {
+   "word": "hump...",
+   "start": 10.84,
+   "end": 11.12
+  },
+  {
+   "word": "and",
+   "start": 11.28,
+   "end": 11.74
+  },
+  {
+   "word": "falls",
+   "start": 11.9,
+   "end": 12.0
+  },
+  {
+   "word": "down",
+   "start": 12.0,
+   "end": 12.42
+  },
+  {
+   "word": "the",
+   "start": 12.42,
+   "end": 12.62
+  },
+  {
+   "word": "other",
+   "start": 12.62,
+   "end": 12.78
+  },
+  {
+   "word": "side.",
+   "start": 12.78,
+   "end": 13.28
+  },
+  {
+   "word": "Now",
+   "start": 13.58,
+   "end": 13.7
+  },
+  {
+   "word": "that",
+   "start": 13.7,
+   "end": 13.84
+  },
+  {
+   "word": "falling",
+   "start": 13.84,
+   "end": 14.16
+  },
+  {
+   "word": "water",
+   "start": 14.16,
+   "end": 14.58
+  },
+  {
+   "word": "pulls",
+   "start": 14.58,
+   "end": 14.9
+  },
+  {
+   "word": "everything",
+   "start": 14.9,
+   "end": 15.26
+  },
+  {
+   "word": "behind",
+   "start": 15.26,
+   "end": 15.7
+  },
+  {
+   "word": "it,",
+   "start": 15.7,
+   "end": 16.04
+  },
+  {
+   "word": "like",
+   "start": 16.24,
+   "end": 16.34
+  },
+  {
+   "word": "a",
+   "start": 16.34,
+   "end": 16.46
+  },
+  {
+   "word": "giant",
+   "start": 16.46,
+   "end": 16.78
+  },
+  {
+   "word": "slurp",
+   "start": 16.78,
+   "end": 17.36
+  },
+  {
+   "word": "through",
+   "start": 17.4,
+   "end": 17.5
+  },
+  {
+   "word": "a",
+   "start": 17.5,
+   "end": 17.64
+  },
+  {
+   "word": "straw.",
+   "start": 17.64,
+   "end": 17.99
+  },
+  {
+   "word": "That's",
+   "start": 18.58,
+   "end": 18.8
+  },
+  {
+   "word": "a",
+   "start": 18.8,
+   "end": 18.86
+  },
+  {
+   "word": "siphon.",
+   "start": 18.86,
+   "end": 19.41
+  },
+  {
+   "word": "Then",
+   "start": 19.72,
+   "end": 19.8
+  },
+  {
+   "word": "air",
+   "start": 19.8,
+   "end": 20.0
+  },
+  {
+   "word": "gets",
+   "start": 20.0,
+   "end": 20.32
+  },
+  {
+   "word": "in.",
+   "start": 20.42,
+   "end": 20.92
+  },
+  {
+   "word": "Gurgle.",
+   "start": 20.92,
+   "end": 21.5
+  },
+  {
+   "word": "And",
+   "start": 21.5,
+   "end": 21.7
+  },
+  {
+   "word": "it",
+   "start": 21.7,
+   "end": 22.0
+  },
+  {
+   "word": "stops.",
+   "start": 22.0,
+   "end": 22.75
+  },
+  {
+   "word": "The",
+   "start": 23.02,
+   "end": 23.02
+  },
+  {
+   "word": "water",
+   "start": 23.02,
+   "end": 23.2
+  },
+  {
+   "word": "left",
+   "start": 23.2,
+   "end": 23.48
+  },
+  {
+   "word": "in",
+   "start": 23.48,
+   "end": 23.66
+  },
+  {
+   "word": "the",
+   "start": 23.66,
+   "end": 23.72
+  },
+  {
+   "word": "bowl",
+   "start": 23.72,
+   "end": 23.96
+  },
+  {
+   "word": "isn't",
+   "start": 23.96,
+   "end": 24.56
+  },
+  {
+   "word": "a",
+   "start": 24.56,
+   "end": 24.64
+  },
+  {
+   "word": "mistake.",
+   "start": 24.64,
+   "end": 24.84
+  },
+  {
+   "word": "It's",
+   "start": 25.5,
+   "end": 25.52
+  },
+  {
+   "word": "a",
+   "start": 25.54,
+   "end": 25.64
+  },
+  {
+   "word": "plug",
+   "start": 25.64,
+   "end": 25.88
+  },
+  {
+   "word": "that",
+   "start": 25.88,
+   "end": 26.14
+  },
+  {
+   "word": "keeps",
+   "start": 26.26,
+   "end": 26.36
+  },
+  {
+   "word": "the",
+   "start": 26.36,
+   "end": 26.6
+  },
+  {
+   "word": "sewer",
+   "start": 26.74,
+   "end": 26.84
+  },
+  {
+   "word": "smell",
+   "start": 26.84,
+   "end": 27.18
+  },
+  {
+   "word": "out.",
+   "start": 27.18,
+   "end": 27.54
+  },
+  {
+   "word": "So",
+   "start": 27.84,
+   "end": 28.02
+  },
+  {
+   "word": "every",
+   "start": 28.2,
+   "end": 28.4
+  },
+  {
+   "word": "flush",
+   "start": 28.4,
+   "end": 28.78
+  },
+  {
+   "word": "is",
+   "start": 28.78,
+   "end": 29.36
+  },
+  {
+   "word": "one",
+   "start": 29.6,
+   "end": 29.72
+  },
+  {
+   "word": "big",
+   "start": 30.85,
+   "end": 30.85
+  },
+  {
+   "word": "slurp.",
+   "start": 30.85,
+   "end": 30.85
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

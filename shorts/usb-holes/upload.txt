@@ -1,0 +1,17 @@
+Title: Why USB Plugs Have Two Square Holes 🔌 #shorts
+Category: 27
+
+Description:
+The square holes in a USB-A plug give the port something to hold. Small metal springs in the port ride over the plug's shell as you push it in, then drop into the holes with a light snap. That adds resistance so the plug doesn't slip out easily, but a pull still frees it. Standard USB-A plugs have a pair of holes on the top and a pair underneath.
+
+The parts also connect in order. The metal shell touches first and helps carry away static electricity. The power and ground pins connect next. The data pins sit further back, so they connect last, and that order reverses when you unplug.
+
+The plug, port and laptop shown are generic designs, and sizes and movement are simplified.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#usb #tech #howitworks #computers #shorts
+
+Sources (checked 8 Dec 2026):
+- US Patent 8529283 (describes the standard retention prongs, detents and square holes): https://patents.google.com/patent/US8529283B1/en
+- Wikipedia, USB hardware (shell contacts first, data pins recessed): https://en.wikipedia.org/wiki/USB_hardware
+- SlashGear, What Are The 2 Square Holes In USB Connectors For?: https://www.slashgear.com/1859219/usb-connectors-square-holes-purpose-explained

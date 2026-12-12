@@ -1,0 +1,15 @@
+Title: Your Tape Measure Isn't Broken. It's Meant to Wiggle 📏 #shorts
+Category: 27
+
+Description:
+The metal tip on a tape measure is loose on purpose. It slides by the same distance as its own thickness. Hook it over a board and pull, and it slides out, so the measurement starts at the inside of the hook. Push it against a wall and it slides in, so the measurement starts at the outside. That way both readings start at a true zero. The small slot in the tip can catch the head of a nail, so you can measure without a helper.
+
+The hook is usually about 1/16 inch thick (roughly 1.6 mm), but this varies by tape. Not every tape has a nail slot. The tape measure shown is a generic design, not a real product.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#tapemeasure #diy #tools #howitworks #shorts
+
+Sources (checked 8 Dec 2026):
+- Stanley, US Patent 4930227, Coilable tape rule with improved end hook (slides by its own thickness, rivets in slots, nail aperture): https://patents.google.com/patent/US4930227A/en
+- Mental Floss, Why Are the Ends of Measuring Tapes So Loose? (about 1/16 inch): https://www.mentalfloss.com/culture/design/why-are-ends-of-measuring-tapes-loose
+- SlashGear, What Is The Hole At The End Of A Tape Measure For?: https://www.slashgear.com/1809050/tape-measure-hole-end-function/

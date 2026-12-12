@@ -1,0 +1,13 @@
+Title: What If Humans Were Twice as Tall? 📏 #shorts
+Category: 27
+
+Description:
+Double a human's height (same shape) and you get the square-cube law: weight grows with volume, 2×2×2 = 8 times heavier, but bone strength grows with cross-section area, only 2×2 = 4 times stronger. So every bone carries about twice the stress. A trip drops your head from twice the height with eight times the mass behind it. Your heart has to push blood twice as high to reach your brain, and energy needs scale roughly with mass to the 3/4 power (Kleiber's law): 8^0.75 ≈ 4.8, about five times the food. The tallest person on record, Robert Wadlow (2.72 m / 8 ft 11 in), needed leg braces to walk.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#whatif #science #physics #biology #giant #shorts
+
+Sources (checked 1 Nov 2026):
+- J.B.S. Haldane, "On Being the Right Size" (1926): https://www.marxists.org/archive/haldane/works/1920s/right-size.htm
+- Kleiber's law (metabolic scaling): https://en.wikipedia.org/wiki/Kleiber%27s_law
+- Guinness World Records, Robert Wadlow: https://www.guinnessworldrecords.com/news/2023/2/robert-wadlow-tallest-man-ever

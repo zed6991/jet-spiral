@@ -1,0 +1,125 @@
+{
+ "style": "mograph",
+ "title": "What's Happening in the World Right Now",
+ "voice": "Charon",
+ "tempo": 1.06,
+ "tail": 2.4,
+ "direction": "Narrate like a sharp, modern world-news explainer on YouTube Shorts: confident, clear, urgent but calm, a trusted anchor talking to a smart teenager. Fast and punchy. Hit the numbers ('One.', 'Two.', 'Three.', 'Four.') like chapter beats with a tiny pause after each. Only short beats at the ellipses. Deliver the last line slower, with weight.",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -19,
+  "drop": "One. The",
+  "prompt": "Instrumental only, no vocals. About 60 seconds. Modern premium news-briefing underscore: tight pulsing synth bass, ticking hi-hats, cinematic hybrid percussion, glassy arpeggios, subtle orchestral tension strings, 122 BPM, urgent and sleek like a high-end documentary title sequence. A short tense intro, a clean drop around 4 seconds, steady driving momentum with small accent hits every 8 bars, and a big final low boom hit near the end followed by a soft ringing tail."
+ },
+ "keywords": [
+  "Hormuz",
+  "fifth",
+  "oil",
+  "hundred",
+  "third",
+  "ten",
+  "thousand",
+  "crashed",
+  "million",
+  "Twenty-three",
+  "Iraq",
+  "four-day",
+  "fourth",
+  "Russia's",
+  "strait",
+  "fuel"
+ ],
+ "scenes": [
+  {
+   "type": "wHook",
+   "at": "start",
+   "world": "world",
+   "right": "right now",
+   "minute": "in under"
+  },
+  {
+   "type": "wChapter",
+   "at": "One. The",
+   "num": "01",
+   "title": "THE STRAIT"
+  },
+  {
+   "type": "wHormuz",
+   "at": "The Strait",
+   "name": "Hormuz",
+   "narrow": "narrow",
+   "fifth": "fifth",
+   "iran": "Iran,",
+   "months": "eight months",
+   "america": "America,",
+   "shut": "shut it"
+  },
+  {
+   "type": "wOil",
+   "at": "That's why",
+   "over": "over a",
+   "hundred": "hundred dollars",
+   "barrel": "barrel"
+  },
+  {
+   "type": "wChapter",
+   "at": "Two.",
+   "num": "02",
+   "title": "THE BUILD-UP"
+  },
+  {
+   "type": "wCarrier",
+   "at": "America is",
+   "third": "third",
+   "ten": "ten thousand",
+   "sailors": "sailors"
+  },
+  {
+   "type": "wRial",
+   "at": "Meanwhile",
+   "crashed": "crashed",
+   "dollar": "One dollar",
+   "million": "million rials",
+   "rials": "rials"
+  },
+  {
+   "type": "wChapter",
+   "at": "Three.",
+   "num": "03",
+   "title": "IRAQ"
+  },
+  {
+   "type": "wIraq",
+   "at": "Twenty-three",
+   "years": "years",
+   "invasion": "invasion",
+   "last": "the last",
+   "left": "left Iraq",
+   "holiday": "four-day"
+  },
+  {
+   "type": "wChapter",
+   "at": "Four.",
+   "num": "04",
+   "title": "RUSSIA"
+  },
+  {
+   "type": "wRussia",
+   "at": "Russia's",
+   "growing": "growing",
+   "fourth": "fourth order",
+   "million": "one and a half million",
+   "soldiers": "soldiers"
+  },
+  {
+   "type": "wOutro",
+   "at": "So keep",
+   "strait": "tiny strait",
+   "fuel": "fuel tank"
+  }
+ ],
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.5
+ }
+}

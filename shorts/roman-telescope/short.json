@@ -1,0 +1,68 @@
+{
+ "title": "NASA's New Telescope Roman",
+ "voice": "Charon",
+ "tempo": 1.05,
+ "direction": "Narrate this YouTube Short like a top-tier science explainer channel: bright, curious and energetic, with a warm confident voice and a hint of a smile. Punchy and fast-paced, crisp and clear, landing each number with emphasis. Only short beats at the ellipses.",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -16,
+  "drop": "so why",
+  "prompt": "Instrumental only, no vocals. About 40 seconds. Awe-inspiring modern space documentary underscore: warm analog synth pads, glassy piano plucks, slow deep sub pulse, light percussion, 100 BPM, wonder and scale. Soft airy intro, a gentle lift around 10 seconds, a big cinematic swell near the end, clean final hit."
+ },
+ "style": "cinema3d",
+ "kit": "roman",
+ "scenes": [
+  {
+   "type": "mirror",
+   "at": "start",
+   "same": "Same",
+   "size": "mirror"
+  },
+  {
+   "type": "hero",
+   "at": "why-0.2"
+  },
+  {
+   "type": "sky",
+   "at": "sees-0.25",
+   "straw": "straw",
+   "roman": "Roman",
+   "hundred": "hundred",
+   "window": "window"
+  },
+  {
+   "type": "pixels",
+   "at": "Inside",
+   "sensors": "eighteen",
+   "mp": "three",
+   "mpEnd": "pixels",
+   "fast": "thousand"
+  },
+  {
+   "type": "orbit",
+   "at": "launched",
+   "miles": "miles",
+   "tb": "terabytes"
+  },
+  {
+   "type": "dark",
+   "at": "mission-0.1",
+   "dark": "Dark",
+   "expand": "expand"
+  },
+  {
+   "type": "finale",
+   "at": "pictures-0.15",
+   "date": "early"
+  },
+  {
+   "type": "callback",
+   "at": "Same#2-0.1",
+   "whole": "whole"
+  }
+ ],
+ "motionBlur": {
+  "samples": 6,
+  "shutter": 0.5
+ }
+}

@@ -1,0 +1,424 @@
+{
+ "duration": 36.56,
+ "endHit": 34.76,
+ "drop": null,
+ "events": [
+  {
+   "kind": "hum",
+   "t": 0.1,
+   "gain": -6
+  },
+  {
+   "kind": "wave",
+   "t": 3.6
+  },
+  {
+   "kind": "silence",
+   "t": 2.25
+  },
+  {
+   "kind": "wave",
+   "t": 5.19
+  },
+  {
+   "kind": "blip",
+   "t": 6.926
+  },
+  {
+   "kind": "blip",
+   "t": 7.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.89
+  },
+  {
+   "kind": "chip",
+   "t": 8.49
+  },
+  {
+   "kind": "hum",
+   "t": 9.93,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.05
+  },
+  {
+   "kind": "chip",
+   "t": 12.09
+  },
+  {
+   "kind": "wave",
+   "t": 12.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.57
+  },
+  {
+   "kind": "blip",
+   "t": 15.27
+  },
+  {
+   "kind": "blip",
+   "t": 16.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.47
+  },
+  {
+   "kind": "wave",
+   "t": 17.93
+  },
+  {
+   "kind": "blip",
+   "t": 19.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.29
+  },
+  {
+   "kind": "wave",
+   "t": 20.71
+  },
+  {
+   "kind": "silence",
+   "t": 22.178
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.31
+  },
+  {
+   "kind": "blip",
+   "t": 23.311
+  },
+  {
+   "kind": "stamp",
+   "t": 24.59
+  },
+  {
+   "kind": "stamp",
+   "t": 22.811
+  },
+  {
+   "kind": "hum",
+   "t": 25.69,
+   "gain": -4
+  },
+  {
+   "kind": "ding",
+   "t": 26.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.39
+  },
+  {
+   "kind": "voice",
+   "t": 28.911
+  },
+  {
+   "kind": "stamp",
+   "t": 30.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.611
+  },
+  {
+   "kind": "blip",
+   "t": 32.99
+  },
+  {
+   "kind": "silence",
+   "t": 34.27
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.79
+  },
+  {
+   "kind": "endhit",
+   "t": 34.76
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.090000000000001,
+  "finaleAt": 34.76
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.63,
+   "text": "How can"
+  },
+  {
+   "s": 0.63,
+   "e": 1.13,
+   "text": "headphones"
+  },
+  {
+   "s": 1.13,
+   "e": 2.15,
+   "text": "make noise"
+  },
+  {
+   "s": 2.15,
+   "e": 3.6,
+   "text": "disappear, by"
+  },
+  {
+   "s": 3.6,
+   "e": 4.25,
+   "text": "adding more"
+  },
+  {
+   "s": 4.25,
+   "e": 5.19,
+   "text": "sound?"
+  },
+  {
+   "s": 5.19,
+   "e": 5.81,
+   "text": "Sound is a"
+  },
+  {
+   "s": 5.81,
+   "e": 6.41,
+   "text": "wave in the"
+  },
+  {
+   "s": 6.41,
+   "e": 7.23,
+   "text": "air, pushing"
+  },
+  {
+   "s": 7.23,
+   "e": 8.35,
+   "text": "and pulling."
+  },
+  {
+   "s": 8.35,
+   "e": 9.37,
+   "text": "Tiny microphones on"
+  },
+  {
+   "s": 9.37,
+   "e": 9.93,
+   "text": "the outside"
+  },
+  {
+   "s": 9.93,
+   "e": 10.83,
+   "text": "listen to the"
+  },
+  {
+   "s": 10.83,
+   "e": 11.33,
+   "text": "noise around"
+  },
+  {
+   "s": 11.33,
+   "e": 11.87,
+   "text": "you."
+  },
+  {
+   "s": 11.87,
+   "e": 12.95,
+   "text": "A chip flips"
+  },
+  {
+   "s": 12.95,
+   "e": 14.01,
+   "text": "that wave"
+  },
+  {
+   "s": 14.01,
+   "e": 15.05,
+   "text": "upside down. Where the"
+  },
+  {
+   "s": 15.05,
+   "e": 16.103,
+   "text": "noise pushes,"
+  },
+  {
+   "s": 16.103,
+   "e": 16.81,
+   "text": "the new sound"
+  },
+  {
+   "s": 16.81,
+   "e": 17.59,
+   "text": "pulls."
+  },
+  {
+   "s": 17.59,
+   "e": 17.93,
+   "text": "The speaker"
+  },
+  {
+   "s": 17.93,
+   "e": 18.81,
+   "text": "plays this"
+  },
+  {
+   "s": 18.81,
+   "e": 19.39,
+   "text": "flipped wave"
+  },
+  {
+   "s": 19.39,
+   "e": 20.52,
+   "text": "into your ear."
+  },
+  {
+   "s": 20.61,
+   "e": 21.01,
+   "text": "When the two"
+  },
+  {
+   "s": 21.01,
+   "e": 21.928,
+   "text": "waves meet,"
+  },
+  {
+   "s": 21.928,
+   "e": 22.43,
+   "text": "they cancel"
+  },
+  {
+   "s": 22.43,
+   "e": 23.061,
+   "text": "out."
+  },
+  {
+   "s": 23.061,
+   "e": 23.99,
+   "text": "Push plus pull"
+  },
+  {
+   "s": 23.99,
+   "e": 24.59,
+   "text": "equals"
+  },
+  {
+   "s": 24.59,
+   "e": 25.439999999999998,
+   "text": "nothing."
+  },
+  {
+   "s": 25.69,
+   "e": 26.29,
+   "text": "It works best"
+  },
+  {
+   "s": 26.29,
+   "e": 27.03,
+   "text": "on steady"
+  },
+  {
+   "s": 27.03,
+   "e": 28.13,
+   "text": "hums, like a"
+  },
+  {
+   "s": 28.13,
+   "e": 28.911,
+   "text": "plane engine."
+  },
+  {
+   "s": 28.911,
+   "e": 29.75,
+   "text": "Sudden sounds,"
+  },
+  {
+   "s": 29.75,
+   "e": 30.6,
+   "text": "like voices,"
+  },
+  {
+   "s": 30.6,
+   "e": 31.41,
+   "text": "are harder to"
+  },
+  {
+   "s": 31.41,
+   "e": 32.02,
+   "text": "catch."
+  },
+  {
+   "s": 32.09,
+   "e": 32.99,
+   "text": "So the soft"
+  },
+  {
+   "s": 32.99,
+   "e": 33.57,
+   "text": "cushions block"
+  },
+  {
+   "s": 33.57,
+   "e": 34.41,
+   "text": "those the old"
+  },
+  {
+   "s": 34.41,
+   "e": 35.21,
+   "text": "way."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   5.090000000000001,
+   5.490000000000001
+  ],
+  [
+   8.25,
+   8.65
+  ],
+  [
+   11.77,
+   12.17
+  ],
+  [
+   14.67,
+   15.07
+  ],
+  [
+   17.49,
+   17.889999999999997
+  ],
+  [
+   20.509999999999998,
+   20.909999999999997
+  ],
+  [
+   23.011,
+   23.410999999999998
+  ],
+  [
+   25.59,
+   25.99
+  ],
+  [
+   28.811,
+   29.211
+  ],
+  [
+   31.990000000000002,
+   32.39
+  ]
+ ]
+}

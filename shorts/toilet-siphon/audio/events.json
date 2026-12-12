@@ -1,0 +1,450 @@
+{
+ "duration": 33.03,
+ "endHit": 31.23,
+ "drop": 12.05,
+ "events": [
+  {
+   "kind": "handleS",
+   "t": 0.05,
+   "gain": -10
+  },
+  {
+   "kind": "flushS",
+   "t": 0.15,
+   "gain": -6,
+   "dur": 2.6
+  },
+  {
+   "kind": "gurgleS",
+   "t": 2.45,
+   "gain": -10
+  },
+  {
+   "kind": "quack",
+   "t": 1.05,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 2.775,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 3.72
+  },
+  {
+   "kind": "pin",
+   "t": 3.94
+  },
+  {
+   "kind": "riser",
+   "t": 4.75,
+   "gain": -16,
+   "dur": 1
+  },
+  {
+   "kind": "pin",
+   "t": 6.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.56
+  },
+  {
+   "kind": "handleS",
+   "t": 6.94,
+   "gain": -8
+  },
+  {
+   "kind": "flushS",
+   "t": 7.57,
+   "gain": -6,
+   "dur": 3.5
+  },
+  {
+   "kind": "riser",
+   "t": 9.85,
+   "gain": -14,
+   "dur": 1.2
+  },
+  {
+   "kind": "splashS",
+   "t": 12.05,
+   "gain": -8
+  },
+  {
+   "kind": "quack",
+   "t": 6.81,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.48
+  },
+  {
+   "kind": "roar",
+   "t": 13.63,
+   "gain": -8,
+   "dur": 6.139999999999999
+  },
+  {
+   "kind": "slurpS",
+   "t": 16.83,
+   "gain": -4
+  },
+  {
+   "kind": "quack",
+   "t": 14.93,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 19.01,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.62
+  },
+  {
+   "kind": "gurgleS",
+   "t": 20.15,
+   "gain": -4
+  },
+  {
+   "kind": "stamp",
+   "t": 22.15,
+   "gain": -12
+  },
+  {
+   "kind": "refill",
+   "t": 22.45,
+   "gain": -14,
+   "dur": 2.5
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.904
+  },
+  {
+   "kind": "pin",
+   "t": 24.69
+  },
+  {
+   "kind": "pin",
+   "t": 25.79
+  },
+  {
+   "kind": "stinkS",
+   "t": 26.69,
+   "gain": -10
+  },
+  {
+   "kind": "bonk",
+   "t": 27.39,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.74
+  },
+  {
+   "kind": "fallS",
+   "t": 27.94,
+   "gain": -12
+  },
+  {
+   "kind": "splashS",
+   "t": 28.34,
+   "gain": -8
+  },
+  {
+   "kind": "quack",
+   "t": 28.59,
+   "gain": -8
+  },
+  {
+   "kind": "slurpS",
+   "t": 30.25,
+   "gain": -6
+  },
+  {
+   "kind": "endhit",
+   "t": 31.23
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.84,
+  "finaleAt": 31.23
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.69,
+   "text": "Your toilet"
+  },
+  {
+   "s": 0.69,
+   "e": 1.29,
+   "text": "doesn't push"
+  },
+  {
+   "s": 1.29,
+   "e": 2.559,
+   "text": "anything away."
+  },
+  {
+   "s": 2.559,
+   "e": 3.29,
+   "text": "It sucks it"
+  },
+  {
+   "s": 3.29,
+   "e": 3.94,
+   "text": "away."
+  },
+  {
+   "s": 3.94,
+   "e": 4.31,
+   "text": "Hidden behind"
+  },
+  {
+   "s": 4.31,
+   "e": 4.85,
+   "text": "the bowl is"
+  },
+  {
+   "s": 4.85,
+   "e": 5.79,
+   "text": "a curvy pipe,"
+  },
+  {
+   "s": 5.79,
+   "e": 6.25,
+   "text": "shaped like a"
+  },
+  {
+   "s": 6.25,
+   "e": 6.81,
+   "text": "hump."
+  },
+  {
+   "s": 6.81,
+   "e": 6.99,
+   "text": "When you"
+  },
+  {
+   "s": 6.99,
+   "e": 7.55,
+   "text": "flush, the"
+  },
+  {
+   "s": 7.55,
+   "e": 8.09,
+   "text": "tank dumps its"
+  },
+  {
+   "s": 8.09,
+   "e": 8.79,
+   "text": "water in all"
+  },
+  {
+   "s": 8.79,
+   "e": 9.59,
+   "text": "at once."
+  },
+  {
+   "s": 9.59,
+   "e": 9.85,
+   "text": "The water"
+  },
+  {
+   "s": 9.85,
+   "e": 10.67,
+   "text": "climbs up and"
+  },
+  {
+   "s": 10.67,
+   "e": 10.99,
+   "text": "over the"
+  },
+  {
+   "s": 10.99,
+   "e": 11.43,
+   "text": "hump..."
+  },
+  {
+   "s": 11.43,
+   "e": 12.57,
+   "text": "and falls down"
+  },
+  {
+   "s": 12.57,
+   "e": 12.93,
+   "text": "the other"
+  },
+  {
+   "s": 12.93,
+   "e": 13.73,
+   "text": "side."
+  },
+  {
+   "s": 13.73,
+   "e": 13.99,
+   "text": "Now that"
+  },
+  {
+   "s": 13.99,
+   "e": 14.73,
+   "text": "falling water"
+  },
+  {
+   "s": 14.73,
+   "e": 15.05,
+   "text": "pulls"
+  },
+  {
+   "s": 15.05,
+   "e": 15.41,
+   "text": "everything"
+  },
+  {
+   "s": 15.41,
+   "e": 16.39,
+   "text": "behind it,"
+  },
+  {
+   "s": 16.39,
+   "e": 16.93,
+   "text": "like a giant"
+  },
+  {
+   "s": 16.93,
+   "e": 17.65,
+   "text": "slurp through"
+  },
+  {
+   "s": 17.65,
+   "e": 18.59,
+   "text": "a straw."
+  },
+  {
+   "s": 18.73,
+   "e": 19.01,
+   "text": "That's a"
+  },
+  {
+   "s": 19.01,
+   "e": 19.87,
+   "text": "siphon."
+  },
+  {
+   "s": 19.87,
+   "e": 20.57,
+   "text": "Then air gets"
+  },
+  {
+   "s": 20.57,
+   "e": 21.07,
+   "text": "in."
+  },
+  {
+   "s": 21.07,
+   "e": 21.65,
+   "text": "Gurgle."
+  },
+  {
+   "s": 21.65,
+   "e": 23.154,
+   "text": "And it stops."
+  },
+  {
+   "s": 23.154,
+   "e": 23.63,
+   "text": "The water left"
+  },
+  {
+   "s": 23.63,
+   "e": 24.11,
+   "text": "in the bowl"
+  },
+  {
+   "s": 24.11,
+   "e": 24.79,
+   "text": "isn't a"
+  },
+  {
+   "s": 24.79,
+   "e": 25.439999999999998,
+   "text": "mistake."
+  },
+  {
+   "s": 25.621,
+   "e": 26.03,
+   "text": "It's a plug"
+  },
+  {
+   "s": 26.03,
+   "e": 26.89,
+   "text": "that keeps the"
+  },
+  {
+   "s": 26.89,
+   "e": 27.33,
+   "text": "sewer smell"
+  },
+  {
+   "s": 27.33,
+   "e": 27.99,
+   "text": "out."
+  },
+  {
+   "s": 27.99,
+   "e": 29.43,
+   "text": "So every flush"
+  },
+  {
+   "s": 29.43,
+   "e": 30.25,
+   "text": "is one big"
+  },
+  {
+   "s": 30.25,
+   "e": 31.68,
+   "text": "slurp."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.84,
+   4.24
+  ],
+  [
+   6.71,
+   7.11
+  ],
+  [
+   13.63,
+   14.030000000000001
+  ],
+  [
+   19.77,
+   20.169999999999998
+  ],
+  [
+   23.054,
+   23.453999999999997
+  ],
+  [
+   27.889999999999997,
+   28.289999999999996
+  ]
+ ]
+}

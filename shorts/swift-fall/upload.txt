@@ -1,0 +1,12 @@
+Title: Why NASA's Telescope Fell Out of the Sky 🛰️ #shorts
+Category: 27
+
+Description:
+NASA's Swift observatory spent 22 years studying gamma-ray bursts (exploding stars). Even in low orbit there is a thin trace of atmosphere, and its drag slowly robbed Swift of speed until it sank. Swift stopped operating on 20 October 2026 and re-entered over Sumatra on 4 November 2026, at about 22 times the speed of sound. Re-entry heat comes mostly from air compressed in the shock wave in front of the spacecraft, not from friction. NASA expected most of the ~1,450 kg spacecraft to burn up.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#nasa #space #swift #satellite #shorts
+
+Sources (checked 8 Nov 2026):
+- Live Science, "Swift has fallen: NASA's 22-year-old space telescope burns up over Sumatra": https://www.livescience.com/space/astronomy/swift-has-fallen-nasas-22-year-old-space-telescope-burns-up-over-sumatra
+- Reuters via The Star, "NASA's 22-year-old Swift satellite telescope falls from orbit in fiery finale": https://www.thestar.com.my/news/world/2026/11/05/nasa039s-22-year-old-swift-satellite-telescope-falls-from-orbit-in-fiery-finale

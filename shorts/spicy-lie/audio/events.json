@@ -1,0 +1,520 @@
+{
+ "duration": 36.63,
+ "endHit": 34.83,
+ "drop": 13.65,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.31
+  },
+  {
+   "kind": "flame",
+   "t": 0.69,
+   "gain": -4
+  },
+  {
+   "kind": "slap",
+   "t": 1.09
+  },
+  {
+   "kind": "stamp",
+   "t": 1.55
+  },
+  {
+   "kind": "slap",
+   "t": 2.3
+  },
+  {
+   "kind": "sly",
+   "t": 2.53
+  },
+  {
+   "kind": "pop",
+   "t": 2.63
+  },
+  {
+   "kind": "stamp",
+   "t": 2.75
+  },
+  {
+   "kind": "slap",
+   "t": 3.827
+  },
+  {
+   "kind": "pop",
+   "t": 4.91,
+   "gain": -6
+  },
+  {
+   "kind": "pop",
+   "t": 4.98,
+   "gain": -6
+  },
+  {
+   "kind": "pop",
+   "t": 5.05,
+   "gain": -6
+  },
+  {
+   "kind": "pop",
+   "t": 5.12,
+   "gain": -6
+  },
+  {
+   "kind": "pop",
+   "t": 5.19,
+   "gain": -6
+  },
+  {
+   "kind": "flame",
+   "t": 6.69,
+   "gain": -8
+  },
+  {
+   "kind": "siren",
+   "t": 7.39
+  },
+  {
+   "kind": "rip",
+   "t": 3.565,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 8.32
+  },
+  {
+   "kind": "slap",
+   "t": 10.05
+  },
+  {
+   "kind": "slap",
+   "t": 11.29
+  },
+  {
+   "kind": "sneak",
+   "t": 12.35
+  },
+  {
+   "kind": "keyS",
+   "t": 13.3
+  },
+  {
+   "kind": "clickS",
+   "t": 13.65
+  },
+  {
+   "kind": "siren",
+   "t": 13.75,
+   "gain": -6
+  },
+  {
+   "kind": "rip",
+   "t": 8.22,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 14.429
+  },
+  {
+   "kind": "scream",
+   "t": 14.61
+  },
+  {
+   "kind": "flame",
+   "t": 15.93
+  },
+  {
+   "kind": "slap",
+   "t": 16.55
+  },
+  {
+   "kind": "sizzle",
+   "t": 17.67
+  },
+  {
+   "kind": "buzzer",
+   "t": 18.77
+  },
+  {
+   "kind": "slap",
+   "t": 19.83
+  },
+  {
+   "kind": "splash",
+   "t": 20.13
+  },
+  {
+   "kind": "buzzer",
+   "t": 21.53
+  },
+  {
+   "kind": "slap",
+   "t": 22.439
+  },
+  {
+   "kind": "wave",
+   "t": 22.689
+  },
+  {
+   "kind": "pin",
+   "t": 23.11
+  },
+  {
+   "kind": "rip",
+   "t": 19.73,
+   "gain": -9
+  },
+  {
+   "kind": "stamp",
+   "t": 24.29
+  },
+  {
+   "kind": "chirp",
+   "t": 24.998
+  },
+  {
+   "kind": "pop",
+   "t": 25.248
+  },
+  {
+   "kind": "munch",
+   "t": 28.55
+  },
+  {
+   "kind": "flap",
+   "t": 29.335
+  },
+  {
+   "kind": "popS",
+   "t": 29.835
+  },
+  {
+   "kind": "popS",
+   "t": 30.135
+  },
+  {
+   "kind": "popS",
+   "t": 30.435
+  },
+  {
+   "kind": "rip",
+   "t": 23.677,
+   "gain": -9
+  },
+  {
+   "kind": "flap",
+   "t": 31.27
+  },
+  {
+   "kind": "slap",
+   "t": 33.49
+  },
+  {
+   "kind": "stamp",
+   "t": 34.33
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.17,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 34.83
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.25,
+  "finaleAt": 34.83
+ },
+ "captions": [
+  {
+   "s": 0.31,
+   "e": 1.09,
+   "text": "Spicy food"
+  },
+  {
+   "s": 1.09,
+   "e": 2.35,
+   "text": "isn't hot."
+  },
+  {
+   "s": 2.35,
+   "e": 3.09,
+   "text": "It's lying to"
+  },
+  {
+   "s": 3.09,
+   "e": 3.665,
+   "text": "you."
+  },
+  {
+   "s": 3.665,
+   "e": 4.17,
+   "text": "Your tongue is"
+  },
+  {
+   "s": 4.17,
+   "e": 4.65,
+   "text": "covered in"
+  },
+  {
+   "s": 4.65,
+   "e": 5.43,
+   "text": "tiny alarms"
+  },
+  {
+   "s": 5.43,
+   "e": 6.07,
+   "text": "that go off"
+  },
+  {
+   "s": 6.07,
+   "e": 6.49,
+   "text": "when something"
+  },
+  {
+   "s": 6.49,
+   "e": 7.07,
+   "text": "is hot enough"
+  },
+  {
+   "s": 7.07,
+   "e": 8.2,
+   "text": "to burn you."
+  },
+  {
+   "s": 8.32,
+   "e": 8.81,
+   "text": "Chili peppers"
+  },
+  {
+   "s": 8.81,
+   "e": 9.39,
+   "text": "carry a"
+  },
+  {
+   "s": 9.39,
+   "e": 9.65,
+   "text": "chemical"
+  },
+  {
+   "s": 9.65,
+   "e": 10.05,
+   "text": "called"
+  },
+  {
+   "s": 10.05,
+   "e": 11.213,
+   "text": "capsaicin, and"
+  },
+  {
+   "s": 11.213,
+   "e": 11.79,
+   "text": "it fits that"
+  },
+  {
+   "s": 11.79,
+   "e": 12.65,
+   "text": "alarm like a"
+  },
+  {
+   "s": 12.65,
+   "e": 13.65,
+   "text": "stolen key."
+  },
+  {
+   "s": 13.65,
+   "e": 14.248,
+   "text": "Click."
+  },
+  {
+   "s": 14.248,
+   "e": 14.61,
+   "text": "Your brain"
+  },
+  {
+   "s": 14.61,
+   "e": 15.93,
+   "text": "screams:"
+  },
+  {
+   "s": 15.93,
+   "e": 16.45,
+   "text": "fire!"
+  },
+  {
+   "s": 16.45,
+   "e": 17.29,
+   "text": "You sweat,"
+  },
+  {
+   "s": 17.29,
+   "e": 17.93,
+   "text": "your face goes"
+  },
+  {
+   "s": 17.93,
+   "e": 18.47,
+   "text": "red, but"
+  },
+  {
+   "s": 18.47,
+   "e": 19.01,
+   "text": "nothing is"
+  },
+  {
+   "s": 19.01,
+   "e": 19.83,
+   "text": "burning."
+  },
+  {
+   "s": 19.83,
+   "e": 20.45,
+   "text": "Water won't"
+  },
+  {
+   "s": 20.45,
+   "e": 20.963,
+   "text": "help."
+  },
+  {
+   "s": 20.963,
+   "e": 21.59,
+   "text": "It just slides"
+  },
+  {
+   "s": 21.59,
+   "e": 22.439,
+   "text": "off."
+  },
+  {
+   "s": 22.439,
+   "e": 22.91,
+   "text": "Milk works"
+  },
+  {
+   "s": 22.91,
+   "e": 23.777,
+   "text": "better."
+  },
+  {
+   "s": 23.777,
+   "e": 24.29,
+   "text": "And here's the"
+  },
+  {
+   "s": 24.29,
+   "e": 24.998,
+   "text": "twist."
+  },
+  {
+   "s": 24.998,
+   "e": 25.71,
+   "text": "Birds can't"
+  },
+  {
+   "s": 25.71,
+   "e": 26.25,
+   "text": "feel it at"
+  },
+  {
+   "s": 26.25,
+   "e": 27.184,
+   "text": "all."
+  },
+  {
+   "s": 27.184,
+   "e": 27.49,
+   "text": "The pepper"
+  },
+  {
+   "s": 27.49,
+   "e": 28.55,
+   "text": "wants birds to"
+  },
+  {
+   "s": 28.55,
+   "e": 29.14,
+   "text": "eat it,"
+  },
+  {
+   "s": 29.14,
+   "e": 29.71,
+   "text": "and drop its"
+  },
+  {
+   "s": 29.71,
+   "e": 30.41,
+   "text": "seeds far"
+  },
+  {
+   "s": 30.41,
+   "e": 31.27,
+   "text": "away."
+  },
+  {
+   "s": 31.27,
+   "e": 31.97,
+   "text": "That fire was"
+  },
+  {
+   "s": 31.97,
+   "e": 32.61,
+   "text": "never meant"
+  },
+  {
+   "s": 32.61,
+   "e": 33.39,
+   "text": "for them."
+  },
+  {
+   "s": 33.39,
+   "e": 34.23,
+   "text": "It was meant"
+  },
+  {
+   "s": 34.23,
+   "e": 35.28,
+   "text": "for you."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.34
+  ],
+  [
+   2.25,
+   2.59
+  ],
+  [
+   3.565,
+   3.905
+  ],
+  [
+   8.22,
+   8.56
+  ],
+  [
+   14.148,
+   14.488
+  ],
+  [
+   19.729999999999997,
+   20.069999999999997
+  ],
+  [
+   23.677,
+   24.017
+  ],
+  [
+   31.169999999999998,
+   31.509999999999998
+  ]
+ ]
+}

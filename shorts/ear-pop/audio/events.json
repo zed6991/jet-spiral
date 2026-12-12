@@ -1,0 +1,320 @@
+{
+ "duration": 27.72,
+ "endHit": 25.92,
+ "drop": 17.13,
+ "events": [
+  {
+   "kind": "whoosh",
+   "t": 0.05,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1.49,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 3.29,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 5.13,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 6.21,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.83,
+   "gain": -22
+  },
+  {
+   "kind": "riser",
+   "t": 7.85,
+   "dur": 2.4,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.85,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.23,
+   "gain": -22
+  },
+  {
+   "kind": "pin",
+   "t": 11.97,
+   "gain": -12
+  },
+  {
+   "kind": "riser",
+   "t": 13.41,
+   "dur": 0.7,
+   "gain": -14
+  },
+  {
+   "kind": "whooshDown",
+   "t": 16.23,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 14.33,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 15.49,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.375,
+   "gain": -22
+  },
+  {
+   "kind": "zip",
+   "t": 17.39,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 18.07,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.19,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 22.33,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 22.38,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 23.53,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 18.89,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 19.93,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.93,
+   "gain": -22
+  },
+  {
+   "kind": "stamp",
+   "t": 24.89,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.15,
+   "gain": -22
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 25.92
+ },
+ "captions": [
+  {
+   "s": 0.82,
+   "e": 2.05,
+   "text": "Your ears pop on"
+  },
+  {
+   "s": 2.05,
+   "e": 2.99,
+   "text": "a plane because of"
+  },
+  {
+   "s": 2.99,
+   "e": 4.01,
+   "text": "a tiny secret tube"
+  },
+  {
+   "s": 4.01,
+   "e": 4.84,
+   "text": "in your head."
+  },
+  {
+   "s": 5.03,
+   "e": 5.97,
+   "text": "Behind your eardrum is"
+  },
+  {
+   "s": 5.97,
+   "e": 6.79,
+   "text": "a little pocket of"
+  },
+  {
+   "s": 6.79,
+   "e": 7.43,
+   "text": "air."
+  },
+  {
+   "s": 7.43,
+   "e": 8.899999999999999,
+   "text": "As the plane climbs,"
+  },
+  {
+   "s": 8.915,
+   "e": 9.33,
+   "text": "the air in the"
+  },
+  {
+   "s": 9.33,
+   "e": 10.575,
+   "text": "cabin gets thinner."
+  },
+  {
+   "s": 10.575,
+   "e": 11.21,
+   "text": "But the air behind"
+  },
+  {
+   "s": 11.21,
+   "e": 12.35,
+   "text": "your eardrum doesn't"
+  },
+  {
+   "s": 12.35,
+   "e": 13.21,
+   "text": "change..."
+  },
+  {
+   "s": 13.21,
+   "e": 13.91,
+   "text": "so it pushes your"
+  },
+  {
+   "s": 13.91,
+   "e": 15.12,
+   "text": "eardrum outward."
+  },
+  {
+   "s": 15.49,
+   "e": 16.23,
+   "text": "Everything sounds"
+  },
+  {
+   "s": 16.23,
+   "e": 16.88,
+   "text": "muffled."
+  },
+  {
+   "s": 17.13,
+   "e": 18.07,
+   "text": "Then you swallow or"
+  },
+  {
+   "s": 18.07,
+   "e": 18.73,
+   "text": "yawn."
+  },
+  {
+   "s": 18.73,
+   "e": 19.61,
+   "text": "A tiny tube to"
+  },
+  {
+   "s": 19.61,
+   "e": 20.73,
+   "text": "your throat opens,"
+  },
+  {
+   "s": 20.85,
+   "e": 22.33,
+   "text": "the air rushes out..."
+  },
+  {
+   "s": 22.33,
+   "e": 22.867,
+   "text": "pop!"
+  },
+  {
+   "s": 22.867,
+   "e": 23.51,
+   "text": "The pressure is even"
+  },
+  {
+   "s": 23.51,
+   "e": 24.35,
+   "text": "again."
+  },
+  {
+   "s": 24.35,
+   "e": 24.89,
+   "text": "That's why your ears"
+  },
+  {
+   "s": 24.89,
+   "e": 26.37,
+   "text": "pop on a plane."
+  }
+ ],
+ "moves": [
+  [
+   4.930000000000001,
+   5.330000000000001
+  ],
+  [
+   7.33,
+   7.73
+  ],
+  [
+   14.33,
+   14.63
+  ],
+  [
+   15.49,
+   15.790000000000001
+  ],
+  [
+   10.475,
+   10.875
+  ],
+  [
+   18.89,
+   19.19
+  ],
+  [
+   19.93,
+   20.23
+  ],
+  [
+   17.029999999999998,
+   17.429999999999996
+  ],
+  [
+   24.25,
+   24.65
+  ]
+ ]
+}

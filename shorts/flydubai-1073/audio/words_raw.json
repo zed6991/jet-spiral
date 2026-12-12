@@ -1,0 +1,846 @@
+{
+ "text": " Thirty-four thousand feet over the Saudi desert... a passenger jet suddenly falls more than three miles. This is flydubai flight ten seventy-three.  September thirtieth. The plane leaves Dubai for Tel Aviv, with more than one hundred and seventy people on board. About two hours in, near the border with Jordan... UAE prosecutors say the co-pilot attacks the captain, with the cockpit's emergency axe... and tries to take the controls.  The jet plunges from thirty-four thousand feet to about seventeen thousand... in under two minutes. Its transponder flashes a code pilots almost never use: seven-five-hundred. It means hijack.  Wounded, the captain fights him off long enough... to unlock the cockpit door. Passengers and crew rush in... and pin the co-pilot down. Two off-duty flydubai pilots, flying as passengers, take the controls... and land safely in Tabuk, Saudi Arabia. Everyone on board survives.  Now six countries are investigating. Reports say Oman had already banned this pilot from flying... over his extremist views. So how did he get into the cockpit?",
+ "words": [
+  {
+   "word": "Thirty-four",
+   "start": 0.2,
+   "end": 0.7
+  },
+  {
+   "word": "thousand",
+   "start": 0.7,
+   "end": 1.32
+  },
+  {
+   "word": "feet",
+   "start": 1.32,
+   "end": 1.78
+  },
+  {
+   "word": "over",
+   "start": 1.78,
+   "end": 2.14
+  },
+  {
+   "word": "the",
+   "start": 2.14,
+   "end": 2.36
+  },
+  {
+   "word": "Saudi",
+   "start": 2.36,
+   "end": 2.58
+  },
+  {
+   "word": "desert...",
+   "start": 2.58,
+   "end": 3.28
+  },
+  {
+   "word": "a",
+   "start": 3.62,
+   "end": 3.68
+  },
+  {
+   "word": "passenger",
+   "start": 3.72,
+   "end": 4.08
+  },
+  {
+   "word": "jet",
+   "start": 4.08,
+   "end": 4.46
+  },
+  {
+   "word": "suddenly",
+   "start": 4.46,
+   "end": 4.92
+  },
+  {
+   "word": "falls",
+   "start": 4.92,
+   "end": 5.26
+  },
+  {
+   "word": "more",
+   "start": 5.26,
+   "end": 5.76
+  },
+  {
+   "word": "than",
+   "start": 5.76,
+   "end": 5.96
+  },
+  {
+   "word": "three",
+   "start": 5.96,
+   "end": 6.24
+  },
+  {
+   "word": "miles.",
+   "start": 6.24,
+   "end": 7.14
+  },
+  {
+   "word": "This",
+   "start": 7.2,
+   "end": 7.24
+  },
+  {
+   "word": "is",
+   "start": 7.24,
+   "end": 7.36
+  },
+  {
+   "word": "flydubai",
+   "start": 7.36,
+   "end": 8.04
+  },
+  {
+   "word": "flight",
+   "start": 8.04,
+   "end": 8.2
+  },
+  {
+   "word": "ten",
+   "start": 8.2,
+   "end": 8.72
+  },
+  {
+   "word": "seventy-three.",
+   "start": 8.72,
+   "end": 9.74
+  },
+  {
+   "word": "September",
+   "start": 10.1,
+   "end": 10.58
+  },
+  {
+   "word": "thirtieth.",
+   "start": 10.58,
+   "end": 11.2
+  },
+  {
+   "word": "The",
+   "start": 11.62,
+   "end": 11.62
+  },
+  {
+   "word": "plane",
+   "start": 11.66,
+   "end": 11.82
+  },
+  {
+   "word": "leaves",
+   "start": 11.82,
+   "end": 12.22
+  },
+  {
+   "word": "Dubai",
+   "start": 12.22,
+   "end": 12.34
+  },
+  {
+   "word": "for",
+   "start": 12.34,
+   "end": 12.8
+  },
+  {
+   "word": "Tel",
+   "start": 12.8,
+   "end": 12.94
+  },
+  {
+   "word": "Aviv,",
+   "start": 12.94,
+   "end": 13.34
+  },
+  {
+   "word": "with",
+   "start": 13.84,
+   "end": 13.94
+  },
+  {
+   "word": "more",
+   "start": 13.94,
+   "end": 14.18
+  },
+  {
+   "word": "than",
+   "start": 14.18,
+   "end": 14.32
+  },
+  {
+   "word": "one",
+   "start": 14.32,
+   "end": 14.52
+  },
+  {
+   "word": "hundred",
+   "start": 14.52,
+   "end": 14.82
+  },
+  {
+   "word": "and",
+   "start": 14.82,
+   "end": 14.96
+  },
+  {
+   "word": "seventy",
+   "start": 14.96,
+   "end": 15.3
+  },
+  {
+   "word": "people",
+   "start": 15.3,
+   "end": 15.68
+  },
+  {
+   "word": "on",
+   "start": 15.68,
+   "end": 15.88
+  },
+  {
+   "word": "board.",
+   "start": 15.88,
+   "end": 16.4
+  },
+  {
+   "word": "About",
+   "start": 16.68,
+   "end": 16.8
+  },
+  {
+   "word": "two",
+   "start": 16.8,
+   "end": 17.1
+  },
+  {
+   "word": "hours",
+   "start": 17.1,
+   "end": 17.46
+  },
+  {
+   "word": "in,",
+   "start": 17.46,
+   "end": 18.26
+  },
+  {
+   "word": "near",
+   "start": 18.26,
+   "end": 18.36
+  },
+  {
+   "word": "the",
+   "start": 18.36,
+   "end": 18.54
+  },
+  {
+   "word": "border",
+   "start": 18.54,
+   "end": 18.82
+  },
+  {
+   "word": "with",
+   "start": 18.82,
+   "end": 19.06
+  },
+  {
+   "word": "Jordan...",
+   "start": 19.06,
+   "end": 19.66
+  },
+  {
+   "word": "UAE",
+   "start": 19.98,
+   "end": 20.06
+  },
+  {
+   "word": "prosecutors",
+   "start": 20.06,
+   "end": 20.7
+  },
+  {
+   "word": "say",
+   "start": 20.7,
+   "end": 21.28
+  },
+  {
+   "word": "the",
+   "start": 21.28,
+   "end": 21.42
+  },
+  {
+   "word": "co-pilot",
+   "start": 21.42,
+   "end": 21.94
+  },
+  {
+   "word": "attacks",
+   "start": 21.94,
+   "end": 22.3
+  },
+  {
+   "word": "the",
+   "start": 22.3,
+   "end": 22.54
+  },
+  {
+   "word": "captain,",
+   "start": 22.54,
+   "end": 23.1
+  },
+  {
+   "word": "with",
+   "start": 23.4,
+   "end": 23.5
+  },
+  {
+   "word": "the",
+   "start": 23.5,
+   "end": 23.62
+  },
+  {
+   "word": "cockpit's",
+   "start": 23.68,
+   "end": 24.16
+  },
+  {
+   "word": "emergency",
+   "start": 24.16,
+   "end": 24.32
+  },
+  {
+   "word": "axe...",
+   "start": 24.32,
+   "end": 24.72
+  },
+  {
+   "word": "and",
+   "start": 25.01,
+   "end": 25.56
+  },
+  {
+   "word": "tries",
+   "start": 25.56,
+   "end": 25.78
+  },
+  {
+   "word": "to",
+   "start": 25.78,
+   "end": 26.0
+  },
+  {
+   "word": "take",
+   "start": 26.0,
+   "end": 26.18
+  },
+  {
+   "word": "the",
+   "start": 26.18,
+   "end": 26.34
+  },
+  {
+   "word": "controls.",
+   "start": 26.34,
+   "end": 26.89
+  },
+  {
+   "word": "The",
+   "start": 27.38,
+   "end": 27.4
+  },
+  {
+   "word": "jet",
+   "start": 27.4,
+   "end": 27.56
+  },
+  {
+   "word": "plunges",
+   "start": 27.56,
+   "end": 28.1
+  },
+  {
+   "word": "from",
+   "start": 28.1,
+   "end": 28.26
+  },
+  {
+   "word": "thirty-four",
+   "start": 28.26,
+   "end": 28.86
+  },
+  {
+   "word": "thousand",
+   "start": 28.86,
+   "end": 29.24
+  },
+  {
+   "word": "feet",
+   "start": 29.24,
+   "end": 29.54
+  },
+  {
+   "word": "to",
+   "start": 29.54,
+   "end": 29.76
+  },
+  {
+   "word": "about",
+   "start": 29.76,
+   "end": 29.92
+  },
+  {
+   "word": "seventeen",
+   "start": 29.92,
+   "end": 30.34
+  },
+  {
+   "word": "thousand...",
+   "start": 30.34,
+   "end": 31.09
+  },
+  {
+   "word": "in",
+   "start": 31.5,
+   "end": 31.5
+  },
+  {
+   "word": "under",
+   "start": 31.5,
+   "end": 31.66
+  },
+  {
+   "word": "two",
+   "start": 31.66,
+   "end": 31.94
+  },
+  {
+   "word": "minutes.",
+   "start": 31.94,
+   "end": 32.64
+  },
+  {
+   "word": "Its",
+   "start": 32.78,
+   "end": 32.82
+  },
+  {
+   "word": "transponder",
+   "start": 32.82,
+   "end": 33.46
+  },
+  {
+   "word": "flashes",
+   "start": 33.46,
+   "end": 33.8
+  },
+  {
+   "word": "a",
+   "start": 33.8,
+   "end": 34.1
+  },
+  {
+   "word": "code",
+   "start": 34.1,
+   "end": 34.3
+  },
+  {
+   "word": "pilots",
+   "start": 34.3,
+   "end": 34.54
+  },
+  {
+   "word": "almost",
+   "start": 34.54,
+   "end": 35.04
+  },
+  {
+   "word": "never",
+   "start": 35.04,
+   "end": 35.38
+  },
+  {
+   "word": "use:",
+   "start": 35.38,
+   "end": 36.0
+  },
+  {
+   "word": "seven-five-hundred.",
+   "start": 36.44,
+   "end": 37.32
+  },
+  {
+   "word": "It",
+   "start": 37.58,
+   "end": 37.68
+  },
+  {
+   "word": "means",
+   "start": 37.68,
+   "end": 37.84
+  },
+  {
+   "word": "hijack.",
+   "start": 37.84,
+   "end": 38.24
+  },
+  {
+   "word": "Wounded,",
+   "start": 38.94,
+   "end": 39.28
+  },
+  {
+   "word": "the",
+   "start": 39.6,
+   "end": 39.64
+  },
+  {
+   "word": "captain",
+   "start": 39.7,
+   "end": 39.86
+  },
+  {
+   "word": "fights",
+   "start": 39.88,
+   "end": 40.2
+  },
+  {
+   "word": "him",
+   "start": 40.2,
+   "end": 40.48
+  },
+  {
+   "word": "off",
+   "start": 40.48,
+   "end": 40.62
+  },
+  {
+   "word": "long",
+   "start": 40.62,
+   "end": 40.88
+  },
+  {
+   "word": "enough...",
+   "start": 40.88,
+   "end": 41.12
+  },
+  {
+   "word": "to",
+   "start": 41.66,
+   "end": 41.76
+  },
+  {
+   "word": "unlock",
+   "start": 41.76,
+   "end": 41.9
+  },
+  {
+   "word": "the",
+   "start": 41.9,
+   "end": 42.28
+  },
+  {
+   "word": "cockpit",
+   "start": 42.38,
+   "end": 42.52
+  },
+  {
+   "word": "door.",
+   "start": 42.52,
+   "end": 42.87
+  },
+  {
+   "word": "Passengers",
+   "start": 43.56,
+   "end": 43.8
+  },
+  {
+   "word": "and",
+   "start": 43.8,
+   "end": 44.1
+  },
+  {
+   "word": "crew",
+   "start": 44.1,
+   "end": 44.28
+  },
+  {
+   "word": "rush",
+   "start": 44.28,
+   "end": 44.58
+  },
+  {
+   "word": "in...",
+   "start": 44.58,
+   "end": 44.8
+  },
+  {
+   "word": "and",
+   "start": 44.8,
+   "end": 45.36
+  },
+  {
+   "word": "pin",
+   "start": 45.36,
+   "end": 45.54
+  },
+  {
+   "word": "the",
+   "start": 45.54,
+   "end": 45.72
+  },
+  {
+   "word": "co-pilot",
+   "start": 45.72,
+   "end": 46.22
+  },
+  {
+   "word": "down.",
+   "start": 46.22,
+   "end": 47.04
+  },
+  {
+   "word": "Two",
+   "start": 47.04,
+   "end": 47.12
+  },
+  {
+   "word": "off-duty",
+   "start": 47.12,
+   "end": 47.62
+  },
+  {
+   "word": "flydubai",
+   "start": 47.62,
+   "end": 48.28
+  },
+  {
+   "word": "pilots,",
+   "start": 48.28,
+   "end": 48.8
+  },
+  {
+   "word": "flying",
+   "start": 49.42,
+   "end": 49.5
+  },
+  {
+   "word": "as",
+   "start": 49.5,
+   "end": 49.68
+  },
+  {
+   "word": "passengers,",
+   "start": 49.68,
+   "end": 50.48
+  },
+  {
+   "word": "take",
+   "start": 50.7,
+   "end": 50.9
+  },
+  {
+   "word": "the",
+   "start": 50.94,
+   "end": 51.04
+  },
+  {
+   "word": "controls...",
+   "start": 51.04,
+   "end": 51.48
+  },
+  {
+   "word": "and",
+   "start": 51.48,
+   "end": 52.12
+  },
+  {
+   "word": "land",
+   "start": 52.12,
+   "end": 52.3
+  },
+  {
+   "word": "safely",
+   "start": 52.3,
+   "end": 52.68
+  },
+  {
+   "word": "in",
+   "start": 52.68,
+   "end": 52.98
+  },
+  {
+   "word": "Tabuk,",
+   "start": 52.98,
+   "end": 53.38
+  },
+  {
+   "word": "Saudi",
+   "start": 53.76,
+   "end": 53.92
+  },
+  {
+   "word": "Arabia.",
+   "start": 53.92,
+   "end": 54.87
+  },
+  {
+   "word": "Everyone",
+   "start": 55.26,
+   "end": 55.26
+  },
+  {
+   "word": "on",
+   "start": 55.26,
+   "end": 55.44
+  },
+  {
+   "word": "board",
+   "start": 55.44,
+   "end": 55.7
+  },
+  {
+   "word": "survives.",
+   "start": 55.7,
+   "end": 56.35
+  },
+  {
+   "word": "Now",
+   "start": 56.82,
+   "end": 56.98
+  },
+  {
+   "word": "six",
+   "start": 56.98,
+   "end": 57.2
+  },
+  {
+   "word": "countries",
+   "start": 57.2,
+   "end": 57.6
+  },
+  {
+   "word": "are",
+   "start": 57.6,
+   "end": 57.84
+  },
+  {
+   "word": "investigating.",
+   "start": 57.84,
+   "end": 58.44
+  },
+  {
+   "word": "Reports",
+   "start": 59.02,
+   "end": 59.14
+  },
+  {
+   "word": "say",
+   "start": 59.14,
+   "end": 59.52
+  },
+  {
+   "word": "Oman",
+   "start": 59.52,
+   "end": 59.86
+  },
+  {
+   "word": "had",
+   "start": 59.86,
+   "end": 60.26
+  },
+  {
+   "word": "already",
+   "start": 60.26,
+   "end": 60.52
+  },
+  {
+   "word": "banned",
+   "start": 60.52,
+   "end": 60.82
+  },
+  {
+   "word": "this",
+   "start": 60.82,
+   "end": 61.08
+  },
+  {
+   "word": "pilot",
+   "start": 61.08,
+   "end": 61.32
+  },
+  {
+   "word": "from",
+   "start": 61.32,
+   "end": 61.68
+  },
+  {
+   "word": "flying...",
+   "start": 61.68,
+   "end": 61.92
+  },
+  {
+   "word": "over",
+   "start": 61.92,
+   "end": 62.66
+  },
+  {
+   "word": "his",
+   "start": 62.66,
+   "end": 62.84
+  },
+  {
+   "word": "extremist",
+   "start": 62.84,
+   "end": 63.12
+  },
+  {
+   "word": "views.",
+   "start": 63.12,
+   "end": 64.0
+  },
+  {
+   "word": "So",
+   "start": 64.26,
+   "end": 64.36
+  },
+  {
+   "word": "how",
+   "start": 64.36,
+   "end": 64.52
+  },
+  {
+   "word": "did",
+   "start": 64.52,
+   "end": 64.66
+  },
+  {
+   "word": "he",
+   "start": 64.66,
+   "end": 64.72
+  },
+  {
+   "word": "get",
+   "start": 64.72,
+   "end": 64.9
+  },
+  {
+   "word": "into",
+   "start": 64.9,
+   "end": 65.04
+  },
+  {
+   "word": "the",
+   "start": 65.04,
+   "end": 65.22
+  },
+  {
+   "word": "cockpit?",
+   "start": 65.22,
+   "end": 65.62
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

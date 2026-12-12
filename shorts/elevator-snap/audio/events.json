@@ -1,0 +1,457 @@
+{
+ "duration": 38.36,
+ "endHit": 36.56,
+ "drop": 18.409,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 1.11
+  },
+  {
+   "kind": "snip",
+   "t": 1.64
+  },
+  {
+   "kind": "snap",
+   "t": 1.69
+  },
+  {
+   "kind": "fallS",
+   "t": 1.79
+  },
+  {
+   "kind": "clunk",
+   "t": 2.79
+  },
+  {
+   "kind": "stamp",
+   "t": 4
+  },
+  {
+   "kind": "slap",
+   "t": 4.3
+  },
+  {
+   "kind": "marker",
+   "t": 5.69,
+   "dur": 0.4,
+   "gain": -6
+  },
+  {
+   "kind": "marker",
+   "t": 7.09,
+   "dur": 0.4,
+   "gain": -6
+  },
+  {
+   "kind": "slap",
+   "t": 8.23
+  },
+  {
+   "kind": "crowdS",
+   "t": 8.23
+  },
+  {
+   "kind": "rip",
+   "t": 3.65,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 10.044
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.04
+  },
+  {
+   "kind": "axe",
+   "t": 11.19
+  },
+  {
+   "kind": "gasp",
+   "t": 11.29
+  },
+  {
+   "kind": "fallS",
+   "t": 11.87,
+   "gain": -6
+  },
+  {
+   "kind": "clunk",
+   "t": 12.22
+  },
+  {
+   "kind": "stamp",
+   "t": 14.51
+  },
+  {
+   "kind": "cheer",
+   "t": 14.81,
+   "gain": -4
+  },
+  {
+   "kind": "slap",
+   "t": 15.458
+  },
+  {
+   "kind": "spring",
+   "t": 15.99
+  },
+  {
+   "kind": "clunk",
+   "t": 16.87
+  },
+  {
+   "kind": "pin",
+   "t": 17.61
+  },
+  {
+   "kind": "rip",
+   "t": 15.408,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 18.409
+  },
+  {
+   "kind": "pop",
+   "t": 21.39
+  },
+  {
+   "kind": "pop",
+   "t": 21.51
+  },
+  {
+   "kind": "pop",
+   "t": 21.63
+  },
+  {
+   "kind": "snip",
+   "t": 23.11
+  },
+  {
+   "kind": "slap",
+   "t": 23.57
+  },
+  {
+   "kind": "pin",
+   "t": 24.17
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.309,
+   "gain": -12
+  },
+  {
+   "kind": "fallS",
+   "t": 26.07
+  },
+  {
+   "kind": "whir",
+   "t": 27.475
+  },
+  {
+   "kind": "click",
+   "t": 28.31
+  },
+  {
+   "kind": "screech",
+   "t": 30.19
+  },
+  {
+   "kind": "clunk",
+   "t": 32.17
+  },
+  {
+   "kind": "stamp",
+   "t": 32.22
+  },
+  {
+   "kind": "rip",
+   "t": 25.428,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 32.99
+  },
+  {
+   "kind": "muzak",
+   "t": 33.19,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 35.71
+  },
+  {
+   "kind": "rip",
+   "t": 32.71,
+   "gain": -9
+  },
+  {
+   "kind": "endhit",
+   "t": 36.56
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.65,
+  "finaleAt": 36.56
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.61,
+   "text": "Your elevator"
+  },
+  {
+   "s": 0.61,
+   "e": 1.69,
+   "text": "cable just"
+  },
+  {
+   "s": 1.69,
+   "e": 2.79,
+   "text": "snapped."
+  },
+  {
+   "s": 2.79,
+   "e": 3.75,
+   "text": "Don't panic."
+  },
+  {
+   "s": 3.75,
+   "e": 5.11,
+   "text": "In 1854,"
+  },
+  {
+   "s": 5.11,
+   "e": 5.69,
+   "text": "a man named"
+  },
+  {
+   "s": 5.69,
+   "e": 6.63,
+   "text": "Elisha Otis"
+  },
+  {
+   "s": 6.63,
+   "e": 7.09,
+   "text": "stood on a"
+  },
+  {
+   "s": 7.09,
+   "e": 7.89,
+   "text": "platform, high"
+  },
+  {
+   "s": 7.89,
+   "e": 8.41,
+   "text": "above a crowd,"
+  },
+  {
+   "s": 8.41,
+   "e": 9.43,
+   "text": "and gave an"
+  },
+  {
+   "s": 9.43,
+   "e": 10.044,
+   "text": "order."
+  },
+  {
+   "s": 10.044,
+   "e": 11.069999999999999,
+   "text": "Cut the rope."
+  },
+  {
+   "s": 11.19,
+   "e": 11.79,
+   "text": "Whack!"
+  },
+  {
+   "s": 11.79,
+   "e": 12.85,
+   "text": "It dropped..."
+  },
+  {
+   "s": 12.85,
+   "e": 14.04,
+   "text": "a few inches."
+  },
+  {
+   "s": 14.17,
+   "e": 15.508,
+   "text": "And stopped."
+  },
+  {
+   "s": 15.508,
+   "e": 15.99,
+   "text": "Steel teeth"
+  },
+  {
+   "s": 15.99,
+   "e": 16.87,
+   "text": "sprang out and"
+  },
+  {
+   "s": 16.87,
+   "e": 17.61,
+   "text": "bit into the"
+  },
+  {
+   "s": 17.61,
+   "e": 18.409,
+   "text": "rails."
+  },
+  {
+   "s": 18.409,
+   "e": 19.43,
+   "text": "Today it's"
+  },
+  {
+   "s": 19.43,
+   "e": 20.306,
+   "text": "even safer."
+  },
+  {
+   "s": 20.306,
+   "e": 20.79,
+   "text": "Your elevator"
+  },
+  {
+   "s": 20.79,
+   "e": 21.39,
+   "text": "hangs on"
+  },
+  {
+   "s": 21.39,
+   "e": 22.03,
+   "text": "several steel"
+  },
+  {
+   "s": 22.03,
+   "e": 23.01,
+   "text": "cables, and"
+  },
+  {
+   "s": 23.01,
+   "e": 23.57,
+   "text": "each one can"
+  },
+  {
+   "s": 23.57,
+   "e": 24.03,
+   "text": "hold the whole"
+  },
+  {
+   "s": 24.03,
+   "e": 25.259999999999998,
+   "text": "car by itself."
+  },
+  {
+   "s": 25.528,
+   "e": 25.81,
+   "text": "And if it"
+  },
+  {
+   "s": 25.81,
+   "e": 26.65,
+   "text": "ever falls too"
+  },
+  {
+   "s": 26.65,
+   "e": 27.475,
+   "text": "fast, a"
+  },
+  {
+   "s": 27.475,
+   "e": 27.95,
+   "text": "spinning wheel"
+  },
+  {
+   "s": 27.95,
+   "e": 28.77,
+   "text": "up top trips"
+  },
+  {
+   "s": 28.77,
+   "e": 29.8,
+   "text": "the brakes."
+  },
+  {
+   "s": 29.89,
+   "e": 30.51,
+   "text": "Clamps grab"
+  },
+  {
+   "s": 30.51,
+   "e": 31.9,
+   "text": "the rails."
+  },
+  {
+   "s": 32.17,
+   "e": 32.81,
+   "text": "Stop."
+  },
+  {
+   "s": 32.81,
+   "e": 32.99,
+   "text": "So the"
+  },
+  {
+   "s": 32.99,
+   "e": 33.81,
+   "text": "scariest thing"
+  },
+  {
+   "s": 33.81,
+   "e": 34.03,
+   "text": "in an"
+  },
+  {
+   "s": 34.03,
+   "e": 34.83,
+   "text": "elevator..."
+  },
+  {
+   "s": 34.83,
+   "e": 37.010000000000005,
+   "text": "is the music."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.34
+  ],
+  [
+   3.65,
+   3.9899999999999998
+  ],
+  [
+   9.924000000000001,
+   10.264000000000001
+  ],
+  [
+   15.408,
+   15.748
+  ],
+  [
+   18.308999999999997,
+   18.648999999999997
+  ],
+  [
+   25.427999999999997,
+   25.767999999999997
+  ],
+  [
+   32.71,
+   33.050000000000004
+  ]
+ ]
+}

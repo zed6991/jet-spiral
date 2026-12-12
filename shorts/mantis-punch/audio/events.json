@@ -1,0 +1,466 @@
+{
+ "duration": 33.51,
+ "endHit": 31.71,
+ "drop": 7.95,
+ "events": [
+  {
+   "kind": "under",
+   "t": 0,
+   "gain": -14
+  },
+  {
+   "kind": "riser",
+   "t": 0.19,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "kind": "punch",
+   "t": 2.73,
+   "gain": -4
+  },
+  {
+   "kind": "boom",
+   "t": 2.75,
+   "gain": -6
+  },
+  {
+   "kind": "bubbles",
+   "t": 2.83,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.64
+  },
+  {
+   "kind": "pin",
+   "t": 4.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.825
+  },
+  {
+   "kind": "creak",
+   "t": 5.31,
+   "gain": -10
+  },
+  {
+   "kind": "latch",
+   "t": 7.33,
+   "gain": -6
+  },
+  {
+   "kind": "punch",
+   "t": 8,
+   "gain": -4
+  },
+  {
+   "kind": "boom",
+   "t": 8.01,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.413
+  },
+  {
+   "kind": "tick",
+   "t": 9.57,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 9.87,
+   "gain": -12
+  },
+  {
+   "kind": "blinkS",
+   "t": 11.85,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.32
+  },
+  {
+   "kind": "punch",
+   "t": 13.71,
+   "gain": -6
+  },
+  {
+   "kind": "rip",
+   "t": 13.76,
+   "gain": -10
+  },
+  {
+   "kind": "vacuum",
+   "t": 15.15,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.326
+  },
+  {
+   "kind": "implode",
+   "t": 18.01,
+   "gain": -4
+  },
+  {
+   "kind": "sizzle",
+   "t": 18.85,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 18.85,
+   "gain": -14,
+   "dur": 1.2
+  },
+  {
+   "kind": "stamp",
+   "t": 20.81,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.5
+  },
+  {
+   "kind": "stamp",
+   "t": 22.81,
+   "gain": -12
+  },
+  {
+   "kind": "punch",
+   "t": 23.99,
+   "gain": -4
+  },
+  {
+   "kind": "implode",
+   "t": 24.97,
+   "gain": -6
+  },
+  {
+   "kind": "punch",
+   "t": 26.07,
+   "gain": -4
+  },
+  {
+   "kind": "crackS",
+   "t": 26.09,
+   "gain": -6
+  },
+  {
+   "kind": "punch",
+   "t": 27.38,
+   "gain": -4
+  },
+  {
+   "kind": "crackS",
+   "t": 27.4,
+   "gain": -6
+  },
+  {
+   "kind": "punch",
+   "t": 28.69,
+   "gain": -3
+  },
+  {
+   "kind": "glassS",
+   "t": 28.71,
+   "gain": -2
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.72
+  },
+  {
+   "kind": "stamp",
+   "t": 30.27,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 31.71
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 3.79,
+  "finaleAt": 31.71
+ },
+ "captions": [
+  {
+   "s": 0.17,
+   "e": 0.55,
+   "text": "This shrimp"
+  },
+  {
+   "s": 0.55,
+   "e": 1.21,
+   "text": "punches so"
+  },
+  {
+   "s": 1.21,
+   "e": 2.03,
+   "text": "fast, the"
+  },
+  {
+   "s": 2.03,
+   "e": 2.61,
+   "text": "water around"
+  },
+  {
+   "s": 2.61,
+   "e": 3.6300000000000003,
+   "text": "it explodes."
+  },
+  {
+   "s": 3.89,
+   "e": 4.33,
+   "text": "It's a mantis"
+  },
+  {
+   "s": 4.33,
+   "e": 5.075,
+   "text": "shrimp."
+  },
+  {
+   "s": 5.075,
+   "e": 5.49,
+   "text": "Its arm locks"
+  },
+  {
+   "s": 5.49,
+   "e": 6.09,
+   "text": "back like a"
+  },
+  {
+   "s": 6.09,
+   "e": 7.3100000000000005,
+   "text": "loaded spring."
+  },
+  {
+   "s": 7.33,
+   "e": 7.95,
+   "text": "Click."
+  },
+  {
+   "s": 7.95,
+   "e": 8.62,
+   "text": "Release."
+  },
+  {
+   "s": 8.663,
+   "e": 9.23,
+   "text": "The club fires"
+  },
+  {
+   "s": 9.23,
+   "e": 9.67,
+   "text": "at eighty"
+  },
+  {
+   "s": 9.67,
+   "e": 10.47,
+   "text": "kilometres an"
+  },
+  {
+   "s": 10.47,
+   "e": 11.25,
+   "text": "hour, faster"
+  },
+  {
+   "s": 11.25,
+   "e": 11.85,
+   "text": "than you can"
+  },
+  {
+   "s": 11.85,
+   "e": 12.57,
+   "text": "blink."
+  },
+  {
+   "s": 12.57,
+   "e": 13.07,
+   "text": "It moves so"
+  },
+  {
+   "s": 13.07,
+   "e": 13.91,
+   "text": "fast it rips"
+  },
+  {
+   "s": 13.91,
+   "e": 14.27,
+   "text": "the water"
+  },
+  {
+   "s": 14.27,
+   "e": 15.21,
+   "text": "apart, leaving"
+  },
+  {
+   "s": 15.21,
+   "e": 15.81,
+   "text": "a bubble of"
+  },
+  {
+   "s": 15.81,
+   "e": 16.54,
+   "text": "nothing."
+  },
+  {
+   "s": 16.576,
+   "e": 16.85,
+   "text": "That bubble"
+  },
+  {
+   "s": 16.85,
+   "e": 17.819,
+   "text": "collapses,"
+  },
+  {
+   "s": 17.819,
+   "e": 18.21,
+   "text": "with a flash"
+  },
+  {
+   "s": 18.21,
+   "e": 18.79,
+   "text": "of light,"
+  },
+  {
+   "s": 18.79,
+   "e": 19.27,
+   "text": "and heat"
+  },
+  {
+   "s": 19.27,
+   "e": 19.91,
+   "text": "almost as hot"
+  },
+  {
+   "s": 19.91,
+   "e": 20.45,
+   "text": "as the surface"
+  },
+  {
+   "s": 20.45,
+   "e": 21.66,
+   "text": "of the sun."
+  },
+  {
+   "s": 21.75,
+   "e": 22.63,
+   "text": "So every punch"
+  },
+  {
+   "s": 22.63,
+   "e": 23.701,
+   "text": "hits twice."
+  },
+  {
+   "s": 23.701,
+   "e": 24.09,
+   "text": "Once with the"
+  },
+  {
+   "s": 24.09,
+   "e": 24.83,
+   "text": "fist."
+  },
+  {
+   "s": 24.83,
+   "e": 25.15,
+   "text": "Once with the"
+  },
+  {
+   "s": 25.15,
+   "e": 25.86,
+   "text": "bubble."
+  },
+  {
+   "s": 25.97,
+   "e": 26.29,
+   "text": "Snail shells"
+  },
+  {
+   "s": 26.29,
+   "e": 26.99,
+   "text": "crack."
+  },
+  {
+   "s": 27.33,
+   "e": 28.61,
+   "text": "Crabs crack."
+  },
+  {
+   "s": 28.61,
+   "e": 28.99,
+   "text": "Even aquarium"
+  },
+  {
+   "s": 28.99,
+   "e": 29.97,
+   "text": "glass."
+  },
+  {
+   "s": 29.97,
+   "e": 30.84,
+   "text": "One shrimp."
+  },
+  {
+   "s": 30.84,
+   "e": 32.160000000000004,
+   "text": "One punch."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.79,
+   4.19
+  ],
+  [
+   4.9750000000000005,
+   5.375000000000001
+  ],
+  [
+   8.563,
+   8.963000000000001
+  ],
+  [
+   12.47,
+   12.870000000000001
+  ],
+  [
+   16.476,
+   16.875999999999998
+  ],
+  [
+   21.65,
+   22.049999999999997
+  ],
+  [
+   25.82,
+   26.22
+  ],
+  [
+   29.869999999999997,
+   30.269999999999996
+  ]
+ ]
+}

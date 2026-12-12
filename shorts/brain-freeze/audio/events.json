@@ -1,0 +1,480 @@
+{
+ "duration": 33.41,
+ "endHit": 31.61,
+ "drop": 12.31,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.15
+  },
+  {
+   "kind": "slurp",
+   "t": 0.45
+  },
+  {
+   "kind": "slap",
+   "t": 1.73
+  },
+  {
+   "kind": "boom",
+   "t": 2.15
+  },
+  {
+   "kind": "freezeS",
+   "t": 2.2
+  },
+  {
+   "kind": "slap",
+   "t": 3.37
+  },
+  {
+   "kind": "pop",
+   "t": 3.67
+  },
+  {
+   "kind": "marker",
+   "t": 4.13,
+   "dur": 0.4,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 4.48
+  },
+  {
+   "kind": "rip",
+   "t": 3.07,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 4.767
+  },
+  {
+   "kind": "freezeS",
+   "t": 5.09
+  },
+  {
+   "kind": "marker",
+   "t": 5.43,
+   "dur": 0.5,
+   "gain": -6
+  },
+  {
+   "kind": "zap",
+   "t": 7.39
+  },
+  {
+   "kind": "zap",
+   "t": 7.74,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.717,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 8.49
+  },
+  {
+   "kind": "alarm",
+   "t": 9.45
+  },
+  {
+   "kind": "slap",
+   "t": 10.45
+  },
+  {
+   "kind": "pop",
+   "t": 11.27
+  },
+  {
+   "kind": "shiver",
+   "t": 11.47
+  },
+  {
+   "kind": "rip",
+   "t": 8.39,
+   "gain": -9
+  },
+  {
+   "kind": "rip",
+   "t": 13.23
+  },
+  {
+   "kind": "inflate",
+   "t": 13.97
+  },
+  {
+   "kind": "heart",
+   "t": 15.07
+  },
+  {
+   "kind": "heart",
+   "t": 15.52
+  },
+  {
+   "kind": "rush",
+   "t": 15.91
+  },
+  {
+   "kind": "rip",
+   "t": 12.21,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 17.77
+  },
+  {
+   "kind": "squeeze",
+   "t": 18.35
+  },
+  {
+   "kind": "squeeze",
+   "t": 20.31
+  },
+  {
+   "kind": "boom",
+   "t": 21.03
+  },
+  {
+   "kind": "stamp",
+   "t": 21.03
+  },
+  {
+   "kind": "rip",
+   "t": 17.27,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 21.97
+  },
+  {
+   "kind": "pop",
+   "t": 22.31
+  },
+  {
+   "kind": "alarm",
+   "t": 23.035,
+   "gain": -6
+  },
+  {
+   "kind": "marker",
+   "t": 23.75,
+   "dur": 0.35,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.15
+  },
+  {
+   "kind": "slap",
+   "t": 24.675
+  },
+  {
+   "kind": "squish",
+   "t": 26.23
+  },
+  {
+   "kind": "melt",
+   "t": 27.99
+  },
+  {
+   "kind": "pin",
+   "t": 28.39
+  },
+  {
+   "kind": "rip",
+   "t": 24.575,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 29.97
+  },
+  {
+   "kind": "slurp",
+   "t": 30.85
+  },
+  {
+   "kind": "rip",
+   "t": 29.25,
+   "gain": -9
+  },
+  {
+   "kind": "endhit",
+   "t": 31.61
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.07,
+  "finaleAt": 31.61
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.73,
+   "text": "One big sip"
+  },
+  {
+   "s": 0.73,
+   "e": 0.95,
+   "text": "of a"
+  },
+  {
+   "s": 0.95,
+   "e": 1.73,
+   "text": "slushie..."
+  },
+  {
+   "s": 1.73,
+   "e": 2.15,
+   "text": "and your head"
+  },
+  {
+   "s": 2.15,
+   "e": 3.1500000000000004,
+   "text": "explodes."
+  },
+  {
+   "s": 3.17,
+   "e": 3.67,
+   "text": "But your brain"
+  },
+  {
+   "s": 3.67,
+   "e": 4.837,
+   "text": "didn't freeze."
+  },
+  {
+   "s": 4.837,
+   "e": 5.29,
+   "text": "The cold hit"
+  },
+  {
+   "s": 5.29,
+   "e": 5.87,
+   "text": "the roof of"
+  },
+  {
+   "s": 5.87,
+   "e": 6.69,
+   "text": "your mouth,"
+  },
+  {
+   "s": 6.69,
+   "e": 7.15,
+   "text": "right on top"
+  },
+  {
+   "s": 7.15,
+   "e": 7.57,
+   "text": "of a big"
+  },
+  {
+   "s": 7.57,
+   "e": 8.42,
+   "text": "nerve."
+  },
+  {
+   "s": 8.49,
+   "e": 8.77,
+   "text": "Scientists"
+  },
+  {
+   "s": 8.77,
+   "e": 9.21,
+   "text": "think your"
+  },
+  {
+   "s": 9.21,
+   "e": 10.37,
+   "text": "body panics,"
+  },
+  {
+   "s": 10.37,
+   "e": 10.63,
+   "text": "and thinks"
+  },
+  {
+   "s": 10.63,
+   "e": 11.27,
+   "text": "your brain is"
+  },
+  {
+   "s": 11.27,
+   "e": 12.31,
+   "text": "getting cold."
+  },
+  {
+   "s": 12.31,
+   "e": 12.69,
+   "text": "So a blood"
+  },
+  {
+   "s": 12.69,
+   "e": 13.33,
+   "text": "vessel behind"
+  },
+  {
+   "s": 13.33,
+   "e": 13.97,
+   "text": "your eyes"
+  },
+  {
+   "s": 13.97,
+   "e": 15.07,
+   "text": "swells up,"
+  },
+  {
+   "s": 15.07,
+   "e": 16.01,
+   "text": "fast, rushing"
+  },
+  {
+   "s": 16.01,
+   "e": 17.37,
+   "text": "in warm blood."
+  },
+  {
+   "s": 17.37,
+   "e": 18.01,
+   "text": "But your skull"
+  },
+  {
+   "s": 18.01,
+   "e": 19.05,
+   "text": "has no room"
+  },
+  {
+   "s": 19.05,
+   "e": 20.31,
+   "text": "to spare."
+  },
+  {
+   "s": 20.31,
+   "e": 21.03,
+   "text": "Pressure."
+  },
+  {
+   "s": 21.03,
+   "e": 21.79,
+   "text": "Pain!"
+  },
+  {
+   "s": 21.79,
+   "e": 21.97,
+   "text": "It's your"
+  },
+  {
+   "s": 21.97,
+   "e": 23.035,
+   "text": "brain yelling:"
+  },
+  {
+   "s": 23.035,
+   "e": 23.75,
+   "text": "stop drinking"
+  },
+  {
+   "s": 23.75,
+   "e": 24.675,
+   "text": "that!"
+  },
+  {
+   "s": 24.675,
+   "e": 25.54,
+   "text": "The fix?"
+  },
+  {
+   "s": 25.61,
+   "e": 25.93,
+   "text": "Press your"
+  },
+  {
+   "s": 25.93,
+   "e": 26.49,
+   "text": "tongue on the"
+  },
+  {
+   "s": 26.49,
+   "e": 27.01,
+   "text": "roof of your"
+  },
+  {
+   "s": 27.01,
+   "e": 27.96,
+   "text": "mouth."
+  },
+  {
+   "s": 27.99,
+   "e": 28.45,
+   "text": "Warm it back"
+  },
+  {
+   "s": 28.45,
+   "e": 29.35,
+   "text": "up."
+  },
+  {
+   "s": 29.35,
+   "e": 29.97,
+   "text": "Then..."
+  },
+  {
+   "s": 29.97,
+   "e": 30.85,
+   "text": "take another"
+  },
+  {
+   "s": 30.85,
+   "e": 32.06,
+   "text": "sip."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.34
+  ],
+  [
+   3.07,
+   3.4099999999999997
+  ],
+  [
+   4.717,
+   5.0569999999999995
+  ],
+  [
+   8.39,
+   8.73
+  ],
+  [
+   12.21,
+   12.55
+  ],
+  [
+   17.27,
+   17.61
+  ],
+  [
+   21.689999999999998,
+   22.029999999999998
+  ],
+  [
+   24.575,
+   24.915
+  ],
+  [
+   29.25,
+   29.59
+  ]
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "text": " Your phone says thirty percent. Then the cold hits... and it's dead. But the power never left. Inside your battery, tiny bits called lithium ions swim from one side to the other. That swim is your power. But cold turns their pool thick... like honey. Now they're stuck in traffic. Not enough power gets out, so your phone panics... and shuts itself off. Warm it up in your pocket. The honey melts. They swim again. And your thirty percent comes back. It was never gone. Just frozen in traffic.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "word": "phone",
+   "start": 0.18,
+   "end": 0.56
+  },
+  {
+   "word": "says",
+   "start": 0.56,
+   "end": 0.98
+  },
+  {
+   "word": "thirty",
+   "start": 0.98,
+   "end": 1.36
+  },
+  {
+   "word": "percent.",
+   "start": 1.36,
+   "end": 2.31
+  },
+  {
+   "word": "Then",
+   "start": 2.52,
+   "end": 2.6
+  },
+  {
+   "word": "the",
+   "start": 2.6,
+   "end": 2.76
+  },
+  {
+   "word": "cold",
+   "start": 2.76,
+   "end": 2.92
+  },
+  {
+   "word": "hits...",
+   "start": 2.92,
+   "end": 3.32
+  },
+  {
+   "word": "and",
+   "start": 3.7,
+   "end": 3.86
+  },
+  {
+   "word": "it's",
+   "start": 3.86,
+   "end": 4.08
+  },
+  {
+   "word": "dead.",
+   "start": 4.08,
+   "end": 4.63
+  },
+  {
+   "word": "But",
+   "start": 4.76,
+   "end": 4.84
+  },
+  {
+   "word": "the",
+   "start": 4.84,
+   "end": 4.98
+  },
+  {
+   "word": "power",
+   "start": 4.98,
+   "end": 5.46
+  },
+  {
+   "word": "never",
+   "start": 5.46,
+   "end": 5.8
+  },
+  {
+   "word": "left.",
+   "start": 5.8,
+   "end": 6.65
+  },
+  {
+   "word": "Inside",
+   "start": 6.68,
+   "end": 6.76
+  },
+  {
+   "word": "your",
+   "start": 6.76,
+   "end": 7.26
+  },
+  {
+   "word": "battery,",
+   "start": 7.26,
+   "end": 7.98
+  },
+  {
+   "word": "tiny",
+   "start": 7.98,
+   "end": 8.14
+  },
+  {
+   "word": "bits",
+   "start": 8.14,
+   "end": 8.44
+  },
+  {
+   "word": "called",
+   "start": 8.44,
+   "end": 8.78
+  },
+  {
+   "word": "lithium",
+   "start": 9.2,
+   "end": 9.3
+  },
+  {
+   "word": "ions",
+   "start": 9.3,
+   "end": 9.8
+  },
+  {
+   "word": "swim",
+   "start": 9.8,
+   "end": 10.48
+  },
+  {
+   "word": "from",
+   "start": 10.48,
+   "end": 10.74
+  },
+  {
+   "word": "one",
+   "start": 10.74,
+   "end": 10.94
+  },
+  {
+   "word": "side",
+   "start": 10.94,
+   "end": 11.36
+  },
+  {
+   "word": "to",
+   "start": 11.36,
+   "end": 11.6
+  },
+  {
+   "word": "the",
+   "start": 11.6,
+   "end": 11.74
+  },
+  {
+   "word": "other.",
+   "start": 11.74,
+   "end": 12.18
+  },
+  {
+   "word": "That",
+   "start": 12.4,
+   "end": 12.54
+  },
+  {
+   "word": "swim",
+   "start": 12.54,
+   "end": 12.78
+  },
+  {
+   "word": "is",
+   "start": 12.78,
+   "end": 13.04
+  },
+  {
+   "word": "your",
+   "start": 13.04,
+   "end": 13.32
+  },
+  {
+   "word": "power.",
+   "start": 13.32,
+   "end": 13.97
+  },
+  {
+   "word": "But",
+   "start": 14.32,
+   "end": 14.44
+  },
+  {
+   "word": "cold",
+   "start": 14.44,
+   "end": 14.64
+  },
+  {
+   "word": "turns",
+   "start": 14.64,
+   "end": 15.06
+  },
+  {
+   "word": "their",
+   "start": 15.06,
+   "end": 15.4
+  },
+  {
+   "word": "pool",
+   "start": 15.4,
+   "end": 15.66
+  },
+  {
+   "word": "thick...",
+   "start": 15.66,
+   "end": 16.22
+  },
+  {
+   "word": "like",
+   "start": 16.5,
+   "end": 16.7
+  },
+  {
+   "word": "honey.",
+   "start": 16.7,
+   "end": 17.5
+  },
+  {
+   "word": "Now",
+   "start": 17.5,
+   "end": 17.68
+  },
+  {
+   "word": "they're",
+   "start": 17.68,
+   "end": 17.86
+  },
+  {
+   "word": "stuck",
+   "start": 17.86,
+   "end": 18.12
+  },
+  {
+   "word": "in",
+   "start": 18.12,
+   "end": 18.34
+  },
+  {
+   "word": "traffic.",
+   "start": 18.34,
+   "end": 18.89
+  },
+  {
+   "word": "Not",
+   "start": 19.16,
+   "end": 19.3
+  },
+  {
+   "word": "enough",
+   "start": 19.3,
+   "end": 19.42
+  },
+  {
+   "word": "power",
+   "start": 19.42,
+   "end": 19.86
+  },
+  {
+   "word": "gets",
+   "start": 19.86,
+   "end": 20.08
+  },
+  {
+   "word": "out,",
+   "start": 20.08,
+   "end": 20.34
+  },
+  {
+   "word": "so",
+   "start": 20.34,
+   "end": 20.64
+  },
+  {
+   "word": "your",
+   "start": 20.64,
+   "end": 20.78
+  },
+  {
+   "word": "phone",
+   "start": 20.78,
+   "end": 21.1
+  },
+  {
+   "word": "panics...",
+   "start": 21.1,
+   "end": 21.56
+  },
+  {
+   "word": "and",
+   "start": 21.56,
+   "end": 22.02
+  },
+  {
+   "word": "shuts",
+   "start": 22.02,
+   "end": 22.28
+  },
+  {
+   "word": "itself",
+   "start": 22.28,
+   "end": 22.7
+  },
+  {
+   "word": "off.",
+   "start": 22.7,
+   "end": 23.72
+  },
+  {
+   "word": "Warm",
+   "start": 23.72,
+   "end": 23.78
+  },
+  {
+   "word": "it",
+   "start": 23.78,
+   "end": 24.02
+  },
+  {
+   "word": "up",
+   "start": 24.02,
+   "end": 24.14
+  },
+  {
+   "word": "in",
+   "start": 24.14,
+   "end": 24.34
+  },
+  {
+   "word": "your",
+   "start": 24.34,
+   "end": 24.48
+  },
+  {
+   "word": "pocket.",
+   "start": 24.54,
+   "end": 25.04
+  },
+  {
+   "word": "The",
+   "start": 25.4,
+   "end": 25.46
+  },
+  {
+   "word": "honey",
+   "start": 25.46,
+   "end": 25.68
+  },
+  {
+   "word": "melts.",
+   "start": 25.68,
+   "end": 26.23
+  },
+  {
+   "word": "They",
+   "start": 26.66,
+   "end": 26.72
+  },
+  {
+   "word": "swim",
+   "start": 26.72,
+   "end": 27.02
+  },
+  {
+   "word": "again.",
+   "start": 27.02,
+   "end": 27.64
+  },
+  {
+   "word": "And",
+   "start": 27.86,
+   "end": 27.92
+  },
+  {
+   "word": "your",
+   "start": 27.92,
+   "end": 28.06
+  },
+  {
+   "word": "thirty",
+   "start": 28.06,
+   "end": 28.38
+  },
+  {
+   "word": "percent",
+   "start": 28.38,
+   "end": 28.94
+  },
+  {
+   "word": "comes",
+   "start": 28.94,
+   "end": 29.22
+  },
+  {
+   "word": "back.",
+   "start": 29.22,
+   "end": 29.74
+  },
+  {
+   "word": "It",
+   "start": 30.04,
+   "end": 30.14
+  },
+  {
+   "word": "was",
+   "start": 30.14,
+   "end": 30.26
+  },
+  {
+   "word": "never",
+   "start": 30.26,
+   "end": 30.66
+  },
+  {
+   "word": "gone.",
+   "start": 30.66,
+   "end": 31.32
+  },
+  {
+   "word": "Just",
+   "start": 31.54,
+   "end": 31.76
+  },
+  {
+   "word": "frozen",
+   "start": 31.9,
+   "end": 32.0
+  },
+  {
+   "word": "in",
+   "start": 32.0,
+   "end": 32.36
+  },
+  {
+   "word": "traffic.",
+   "start": 32.36,
+   "end": 32.78
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

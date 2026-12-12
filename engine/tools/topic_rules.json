@@ -1,0 +1,12 @@
+{
+  "min_outlets": 2,
+  "repeat_days": 7,
+  "blocked": ["graphic violence or gore", "named victims of crime or abuse", "celebrity gossip", "unconfirmed rumours", "child exploitation"],
+  "trends_geos": ["US", "GB", "AU", "IN", "BR"],
+  "feeds": {
+    "Guardian World": "https://www.theguardian.com/world/rss",
+    "DW": "https://rss.dw.com/rdf/rss-en-world",
+    "France24": "https://www.france24.com/en/rss",
+    "Sky News World": "https://feeds.skynews.com/feeds/rss/world.xml"
+  }
+}

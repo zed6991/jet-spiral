@@ -1,0 +1,11 @@
+Title: Goosebumps Are a Ghost 👻 #shorts
+
+Description:
+Goosebumps are a leftover from furry ancestors. A tiny muscle on each hair (the arrector pili) contracts when you're cold or scared and pulls the hair upright. On a furry animal that fluffs the coat to trap warm air, or makes it look bigger, like a scared cat. Humans lost most of the fur but kept the muscles. In mice, Hsu and colleagues (Cell, 2020) found the same nerve-and-muscle pair also wakes hair follicle stem cells, so long-term cold can make fur grow back thicker. Chills from music are the same reflex.
+
+Claymation-style 3D animation made in code.
+#goosebumps #evolution #science #biology #shorts
+
+Facts (checked 30 Oct 2026):
+- Shwartz, Hsu et al., Cell (2020): sympathetic nerve + arrector pili niche regulates hair follicle stem cells ([Science News](https://www.sciencenews.org/article/goose-bumps-could-boost-hair-growth), [Science News Explores](https://www.snexplores.org/article/goose-bumps-may-have-hairy-benefits))
+- Why goosebumps happen ([Live Science](https://www.livescience.com/32349-what-causes-goose-bumps.html))

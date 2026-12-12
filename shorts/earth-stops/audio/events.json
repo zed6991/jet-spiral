@@ -1,0 +1,396 @@
+{
+ "duration": 46.78,
+ "endHit": 44.78,
+ "drop": 14.19,
+ "events": [
+  {
+   "kind": "spin",
+   "t": 0
+  },
+  {
+   "kind": "brake",
+   "t": 0.97
+  },
+  {
+   "kind": "trans",
+   "t": 2.14
+  },
+  {
+   "kind": "trans",
+   "t": 7.12
+  },
+  {
+   "kind": "boom",
+   "t": 12.99
+  },
+  {
+   "kind": "trans",
+   "t": 13.16
+  },
+  {
+   "kind": "impact",
+   "t": 14.19
+  },
+  {
+   "kind": "trans",
+   "t": 16.59
+  },
+  {
+   "kind": "wind",
+   "t": 16.94
+  },
+  {
+   "kind": "trans",
+   "t": 19.92
+  },
+  {
+   "kind": "wave",
+   "t": 20.27
+  },
+  {
+   "kind": "trans",
+   "t": 23.3
+  },
+  {
+   "kind": "trans",
+   "t": 36.42
+  },
+  {
+   "kind": "trans",
+   "t": 39.762
+  },
+  {
+   "kind": "trans",
+   "t": 41.84
+  },
+  {
+   "kind": "endhit",
+   "t": 44.78
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 2.4899999999999998,
+  "finaleAt": 44.78
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.59,
+   "text": "What if Earth"
+  },
+  {
+   "s": 0.59,
+   "e": 1.49,
+   "text": "suddenly stopped"
+  },
+  {
+   "s": 1.49,
+   "e": 2.59,
+   "text": "spinning?"
+  },
+  {
+   "s": 2.59,
+   "e": 3.07,
+   "text": "Right now,"
+  },
+  {
+   "s": 3.07,
+   "e": 3.51,
+   "text": "the ground at"
+  },
+  {
+   "s": 3.51,
+   "e": 4.17,
+   "text": "the equator is"
+  },
+  {
+   "s": 4.17,
+   "e": 4.97,
+   "text": "racing east at"
+  },
+  {
+   "s": 4.97,
+   "e": 5.49,
+   "text": "about sixteen"
+  },
+  {
+   "s": 5.49,
+   "e": 6.29,
+   "text": "hundred kilometres"
+  },
+  {
+   "s": 6.29,
+   "e": 7.42,
+   "text": "an hour."
+  },
+  {
+   "s": 7.57,
+   "e": 8.17,
+   "text": "You don't feel"
+  },
+  {
+   "s": 8.17,
+   "e": 8.67,
+   "text": "it, because"
+  },
+  {
+   "s": 8.67,
+   "e": 10.07,
+   "text": "everything moves"
+  },
+  {
+   "s": 10.07,
+   "e": 11.09,
+   "text": "with you."
+  },
+  {
+   "s": 11.09,
+   "e": 11.93,
+   "text": "The air."
+  },
+  {
+   "s": 11.93,
+   "e": 12.99,
+   "text": "The oceans."
+  },
+  {
+   "s": 12.99,
+   "e": 13.61,
+   "text": "You."
+  },
+  {
+   "s": 13.61,
+   "e": 14.01,
+   "text": "So if the"
+  },
+  {
+   "s": 14.01,
+   "e": 14.53,
+   "text": "planet stopped"
+  },
+  {
+   "s": 14.53,
+   "e": 15.43,
+   "text": "dead..."
+  },
+  {
+   "s": 15.47,
+   "e": 15.91,
+   "text": "all of that"
+  },
+  {
+   "s": 15.91,
+   "e": 17,
+   "text": "keeps going."
+  },
+  {
+   "s": 17.04,
+   "e": 17.89,
+   "text": "Winds faster than"
+  },
+  {
+   "s": 17.89,
+   "e": 18.45,
+   "text": "the speed of"
+  },
+  {
+   "s": 18.45,
+   "e": 19.51,
+   "text": "sound scour the"
+  },
+  {
+   "s": 19.51,
+   "e": 20.37,
+   "text": "land."
+  },
+  {
+   "s": 20.37,
+   "e": 21.27,
+   "text": "Oceans surge out"
+  },
+  {
+   "s": 21.27,
+   "e": 21.89,
+   "text": "of their basins"
+  },
+  {
+   "s": 21.89,
+   "e": 22.67,
+   "text": "and sweep across"
+  },
+  {
+   "s": 22.67,
+   "e": 23.74,
+   "text": "continents."
+  },
+  {
+   "s": 23.75,
+   "e": 24.13,
+   "text": "And if Earth"
+  },
+  {
+   "s": 24.13,
+   "e": 25.21,
+   "text": "slowed down gently"
+  },
+  {
+   "s": 25.21,
+   "e": 26.139,
+   "text": "instead?"
+  },
+  {
+   "s": 26.139,
+   "e": 26.47,
+   "text": "It's still"
+  },
+  {
+   "s": 26.47,
+   "e": 27.169999999999998,
+   "text": "strange."
+  },
+  {
+   "s": 27.474,
+   "e": 28.39,
+   "text": "Our planet bulges"
+  },
+  {
+   "s": 28.39,
+   "e": 28.89,
+   "text": "at the middle"
+  },
+  {
+   "s": 28.89,
+   "e": 30.39,
+   "text": "because it spins."
+  },
+  {
+   "s": 30.39,
+   "e": 31.604,
+   "text": "Without the spin,"
+  },
+  {
+   "s": 31.604,
+   "e": 32.33,
+   "text": "the oceans drain"
+  },
+  {
+   "s": 32.33,
+   "e": 32.95,
+   "text": "toward the"
+  },
+  {
+   "s": 32.95,
+   "e": 33.5,
+   "text": "poles..."
+  },
+  {
+   "s": 33.79,
+   "e": 34.47,
+   "text": "and one giant"
+  },
+  {
+   "s": 34.47,
+   "e": 35.45,
+   "text": "continent rises"
+  },
+  {
+   "s": 35.45,
+   "e": 36.07,
+   "text": "around the"
+  },
+  {
+   "s": 36.07,
+   "e": 36.87,
+   "text": "equator."
+  },
+  {
+   "s": 36.87,
+   "e": 37.730000000000004,
+   "text": "And the Sun?"
+  },
+  {
+   "s": 37.79,
+   "e": 38.21,
+   "text": "It would cross"
+  },
+  {
+   "s": 38.21,
+   "e": 39.13,
+   "text": "the sky once"
+  },
+  {
+   "s": 39.13,
+   "e": 40.212,
+   "text": "a year."
+  },
+  {
+   "s": 40.212,
+   "e": 41.09,
+   "text": "Six months of"
+  },
+  {
+   "s": 41.09,
+   "e": 42.29,
+   "text": "blazing day..."
+  },
+  {
+   "s": 42.29,
+   "e": 43.39,
+   "text": "then six months"
+  },
+  {
+   "s": 43.39,
+   "e": 45.230000000000004,
+   "text": "of frozen night."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.4899999999999998,
+   2.8899999999999997
+  ],
+  [
+   7.470000000000001,
+   7.870000000000001
+  ],
+  [
+   13.51,
+   13.91
+  ],
+  [
+   16.939999999999998,
+   17.339999999999996
+  ],
+  [
+   20.27,
+   20.669999999999998
+  ],
+  [
+   23.65,
+   24.049999999999997
+  ],
+  [
+   36.769999999999996,
+   37.169999999999995
+  ],
+  [
+   40.112,
+   40.512
+  ],
+  [
+   42.19,
+   42.589999999999996
+  ]
+ ]
+}

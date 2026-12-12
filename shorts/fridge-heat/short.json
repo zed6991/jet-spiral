@@ -1,0 +1,86 @@
+{
+ "title": "Your Fridge Doesn't Make Cold",
+ "style": "craft",
+ "kit": "fridge",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A friendly, energetic, warm young adult male narrator with a clear, upbeat, conversational American voice, like a popular YouTube explainer. Smiling, crisp diction.",
+ "direction": "Upbeat, punchy and friendly, like a favourite teacher sharing a surprising secret. Intriguing on the first line, playful through the middle, a little emphasis on the key moment, and a warm, knowing finish on the last line.",
+ "tts_seed": 3,
+ "tempo": 1.06,
+ "music": {
+  "engine": "ace",
+  "seed": 4033,
+  "file": "audio/music/score.mp3",
+  "drop": "Then a pump",
+  "drop_fill": true,
+  "seconds": 50,
+  "bpm": 112,
+  "key": "G major",
+  "prompt": "instrumental, cool playful heist funk, muted wah guitar, slap bass, vibraphone, crisp light drums, sneaky and fun, modern YouTube explainer music, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "sfx": {
+  "whoosh": "A sheet of paper sliding quickly across a wooden table, papery swish, one-shot",
+  "pin": "A single bright cheerful xylophone ding, one-shot",
+  "stamp": "A small rubber stamp pressed onto paper, soft thump, one-shot",
+  "type": "A refrigerator compressor humming softly, steady low hum, continuous",
+  "marker": "A felt-tip marker writing quickly on paper, squeaky strokes, continuous",
+  "endhit": "A cheerful upbeat cartoon ta-da sting with xylophone and claps, one-shot",
+  "slap": "A small cardboard tap on a wooden table, soft knock, one-shot",
+  "zip": "A quick paper zip swish, short, one-shot",
+  "buzz": "A short cartoon wrong-answer buzzer, soft, one-shot",
+  "rip": "Paper tearing quickly, crisp rip, one-shot",
+  "riser": "A short playful rising slide whistle, ends abruptly, one-shot",
+  "whooshDown": "A descending slide whistle, cartoon, one-shot"
+ },
+ "keywords": [
+  "cold",
+  "steals",
+  "heat",
+  "liquid",
+  "gas",
+  "soaks",
+  "sweat",
+  "squeezes",
+  "hot",
+  "escapes",
+  "warm"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "pipes",
+   "at": "A special-0.1"
+  },
+  {
+   "type": "evap",
+   "at": "When it turns-0.1"
+  },
+  {
+   "type": "pump",
+   "at": "Then a pump-0.1"
+  },
+  {
+   "type": "out",
+   "at": "The heat escapes-0.1"
+  },
+  {
+   "type": "loop",
+   "at": "The gas cools-0.1"
+  },
+  {
+   "type": "warm",
+   "at": "That's why-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Because-0.1"
+  }
+ ]
+}

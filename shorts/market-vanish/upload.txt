@@ -1,0 +1,14 @@
+Title: Where Did Trillions of Dollars Just Go? 💸 #shorts
+Category: 27
+
+Description:
+On November 5, 2026 the Nasdaq fell 5.52% and the S&P 500 fell 4.36%, their worst days since April 2025, and trillions of dollars of market value disappeared. But market value is just the latest share price multiplied by all the shares. The example here (1,000 shares, $100 to $90) is a simplified illustration: one sale sets a new price, every other share gets marked down, and only the money in that trade actually changes hands. Paper value is not a pile of cash. This video is an explanation, not investment advice.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#stockmarket #money #finance #explained #nasdaq #shorts
+
+Sources (checked 6 Nov 2026):
+- CNBC, stock market news for Nov. 5, 2026: https://www.cnbc.com/2026/11/04/stock-market-today-live-updates.html
+- Fox Business, Nasdaq tumbles 5%: https://www.foxbusiness.com/markets/stocks-nov-5-2026
+- Axios, tech stocks tumble: https://www.axios.com/2026/11/05/nasdaq-plummets-correction
+- Investopedia, market capitalization: https://www.investopedia.com/terms/m/marketcapitalization.asp

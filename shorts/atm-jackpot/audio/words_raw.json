@@ -1,0 +1,536 @@
+{
+ "text": " Thieves can make some ATMs spit out all their cash. No card needed. Here's the trick. An ATM is really two boxes. The bottom is a heavy steel safe, full of money. The top is just an ordinary computer, in a much weaker cabinet. The cash dispenser obeys whatever that computer says. So criminals open the top, often with a cheap generic key. They load bad software, and the machine pays out like a slot machine. That's called jackpotting. The FBI counted over seven hundred attacks in one year. Banks are fighting back with better locks. The safe was never the weak spot. The computer was.",
+ "words": [
+  {
+   "word": "Thieves",
+   "start": 0.12,
+   "end": 0.3
+  },
+  {
+   "word": "can",
+   "start": 0.3,
+   "end": 0.56
+  },
+  {
+   "word": "make",
+   "start": 0.56,
+   "end": 0.78
+  },
+  {
+   "word": "some",
+   "start": 0.78,
+   "end": 1.08
+  },
+  {
+   "word": "ATMs",
+   "start": 1.08,
+   "end": 1.56
+  },
+  {
+   "word": "spit",
+   "start": 1.56,
+   "end": 2.28
+  },
+  {
+   "word": "out",
+   "start": 2.28,
+   "end": 2.56
+  },
+  {
+   "word": "all",
+   "start": 2.56,
+   "end": 2.84
+  },
+  {
+   "word": "their",
+   "start": 2.84,
+   "end": 3.02
+  },
+  {
+   "word": "cash.",
+   "start": 3.02,
+   "end": 3.72
+  },
+  {
+   "word": "No",
+   "start": 4.04,
+   "end": 4.08
+  },
+  {
+   "word": "card",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "word": "needed.",
+   "start": 4.32,
+   "end": 4.78
+  },
+  {
+   "word": "Here's",
+   "start": 5.38,
+   "end": 5.56
+  },
+  {
+   "word": "the",
+   "start": 5.56,
+   "end": 5.7
+  },
+  {
+   "word": "trick.",
+   "start": 5.7,
+   "end": 6.15
+  },
+  {
+   "word": "An",
+   "start": 6.78,
+   "end": 6.78
+  },
+  {
+   "word": "ATM",
+   "start": 6.78,
+   "end": 6.96
+  },
+  {
+   "word": "is",
+   "start": 6.96,
+   "end": 7.36
+  },
+  {
+   "word": "really",
+   "start": 7.36,
+   "end": 7.62
+  },
+  {
+   "word": "two",
+   "start": 7.78,
+   "end": 7.88
+  },
+  {
+   "word": "boxes.",
+   "start": 7.88,
+   "end": 8.48
+  },
+  {
+   "word": "The",
+   "start": 9.04,
+   "end": 9.06
+  },
+  {
+   "word": "bottom",
+   "start": 9.16,
+   "end": 9.28
+  },
+  {
+   "word": "is",
+   "start": 9.28,
+   "end": 9.54
+  },
+  {
+   "word": "a",
+   "start": 9.54,
+   "end": 9.64
+  },
+  {
+   "word": "heavy",
+   "start": 9.64,
+   "end": 9.86
+  },
+  {
+   "word": "steel",
+   "start": 9.86,
+   "end": 10.18
+  },
+  {
+   "word": "safe,",
+   "start": 10.18,
+   "end": 10.72
+  },
+  {
+   "word": "full",
+   "start": 11.2,
+   "end": 11.22
+  },
+  {
+   "word": "of",
+   "start": 11.22,
+   "end": 11.36
+  },
+  {
+   "word": "money.",
+   "start": 11.36,
+   "end": 11.78
+  },
+  {
+   "word": "The",
+   "start": 12.36,
+   "end": 12.38
+  },
+  {
+   "word": "top",
+   "start": 12.38,
+   "end": 12.6
+  },
+  {
+   "word": "is",
+   "start": 12.6,
+   "end": 12.88
+  },
+  {
+   "word": "just",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "word": "an",
+   "start": 13.12,
+   "end": 13.3
+  },
+  {
+   "word": "ordinary",
+   "start": 13.3,
+   "end": 13.54
+  },
+  {
+   "word": "computer,",
+   "start": 13.54,
+   "end": 14.14
+  },
+  {
+   "word": "in",
+   "start": 14.66,
+   "end": 14.74
+  },
+  {
+   "word": "a",
+   "start": 14.74,
+   "end": 14.84
+  },
+  {
+   "word": "much",
+   "start": 14.84,
+   "end": 14.98
+  },
+  {
+   "word": "weaker",
+   "start": 14.98,
+   "end": 15.24
+  },
+  {
+   "word": "cabinet.",
+   "start": 15.24,
+   "end": 15.59
+  },
+  {
+   "word": "The",
+   "start": 16.44,
+   "end": 16.46
+  },
+  {
+   "word": "cash",
+   "start": 16.54,
+   "end": 16.64
+  },
+  {
+   "word": "dispenser",
+   "start": 16.64,
+   "end": 17.34
+  },
+  {
+   "word": "obeys",
+   "start": 17.34,
+   "end": 17.82
+  },
+  {
+   "word": "whatever",
+   "start": 17.82,
+   "end": 18.02
+  },
+  {
+   "word": "that",
+   "start": 18.02,
+   "end": 18.3
+  },
+  {
+   "word": "computer",
+   "start": 18.3,
+   "end": 18.58
+  },
+  {
+   "word": "says.",
+   "start": 18.58,
+   "end": 19.12
+  },
+  {
+   "word": "So",
+   "start": 19.74,
+   "end": 19.8
+  },
+  {
+   "word": "criminals",
+   "start": 19.92,
+   "end": 20.02
+  },
+  {
+   "word": "open",
+   "start": 20.02,
+   "end": 20.44
+  },
+  {
+   "word": "the",
+   "start": 20.44,
+   "end": 20.68
+  },
+  {
+   "word": "top,",
+   "start": 20.68,
+   "end": 21.04
+  },
+  {
+   "word": "often",
+   "start": 21.4,
+   "end": 21.64
+  },
+  {
+   "word": "with",
+   "start": 21.64,
+   "end": 21.8
+  },
+  {
+   "word": "a",
+   "start": 21.8,
+   "end": 21.94
+  },
+  {
+   "word": "cheap",
+   "start": 22.0,
+   "end": 22.14
+  },
+  {
+   "word": "generic",
+   "start": 22.14,
+   "end": 22.48
+  },
+  {
+   "word": "key.",
+   "start": 22.48,
+   "end": 23.08
+  },
+  {
+   "word": "They",
+   "start": 23.72,
+   "end": 23.76
+  },
+  {
+   "word": "load",
+   "start": 23.76,
+   "end": 23.94
+  },
+  {
+   "word": "bad",
+   "start": 23.94,
+   "end": 24.24
+  },
+  {
+   "word": "software,",
+   "start": 24.24,
+   "end": 24.99
+  },
+  {
+   "word": "and",
+   "start": 25.3,
+   "end": 25.4
+  },
+  {
+   "word": "the",
+   "start": 25.4,
+   "end": 25.48
+  },
+  {
+   "word": "machine",
+   "start": 25.48,
+   "end": 25.72
+  },
+  {
+   "word": "pays",
+   "start": 25.72,
+   "end": 26.0
+  },
+  {
+   "word": "out",
+   "start": 26.0,
+   "end": 26.26
+  },
+  {
+   "word": "like",
+   "start": 26.26,
+   "end": 26.48
+  },
+  {
+   "word": "a",
+   "start": 26.52,
+   "end": 26.62
+  },
+  {
+   "word": "slot",
+   "start": 26.62,
+   "end": 26.8
+  },
+  {
+   "word": "machine.",
+   "start": 26.8,
+   "end": 27.35
+  },
+  {
+   "word": "That's",
+   "start": 27.96,
+   "end": 28.06
+  },
+  {
+   "word": "called",
+   "start": 28.06,
+   "end": 28.22
+  },
+  {
+   "word": "jackpotting.",
+   "start": 28.22,
+   "end": 28.62
+  },
+  {
+   "word": "The",
+   "start": 29.48,
+   "end": 29.5
+  },
+  {
+   "word": "FBI",
+   "start": 29.5,
+   "end": 29.68
+  },
+  {
+   "word": "counted",
+   "start": 29.76,
+   "end": 30.22
+  },
+  {
+   "word": "over",
+   "start": 30.22,
+   "end": 30.48
+  },
+  {
+   "word": "seven",
+   "start": 30.48,
+   "end": 30.82
+  },
+  {
+   "word": "hundred",
+   "start": 30.82,
+   "end": 31.18
+  },
+  {
+   "word": "attacks",
+   "start": 31.18,
+   "end": 31.52
+  },
+  {
+   "word": "in",
+   "start": 31.52,
+   "end": 31.84
+  },
+  {
+   "word": "one",
+   "start": 31.84,
+   "end": 32.04
+  },
+  {
+   "word": "year.",
+   "start": 32.04,
+   "end": 32.52
+  },
+  {
+   "word": "Banks",
+   "start": 33.16,
+   "end": 33.32
+  },
+  {
+   "word": "are",
+   "start": 33.32,
+   "end": 33.56
+  },
+  {
+   "word": "fighting",
+   "start": 33.56,
+   "end": 33.78
+  },
+  {
+   "word": "back",
+   "start": 33.78,
+   "end": 34.1
+  },
+  {
+   "word": "with",
+   "start": 34.1,
+   "end": 34.38
+  },
+  {
+   "word": "better",
+   "start": 34.48,
+   "end": 34.58
+  },
+  {
+   "word": "locks.",
+   "start": 34.58,
+   "end": 34.98
+  },
+  {
+   "word": "The",
+   "start": 35.44,
+   "end": 35.54
+  },
+  {
+   "word": "safe",
+   "start": 35.54,
+   "end": 35.76
+  },
+  {
+   "word": "was",
+   "start": 35.76,
+   "end": 36.1
+  },
+  {
+   "word": "never",
+   "start": 36.1,
+   "end": 36.5
+  },
+  {
+   "word": "the",
+   "start": 36.5,
+   "end": 36.76
+  },
+  {
+   "word": "weak",
+   "start": 36.76,
+   "end": 36.9
+  },
+  {
+   "word": "spot.",
+   "start": 36.9,
+   "end": 37.32
+  },
+  {
+   "word": "The",
+   "start": 37.54,
+   "end": 37.64
+  },
+  {
+   "word": "computer",
+   "start": 37.64,
+   "end": 37.84
+  },
+  {
+   "word": "was.",
+   "start": 37.84,
+   "end": 38.34
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

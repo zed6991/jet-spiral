@@ -1,0 +1,13 @@
+Title: Why Recessions Feed Themselves 🔁 #shorts
+Category: 27
+
+Description:
+In the economy, one person's spending is another person's income. You buy a coffee; the café pays its barista; the barista buys shoes; the shoe shop pays its staff. When people get scared and all cut spending at once, incomes fall around the loop: hours get cut, so those people spend less too. Saving is sensible for one household, but if everyone does it at once, total spending and income can shrink. Keynes called this the paradox of thrift. It's a debated idea among economists, but it's a big part of why governments and central banks try to support spending in a downturn.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The town is a simplified illustration.
+#economics #recession #paradoxofthrift #howtheworldworks #shorts
+
+Sources (checked 30 Nov 2026):
+- Federal Reserve Bank of St. Louis, Wait, Is Saving Good or Bad? The Paradox of Thrift: https://www.stlouisfed.org/publications/page-one-economics/2012/05/01/wait-is-saving-good-or-bad-the-paradox-of-thrift
+- Britannica Money, Paradox of thrift: https://britannica.com/money/paradox-of-thrift
+- Federal Reserve Bank of Minneapolis, Paradox redux: https://minneapolisfed.org/article/2013/paradox-redux

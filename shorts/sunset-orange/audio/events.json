@@ -1,0 +1,416 @@
+{
+ "duration": 35.48,
+ "endHit": 33.68,
+ "drop": null,
+ "events": [
+  {
+   "kind": "wind",
+   "t": 0.2
+  },
+  {
+   "kind": "riser",
+   "t": 1.07
+  },
+  {
+   "kind": "stamp",
+   "t": 2.36
+  },
+  {
+   "kind": "birds",
+   "t": 1.2
+  },
+  {
+   "kind": "beam",
+   "t": 3.48
+  },
+  {
+   "kind": "ding",
+   "t": 4.91
+  },
+  {
+   "kind": "tick",
+   "t": 5.41
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.23
+  },
+  {
+   "kind": "blip",
+   "t": 6.556
+  },
+  {
+   "kind": "ping",
+   "t": 8.64
+  },
+  {
+   "kind": "ping",
+   "t": 10.09
+  },
+  {
+   "kind": "ping",
+   "t": 12.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.256
+  },
+  {
+   "kind": "wind",
+   "t": 14.75
+  },
+  {
+   "kind": "ping",
+   "t": 17.08
+  },
+  {
+   "kind": "ping",
+   "t": 17.5
+  },
+  {
+   "kind": "birds",
+   "t": 15.45
+  },
+  {
+   "kind": "blip",
+   "t": 16.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.55
+  },
+  {
+   "kind": "whooshDown",
+   "t": 18.39
+  },
+  {
+   "kind": "wind",
+   "t": 19.67
+  },
+  {
+   "kind": "beam",
+   "t": 21.97
+  },
+  {
+   "kind": "stamp",
+   "t": 22.57
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.19
+  },
+  {
+   "kind": "beam",
+   "t": 24.31
+  },
+  {
+   "kind": "ping",
+   "t": 26.59
+  },
+  {
+   "kind": "ding",
+   "t": 28.18
+  },
+  {
+   "kind": "stamp",
+   "t": 29.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.01
+  },
+  {
+   "kind": "birds",
+   "t": 30.51
+  },
+  {
+   "kind": "stamp",
+   "t": 32.72
+  },
+  {
+   "kind": "wind",
+   "t": 31.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.11
+  },
+  {
+   "kind": "endhit",
+   "t": 33.68
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.33,
+  "finaleAt": 33.68
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.83,
+   "text": "Why is the"
+  },
+  {
+   "s": 0.83,
+   "e": 1.57,
+   "text": "sky blue,"
+  },
+  {
+   "s": 1.57,
+   "e": 2.11,
+   "text": "but sunsets"
+  },
+  {
+   "s": 2.11,
+   "e": 3.21,
+   "text": "are orange?"
+  },
+  {
+   "s": 3.43,
+   "e": 3.81,
+   "text": "Sunlight looks"
+  },
+  {
+   "s": 3.81,
+   "e": 4.55,
+   "text": "white, but"
+  },
+  {
+   "s": 4.55,
+   "e": 4.97,
+   "text": "it's every"
+  },
+  {
+   "s": 4.97,
+   "e": 5.63,
+   "text": "color mixed"
+  },
+  {
+   "s": 5.63,
+   "e": 6.456,
+   "text": "together."
+  },
+  {
+   "s": 6.456,
+   "e": 6.79,
+   "text": "When it hits"
+  },
+  {
+   "s": 6.79,
+   "e": 7.71,
+   "text": "the air,"
+  },
+  {
+   "s": 7.71,
+   "e": 8.15,
+   "text": "tiny air"
+  },
+  {
+   "s": 8.15,
+   "e": 8.59,
+   "text": "molecules"
+  },
+  {
+   "s": 8.59,
+   "e": 9.39,
+   "text": "bounce blue"
+  },
+  {
+   "s": 9.39,
+   "e": 9.99,
+   "text": "light around"
+  },
+  {
+   "s": 9.99,
+   "e": 10.81,
+   "text": "much more than"
+  },
+  {
+   "s": 10.81,
+   "e": 11.58,
+   "text": "red."
+  },
+  {
+   "s": 11.63,
+   "e": 12.41,
+   "text": "So blue gets"
+  },
+  {
+   "s": 12.41,
+   "e": 13.07,
+   "text": "scattered"
+  },
+  {
+   "s": 13.07,
+   "e": 13.55,
+   "text": "across the"
+  },
+  {
+   "s": 13.55,
+   "e": 14.75,
+   "text": "whole sky."
+  },
+  {
+   "s": 14.75,
+   "e": 15.47,
+   "text": "Look up,"
+  },
+  {
+   "s": 15.47,
+   "e": 16.15,
+   "text": "and blue light"
+  },
+  {
+   "s": 16.15,
+   "e": 16.83,
+   "text": "comes at you"
+  },
+  {
+   "s": 16.83,
+   "e": 17.35,
+   "text": "from every"
+  },
+  {
+   "s": 17.35,
+   "e": 18.34,
+   "text": "direction."
+  },
+  {
+   "s": 18.39,
+   "e": 19.338,
+   "text": "At sunset,"
+  },
+  {
+   "s": 19.338,
+   "e": 19.97,
+   "text": "the sun sits"
+  },
+  {
+   "s": 19.97,
+   "e": 20.939999999999998,
+   "text": "low."
+  },
+  {
+   "s": 20.97,
+   "e": 21.47,
+   "text": "Its light has"
+  },
+  {
+   "s": 21.47,
+   "e": 21.95,
+   "text": "to travel"
+  },
+  {
+   "s": 21.95,
+   "e": 22.61,
+   "text": "through way"
+  },
+  {
+   "s": 22.61,
+   "e": 23.47,
+   "text": "more air to"
+  },
+  {
+   "s": 23.47,
+   "e": 24.21,
+   "text": "reach you."
+  },
+  {
+   "s": 24.21,
+   "e": 24.69,
+   "text": "By the time"
+  },
+  {
+   "s": 24.69,
+   "e": 25.54,
+   "text": "it arrives,"
+  },
+  {
+   "s": 25.596,
+   "e": 26.07,
+   "text": "most of the"
+  },
+  {
+   "s": 26.07,
+   "e": 26.69,
+   "text": "blue has been"
+  },
+  {
+   "s": 26.69,
+   "e": 27.793,
+   "text": "bounced away."
+  },
+  {
+   "s": 27.793,
+   "e": 28.13,
+   "text": "Only the"
+  },
+  {
+   "s": 28.13,
+   "e": 28.79,
+   "text": "oranges and"
+  },
+  {
+   "s": 28.79,
+   "e": 29.47,
+   "text": "reds make it"
+  },
+  {
+   "s": 29.47,
+   "e": 30.279999999999998,
+   "text": "through."
+  },
+  {
+   "s": 30.31,
+   "e": 31.46,
+   "text": "Same sun,"
+  },
+  {
+   "s": 31.51,
+   "e": 32.41,
+   "text": "same air."
+  },
+  {
+   "s": 32.41,
+   "e": 32.89,
+   "text": "Just a longer"
+  },
+  {
+   "s": 32.89,
+   "e": 34.13,
+   "text": "trip."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.33,
+   3.73
+  ],
+  [
+   6.356000000000001,
+   6.756000000000001
+  ],
+  [
+   14.65,
+   15.05
+  ],
+  [
+   18.29,
+   18.689999999999998
+  ],
+  [
+   24.11,
+   24.509999999999998
+  ],
+  [
+   30.209999999999997,
+   30.609999999999996
+  ]
+ ]
+}

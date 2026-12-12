@@ -1,0 +1,415 @@
+{
+ "duration": 38.3,
+ "endHit": 36.5,
+ "drop": 18.45,
+ "events": [
+  {
+   "kind": "space",
+   "t": 0,
+   "gain": -12
+  },
+  {
+   "kind": "rumble",
+   "t": 2.33,
+   "gain": -10
+  },
+  {
+   "kind": "stretchS",
+   "t": 2.53,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 3.11,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 4.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.81
+  },
+  {
+   "kind": "pin",
+   "t": 5.06
+  },
+  {
+   "kind": "pull",
+   "t": 7.59,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 9.45
+  },
+  {
+   "kind": "stretchS",
+   "t": 10.39,
+   "gain": -8
+  },
+  {
+   "kind": "stretchS",
+   "t": 11.65,
+   "gain": -8
+  },
+  {
+   "kind": "stretchS",
+   "t": 12.69,
+   "gain": -6
+  },
+  {
+   "kind": "swirl",
+   "t": 13.63,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.811
+  },
+  {
+   "kind": "stamp",
+   "t": 16.85,
+   "gain": -8
+  },
+  {
+   "kind": "boing",
+   "t": 17.05,
+   "gain": -12
+  },
+  {
+   "kind": "riser",
+   "t": 18.05,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "kind": "stamp",
+   "t": 18.77,
+   "gain": -10
+  },
+  {
+   "kind": "deep",
+   "t": 20.01,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 22.31
+  },
+  {
+   "kind": "float",
+   "t": 23.63,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 25.543
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.64
+  },
+  {
+   "kind": "pin",
+   "t": 27.61
+  },
+  {
+   "kind": "slowmo",
+   "t": 30.05,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 31.51
+  },
+  {
+   "kind": "freezeS",
+   "t": 32.59,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 34.29,
+   "gain": -10
+  },
+  {
+   "kind": "swirl",
+   "t": 34.91,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 35.91,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 36.5
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 4.96,
+  "finaleAt": 36.5
+ },
+ "captions": [
+  {
+   "s": 0.33,
+   "e": 1.01,
+   "text": "Fall into a"
+  },
+  {
+   "s": 1.01,
+   "e": 2.01,
+   "text": "black hole,"
+  },
+  {
+   "s": 2.01,
+   "e": 2.53,
+   "text": "and you'd be"
+  },
+  {
+   "s": 2.53,
+   "e": 3.11,
+   "text": "stretched into"
+  },
+  {
+   "s": 3.11,
+   "e": 4.1,
+   "text": "spaghetti."
+  },
+  {
+   "s": 4.13,
+   "e": 5.06,
+   "text": "Feet first."
+  },
+  {
+   "s": 5.06,
+   "e": 5.63,
+   "text": "Gravity gets"
+  },
+  {
+   "s": 5.63,
+   "e": 6.33,
+   "text": "stronger the"
+  },
+  {
+   "s": 6.33,
+   "e": 6.83,
+   "text": "closer you"
+  },
+  {
+   "s": 6.83,
+   "e": 7.49,
+   "text": "get."
+  },
+  {
+   "s": 7.49,
+   "e": 8.01,
+   "text": "So your feet"
+  },
+  {
+   "s": 8.01,
+   "e": 8.73,
+   "text": "get pulled way"
+  },
+  {
+   "s": 8.73,
+   "e": 9.45,
+   "text": "harder than"
+  },
+  {
+   "s": 9.45,
+   "e": 10.39,
+   "text": "your head."
+  },
+  {
+   "s": 10.39,
+   "e": 11.65,
+   "text": "You stretch."
+  },
+  {
+   "s": 11.65,
+   "e": 12.559999999999999,
+   "text": "Longer."
+  },
+  {
+   "s": 12.69,
+   "e": 13.309,
+   "text": "Thinner."
+  },
+  {
+   "s": 13.309,
+   "e": 14.11,
+   "text": "Into a noodle"
+  },
+  {
+   "s": 14.11,
+   "e": 15.061,
+   "text": "of atoms."
+  },
+  {
+   "s": 15.061,
+   "e": 15.67,
+   "text": "Scientists"
+  },
+  {
+   "s": 15.67,
+   "e": 16.85,
+   "text": "really call it"
+  },
+  {
+   "s": 16.85,
+   "e": 18.419999999999998,
+   "text": "spaghettification."
+  },
+  {
+   "s": 18.45,
+   "e": 19.07,
+   "text": "But here's the"
+  },
+  {
+   "s": 19.07,
+   "e": 19.811,
+   "text": "twist."
+  },
+  {
+   "s": 19.811,
+   "e": 20.27,
+   "text": "Pick a giant"
+  },
+  {
+   "s": 20.27,
+   "e": 21.57,
+   "text": "black hole,"
+  },
+  {
+   "s": 21.57,
+   "e": 21.75,
+   "text": "and the"
+  },
+  {
+   "s": 21.75,
+   "e": 22.31,
+   "text": "stretch is"
+  },
+  {
+   "s": 22.31,
+   "e": 23.41,
+   "text": "gentle."
+  },
+  {
+   "s": 23.41,
+   "e": 23.73,
+   "text": "You'd float"
+  },
+  {
+   "s": 23.73,
+   "e": 24.79,
+   "text": "right past the"
+  },
+  {
+   "s": 24.79,
+   "e": 25.75,
+   "text": "edge, and feel"
+  },
+  {
+   "s": 25.75,
+   "e": 26.89,
+   "text": "nothing."
+  },
+  {
+   "s": 26.89,
+   "e": 27.52,
+   "text": "Meanwhile,"
+  },
+  {
+   "s": 27.61,
+   "e": 28.05,
+   "text": "your friend"
+  },
+  {
+   "s": 28.05,
+   "e": 28.81,
+   "text": "watching from"
+  },
+  {
+   "s": 28.81,
+   "e": 29.81,
+   "text": "far away sees"
+  },
+  {
+   "s": 29.81,
+   "e": 31.51,
+   "text": "you slow down,"
+  },
+  {
+   "s": 31.51,
+   "e": 32.49,
+   "text": "turn red,"
+  },
+  {
+   "s": 32.49,
+   "e": 33.35,
+   "text": "and freeze at"
+  },
+  {
+   "s": 33.35,
+   "e": 34.220000000000006,
+   "text": "the edge."
+  },
+  {
+   "s": 34.29,
+   "e": 35.01,
+   "text": "Forever."
+  },
+  {
+   "s": 35.01,
+   "e": 35.37,
+   "text": "Like spaghetti"
+  },
+  {
+   "s": 35.37,
+   "e": 36.95,
+   "text": "on a fork."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.96,
+   5.36
+  ],
+  [
+   10.290000000000001,
+   10.690000000000001
+  ],
+  [
+   14.961,
+   15.361
+  ],
+  [
+   18.349999999999998,
+   18.749999999999996
+  ],
+  [
+   26.79,
+   27.189999999999998
+  ],
+  [
+   34.91,
+   35.309999999999995
+  ]
+ ]
+}

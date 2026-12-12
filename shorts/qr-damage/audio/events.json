@@ -1,0 +1,366 @@
+{
+ "duration": 26.07,
+ "endHit": 24.27,
+ "drop": 12.59,
+ "events": [
+  {
+   "kind": "rip",
+   "t": 0.45,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 0.5,
+   "gain": -13
+  },
+  {
+   "kind": "type",
+   "t": 0.85,
+   "dur": 2.1,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 2.95,
+   "gain": -9
+  },
+  {
+   "kind": "whooshDown",
+   "t": 4.192,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 5.81,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 7.65,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 8.35,
+   "gain": -10
+  },
+  {
+   "kind": "type",
+   "t": 8.55,
+   "dur": 0.4800000000000015,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 9.23,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 9.48,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 9.73,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.21,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 11.71,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 12.49,
+   "dur": 0.7399999999999991,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 13.03,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 14.33,
+   "gain": -10
+  },
+  {
+   "kind": "type",
+   "t": 16.11,
+   "dur": 1.0199999999999996,
+   "gain": -14
+  },
+  {
+   "kind": "rip",
+   "t": 17.93,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 18.59,
+   "gain": -11
+  },
+  {
+   "kind": "riser",
+   "t": 19.67,
+   "dur": 1.6999999999999993,
+   "gain": -14
+  },
+  {
+   "kind": "type",
+   "t": 19.77,
+   "dur": 1.6999999999999993,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 21.32,
+   "gain": -10
+  },
+  {
+   "kind": "rip",
+   "t": 22.17,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 22.22,
+   "gain": -13
+  },
+  {
+   "kind": "type",
+   "t": 22.57,
+   "dur": 3.4999999999999987,
+   "gain": -16
+  },
+  {
+   "kind": "endhit",
+   "t": 24.27
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.142,
+  "finaleAt": 24.27
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.65,
+   "text": "You can wreck"
+  },
+  {
+   "s": 0.65,
+   "e": 1.59,
+   "text": "almost a third"
+  },
+  {
+   "s": 1.59,
+   "e": 1.99,
+   "text": "of a QR"
+  },
+  {
+   "s": 1.99,
+   "e": 2.43,
+   "text": "code..."
+  },
+  {
+   "s": 2.43,
+   "e": 3.25,
+   "text": "and it still"
+  },
+  {
+   "s": 3.25,
+   "e": 4.242,
+   "text": "works."
+  },
+  {
+   "s": 4.242,
+   "e": 4.85,
+   "text": "A QR code"
+  },
+  {
+   "s": 4.85,
+   "e": 5.45,
+   "text": "is just black"
+  },
+  {
+   "s": 5.45,
+   "e": 5.81,
+   "text": "and white"
+  },
+  {
+   "s": 5.81,
+   "e": 6.71,
+   "text": "squares."
+  },
+  {
+   "s": 6.75,
+   "e": 7.57,
+   "text": "Every square is"
+  },
+  {
+   "s": 7.57,
+   "e": 8.27,
+   "text": "a one or"
+  },
+  {
+   "s": 8.27,
+   "e": 9.13,
+   "text": "a zero."
+  },
+  {
+   "s": 9.13,
+   "e": 9.67,
+   "text": "The three big"
+  },
+  {
+   "s": 9.67,
+   "e": 10.37,
+   "text": "boxes in the"
+  },
+  {
+   "s": 10.37,
+   "e": 10.93,
+   "text": "corners show"
+  },
+  {
+   "s": 10.93,
+   "e": 11.41,
+   "text": "your camera"
+  },
+  {
+   "s": 11.41,
+   "e": 12.09,
+   "text": "which way is"
+  },
+  {
+   "s": 12.09,
+   "e": 12.59,
+   "text": "up."
+  },
+  {
+   "s": 12.59,
+   "e": 13.03,
+   "text": "But here's the"
+  },
+  {
+   "s": 13.03,
+   "e": 13.709,
+   "text": "trick."
+  },
+  {
+   "s": 13.709,
+   "e": 14.33,
+   "text": "The code hides"
+  },
+  {
+   "s": 14.33,
+   "e": 15.05,
+   "text": "extra backup"
+  },
+  {
+   "s": 15.05,
+   "e": 16.11,
+   "text": "data, made with"
+  },
+  {
+   "s": 16.11,
+   "e": 17.23,
+   "text": "clever math."
+  },
+  {
+   "s": 17.23,
+   "e": 17.59,
+   "text": "So when part"
+  },
+  {
+   "s": 17.59,
+   "e": 17.93,
+   "text": "of it is"
+  },
+  {
+   "s": 17.93,
+   "e": 18.59,
+   "text": "scratched or"
+  },
+  {
+   "s": 18.59,
+   "e": 19.43,
+   "text": "covered, your"
+  },
+  {
+   "s": 19.43,
+   "e": 20.37,
+   "text": "phone rebuilds"
+  },
+  {
+   "s": 20.37,
+   "e": 20.67,
+   "text": "the missing"
+  },
+  {
+   "s": 20.67,
+   "e": 21.54,
+   "text": "bits."
+  },
+  {
+   "s": 21.57,
+   "e": 22.05,
+   "text": "That's why you"
+  },
+  {
+   "s": 22.05,
+   "e": 22.65,
+   "text": "can wreck almost"
+  },
+  {
+   "s": 22.65,
+   "e": 23.35,
+   "text": "a third of"
+  },
+  {
+   "s": 23.35,
+   "e": 24.72,
+   "text": "a QR code."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.3
+  ],
+  [
+   4.142,
+   4.442
+  ],
+  [
+   6.65,
+   6.95
+  ],
+  [
+   9.030000000000001,
+   9.330000000000002
+  ],
+  [
+   12.49,
+   12.790000000000001
+  ],
+  [
+   17.13,
+   17.43
+  ],
+  [
+   21.47,
+   21.77
+  ]
+ ]
+}

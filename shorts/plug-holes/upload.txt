@@ -1,0 +1,18 @@
+Title: Why Your Plug Has Holes in It 🔌 #shorts
+Category: 27
+
+Description:
+Most people think the holes in a plug's prongs click onto bumps inside the outlet. That was the idea in 1904, when Harvey Hubbell's early plugs had "guide holes" that engaged locking springs in the socket. Most modern outlets don't have those bumps: they grip the blades with spring contacts and friction.
+
+So why are the holes still there? The NEMA plug standard says a hole in a flat blade is optional and "intended for manufacturing purposes". Manufacturers use the holes to hold the blades in place while the plastic body is moulded around them, and the holes also take lockout devices and tiny padlocks so a plug can't be used. The claim that the holes save metal is often repeated, but nobody has shown evidence for it.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#plug #electrical #howitworks #lifehacks #shorts
+
+Sources (checked 2 Dec 2026):
+- HowStuffWorks, Why do electrical prongs have holes in them?: https://home.howstuffworks.com/two-flat-prong-plug-holes.htm
+- Mental Floss, Why do electrical plugs have holes in the prongs?: https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs
+- House Digest, What are the holes in a plug used for?: https://housedigest.com/975248/what-are-the-holes-in-a-plug-used-for
+- Hunker, Do the holes in electrical plug prongs have a secret purpose?: https://www.hunker.com/1860691/why-electrical-plug-prongs-have-holes-purpose/
+- SlashGear, What are the holes in electrical plug prongs for?: https://www.slashgear.com/1850521/electrical-plug-prongs-holes-use-explained-what-for
+- US patent 6,736,652, Electrical plug lock out apparatus: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6736652

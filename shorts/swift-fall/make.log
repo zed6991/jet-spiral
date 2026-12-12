@@ -1,0 +1,92 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/swift-fall
+36.88s -> 32.98s -> 32.98s (12 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/swift-fall
+Align:   0%|          | 0/32.98 [00:00<?, ?sec/s]Align:  71%|███████▏  | 23.5/32.98 [00:01<00:00, 16.50sec/s]Align: 100%|█████████▉| 32.96/32.98 [00:01<00:00, 22.36sec/s]Align: 100%|██████████| 32.98/32.98 [00:01<00:00, 20.80sec/s]
+Adjustment:   0%|          | 0/32.96 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 32.96/32.96 [00:00<00:00, 35293.40sec/s]
+98 words, narration ends 32.85s (7 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/swift-fall score
+  ACE-Step 1.5: 167s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 7733)
+   music done in 167s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/swift-fall
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+23 events, duration 34.9s, end hit 33.10s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/swift-fall/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/swift-fall
+  Stable Audio 3: beep: 28s in ComfyUI
+  Stable Audio 3: boom: 20s in ComfyUI
+  Stable Audio 3: burn: 20s in ComfyUI
+  Stable Audio 3: endhit: 22s in ComfyUI
+  Stable Audio 3: riser: 20s in ComfyUI
+  Stable Audio 3: stamp: 20s in ComfyUI
+  Stable Audio 3: whoosh: 22s in ComfyUI
+  Stable Audio 3: whooshDown: 20s in ComfyUI
+  Stable Audio 3: wind: 24s in ComfyUI
+AI sfx pack: 23 files in /Users/zaeed/one-shot-video-local/shorts/swift-fall/audio/sfx
+   sfx done in 198s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/swift-fall
+music: drops [2.44]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 20.1 dB
+23 sound events; measured -16.00 LUFS -> /Users/zaeed/one-shot-video-local/shorts/swift-fall/audio/mix.wav
+   mix done in 6s
+== check
+WARN  dead moment 13.07-16.09s (3.0s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 20.05-22.75s (2.7s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 23.25-26.93s (3.7s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 28.65-32.14s (3.5s with no camera move or sound): add a stamp, note or focus
+WARN  caption 'watching' at 2.25s is on screen for only 0.30s
+WARN  caption 'On November' at 4.39s is on screen for only 0.20s
+WARN  caption 'There's still' at 9.59s is on screen for only 0.26s
+WARN  caption 'It gets' at 25.25s is on screen for only 0.18s
+info  loudness -14.1 LUFS, true peak -1.2 dBFS
+0 failure(s), 8 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/swift-fall
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+16 stills (0.7 2.1 5.0 5.9 8.2 9.4 12.2 13.8 16.9 17.4 19.4 20.8 23.6 25.5 28.9 31.5) -> /Users/zaeed/one-shot-video-local/shorts/swift-fall/out/sheet.jpg 
+   snaps done in 25s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/swift-fall 1080 /Users/zaeed/one-shot-video-local/shorts/swift-fall/out/swift-fall.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1047  51s  eta 831s
+frame 120/1047  99s  eta 761s
+frame 180/1047  149s  eta 720s
+frame 240/1047  199s  eta 667s
+frame 300/1047  250s  eta 621s
+frame 360/1047  307s  eta 585s
+frame 420/1047  365s  eta 545s
+frame 480/1047  424s  eta 500s
+frame 540/1047  487s  eta 457s
+frame 600/1047  558s  eta 416s
+frame 660/1047  624s  eta 366s
+frame 720/1047  691s  eta 314s
+frame 780/1047  724s  eta 248s
+frame 840/1047  751s  eta 185s
+frame 900/1047  776s  eta 127s
+frame 960/1047  794s  eta 72s
+frame 1020/1047  817s  eta 22s
+done 1080px x 1047 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/swift-fall/out/swift-fall.mp4 in 832s
+   render done in 833s
+all done in 1234s
+EXIT 0

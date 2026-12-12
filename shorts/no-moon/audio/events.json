@@ -1,0 +1,346 @@
+{
+ "duration": 46.46,
+ "endHit": 44.46,
+ "drop": 28.706,
+ "events": [
+  {
+   "kind": "vanish",
+   "t": 0.75
+  },
+  {
+   "kind": "trans",
+   "t": 2.16
+  },
+  {
+   "kind": "trans",
+   "t": 7
+  },
+  {
+   "kind": "trans",
+   "t": 8.358
+  },
+  {
+   "kind": "trans",
+   "t": 16.864
+  },
+  {
+   "kind": "trans",
+   "t": 20.76
+  },
+  {
+   "kind": "boom",
+   "t": 28.09
+  },
+  {
+   "kind": "trans",
+   "t": 28.256
+  },
+  {
+   "kind": "trans",
+   "t": 39.1
+  },
+  {
+   "kind": "blizzard",
+   "t": 39.45
+  },
+  {
+   "kind": "trans",
+   "t": 40.94
+  },
+  {
+   "kind": "endhit",
+   "t": 44.46
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 2.51,
+  "finaleAt": 44.46
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.53,
+   "text": "What if the"
+  },
+  {
+   "s": 0.53,
+   "e": 1.21,
+   "text": "Moon disappeared"
+  },
+  {
+   "s": 1.21,
+   "e": 2.21,
+   "text": "tonight?"
+  },
+  {
+   "s": 2.61,
+   "e": 3.15,
+   "text": "First, the nights"
+  },
+  {
+   "s": 3.15,
+   "e": 4.128,
+   "text": "get darker."
+  },
+  {
+   "s": 4.128,
+   "e": 4.99,
+   "text": "Every night is"
+  },
+  {
+   "s": 4.99,
+   "e": 6.27,
+   "text": "a moonless night."
+  },
+  {
+   "s": 6.27,
+   "e": 7.45,
+   "text": "Just starlight."
+  },
+  {
+   "s": 7.45,
+   "e": 8.78,
+   "text": "Then the tides."
+  },
+  {
+   "s": 8.808,
+   "e": 9.59,
+   "text": "The Moon does"
+  },
+  {
+   "s": 9.59,
+   "e": 10.21,
+   "text": "most of the"
+  },
+  {
+   "s": 10.21,
+   "e": 10.83,
+   "text": "pulling on our"
+  },
+  {
+   "s": 10.83,
+   "e": 11.671,
+   "text": "oceans."
+  },
+  {
+   "s": 11.671,
+   "e": 12.52,
+   "text": "Without it,"
+  },
+  {
+   "s": 12.75,
+   "e": 13.53,
+   "text": "tides shrink to"
+  },
+  {
+   "s": 13.53,
+   "e": 14.21,
+   "text": "about a third"
+  },
+  {
+   "s": 14.21,
+   "e": 15.5,
+   "text": "of their size,"
+  },
+  {
+   "s": 15.69,
+   "e": 16.45,
+   "text": "pulled only by"
+  },
+  {
+   "s": 16.45,
+   "e": 17.314,
+   "text": "the Sun."
+  },
+  {
+   "s": 17.314,
+   "e": 18.85,
+   "text": "On coral reefs,"
+  },
+  {
+   "s": 18.85,
+   "e": 19.55,
+   "text": "mass spawning is"
+  },
+  {
+   "s": 19.55,
+   "e": 20.15,
+   "text": "timed by"
+  },
+  {
+   "s": 20.15,
+   "e": 21.06,
+   "text": "moonlight."
+  },
+  {
+   "s": 21.21,
+   "e": 21.55,
+   "text": "On Christmas"
+  },
+  {
+   "s": 21.55,
+   "e": 23.07,
+   "text": "Island, millions"
+  },
+  {
+   "s": 23.07,
+   "e": 23.79,
+   "text": "of red crabs"
+  },
+  {
+   "s": 23.79,
+   "e": 24.91,
+   "text": "time their journey"
+  },
+  {
+   "s": 24.91,
+   "e": 25.59,
+   "text": "to the sea"
+  },
+  {
+   "s": 25.59,
+   "e": 26.8,
+   "text": "by the Moon."
+  },
+  {
+   "s": 26.95,
+   "e": 28.09,
+   "text": "Those signals..."
+  },
+  {
+   "s": 28.09,
+   "e": 28.706,
+   "text": "gone."
+  },
+  {
+   "s": 28.706,
+   "e": 29.39,
+   "text": "But the scariest"
+  },
+  {
+   "s": 29.39,
+   "e": 30.8,
+   "text": "part is slow."
+  },
+  {
+   "s": 30.883,
+   "e": 31.65,
+   "text": "The Moon steadies"
+  },
+  {
+   "s": 31.65,
+   "e": 32.96,
+   "text": "Earth's tilt,"
+  },
+  {
+   "s": 32.97,
+   "e": 33.43,
+   "text": "like a hand"
+  },
+  {
+   "s": 33.43,
+   "e": 33.97,
+   "text": "on a spinning"
+  },
+  {
+   "s": 33.97,
+   "e": 34.900000000000006,
+   "text": "top."
+  },
+  {
+   "s": 34.93,
+   "e": 35.67,
+   "text": "Without it,"
+  },
+  {
+   "s": 35.67,
+   "e": 36.37,
+   "text": "over millions of"
+  },
+  {
+   "s": 36.37,
+   "e": 37.43,
+   "text": "years, our tilt"
+  },
+  {
+   "s": 37.43,
+   "e": 38.21,
+   "text": "could swing much"
+  },
+  {
+   "s": 38.21,
+   "e": 39.5,
+   "text": "more wildly..."
+  },
+  {
+   "s": 39.55,
+   "e": 40.07,
+   "text": "and the seasons"
+  },
+  {
+   "s": 40.07,
+   "e": 41.39,
+   "text": "could turn brutal."
+  },
+  {
+   "s": 41.39,
+   "e": 42.55,
+   "text": "One grey rock..."
+  },
+  {
+   "s": 42.55,
+   "e": 43.15,
+   "text": "quietly holding"
+  },
+  {
+   "s": 43.15,
+   "e": 44.910000000000004,
+   "text": "our world steady."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.51,
+   2.9099999999999997
+  ],
+  [
+   7.3500000000000005,
+   7.750000000000001
+  ],
+  [
+   8.708,
+   9.108
+  ],
+  [
+   17.214,
+   17.613999999999997
+  ],
+  [
+   21.11,
+   21.509999999999998
+  ],
+  [
+   28.605999999999998,
+   29.005999999999997
+  ],
+  [
+   39.449999999999996,
+   39.849999999999994
+  ],
+  [
+   41.29,
+   41.69
+  ]
+ ]
+}

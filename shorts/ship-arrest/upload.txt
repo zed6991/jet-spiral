@@ -1,0 +1,16 @@
+Title: How Do You Arrest a Cruise Ship? 🚢 #shorts
+Category: 27
+
+Description:
+On 8 November 2026, court records showed the MV Odyssey, the "forever cruise" ship run by Villa Vie Residences, had been arrested in Singapore with no residents on board. The claimant wasn't named; reports say it is likely a fuel supplier, with the owner said to owe a regional supplier about $500,000.
+
+How it works: under admiralty law a creditor can bring a claim "in rem", which means suing the ship itself. The court issues a warrant of arrest, it is served on the ship through the Sheriff's office, and a guard is usually placed on board. The ship can't sail until the owner puts up security (money or a guarantee) covering the claim. If nobody pays, the court can order the ship sold at a judicial auction, and the money goes to the creditors.
+
+Rendered entirely in code (a physically based raymarcher with a hand-made cardboard look, no AI video). AI-generated narration. The cardboard model is simplified and is not the real ship. Details may have changed since this was made.
+#cruise #ship #law #howitworks #shorts
+
+Sources (checked 9 Nov 2026):
+- CBS News, "Forever cruise" arrested at Singapore port, court records show (8 Nov 2026): https://www.cbsnews.com/news/odyssey-forever-cruise-arrested-at-singapore-port/
+- Cruise Hive, Villa Vie Odyssey Arrested in Singapore With No Residents Onboard: https://www.cruisehive.com/villa-vie-odyssey-arrested-in-singapore-with-no-residents-onboard/223129
+- Singapore Judiciary, Admiralty proceedings: https://www.judiciary.gov.sg/civil/admiralty-proceedings-(from-1-april-2022)
+- Wikipedia, Ship arrest: https://en.wikipedia.org/wiki/Ship_arrest

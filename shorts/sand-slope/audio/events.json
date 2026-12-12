@@ -1,0 +1,480 @@
+{
+ "duration": 39.98,
+ "endHit": 38.38,
+ "drop": null,
+ "events": [
+  {
+   "kind": "pour",
+   "t": 0
+  },
+  {
+   "kind": "stamp",
+   "t": 2.36
+  },
+  {
+   "kind": "riser",
+   "t": 4.83
+  },
+  {
+   "kind": "ding",
+   "t": 5.43,
+   "gain": -4
+  },
+  {
+   "kind": "pour",
+   "t": 6.35,
+   "gain": -2
+  },
+  {
+   "kind": "blip",
+   "t": 7.73
+  },
+  {
+   "kind": "stamp",
+   "t": 8.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.75
+  },
+  {
+   "kind": "grain",
+   "t": 12.8
+  },
+  {
+   "kind": "stamp",
+   "t": 13.56
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.65
+  },
+  {
+   "kind": "grain",
+   "t": 14.43
+  },
+  {
+   "kind": "blip",
+   "t": 16.32
+  },
+  {
+   "kind": "ding",
+   "t": 17.18,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.13
+  },
+  {
+   "kind": "pour",
+   "t": 18.15,
+   "gain": -4
+  },
+  {
+   "kind": "riser",
+   "t": 18.62
+  },
+  {
+   "kind": "stamp",
+   "t": 20.226
+  },
+  {
+   "kind": "slide",
+   "t": 21.63
+  },
+  {
+   "kind": "slide",
+   "t": 22.53,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 24.64,
+   "gain": -3
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.39,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.725
+  },
+  {
+   "kind": "riser",
+   "t": 27.25
+  },
+  {
+   "kind": "stamp",
+   "t": 28.26
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.625
+  },
+  {
+   "kind": "drip",
+   "t": 29.287
+  },
+  {
+   "kind": "drip",
+   "t": 29.67,
+   "gain": -4
+  },
+  {
+   "kind": "ding",
+   "t": 30.78
+  },
+  {
+   "kind": "blip",
+   "t": 31.6
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.887
+  },
+  {
+   "kind": "pat",
+   "t": 33.65
+  },
+  {
+   "kind": "stamp",
+   "t": 33.9
+  },
+  {
+   "kind": "ding",
+   "t": 34.57,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.35
+  },
+  {
+   "kind": "pour",
+   "t": 35.27
+  },
+  {
+   "kind": "riser",
+   "t": 37.03
+  },
+  {
+   "kind": "ding",
+   "t": 38.08
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.17
+  },
+  {
+   "kind": "endhit",
+   "t": 38.38
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 6.3500000000000005,
+  "finaleAt": 38.38
+ },
+ "captions": [
+  {
+   "s": 0.2,
+   "e": 1.13,
+   "text": "Pour sand on"
+  },
+  {
+   "s": 1.13,
+   "e": 1.916,
+   "text": "a table,"
+  },
+  {
+   "s": 1.916,
+   "e": 2.31,
+   "text": "and something"
+  },
+  {
+   "s": 2.31,
+   "e": 2.67,
+   "text": "strange"
+  },
+  {
+   "s": 2.67,
+   "e": 3.8200000000000003,
+   "text": "happens."
+  },
+  {
+   "s": 3.91,
+   "e": 4.37,
+   "text": "The pile"
+  },
+  {
+   "s": 4.37,
+   "e": 5.05,
+   "text": "always makes"
+  },
+  {
+   "s": 5.05,
+   "e": 5.49,
+   "text": "the same"
+  },
+  {
+   "s": 5.49,
+   "e": 6.32,
+   "text": "slope."
+  },
+  {
+   "s": 6.45,
+   "e": 7.49,
+   "text": "Pour more, and it just"
+  },
+  {
+   "s": 7.49,
+   "e": 8.479999999999999,
+   "text": "gets bigger."
+  },
+  {
+   "s": 8.61,
+   "e": 8.95,
+   "text": "The slope"
+  },
+  {
+   "s": 8.95,
+   "e": 9.49,
+   "text": "stays the"
+  },
+  {
+   "s": 9.49,
+   "e": 10.13,
+   "text": "same."
+  },
+  {
+   "s": 10.13,
+   "e": 10.95,
+   "text": "Why?"
+  },
+  {
+   "s": 10.95,
+   "e": 11.84,
+   "text": "Zoom in."
+  },
+  {
+   "s": 11.87,
+   "e": 12.67,
+   "text": "Each grain is"
+  },
+  {
+   "s": 12.67,
+   "e": 13.43,
+   "text": "a tiny,"
+  },
+  {
+   "s": 13.43,
+   "e": 14.059999999999999,
+   "text": "rough rock."
+  },
+  {
+   "s": 14.33,
+   "e": 15.23,
+   "text": "Grains rest on"
+  },
+  {
+   "s": 15.23,
+   "e": 16.11,
+   "text": "each other,"
+  },
+  {
+   "s": 16.11,
+   "e": 16.61,
+   "text": "and friction"
+  },
+  {
+   "s": 16.61,
+   "e": 17.29,
+   "text": "holds them in"
+  },
+  {
+   "s": 17.29,
+   "e": 18.25,
+   "text": "place."
+  },
+  {
+   "s": 18.25,
+   "e": 18.61,
+   "text": "But if the"
+  },
+  {
+   "s": 18.61,
+   "e": 19.37,
+   "text": "slope gets too"
+  },
+  {
+   "s": 19.37,
+   "e": 20.49,
+   "text": "steep, gravity"
+  },
+  {
+   "s": 20.49,
+   "e": 21.439999999999998,
+   "text": "wins."
+  },
+  {
+   "s": 21.73,
+   "e": 22.05,
+   "text": "A little"
+  },
+  {
+   "s": 22.05,
+   "e": 22.55,
+   "text": "avalanche"
+  },
+  {
+   "s": 22.55,
+   "e": 23.77,
+   "text": "slides down,"
+  },
+  {
+   "s": 23.77,
+   "e": 24.11,
+   "text": "until the"
+  },
+  {
+   "s": 24.11,
+   "e": 24.59,
+   "text": "slope is"
+  },
+  {
+   "s": 24.59,
+   "e": 25.5,
+   "text": "gentle again."
+  },
+  {
+   "s": 25.825,
+   "e": 27.25,
+   "text": "For dry sand,"
+  },
+  {
+   "s": 27.25,
+   "e": 27.75,
+   "text": "that's about"
+  },
+  {
+   "s": 27.75,
+   "e": 28.21,
+   "text": "thirty-four"
+  },
+  {
+   "s": 28.21,
+   "e": 29.187,
+   "text": "degrees."
+  },
+  {
+   "s": 29.187,
+   "e": 29.57,
+   "text": "Add a little"
+  },
+  {
+   "s": 29.57,
+   "e": 30.45,
+   "text": "water, and"
+  },
+  {
+   "s": 30.45,
+   "e": 31.09,
+   "text": "tiny bridges"
+  },
+  {
+   "s": 31.09,
+   "e": 32.09,
+   "text": "of water glue"
+  },
+  {
+   "s": 32.09,
+   "e": 32.53,
+   "text": "the grains"
+  },
+  {
+   "s": 32.53,
+   "e": 33.540000000000006,
+   "text": "together."
+  },
+  {
+   "s": 33.65,
+   "e": 34.47,
+   "text": "That's how sandcastles"
+  },
+  {
+   "s": 34.47,
+   "e": 35.28,
+   "text": "stand."
+  },
+  {
+   "s": 35.37,
+   "e": 36.17,
+   "text": "So every pile"
+  },
+  {
+   "s": 36.17,
+   "e": 37.05,
+   "text": "you pour is"
+  },
+  {
+   "s": 37.05,
+   "e": 37.85,
+   "text": "a quiet tug"
+  },
+  {
+   "s": 37.85,
+   "e": 38.830000000000005,
+   "text": "of war."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   6.3500000000000005,
+   6.750000000000001
+  ],
+  [
+   10.85,
+   11.25
+  ],
+  [
+   14.23,
+   14.63
+  ],
+  [
+   18.15,
+   18.549999999999997
+  ],
+  [
+   25.724999999999998,
+   26.124999999999996
+  ],
+  [
+   29.087,
+   29.487
+  ],
+  [
+   33.55,
+   33.949999999999996
+  ],
+  [
+   35.269999999999996,
+   35.669999999999995
+  ]
+ ]
+}

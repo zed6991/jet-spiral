@@ -1,0 +1,536 @@
+{
+ "duration": 35.52,
+ "endHit": 33.72,
+ "drop": 12.216,
+ "events": [
+  {
+   "kind": "rain",
+   "t": 0,
+   "gain": -16
+  },
+  {
+   "kind": "zap",
+   "t": 0.73
+  },
+  {
+   "kind": "thunder",
+   "t": 0.81,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 1.51,
+   "gain": -12
+  },
+  {
+   "kind": "ding",
+   "t": 3.45,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.741
+  },
+  {
+   "kind": "birds",
+   "t": 3.891,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 3.991
+  },
+  {
+   "kind": "pin",
+   "t": 4.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.91
+  },
+  {
+   "kind": "whooshDown",
+   "t": 6.91
+  },
+  {
+   "kind": "rumble",
+   "t": 7.11,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 9.39,
+   "gain": -14,
+   "dur": 1
+  },
+  {
+   "kind": "zap",
+   "t": 10.79
+  },
+  {
+   "kind": "thunder",
+   "t": 10.87,
+   "gain": -6
+  },
+  {
+   "kind": "zap",
+   "t": 12.246
+  },
+  {
+   "kind": "thunder",
+   "t": 12.316,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 12.316,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 14.386
+  },
+  {
+   "kind": "thunder",
+   "t": 14.456,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 14.456,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 16.57
+  },
+  {
+   "kind": "thunder",
+   "t": 16.64,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 16.64,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 18.33
+  },
+  {
+   "kind": "thunder",
+   "t": 18.4,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 18.4,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 18.7
+  },
+  {
+   "kind": "thunder",
+   "t": 18.77,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 18.77,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 20.86
+  },
+  {
+   "kind": "thunder",
+   "t": 20.93,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 20.93,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 23.4
+  },
+  {
+   "kind": "thunder",
+   "t": 23.47,
+   "gain": -7
+  },
+  {
+   "kind": "splash",
+   "t": 23.57,
+   "gain": -10
+  },
+  {
+   "kind": "fire",
+   "t": 19.77,
+   "gain": -10
+  },
+  {
+   "kind": "ouch",
+   "t": 21.45,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.984
+  },
+  {
+   "kind": "tick",
+   "t": 24.87,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 24.98,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 25.09,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 25.2,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 25.31,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 25.42,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 25.53,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 25.67,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.6
+  },
+  {
+   "kind": "rumble",
+   "t": 27.05,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 27.98
+  },
+  {
+   "kind": "thunder",
+   "t": 28.05,
+   "gain": -6
+  },
+  {
+   "kind": "pin",
+   "t": 29.77
+  },
+  {
+   "kind": "zap",
+   "t": 31.2
+  },
+  {
+   "kind": "thunder",
+   "t": 31.27,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 32.67,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 33.72
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 3.891,
+  "finaleAt": 33.72
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.73,
+   "text": "This man was"
+  },
+  {
+   "s": 0.73,
+   "e": 1.25,
+   "text": "struck by"
+  },
+  {
+   "s": 1.25,
+   "e": 1.51,
+   "text": "lightning"
+  },
+  {
+   "s": 1.51,
+   "e": 3.1500000000000004,
+   "text": "seven times."
+  },
+  {
+   "s": 3.2,
+   "e": 3.991,
+   "text": "And lived."
+  },
+  {
+   "s": 3.991,
+   "e": 4.39,
+   "text": "Roy Sullivan"
+  },
+  {
+   "s": 4.39,
+   "e": 4.95,
+   "text": "was a park"
+  },
+  {
+   "s": 4.95,
+   "e": 5.61,
+   "text": "ranger in the"
+  },
+  {
+   "s": 5.61,
+   "e": 6.11,
+   "text": "mountains of"
+  },
+  {
+   "s": 6.11,
+   "e": 7.11,
+   "text": "Virginia."
+  },
+  {
+   "s": 7.11,
+   "e": 7.19,
+   "text": "Lightning"
+  },
+  {
+   "s": 7.19,
+   "e": 7.81,
+   "text": "looks for the"
+  },
+  {
+   "s": 7.81,
+   "e": 8.61,
+   "text": "easiest path"
+  },
+  {
+   "s": 8.61,
+   "e": 9.17,
+   "text": "to the ground."
+  },
+  {
+   "s": 9.17,
+   "e": 10.61,
+   "text": "And up there,"
+  },
+  {
+   "s": 10.61,
+   "e": 10.79,
+   "text": "that was"
+  },
+  {
+   "s": 10.79,
+   "e": 12.216,
+   "text": "usually Roy."
+  },
+  {
+   "s": 12.216,
+   "e": 12.83,
+   "text": "Strike one"
+  },
+  {
+   "s": 12.83,
+   "e": 13.49,
+   "text": "took his"
+  },
+  {
+   "s": 13.49,
+   "e": 14.356,
+   "text": "toenail."
+  },
+  {
+   "s": 14.356,
+   "e": 15.33,
+   "text": "Two burned off"
+  },
+  {
+   "s": 15.33,
+   "e": 16.54,
+   "text": "his eyebrows."
+  },
+  {
+   "s": 16.54,
+   "e": 17.33,
+   "text": "Three scorched"
+  },
+  {
+   "s": 17.33,
+   "e": 18.3,
+   "text": "his shoulder."
+  },
+  {
+   "s": 18.3,
+   "e": 19.01,
+   "text": "Four and five"
+  },
+  {
+   "s": 19.01,
+   "e": 19.77,
+   "text": "set his hair"
+  },
+  {
+   "s": 19.77,
+   "e": 20.83,
+   "text": "on fire."
+  },
+  {
+   "s": 20.83,
+   "e": 21.45,
+   "text": "Six hit his"
+  },
+  {
+   "s": 21.45,
+   "e": 22.42,
+   "text": "ankle."
+  },
+  {
+   "s": 22.42,
+   "e": 23.124,
+   "text": "Seven, while"
+  },
+  {
+   "s": 23.124,
+   "e": 23.37,
+   "text": "he was"
+  },
+  {
+   "s": 23.37,
+   "e": 24.169999999999998,
+   "text": "fishing."
+  },
+  {
+   "s": 24.234,
+   "e": 24.57,
+   "text": "Doctors"
+  },
+  {
+   "s": 24.57,
+   "e": 24.87,
+   "text": "confirmed"
+  },
+  {
+   "s": 24.87,
+   "e": 25.99,
+   "text": "every single"
+  },
+  {
+   "s": 25.99,
+   "e": 26.85,
+   "text": "one."
+  },
+  {
+   "s": 26.85,
+   "e": 27.15,
+   "text": "And lightning"
+  },
+  {
+   "s": 27.15,
+   "e": 27.95,
+   "text": "even struck"
+  },
+  {
+   "s": 27.95,
+   "e": 28.97,
+   "text": "his wife..."
+  },
+  {
+   "s": 28.97,
+   "e": 29.43,
+   "text": "while she was"
+  },
+  {
+   "s": 29.43,
+   "e": 29.77,
+   "text": "hanging"
+  },
+  {
+   "s": 29.77,
+   "e": 30.77,
+   "text": "laundry."
+  },
+  {
+   "s": 31.17,
+   "e": 31.65,
+   "text": "Struck by"
+  },
+  {
+   "s": 31.65,
+   "e": 32.67,
+   "text": "lightning,"
+  },
+  {
+   "s": 32.67,
+   "e": 34.17,
+   "text": "seven times."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.891,
+   4.291
+  ],
+  [
+   7.010000000000001,
+   7.410000000000001
+  ],
+  [
+   12.065999999999999,
+   12.466
+  ],
+  [
+   24.134,
+   24.534
+  ],
+  [
+   26.75,
+   27.15
+  ],
+  [
+   31.07,
+   31.47
+  ]
+ ]
+}

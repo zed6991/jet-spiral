@@ -1,0 +1,446 @@
+{
+ "duration": 29.66,
+ "endHit": 27.86,
+ "drop": 11.89,
+ "events": [
+  {
+   "kind": "marker",
+   "t": 0,
+   "dur": 3.37,
+   "gain": -17
+  },
+  {
+   "kind": "buzz",
+   "t": 1.49,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 2.634,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.42,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 5.05,
+   "gain": -11
+  },
+  {
+   "kind": "riser",
+   "t": 5.29,
+   "dur": 0.4,
+   "gain": -14
+  },
+  {
+   "kind": "glitch",
+   "t": 5.59,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 5.59,
+   "dur": 1.62,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.21,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 8.15,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 8.35,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 8.55,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 2.79,
+   "gain": -11
+  },
+  {
+   "kind": "whooshDown",
+   "t": 9.08,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 9.65,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 10.85,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 11.2,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.15,
+   "gain": -11
+  },
+  {
+   "kind": "whooshDown",
+   "t": 13.09,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 13.91,
+   "dur": 1.7600000000000002,
+   "gain": -13
+  },
+  {
+   "kind": "riser",
+   "t": 13.61,
+   "dur": 0.5,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 15.05,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.11,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.19,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.21,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 17.19,
+   "dur": 1.759999999999998,
+   "gain": -15
+  },
+  {
+   "kind": "type",
+   "t": 19.47,
+   "dur": 1.7999999999999994,
+   "gain": -12
+  },
+  {
+   "kind": "boom",
+   "t": 21.27,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 19.57,
+   "dur": 1.6999999999999993,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 22.05,
+   "gain": -11
+  },
+  {
+   "kind": "buzz",
+   "t": 23.11,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 24.15,
+   "gain": -11
+  },
+  {
+   "kind": "whooshDown",
+   "t": 24.35,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.92,
+   "gain": -12
+  },
+  {
+   "kind": "marker",
+   "t": 24.87,
+   "dur": 4.790000000000003,
+   "gain": -17
+  },
+  {
+   "kind": "buzz",
+   "t": 26.29,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 27.328,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 27.86
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.37,
+  "finaleAt": 27.86
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.77,
+   "text": "Your microwave"
+  },
+  {
+   "s": 0.77,
+   "e": 1.67,
+   "text": "doesn't cook"
+  },
+  {
+   "s": 1.67,
+   "e": 2.478,
+   "text": "food."
+  },
+  {
+   "s": 2.478,
+   "e": 3.3600000000000003,
+   "text": "It shakes it."
+  },
+  {
+   "s": 3.47,
+   "e": 4.65,
+   "text": "Inside, a tube"
+  },
+  {
+   "s": 4.65,
+   "e": 5.05,
+   "text": "called a"
+  },
+  {
+   "s": 5.05,
+   "e": 5.87,
+   "text": "magnetron shoots"
+  },
+  {
+   "s": 5.87,
+   "e": 7.28,
+   "text": "invisible waves."
+  },
+  {
+   "s": 7.31,
+   "e": 7.93,
+   "text": "Almost all food"
+  },
+  {
+   "s": 7.93,
+   "e": 8.69,
+   "text": "has water in"
+  },
+  {
+   "s": 8.69,
+   "e": 9.13,
+   "text": "it."
+  },
+  {
+   "s": 9.13,
+   "e": 9.71,
+   "text": "And every bit"
+  },
+  {
+   "s": 9.71,
+   "e": 10.39,
+   "text": "of water is"
+  },
+  {
+   "s": 10.39,
+   "e": 10.95,
+   "text": "like a tiny"
+  },
+  {
+   "s": 10.95,
+   "e": 11.799999999999999,
+   "text": "magnet."
+  },
+  {
+   "s": 11.89,
+   "e": 12.57,
+   "text": "The waves flip"
+  },
+  {
+   "s": 12.57,
+   "e": 13.09,
+   "text": "back and"
+  },
+  {
+   "s": 13.09,
+   "e": 13.979999999999999,
+   "text": "forth..."
+  },
+  {
+   "s": 14.01,
+   "e": 14.65,
+   "text": "billions of"
+  },
+  {
+   "s": 14.65,
+   "e": 15.77,
+   "text": "times a second."
+  },
+  {
+   "s": 15.77,
+   "e": 16.11,
+   "text": "So the water"
+  },
+  {
+   "s": 16.11,
+   "e": 16.96,
+   "text": "spins..."
+  },
+  {
+   "s": 17.09,
+   "e": 17.51,
+   "text": "and spins..."
+  },
+  {
+   "s": 17.51,
+   "e": 19.05,
+   "text": "and spins."
+  },
+  {
+   "s": 19.05,
+   "e": 19.25,
+   "text": "All that"
+  },
+  {
+   "s": 19.25,
+   "e": 19.97,
+   "text": "spinning rubs"
+  },
+  {
+   "s": 19.97,
+   "e": 20.71,
+   "text": "together."
+  },
+  {
+   "s": 20.71,
+   "e": 20.97,
+   "text": "And rubbing"
+  },
+  {
+   "s": 20.97,
+   "e": 21.95,
+   "text": "makes heat."
+  },
+  {
+   "s": 21.95,
+   "e": 22.41,
+   "text": "The holes in"
+  },
+  {
+   "s": 22.41,
+   "e": 23.11,
+   "text": "the door?"
+  },
+  {
+   "s": 23.11,
+   "e": 23.67,
+   "text": "Too small for"
+  },
+  {
+   "s": 23.67,
+   "e": 24.15,
+   "text": "the waves to"
+  },
+  {
+   "s": 24.15,
+   "e": 24.97,
+   "text": "get out."
+  },
+  {
+   "s": 24.97,
+   "e": 25.43,
+   "text": "That's why your"
+  },
+  {
+   "s": 25.43,
+   "e": 25.77,
+   "text": "microwave"
+  },
+  {
+   "s": 25.77,
+   "e": 26.45,
+   "text": "doesn't cook"
+  },
+  {
+   "s": 26.45,
+   "e": 27.207,
+   "text": "food."
+  },
+  {
+   "s": 27.207,
+   "e": 28.31,
+   "text": "It shakes it."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.3
+  ],
+  [
+   3.37,
+   3.67
+  ],
+  [
+   7.21,
+   7.51
+  ],
+  [
+   9.030000000000001,
+   9.330000000000002
+  ],
+  [
+   11.790000000000001,
+   12.090000000000002
+  ],
+  [
+   15.67,
+   15.97
+  ],
+  [
+   18.95,
+   19.25
+  ],
+  [
+   21.849999999999998,
+   22.15
+  ],
+  [
+   24.869999999999997,
+   25.169999999999998
+  ]
+ ]
+}

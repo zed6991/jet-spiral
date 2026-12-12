@@ -1,0 +1,485 @@
+{
+ "duration": 39.26,
+ "endHit": 37.46,
+ "drop": null,
+ "events": [
+  {
+   "kind": "ocean",
+   "t": 0.05,
+   "gain": -6
+  },
+  {
+   "kind": "bubbles",
+   "t": 0.4,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 0.91
+  },
+  {
+   "kind": "blip",
+   "t": 3.076
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.726
+  },
+  {
+   "kind": "squelch",
+   "t": 4.63,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 6.25
+  },
+  {
+   "kind": "blip",
+   "t": 6.75
+  },
+  {
+   "kind": "blip",
+   "t": 7.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.23
+  },
+  {
+   "kind": "blip",
+   "t": 8.67
+  },
+  {
+   "kind": "stretch",
+   "t": 9.01,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.574
+  },
+  {
+   "kind": "zap",
+   "t": 10.48,
+   "gain": -4
+  },
+  {
+   "kind": "zap",
+   "t": 11.13,
+   "gain": -2
+  },
+  {
+   "kind": "squelch",
+   "t": 11.23,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.03
+  },
+  {
+   "kind": "stretch",
+   "t": 13.15,
+   "gain": -2
+  },
+  {
+   "kind": "ding",
+   "t": 14.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.592
+  },
+  {
+   "kind": "pop",
+   "t": 17.09,
+   "gain": -2
+  },
+  {
+   "kind": "blip",
+   "t": 17.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.75
+  },
+  {
+   "kind": "flush",
+   "t": 18.94
+  },
+  {
+   "kind": "riser",
+   "t": 20.37,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 21.53
+  },
+  {
+   "kind": "stamp",
+   "t": 18.286
+  },
+  {
+   "kind": "shimmer",
+   "t": 23.47
+  },
+  {
+   "kind": "blip",
+   "t": 25.05
+  },
+  {
+   "kind": "ding",
+   "t": 25.71,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.522
+  },
+  {
+   "kind": "crackle",
+   "t": 27.13
+  },
+  {
+   "kind": "blip",
+   "t": 28.19
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.313
+  },
+  {
+   "kind": "mystery",
+   "t": 29.33,
+   "gain": -3
+  },
+  {
+   "kind": "blip",
+   "t": 31.33
+  },
+  {
+   "kind": "stamp",
+   "t": 33.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.03
+  },
+  {
+   "kind": "vanish",
+   "t": 36.03
+  },
+  {
+   "kind": "ding",
+   "t": 36.79
+  },
+  {
+   "kind": "bubbles",
+   "t": 37.19,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.63
+  },
+  {
+   "kind": "endhit",
+   "t": 37.46
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.9259999999999997,
+  "finaleAt": 37.46
+ },
+ "captions": [
+  {
+   "s": 0.357,
+   "e": 0.91,
+   "text": "See those tiny"
+  },
+  {
+   "s": 0.91,
+   "e": 1.75,
+   "text": "freckles all"
+  },
+  {
+   "s": 1.75,
+   "e": 2.13,
+   "text": "over an"
+  },
+  {
+   "s": 2.13,
+   "e": 3.29,
+   "text": "octopus? They're not"
+  },
+  {
+   "s": 3.29,
+   "e": 4.33,
+   "text": "just spots."
+  },
+  {
+   "s": 4.53,
+   "e": 5.01,
+   "text": "Each one is"
+  },
+  {
+   "s": 5.01,
+   "e": 5.49,
+   "text": "a bag of"
+  },
+  {
+   "s": 5.49,
+   "e": 6.25,
+   "text": "colour:"
+  },
+  {
+   "s": 6.25,
+   "e": 7.13,
+   "text": "red, yellow or"
+  },
+  {
+   "s": 7.13,
+   "e": 7.874,
+   "text": "brown."
+  },
+  {
+   "s": 7.874,
+   "e": 8.51,
+   "text": "A ring of"
+  },
+  {
+   "s": 8.51,
+   "e": 9.01,
+   "text": "little muscles"
+  },
+  {
+   "s": 9.01,
+   "e": 9.89,
+   "text": "wraps around"
+  },
+  {
+   "s": 9.89,
+   "e": 10.33,
+   "text": "it."
+  },
+  {
+   "s": 10.33,
+   "e": 10.73,
+   "text": "Nerves from"
+  },
+  {
+   "s": 10.73,
+   "e": 11.47,
+   "text": "the brain pull"
+  },
+  {
+   "s": 11.47,
+   "e": 12.54,
+   "text": "those muscles."
+  },
+  {
+   "s": 12.892,
+   "e": 13.49,
+   "text": "The bag stretches"
+  },
+  {
+   "s": 13.49,
+   "e": 14.613,
+   "text": "wide, and"
+  },
+  {
+   "s": 14.613,
+   "e": 15.07,
+   "text": "colour floods"
+  },
+  {
+   "s": 15.07,
+   "e": 16,
+   "text": "out."
+  },
+  {
+   "s": 16.05,
+   "e": 16.92,
+   "text": "Let go,"
+  },
+  {
+   "s": 16.92,
+   "e": 17.41,
+   "text": "and it shrinks"
+  },
+  {
+   "s": 17.41,
+   "e": 18.536,
+   "text": "to a speck."
+  },
+  {
+   "s": 18.536,
+   "e": 19.43,
+   "text": "Fire thousands"
+  },
+  {
+   "s": 19.43,
+   "e": 20.15,
+   "text": "at once,"
+  },
+  {
+   "s": 20.15,
+   "e": 20.77,
+   "text": "and the octopus"
+  },
+  {
+   "s": 20.77,
+   "e": 21.53,
+   "text": "changes in"
+  },
+  {
+   "s": 21.53,
+   "e": 21.99,
+   "text": "under a"
+  },
+  {
+   "s": 21.99,
+   "e": 22.822,
+   "text": "second."
+  },
+  {
+   "s": 22.822,
+   "e": 23.57,
+   "text": "Under them,"
+  },
+  {
+   "s": 23.57,
+   "e": 24.01,
+   "text": "shiny cells"
+  },
+  {
+   "s": 24.01,
+   "e": 24.79,
+   "text": "bounce light"
+  },
+  {
+   "s": 24.79,
+   "e": 25.71,
+   "text": "into blues and"
+  },
+  {
+   "s": 25.71,
+   "e": 26.48,
+   "text": "whites."
+  },
+  {
+   "s": 26.613,
+   "e": 27.23,
+   "text": "And tiny bumps"
+  },
+  {
+   "s": 27.23,
+   "e": 28.044,
+   "text": "rise up,"
+  },
+  {
+   "s": 28.044,
+   "e": 29.24,
+   "text": "to copy rock."
+  },
+  {
+   "s": 29.33,
+   "e": 30.79,
+   "text": "Here's the weird part:"
+  },
+  {
+   "s": 30.79,
+   "e": 31.33,
+   "text": "octopuses are"
+  },
+  {
+   "s": 31.33,
+   "e": 32.41,
+   "text": "colour blind."
+  },
+  {
+   "s": 32.41,
+   "e": 32.89,
+   "text": "How they match"
+  },
+  {
+   "s": 32.89,
+   "e": 33.65,
+   "text": "colours still"
+  },
+  {
+   "s": 33.65,
+   "e": 34.83,
+   "text": "isn't proven."
+  },
+  {
+   "s": 34.83,
+   "e": 35.940000000000005,
+   "text": "Its real trick?"
+  },
+  {
+   "s": 36.03,
+   "e": 36.63,
+   "text": "Blink, and"
+  },
+  {
+   "s": 36.63,
+   "e": 37.910000000000004,
+   "text": "it's gone."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.9259999999999997,
+   3.3259999999999996
+  ],
+  [
+   4.430000000000001,
+   4.830000000000001
+  ],
+  [
+   7.774,
+   8.174
+  ],
+  [
+   10.23,
+   10.63
+  ],
+  [
+   12.792,
+   13.192
+  ],
+  [
+   15.950000000000001,
+   16.35
+  ],
+  [
+   18.486,
+   18.886
+  ],
+  [
+   22.721999999999998,
+   23.121999999999996
+  ],
+  [
+   26.512999999999998,
+   26.912999999999997
+  ],
+  [
+   29.229999999999997,
+   29.629999999999995
+  ],
+  [
+   34.73,
+   35.129999999999995
+  ]
+ ]
+}

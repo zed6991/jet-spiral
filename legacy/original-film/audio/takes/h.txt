@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Date: Thu, 24 Sep 2026 10:45:14 GMT
+Content-Type: audio/pcm;rate=24000;channels=1
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+X-Generation-Id: gen-tts-1790246712-j8LUSapa2oPHkw2nGm0L
+access-control-expose-headers: X-Generation-Id,X-Provider-Name,request-id,cf-ray
+set-cookie: __cf_bm=L9a7caHOQfcqy9dsYAdl.PfK42IHP9sS0qEyjmyRpi4-1790246712.654546-1.0.1.1-zeaPEpJeuq27GTDqGX4qFQGm.UmuiruYvvTBm1.FG167zP6A5h6HGrJTMpjs065ovqsIIicBtw2N4_pHn.CEYYpVdcgnGrOuIp6vc6kYAsUophUG4Gs5WIIkAaSDkLGW; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 24 Sep 2026 11:15:14 GMT
+Permissions-Policy: payment=(self "https://checkout.stripe.com" "https://connect-js.stripe.com" "https://js.stripe.com" "https://*.js.stripe.com" "https://hooks.stripe.com")
+Referrer-Policy: no-referrer, strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+Server: cloudflare
+CF-RAY: a40132c21e958e85-SYD
+

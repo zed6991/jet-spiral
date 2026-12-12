@@ -1,0 +1,11 @@
+Title: Why Fire Always Points Up 🕯️ #shorts
+Category: 27
+
+Description:
+On Earth, a flame heats the air into hot gas that is lighter than the air around it, so it rises (buoyant convection). That pulls fresh air in at the bottom, feeding the flame and stretching it into a teardrop. In microgravity nothing is "lighter", so there is no convection: oxygen only reaches the flame by slow diffusion, and a candle flame becomes a round (roughly hemispherical) dim blue glow. The yellow in a normal flame is glowing soot; the cooler, slower space flame makes little soot, so it burns blue.
+
+Rendered entirely in code (a physically based raymarcher with a volumetric flame, no AI video). AI-generated narration.
+#fire #candle #space #science #physics #shorts
+
+Facts (checked 1 Nov 2026):
+- NASA candle flames in microgravity: [NASA image and caption](https://science.nasa.gov/image-detail/candle-flames-3), [NASA Technical Reports Server](https://ntrs.nasa.gov/citations/20030075810)

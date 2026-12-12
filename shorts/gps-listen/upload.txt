@@ -1,0 +1,10 @@
+Title: Your Phone Never Talks to GPS Satellites 🛰️ #shorts
+
+Description:
+GPS is one-way. About 30 satellites circle Earth, each with an atomic clock, constantly broadcasting the exact time and their position. Your phone only listens: it measures how late each signal arrives, turns that delay into a distance (time × the speed of light), and with four satellites works out the one spot where you can be.
+
+Every frame is drawn by code.
+#gps #space #tech #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- Receivers use distances to at least four satellites to find a 3D position; satellites broadcast time and position ([GPS.gov poster](https://www.gps.gov/multimedia/poster/poster.txt), [NASA Space Place](https://spaceplace.nasa.gov/gps/en))

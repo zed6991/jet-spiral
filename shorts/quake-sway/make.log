@@ -1,0 +1,90 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+42.16s -> 36.86s -> 36.84s (14 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+Align:   0%|          | 0/36.84 [00:00<?, ?sec/s]Align:  68%|██████▊   | 25.0/36.84 [00:00<00:00, 28.62sec/s]Align: 100%|█████████▉| 36.82/36.84 [00:01<00:00, 38.69sec/s]Align: 100%|██████████| 36.84/36.84 [00:01<00:00, 36.12sec/s]
+Adjustment:   0%|          | 0/36.82 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 36.82/36.82 [00:00<00:00, 35058.86sec/s]
+101 words, narration ends 36.71s (7 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/quake-sway score
+  ACE-Step 1.5: 52s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 7621)
+   music done in 52s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/quake-sway
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+23 events, duration 38.76s, end hit 36.96s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/quake-sway/audio/events.json
+   events done in 2s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+  Stable Audio 3: creak: 36s in ComfyUI
+  Stable Audio 3: ding: 32s in ComfyUI
+  Stable Audio 3: endhit: 52s in ComfyUI
+  Stable Audio 3: glass: 28s in ComfyUI
+  Stable Audio 3: riser: 32s in ComfyUI
+  Stable Audio 3: rumble: 4s in ComfyUI
+  Stable Audio 3: stamp: 2s in ComfyUI
+  Stable Audio 3: thunk: 4s in ComfyUI
+  Stable Audio 3: whoosh: 2s in ComfyUI
+AI sfx pack: 25 files in /Users/zaeed/one-shot-video-local/shorts/quake-sway/audio/sfx
+   sfx done in 194s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+music: drops [3.08, 11.01]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 18.4 dB
+23 sound events; measured -15.64 LUFS -> /Users/zaeed/one-shot-video-local/shorts/quake-sway/audio/mix.wav
+   mix done in 7s
+== check
+WARN  dead moment 10.23-12.80s (2.6s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 20.21-24.65s (4.4s with no camera move or sound): add a stamp, note or focus
+WARN  caption 'They don't' at 7.85s is on screen for only 0.26s
+WARN  caption 'shock' at 20.21s is on screen for only 0.28s
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 4 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/quake-sway
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+18 stills (0.8 4.1 7.0 7.9 8.3 10.1 11.1 13.6 15.2 18.2 21.1 25.4 26.8 30.0 32.2 33.4 34.3 36.2) -> /Users/zaeed/one-shot-video-local/shorts/quake-sway/out/sheet.jpg 
+   snaps done in 8s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/quake-sway 1080 /Users/zaeed/one-shot-video-local/shorts/quake-sway/out/quake-sway.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1163  52s  eta 961s
+frame 120/1163  98s  eta 852s
+frame 180/1163  142s  eta 773s
+frame 240/1163  183s  eta 704s
+frame 300/1163  225s  eta 648s
+frame 360/1163  266s  eta 594s
+frame 420/1163  312s  eta 552s
+frame 480/1163  355s  eta 506s
+frame 540/1163  399s  eta 460s
+frame 600/1163  446s  eta 419s
+frame 660/1163  497s  eta 378s
+frame 720/1163  545s  eta 336s
+frame 780/1163  597s  eta 293s
+frame 840/1163  646s  eta 248s
+frame 900/1163  695s  eta 203s
+frame 960/1163  744s  eta 157s
+frame 1020/1163  785s  eta 110s
+frame 1080/1163  829s  eta 64s
+frame 1140/1163  869s  eta 18s
+done 1080px x 1163 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/quake-sway/out/quake-sway.mp4 in 899s
+   render done in 900s
+all done in 1167s
+EXIT 0

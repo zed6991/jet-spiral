@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pixel Engine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; }
+  body { display: grid; place-items: center; }
+  #stage { height: min(100vh, 177.78vw); width: auto; display: block; image-rendering: pixelated; }
+  #play { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font: bold 26px monospace;
+    padding: 16px 34px; border: 4px solid #fff1e8; background: #1d2b53; color: #fff1e8; cursor: pointer; }
+  body.render #play { display: none; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="play">PRESS START</button>
+<script>
+  if (location.search.includes('render')) document.body.classList.add('render');
+  window.STAGE_W = 1080; window.STAGE_H = 1920;
+</script>
+<script src="js/core.js"></script>
+<script src="js/spec.js"></script>
+<script src="js/shortkit.js"></script>
+<script src="js/pixel.js"></script>
+</body>
+</html>

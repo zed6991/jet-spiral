@@ -1,0 +1,10 @@
+Title: Why a Broken QR Code Still Works #shorts
+
+Description:
+A QR code is a grid of black and white squares, ones and zeros. The three big corner squares tell your camera where the code is and which way is up. The trick is error correction: the code carries extra backup data made with clever maths (Reed-Solomon), so at the highest setting up to about 30% of its data can be damaged and your phone can still rebuild the message.
+
+Every frame is 8-bit pixel art drawn by code.
+#qrcode #tech #math #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- QR error correction level H can restore about 30% of codewords; the three finder patterns locate and orient the code ([Linkly](https://linklyhq.com/blog/qr-code-error-correction), [Aspose docs](https://docs.aspose.com/barcode/java/1-2-2-3-selection-of-level-of-reed-solomon-error-correction/))

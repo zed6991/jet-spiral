@@ -1,0 +1,386 @@
+{
+ "duration": 23.95,
+ "endHit": 22.15,
+ "drop": 12.23,
+ "events": [
+  {
+   "kind": "pin",
+   "t": 0.05,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 0.91,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1.09,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1.18,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1.27,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 2.05,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 3.69,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 5.11,
+   "gain": -11
+  },
+  {
+   "kind": "zip",
+   "t": 6.75,
+   "gain": -11
+  },
+  {
+   "kind": "slap",
+   "t": 7.05,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.89,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 7.83,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 8.71,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 8.96,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.59,
+   "gain": -14
+  },
+  {
+   "kind": "type",
+   "t": 9.59,
+   "dur": 1.4199999999999995,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 10.71,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 11.43,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.49,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.13,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 14.25,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 15.23,
+   "gain": -9
+  },
+  {
+   "kind": "riser",
+   "t": 14.35,
+   "dur": 0.9800000000000004,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.13,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.11,
+   "gain": -12
+  },
+  {
+   "kind": "buzz",
+   "t": 17.29,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 18.09,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 18.34,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.11,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 20.31,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 20.4,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 20.49,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 20.58,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 20.67,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 21.27,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.73,
+   "gain": -14
+  },
+  {
+   "kind": "endhit",
+   "t": 22.15
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.89,
+  "finaleAt": 22.15
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.59,
+   "text": "Your key is"
+  },
+  {
+   "s": 0.59,
+   "e": 1.13,
+   "text": "just a secret"
+  },
+  {
+   "s": 1.13,
+   "e": 2.19,
+   "text": "code, cut into"
+  },
+  {
+   "s": 2.19,
+   "e": 2.99,
+   "text": "metal."
+  },
+  {
+   "s": 2.99,
+   "e": 3.51,
+   "text": "Inside the lock"
+  },
+  {
+   "s": 3.51,
+   "e": 4.57,
+   "text": "are little pins,"
+  },
+  {
+   "s": 4.57,
+   "e": 5.21,
+   "text": "each one split"
+  },
+  {
+   "s": 5.21,
+   "e": 5.91,
+   "text": "in two,"
+  },
+  {
+   "s": 5.91,
+   "e": 6.57,
+   "text": "and pushed down"
+  },
+  {
+   "s": 6.57,
+   "e": 7.66,
+   "text": "by springs."
+  },
+  {
+   "s": 7.69,
+   "e": 8.19,
+   "text": "They jam the"
+  },
+  {
+   "s": 8.19,
+   "e": 8.71,
+   "text": "lock so it"
+  },
+  {
+   "s": 8.71,
+   "e": 9.59,
+   "text": "can't turn."
+  },
+  {
+   "s": 9.59,
+   "e": 10.21,
+   "text": "Every bump on"
+  },
+  {
+   "s": 10.21,
+   "e": 10.83,
+   "text": "your key lifts"
+  },
+  {
+   "s": 10.83,
+   "e": 11.35,
+   "text": "a pin to"
+  },
+  {
+   "s": 11.35,
+   "e": 12.23,
+   "text": "a different height."
+  },
+  {
+   "s": 12.23,
+   "e": 12.73,
+   "text": "The right key"
+  },
+  {
+   "s": 12.73,
+   "e": 13.53,
+   "text": "lines up every"
+  },
+  {
+   "s": 13.53,
+   "e": 14.979999999999999,
+   "text": "split, perfectly..."
+  },
+  {
+   "s": 15.09,
+   "e": 15.37,
+   "text": "and the lock"
+  },
+  {
+   "s": 15.37,
+   "e": 16.17,
+   "text": "turns."
+  },
+  {
+   "s": 16.21,
+   "e": 17.09,
+   "text": "The wrong key?"
+  },
+  {
+   "s": 17.09,
+   "e": 17.51,
+   "text": "One pin is"
+  },
+  {
+   "s": 17.51,
+   "e": 18.09,
+   "text": "off, and it's"
+  },
+  {
+   "s": 18.09,
+   "e": 18.83,
+   "text": "stuck."
+  },
+  {
+   "s": 18.83,
+   "e": 19.37,
+   "text": "That's why your"
+  },
+  {
+   "s": 19.37,
+   "e": 19.93,
+   "text": "key is just"
+  },
+  {
+   "s": 19.93,
+   "e": 21.17,
+   "text": "a secret code,"
+  },
+  {
+   "s": 21.17,
+   "e": 22.599999999999998,
+   "text": "cut into metal."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.42
+  ],
+  [
+   2.89,
+   3.31
+  ],
+  [
+   7.590000000000001,
+   8.010000000000002
+  ],
+  [
+   9.49,
+   9.91
+  ],
+  [
+   12.13,
+   12.55
+  ],
+  [
+   16.11,
+   16.53
+  ],
+  [
+   18.729999999999997,
+   19.15
+  ]
+ ]
+}

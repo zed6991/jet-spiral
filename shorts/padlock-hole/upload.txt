@@ -1,0 +1,17 @@
+Title: That Tiny Hole Under Your Padlock Isn't a Keyhole 🔒 #shorts
+Category: 27
+
+Description:
+Most people guess the tiny hole under a padlock is a spare keyhole. It is mainly a drain. Rain and moisture get inside any lock left outdoors. Trapped water can rust the pin tumblers so they stick, and in freezing weather it can turn to ice so the key won't turn. A hole at the lowest point lets gravity pull the water back out, so hang the lock shackle up with the hole facing down.
+
+Some people say the hole is for oiling the lock. Some guides do suggest adding a little lubricant through it, while locksmiths on forums argue it's only for drainage. Master Lock recommends lubricating regularly, especially in cold weather.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration: voice cloned from a LibriTTS-R reader (speaker 3000, CC BY 4.0). The temperature and clock readouts are illustrative.
+#padlock #howitworks #lifehacks #engineering #shorts
+
+Sources (checked 1 Dec 2026):
+- House Digest, What is the tiny hole on the bottom of a padlock for?: https://www.housedigest.com/1809428/padlock-tiny-hole-bottom-use-explained-what-for
+- Monroe Engineering, Why padlocks have a small hole on the bottom: https://monroeengineering.com/blog/?p=19420
+- Master Lock, Care and service of Master Lock padlocks: https://www.masterlock.com/cms/locker/care
+- Master Lock, Winter maintenance tips for outdoor locks: https://www.masterlock.com/insights/winter-maintenance-tips-for-outdoor-locks-keep-your-security-strong-all
+- Lock Picking 101 forum discussion on drain vs lubrication hole: https://www.lockpicking101.com/viewtopic.php?p=76108

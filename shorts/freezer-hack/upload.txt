@@ -1,0 +1,12 @@
+Title: Hackers Turned 500 Supermarket Freezers Into Ovens 🔥 #shorts
+
+Description:
+On the night of 11-12 October 2026, hackers remotely heated the fridges and freezers in more than 500 French supermarkets to 50°C (122°F). They never entered a store: the refrigeration controllers were reachable over the internet, and the attackers forced a defrost. Millions of euros of food was thrown away. France's CERT-FR told stores to remove the controllers from the internet.
+
+Footage: FRANCE 24, NBC News, M6 Info, ABC News (Australia), Tom's Guide, CERT-FR. Used for commentary and news reporting.
+#cybersecurity #hacking #france #tech #shorts
+
+Facts (checked 17 Oct 2026):
+- More than 500 shops hit; freezers raised to 50C (122F); Danfoss AK-SM800 / AK-SC355 controllers; millions of euros of food spoiled ([Al Jazeera](https://www.aljazeera.com/economy/2026/10/13/french-fridge-fright-why-supermarkets-have-become-target-for-hackers))
+- Attack overnight 11-12 October 2026; Paris prosecutor investigating ([OCCRP](https://www.occrp.org/en/news/hackers-turn-french-supermarket-refrigerators-into-furnaces))
+- CERT-FR: remove the Internet exposure of affected units ([CERT-FR](https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-012/))

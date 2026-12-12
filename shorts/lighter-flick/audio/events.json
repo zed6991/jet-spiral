@@ -1,0 +1,376 @@
+{
+ "duration": 32.43,
+ "endHit": 30.63,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05
+  },
+  {
+   "kind": "flick",
+   "t": 0.71
+  },
+  {
+   "kind": "ignite",
+   "t": 2.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.27,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 4.83
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.97
+  },
+  {
+   "kind": "stamp",
+   "t": 8.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.63
+  },
+  {
+   "kind": "valve",
+   "t": 9.1
+  },
+  {
+   "kind": "blip",
+   "t": 10.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.65
+  },
+  {
+   "kind": "gas",
+   "t": 12.31
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.55
+  },
+  {
+   "kind": "flick",
+   "t": 15.99
+  },
+  {
+   "kind": "blip",
+   "t": 16.87
+  },
+  {
+   "kind": "blip",
+   "t": 19.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.45
+  },
+  {
+   "kind": "sparks",
+   "t": 20.07
+  },
+  {
+   "kind": "sparks",
+   "t": 22.23,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.77
+  },
+  {
+   "kind": "flick",
+   "t": 23.7
+  },
+  {
+   "kind": "ignite",
+   "t": 25.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.15
+  },
+  {
+   "kind": "stamp",
+   "t": 26.9
+  },
+  {
+   "kind": "stamp",
+   "t": 26.68
+  },
+  {
+   "kind": "valve",
+   "t": 28.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.13,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.282
+  },
+  {
+   "kind": "endhit",
+   "t": 30.63
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.17,
+  "finaleAt": 30.63
+ },
+ "captions": [
+  {
+   "s": 0.11,
+   "e": 0.71,
+   "text": "How does one"
+  },
+  {
+   "s": 0.71,
+   "e": 1.43,
+   "text": "flick of your"
+  },
+  {
+   "s": 1.43,
+   "e": 2.11,
+   "text": "thumb make"
+  },
+  {
+   "s": 2.11,
+   "e": 3.1100000000000003,
+   "text": "fire?"
+  },
+  {
+   "s": 3.27,
+   "e": 4.31,
+   "text": "Inside a lighter is a"
+  },
+  {
+   "s": 4.31,
+   "e": 4.83,
+   "text": "fuel called"
+  },
+  {
+   "s": 4.83,
+   "e": 5.7,
+   "text": "butane."
+  },
+  {
+   "s": 5.93,
+   "e": 6.33,
+   "text": "It's squeezed"
+  },
+  {
+   "s": 6.33,
+   "e": 7.65,
+   "text": "so hard it"
+  },
+  {
+   "s": 7.65,
+   "e": 8.25,
+   "text": "turns into a"
+  },
+  {
+   "s": 8.25,
+   "e": 9.25,
+   "text": "liquid. Press the"
+  },
+  {
+   "s": 9.25,
+   "e": 10.23,
+   "text": "button, and a"
+  },
+  {
+   "s": 10.23,
+   "e": 11.01,
+   "text": "tiny valve"
+  },
+  {
+   "s": 11.01,
+   "e": 11.66,
+   "text": "opens."
+  },
+  {
+   "s": 11.85,
+   "e": 12.31,
+   "text": "The butane"
+  },
+  {
+   "s": 12.31,
+   "e": 13.27,
+   "text": "rushes out and"
+  },
+  {
+   "s": 13.27,
+   "e": 13.71,
+   "text": "turns back"
+  },
+  {
+   "s": 13.71,
+   "e": 14.75,
+   "text": "into a gas."
+  },
+  {
+   "s": 14.75,
+   "e": 15.13,
+   "text": "At the same"
+  },
+  {
+   "s": 15.13,
+   "e": 15.79,
+   "text": "time, your"
+  },
+  {
+   "s": 15.79,
+   "e": 16.65,
+   "text": "thumb spins a"
+  },
+  {
+   "s": 16.65,
+   "e": 17.27,
+   "text": "rough steel"
+  },
+  {
+   "s": 17.27,
+   "e": 17.97,
+   "text": "wheel against"
+  },
+  {
+   "s": 17.97,
+   "e": 18.77,
+   "text": "a little rod"
+  },
+  {
+   "s": 18.77,
+   "e": 19.29,
+   "text": "called a"
+  },
+  {
+   "s": 19.29,
+   "e": 20.07,
+   "text": "flint."
+  },
+  {
+   "s": 20.07,
+   "e": 20.63,
+   "text": "It scrapes off"
+  },
+  {
+   "s": 20.63,
+   "e": 21.57,
+   "text": "tiny bits of"
+  },
+  {
+   "s": 21.57,
+   "e": 22.23,
+   "text": "metal that"
+  },
+  {
+   "s": 22.23,
+   "e": 22.79,
+   "text": "burn as they"
+  },
+  {
+   "s": 22.79,
+   "e": 23.45,
+   "text": "fly."
+  },
+  {
+   "s": 23.45,
+   "e": 23.95,
+   "text": "Those sparks"
+  },
+  {
+   "s": 23.95,
+   "e": 24.57,
+   "text": "land in the"
+  },
+  {
+   "s": 24.57,
+   "e": 25.61,
+   "text": "gas, and"
+  },
+  {
+   "s": 25.61,
+   "e": 26.84,
+   "text": "whoosh."
+  },
+  {
+   "s": 26.93,
+   "e": 27.582,
+   "text": "Fire."
+  },
+  {
+   "s": 27.582,
+   "e": 27.97,
+   "text": "Let go of"
+  },
+  {
+   "s": 27.97,
+   "e": 28.95,
+   "text": "the button, the valve"
+  },
+  {
+   "s": 28.95,
+   "e": 30.03,
+   "text": "shuts, and the"
+  },
+  {
+   "s": 30.03,
+   "e": 31.08,
+   "text": "flame starves."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.17,
+   3.57
+  ],
+  [
+   5.83,
+   6.23
+  ],
+  [
+   8.85,
+   9.25
+  ],
+  [
+   11.75,
+   12.15
+  ],
+  [
+   14.65,
+   15.05
+  ],
+  [
+   19.97,
+   20.369999999999997
+  ],
+  [
+   23.349999999999998,
+   23.749999999999996
+  ],
+  [
+   26.88,
+   27.279999999999998
+  ],
+  [
+   27.482,
+   27.881999999999998
+  ]
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "title": "The First Voyage Around the World",
+ "style": "map",
+ "width": 1920,
+ "voice": "Charon",
+ "tempo": 1.0,
+ "music": {
+  "file": "audio/music/pro1.mp3",
+  "drop": "Beyond",
+  "db": -17
+ },
+ "routes": [
+  {
+   "id": "plan",
+   "style": "dash",
+   "until": "sailed",
+   "pts": [
+    [
+     -6.35,
+     36.78,
+     "western"
+    ],
+    [
+     -40,
+     22
+    ],
+    [
+     -90,
+     10
+    ],
+    [
+     -160,
+     4
+    ],
+    [
+     -232.6,
+     0.7,
+     "Spice+0.3"
+    ]
+   ]
+  },
+  {
+   "id": "voyage",
+   "pts": [
+    [
+     -6.35,
+     36.78,
+     "left"
+    ],
+    [
+     -15.4,
+     28.1,
+     "men"
+    ],
+    [
+     -19,
+     24
+    ],
+    [
+     -21.5,
+     16
+    ],
+    [
+     -23,
+     9
+    ],
+    [
+     -28,
+     0
+    ],
+    [
+     -35,
+     -8
+    ],
+    [
+     -43.2,
+     -22.9,
+     "South"
+    ],
+    [
+     -56.5,
+     -35.2,
+     "searching"
+    ],
+    [
+     -67.5,
+     -49.3,
+     "continent"
+    ],
+    [
+     -68.4,
+     -52.4,
+     "found"
+    ],
+    [
+     -70.9,
+     -53.6,
+     "twisting"
+    ],
+    [
+     -74.7,
+     -52.7,
+     "world"
+    ],
+    [
+     -78,
+     -45,
+     "Beyond"
+    ],
+    [
+     -90,
+     -30
+    ],
+    [
+     -125,
+     -12
+    ],
+    [
+     -160,
+     0
+    ],
+    [
+     -195,
+     10
+    ],
+    [
+     -215.2,
+     13.4,
+     "sawdust"
+    ],
+    [
+     -234.3,
+     10.7,
+     "Philippines"
+    ],
+    [
+     -236.0,
+     10.3,
+     "killed"
+    ],
+    [
+     -240,
+     6
+    ],
+    [
+     -245.1,
+     4.9
+    ],
+    [
+     -237,
+     2
+    ],
+    [
+     -232.6,
+     0.7,
+     "Victoria"
+    ],
+    [
+     -235.6,
+     -9.8,
+     "west"
+    ],
+    [
+     -280,
+     -30,
+     "Indian"
+    ],
+    [
+     -341.5,
+     -35.5,
+     "around"
+    ],
+    [
+     -352,
+     -18
+    ],
+    [
+     -370,
+     2,
+     "and home"
+    ],
+    [
+     -383.5,
+     15
+    ],
+    [
+     -387,
+     32
+    ],
+    [
+     -366.35,
+     36.78,
+     "twenty-two+0.6"
+    ]
+   ]
+  }
+ ],
+ "camera": [
+  {
+   "at": "start",
+   "lon": -40,
+   "lat": 15,
+   "span": 150
+  },
+  {
+   "at": "five",
+   "lon": -9,
+   "lat": 34,
+   "span": 34,
+   "dur": 1.4
+  },
+  {
+   "at": "western",
+   "lon": -120,
+   "lat": 12,
+   "span": 290,
+   "dur": 1.6
+  },
+  {
+   "at": "sailed",
+   "follow": "voyage",
+   "span": 75,
+   "dur": 1.6
+  },
+  {
+   "at": "found-0.3",
+   "lon": -70.5,
+   "lat": -52.5,
+   "span": 16,
+   "dur": 1.4
+  },
+  {
+   "at": "Beyond",
+   "follow": "voyage",
+   "span": 150,
+   "dur": 1.8
+  },
+  {
+   "at": "Philippines-0.5",
+   "lon": -233,
+   "lat": 9,
+   "span": 28,
+   "dur": 1.5
+  },
+  {
+   "at": "Victoria",
+   "follow": "voyage",
+   "span": 150,
+   "dur": 1.6
+  },
+  {
+   "at": "first-0.6",
+   "lon": -190,
+   "lat": 5,
+   "span": 420,
+   "dur": 2.2
+  }
+ ],
+ "markers": [
+  {
+   "lon": -6.35,
+   "lat": 36.78,
+   "label": "SANLÚCAR, SPAIN",
+   "sub": "20 September 1519",
+   "at": "Spain",
+   "until": "western",
+   "side": "left"
+  },
+  {
+   "lon": -232.6,
+   "lat": 0.7,
+   "label": "SPICE ISLANDS",
+   "sub": "the Moluccas: cloves, nutmeg",
+   "at": "Spice",
+   "until": "sailed"
+  },
+  {
+   "lon": -70.9,
+   "lat": -53.6,
+   "label": "STRAIT OF MAGELLAN",
+   "sub": "38 days to pass through",
+   "at": "strait",
+   "until": "Beyond",
+   "below": true
+  },
+  {
+   "lon": -215.2,
+   "lat": 13.4,
+   "label": "GUAM",
+   "sub": "first landfall, March 1521",
+   "at": "sawdust-0.4",
+   "until": "Philippines",
+   "side": "left"
+  },
+  {
+   "lon": -236.0,
+   "lat": 10.3,
+   "label": "MACTAN",
+   "sub": "Magellan killed, 27 April 1521",
+   "at": "killed",
+   "until": "Victoria",
+   "color": "red",
+   "side": "left",
+   "below": true
+  },
+  {
+   "lon": -366.35,
+   "lat": 36.78,
+   "label": "HOME",
+   "sub": "6 September 1522",
+   "at": "stepped",
+   "until": "first"
+  }
+ ],
+ "regions": [
+  {
+   "countries": [
+    "Spain"
+   ],
+   "at": "Spain",
+   "until": "sailed"
+  },
+  {
+   "countries": [
+    "Philippines"
+   ],
+   "at": "Philippines",
+   "until": "Victoria",
+   "color": "red"
+  }
+ ],
+ "cards": [
+  {
+   "kicker": "CAPTAIN-GENERAL",
+   "title": "Ferdinand Magellan",
+   "text": "Portuguese navigator, sailing for Spain",
+   "at": "Magellan",
+   "until": "western+0.8"
+  },
+  {
+   "kicker": "THE PACIFIC CROSSING",
+   "title": "Leather and sawdust",
+   "text": "scurvy and hunger killed dozens of men",
+   "at": "crew",
+   "until": "Philippines-0.6"
+  },
+  {
+   "kicker": "THE LAST SHIP",
+   "title": "The Victoria",
+   "text": "now led by Juan Sebastián Elcano",
+   "at": "Victoria+0.3",
+   "until": "Africa"
+  }
+ ],
+ "counters": [
+  {
+   "at": "five",
+   "until": "western",
+   "items": [
+    {
+     "value": 5,
+     "label": "SHIPS",
+     "at": "five",
+     "count": 0.5
+    },
+    {
+     "value": 270,
+     "label": "MEN",
+     "prefix": "~",
+     "at": "hundred"
+    }
+   ],
+   "y": 800
+  },
+  {
+   "at": "took",
+   "until": "crew-0.2",
+   "items": [
+    {
+     "value": 98,
+     "label": "DAYS WITHOUT LAND",
+     "at": "took"
+    }
+   ]
+  },
+  {
+   "at": "eighteen",
+   "until": "first-0.8",
+   "items": [
+    {
+     "value": 1,
+     "label": "SHIP OF 5",
+     "at": "eighteen"
+    },
+    {
+     "value": 18,
+     "label": "MEN OF ~270",
+     "at": "eighteen+0.3"
+    }
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "at": "In",
+   "text": "SEPT 1519"
+  },
+  {
+   "at": "later",
+   "text": "OCT 1520"
+  },
+  {
+   "at": "Beyond",
+   "text": "NOV 1520"
+  },
+  {
+   "at": "sawdust-0.4",
+   "text": "MAR 1521"
+  },
+  {
+   "at": "Philippines",
+   "text": "APR 1521"
+  },
+  {
+   "at": "Victoria",
+   "text": "DEC 1521"
+  },
+  {
+   "at": "Indian",
+   "text": "1522"
+  },
+  {
+   "at": "September#2",
+   "text": "SEPT 1522"
+  }
+ ],
+ "titles": [
+  {
+   "kicker": "1519  —  1522",
+   "text": "The First Voyage Around the World",
+   "at": "In",
+   "until": "coast"
+  },
+  {
+   "kicker": "THE FIRST CIRCUMNAVIGATION",
+   "text": "Around the World",
+   "sub": "three years, one ship, eighteen men",
+   "at": "first"
+  }
+ ]
+}

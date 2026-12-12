@@ -1,0 +1,19 @@
+Title: The Titanic Is Being Eaten 🦠 #shorts
+Category: 27
+
+Description:
+The wreck of the Titanic lies about 3.8 km down in the North Atlantic, and it is slowly being consumed. The rusty "icicles" hanging off the hull are called rusticles: porous structures built by communities of microbes that feed on the ship's iron. One of those bacteria was new to science and was named Halomonas titanicae in 2010.
+
+One estimate, extrapolated from 1996 surveys of the bow, puts the iron carried away at roughly 130-200 kg a day. In 2024 an expedition found that a 4.5 m (15 ft) section of the bow railing had fallen to the seabed. Estimates of how long the wreck has left range from decades to centuries; nobody knows exactly.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. Scenes are illustrative, not a survey of the wreck.
+Narration voice cloned from a LibriVox reader in the LibriTTS-R corpus (CC BY 4.0).
+#titanic #ocean #bacteria #science #shorts
+
+Sources (checked 15 Nov 2026):
+- Wikipedia, Halomonas titanicae: https://en.wikipedia.org/wiki/Halomonas_titanicae
+- NBC News, New species of rust-eating bacteria destroying Titanic: https://www.nbcnews.com/id/wbna40533835
+- Discover Magazine, New bacterium is digesting the Titanic: https://www.discovermagazine.com/new-bacterium-is-digesting-the-titanic-one-iron-atom-at-a-time-2817
+- Encyclopedia Titanica, RMS Titanic biodeterioration (130-200 kg/day estimate): https://encyclopedia-titanica.org/rms-titanic-biodeterioration.html
+- ABC News, Titanic expedition reveals bow railing has fallen off (2 Sep 2024): https://goodmorningamerica.com/news/story/titanic-photo-expedition-reveals-famed-railing-ships-bow-113324487
+- Archaeology Magazine, Expedition team returns to RMS Titanic: https://archaeology.org/news/2024/09/04/expedition-team-returns-to-rms-titanic

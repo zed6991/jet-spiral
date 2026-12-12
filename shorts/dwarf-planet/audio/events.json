@@ -1,0 +1,393 @@
+{
+ "duration": 34.34,
+ "endHit": 32.54,
+ "drop": null,
+ "events": [
+  {
+   "kind": "pop",
+   "t": 0.6
+  },
+  {
+   "kind": "ding",
+   "t": 3.09
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.163
+  },
+  {
+   "kind": "stamp",
+   "t": 6.49
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.013
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.71
+  },
+  {
+   "kind": "ding",
+   "t": 8.64
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.5
+  },
+  {
+   "kind": "blip",
+   "t": 11.52
+  },
+  {
+   "kind": "pop",
+   "t": 12.58
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.53
+  },
+  {
+   "kind": "thud",
+   "t": 14.34
+  },
+  {
+   "kind": "riser",
+   "t": 14.99
+  },
+  {
+   "kind": "squish",
+   "t": 16.37
+  },
+  {
+   "kind": "ding",
+   "t": 16.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.46
+  },
+  {
+   "kind": "stamp",
+   "t": 19.92
+  },
+  {
+   "kind": "sweep",
+   "t": 21.62
+  },
+  {
+   "kind": "ding",
+   "t": 22.29
+  },
+  {
+   "kind": "blip",
+   "t": 25.24
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.33
+  },
+  {
+   "kind": "blip",
+   "t": 24.16
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.31
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.06
+  },
+  {
+   "kind": "stamp",
+   "t": 27.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.91
+  },
+  {
+   "kind": "pop",
+   "t": 28.721
+  },
+  {
+   "kind": "pop",
+   "t": 28.888
+  },
+  {
+   "kind": "pop",
+   "t": 29.054
+  },
+  {
+   "kind": "pop",
+   "t": 29.221
+  },
+  {
+   "kind": "pop",
+   "t": 29.388
+  },
+  {
+   "kind": "riser",
+   "t": 31.33
+  },
+  {
+   "kind": "stamp",
+   "t": 31.88
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.521
+  },
+  {
+   "kind": "endhit",
+   "t": 32.54
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.113,
+  "finaleAt": 32.54
+ },
+ "captions": [
+  {
+   "s": 1.17,
+   "e": 1.67,
+   "text": "Astronomers"
+  },
+  {
+   "s": 1.67,
+   "e": 2.27,
+   "text": "may have found"
+  },
+  {
+   "s": 2.27,
+   "e": 3.19,
+   "text": "a new dwarf"
+  },
+  {
+   "s": 3.19,
+   "e": 4.14,
+   "text": "planet."
+  },
+  {
+   "s": 4.213,
+   "e": 4.75,
+   "text": "So what makes"
+  },
+  {
+   "s": 4.75,
+   "e": 5.13,
+   "text": "something a"
+  },
+  {
+   "s": 5.13,
+   "e": 6.121,
+   "text": "dwarf planet?"
+  },
+  {
+   "s": 6.121,
+   "e": 7.71,
+   "text": "There are three rules."
+  },
+  {
+   "s": 7.71,
+   "e": 8.09,
+   "text": "First, it has"
+  },
+  {
+   "s": 8.09,
+   "e": 8.59,
+   "text": "to go around"
+  },
+  {
+   "s": 8.59,
+   "e": 9.52,
+   "text": "the Sun."
+  },
+  {
+   "s": 9.55,
+   "e": 10.47,
+   "text": "Second, it has"
+  },
+  {
+   "s": 10.47,
+   "e": 10.91,
+   "text": "to be big"
+  },
+  {
+   "s": 10.91,
+   "e": 11.37,
+   "text": "enough that"
+  },
+  {
+   "s": 11.37,
+   "e": 12.35,
+   "text": "its own gravity pulls"
+  },
+  {
+   "s": 12.35,
+   "e": 12.87,
+   "text": "it into a"
+  },
+  {
+   "s": 12.87,
+   "e": 13.6,
+   "text": "ball."
+  },
+  {
+   "s": 13.63,
+   "e": 14.39,
+   "text": "Small rocks"
+  },
+  {
+   "s": 14.39,
+   "e": 15.26,
+   "text": "stay lumpy."
+  },
+  {
+   "s": 15.29,
+   "e": 16.27,
+   "text": "Big ones get"
+  },
+  {
+   "s": 16.27,
+   "e": 17.51,
+   "text": "squeezed round."
+  },
+  {
+   "s": 17.51,
+   "e": 18.342,
+   "text": "Third, and"
+  },
+  {
+   "s": 18.342,
+   "e": 19.259999999999998,
+   "text": "here's the catch."
+  },
+  {
+   "s": 19.29,
+   "e": 19.87,
+   "text": "It hasn't"
+  },
+  {
+   "s": 19.87,
+   "e": 21,
+   "text": "cleared its path."
+  },
+  {
+   "s": 21.07,
+   "e": 21.57,
+   "text": "Real planets"
+  },
+  {
+   "s": 21.57,
+   "e": 22.19,
+   "text": "sweep their"
+  },
+  {
+   "s": 22.19,
+   "e": 23.36,
+   "text": "lane clean."
+  },
+  {
+   "s": 23.43,
+   "e": 24.11,
+   "text": "Dwarf planets"
+  },
+  {
+   "s": 24.11,
+   "e": 24.49,
+   "text": "share theirs"
+  },
+  {
+   "s": 24.49,
+   "e": 25.19,
+   "text": "with lots of"
+  },
+  {
+   "s": 25.19,
+   "e": 26.11,
+   "text": "icy junk."
+  },
+  {
+   "s": 26.11,
+   "e": 26.95,
+   "text": "That's why Pluto got"
+  },
+  {
+   "s": 26.95,
+   "e": 28.68,
+   "text": "moved in 2006."
+  },
+  {
+   "s": 28.721,
+   "e": 29.17,
+   "text": "The new one"
+  },
+  {
+   "s": 29.17,
+   "e": 29.61,
+   "text": "looks big"
+  },
+  {
+   "s": 29.61,
+   "e": 30.15,
+   "text": "enough to be"
+  },
+  {
+   "s": 30.15,
+   "e": 30.862,
+   "text": "round."
+  },
+  {
+   "s": 30.862,
+   "e": 31.61,
+   "text": "If it is,"
+  },
+  {
+   "s": 31.61,
+   "e": 32.99,
+   "text": "it'll be number six."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.113,
+   4.513000000000001
+  ],
+  [
+   7.61,
+   8.01
+  ],
+  [
+   9.450000000000001,
+   9.850000000000001
+  ],
+  [
+   17.41,
+   17.81
+  ],
+  [
+   26.009999999999998,
+   26.409999999999997
+  ],
+  [
+   28.621,
+   29.020999999999997
+  ]
+ ]
+}

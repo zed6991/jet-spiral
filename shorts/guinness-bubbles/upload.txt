@@ -1,0 +1,10 @@
+Title: Guinness Bubbles Don't Sink 🍺 #shorts
+
+Description:
+The bubbles in a settling Guinness look like they're sinking, but every bubble is rising through the beer. In 2012, mathematicians at the University of Limerick (Benilov, Cummins & Lee) showed it's the glass: a pint glass is wider at the top, so near the wall there are fewer bubbles, that bubble-poor beer is heavier and flows down the sides while the bubbly middle rises. Guinness bubbles are tiny (nitrogen), so the downflow carries them along. In a glass that narrows towards the top, they'd go up near the wall.
+
+Motion graphics animated in code. AI-generated narration.
+#guinness #physics #science #beer #shorts
+
+Facts (checked 31 Oct 2026):
+- Benilov, Cummins & Lee, 'Why do bubbles in Guinness sink?' (2012): [arXiv](https://ar5iv.arxiv.org/html/1205.5233), [MIT Technology Review](https://www.technologyreview.com/2012/05/28/185947/irish-mathematicians-solve-the-guinness-sinking-bubble-problem/amp/), [NBC News](https://www.nbcnews.com/id/wbna47681338)

@@ -1,0 +1,405 @@
+{
+ "duration": 31.52,
+ "endHit": 29.72,
+ "drop": 18.99,
+ "events": [
+  {
+   "kind": "meow",
+   "t": 0.19,
+   "gain": -10
+  },
+  {
+   "kind": "whooshDown",
+   "t": 0.34
+  },
+  {
+   "kind": "land",
+   "t": 1.24,
+   "gain": -8
+  },
+  {
+   "kind": "whooshDown",
+   "t": 2.52
+  },
+  {
+   "kind": "land",
+   "t": 3.32,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 2.67,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.32
+  },
+  {
+   "kind": "buzz",
+   "t": 4.05,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 5.63
+  },
+  {
+   "kind": "buzz",
+   "t": 8.09,
+   "gain": -12
+  },
+  {
+   "kind": "rewind",
+   "t": 8.97,
+   "gain": -8
+  },
+  {
+   "kind": "slowS",
+   "t": 9.27,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 10.47
+  },
+  {
+   "kind": "swoosh",
+   "t": 10.57,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 12.73
+  },
+  {
+   "kind": "pin",
+   "t": 14.15
+  },
+  {
+   "kind": "swoosh",
+   "t": 15.29,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 16.59
+  },
+  {
+   "kind": "pin",
+   "t": 19.08
+  },
+  {
+   "kind": "swoosh",
+   "t": 21.39,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.168
+  },
+  {
+   "kind": "stamp",
+   "t": 22.57,
+   "gain": -12
+  },
+  {
+   "kind": "land",
+   "t": 24.25,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.3
+  },
+  {
+   "kind": "cheer",
+   "t": 26.63,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 26.83
+  },
+  {
+   "kind": "pin",
+   "t": 26.98
+  },
+  {
+   "kind": "pin",
+   "t": 27.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.72
+  },
+  {
+   "kind": "meow",
+   "t": 29.01,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 29.72
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 3.4699999999999998,
+  "finaleAt": 29.72
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.61,
+   "text": "Drop a cat"
+  },
+  {
+   "s": 0.61,
+   "e": 1.31,
+   "text": "upside down,"
+  },
+  {
+   "s": 1.31,
+   "e": 1.65,
+   "text": "and it lands"
+  },
+  {
+   "s": 1.65,
+   "e": 2.67,
+   "text": "on its feet."
+  },
+  {
+   "s": 2.67,
+   "e": 3.57,
+   "text": "Every time."
+  },
+  {
+   "s": 3.57,
+   "e": 3.79,
+   "text": "But that"
+  },
+  {
+   "s": 3.79,
+   "e": 4.05,
+   "text": "should be"
+  },
+  {
+   "s": 4.05,
+   "e": 4.8,
+   "text": "impossible."
+  },
+  {
+   "s": 5.05,
+   "e": 5.47,
+   "text": "Falling,"
+  },
+  {
+   "s": 5.47,
+   "e": 5.63,
+   "text": "there's"
+  },
+  {
+   "s": 5.63,
+   "e": 5.99,
+   "text": "nothing to"
+  },
+  {
+   "s": 5.99,
+   "e": 6.41,
+   "text": "push against,"
+  },
+  {
+   "s": 6.41,
+   "e": 7.13,
+   "text": "so you can't"
+  },
+  {
+   "s": 7.13,
+   "e": 8.09,
+   "text": "just start"
+  },
+  {
+   "s": 8.09,
+   "e": 9.17,
+   "text": "spinning."
+  },
+  {
+   "s": 9.17,
+   "e": 9.91,
+   "text": "So how?"
+  },
+  {
+   "s": 9.91,
+   "e": 10.57,
+   "text": "First, the"
+  },
+  {
+   "s": 10.57,
+   "e": 10.97,
+   "text": "head whips"
+  },
+  {
+   "s": 10.97,
+   "e": 11.51,
+   "text": "around to find"
+  },
+  {
+   "s": 11.51,
+   "e": 12.33,
+   "text": "the floor."
+  },
+  {
+   "s": 12.33,
+   "e": 12.73,
+   "text": "Then the cat"
+  },
+  {
+   "s": 12.73,
+   "e": 13.23,
+   "text": "bends in the"
+  },
+  {
+   "s": 13.23,
+   "e": 13.845,
+   "text": "middle."
+  },
+  {
+   "s": 13.845,
+   "e": 14.25,
+   "text": "The front half"
+  },
+  {
+   "s": 14.25,
+   "e": 14.91,
+   "text": "tucks its legs"
+  },
+  {
+   "s": 14.91,
+   "e": 16.09,
+   "text": "in and twists."
+  },
+  {
+   "s": 16.13,
+   "e": 16.69,
+   "text": "The back half"
+  },
+  {
+   "s": 16.69,
+   "e": 17.39,
+   "text": "stretches out"
+  },
+  {
+   "s": 17.39,
+   "e": 17.83,
+   "text": "and barely"
+  },
+  {
+   "s": 17.83,
+   "e": 18.93,
+   "text": "moves."
+  },
+  {
+   "s": 18.99,
+   "e": 19.27,
+   "text": "Then they"
+  },
+  {
+   "s": 19.27,
+   "e": 20.07,
+   "text": "swap."
+  },
+  {
+   "s": 20.136,
+   "e": 20.43,
+   "text": "Back legs"
+  },
+  {
+   "s": 20.43,
+   "e": 21.39,
+   "text": "tuck, back"
+  },
+  {
+   "s": 21.39,
+   "e": 22.418,
+   "text": "half twists."
+  },
+  {
+   "s": 22.418,
+   "e": 22.73,
+   "text": "In a third"
+  },
+  {
+   "s": 22.73,
+   "e": 23.75,
+   "text": "of a second,"
+  },
+  {
+   "s": 23.75,
+   "e": 24.59,
+   "text": "its feet are"
+  },
+  {
+   "s": 24.59,
+   "e": 25.439999999999998,
+   "text": "down."
+  },
+  {
+   "s": 25.55,
+   "e": 26.09,
+   "text": "Like a tiny"
+  },
+  {
+   "s": 26.09,
+   "e": 27.939999999999998,
+   "text": "furry gymnast."
+  },
+  {
+   "s": 27.97,
+   "e": 28.31,
+   "text": "Who just"
+  },
+  {
+   "s": 28.31,
+   "e": 29.11,
+   "text": "landed on its"
+  },
+  {
+   "s": 29.11,
+   "e": 30.169999999999998,
+   "text": "feet."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.4699999999999998,
+   3.8699999999999997
+  ],
+  [
+   9.07,
+   9.47
+  ],
+  [
+   22.317999999999998,
+   22.717999999999996
+  ],
+  [
+   25.45,
+   25.849999999999998
+  ],
+  [
+   27.869999999999997,
+   28.269999999999996
+  ]
+ ]
+}

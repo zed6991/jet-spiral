@@ -1,0 +1,110 @@
+{
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "style": "real",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  40
+ ],
+ "voice_design": "A friendly, natural American woman in her late twenties, talking to a friend across the table. Warm, bright and genuinely curious, with a light smile in her voice. Conversational, clear, not an announcer.",
+ "title": "How Do Ships Survive Waves Taller Than Them?",
+ "kit": "waves",
+ "tts_seed": 1402,
+ "music": {
+  "engine": "ace",
+  "seed": 9123,
+  "file": "audio/music/score.mp3",
+  "seconds": 46,
+  "bpm": 88,
+  "key": "C minor",
+  "db": -16,
+  "prompt": "instrumental, epic ocean documentary, deep taiko drums, swelling strings, low brass, stormy tension resolving to hopeful, cinematic, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "click": "Single crisp small plastic click, one-shot",
+  "paper": "Cardboard lid lifted off a box, light papery scrape, one-shot",
+  "tug": "Fabric tug and stretch, one-shot",
+  "sweep": "Soft broom sweep, short, one-shot",
+  "squish": "Soft clay squish, short, one-shot",
+  "pop": "Small cork pop, one-shot",
+  "thud": "Soft clay thud, one-shot",
+  "thunder": "Deep rolling thunder crack, one-shot",
+  "storm": "Stormy sea wind and crashing waves, one-shot",
+  "beep": "Short electronic measurement beep, one-shot",
+  "horn": "Deep distant ship horn, one-shot",
+  "splash": "Big wave splash against a ship hull, one-shot",
+  "clunk": "Heavy metal clunk, one-shot",
+  "creak": "Ship hull creak, one-shot",
+  "crash": "Wave crashing onto a ship deck, one-shot",
+  "drain": "Water gushing and draining off a deck, one-shot"
+ },
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "draupner",
+   "at": "In 1995-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "storeys",
+   "at": "That's about-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "how",
+   "at": "So how-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "face",
+   "at": "First,-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "bow",
+   "at": "The pointed-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "heavy",
+   "at": "Second,-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "tip",
+   "at": "so when-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "deck",
+   "at": "Third,-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "end",
+   "at": "The ocean-0.1",
+   "tr": "whip",
+   "trDir": -1
+  }
+ ]
+}

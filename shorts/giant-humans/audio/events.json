@@ -1,0 +1,518 @@
+{
+ "duration": 39.8,
+ "endHit": 38,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 1.63
+  },
+  {
+   "kind": "stamp",
+   "t": 2.89
+  },
+  {
+   "kind": "ding",
+   "t": 4.25
+  },
+  {
+   "kind": "blip",
+   "t": 6.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.57
+  },
+  {
+   "kind": "stamp",
+   "t": 7.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.47
+  },
+  {
+   "kind": "blip",
+   "t": 9.13
+  },
+  {
+   "kind": "blip",
+   "t": 9.07,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.17,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.27,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.37,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.47,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.57,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.67,
+   "gain": -24
+  },
+  {
+   "kind": "blip",
+   "t": 9.77,
+   "gain": -24
+  },
+  {
+   "kind": "stamp",
+   "t": 10.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.522
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.63
+  },
+  {
+   "kind": "ding",
+   "t": 12.75
+  },
+  {
+   "kind": "buzz",
+   "t": 16.69
+  },
+  {
+   "kind": "stamp",
+   "t": 16.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.444
+  },
+  {
+   "kind": "whooshDown",
+   "t": 18.63
+  },
+  {
+   "kind": "boom",
+   "t": 22.31,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.357
+  },
+  {
+   "kind": "ding",
+   "t": 23.45
+  },
+  {
+   "kind": "blip",
+   "t": 23.85,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 24.7,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 25.55,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 26.4,
+   "gain": -20
+  },
+  {
+   "kind": "stamp",
+   "t": 26.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.15
+  },
+  {
+   "kind": "blip",
+   "t": 27.57
+  },
+  {
+   "kind": "blip",
+   "t": 27.73
+  },
+  {
+   "kind": "blip",
+   "t": 27.89
+  },
+  {
+   "kind": "blip",
+   "t": 28.05
+  },
+  {
+   "kind": "blip",
+   "t": 28.21
+  },
+  {
+   "kind": "stamp",
+   "t": 29.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.275
+  },
+  {
+   "kind": "ding",
+   "t": 31.33
+  },
+  {
+   "kind": "stamp",
+   "t": 33.85
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.758
+  },
+  {
+   "kind": "buzz",
+   "t": 35.57
+  },
+  {
+   "kind": "stamp",
+   "t": 37.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.27
+  },
+  {
+   "kind": "endhit",
+   "t": 38
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.67,
+  "finaleAt": 38
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.91,
+   "text": "What if every"
+  },
+  {
+   "s": 0.91,
+   "e": 1.65,
+   "text": "human was"
+  },
+  {
+   "s": 1.65,
+   "e": 2.53,
+   "text": "suddenly twice"
+  },
+  {
+   "s": 2.53,
+   "e": 3.77,
+   "text": "as tall?"
+  },
+  {
+   "s": 3.77,
+   "e": 4.25,
+   "text": "You'd be over"
+  },
+  {
+   "s": 4.25,
+   "e": 5.09,
+   "text": "three meters"
+  },
+  {
+   "s": 5.09,
+   "e": 6.09,
+   "text": "tall."
+  },
+  {
+   "s": 6.09,
+   "e": 6.25,
+   "text": "Sounds"
+  },
+  {
+   "s": 6.25,
+   "e": 7.05,
+   "text": "awesome,"
+  },
+  {
+   "s": 7.05,
+   "e": 7.67,
+   "text": "right?"
+  },
+  {
+   "s": 7.67,
+   "e": 7.93,
+   "text": "Here's the"
+  },
+  {
+   "s": 7.93,
+   "e": 8.722,
+   "text": "problem."
+  },
+  {
+   "s": 8.722,
+   "e": 9.13,
+   "text": "Double the"
+  },
+  {
+   "s": 9.13,
+   "e": 9.67,
+   "text": "height means"
+  },
+  {
+   "s": 9.67,
+   "e": 10.65,
+   "text": "eight times"
+  },
+  {
+   "s": 10.65,
+   "e": 11.644,
+   "text": "the weight."
+  },
+  {
+   "s": 11.644,
+   "e": 12.15,
+   "text": "But your bones"
+  },
+  {
+   "s": 12.15,
+   "e": 13.05,
+   "text": "only get four"
+  },
+  {
+   "s": 13.05,
+   "e": 13.53,
+   "text": "times"
+  },
+  {
+   "s": 13.53,
+   "e": 14.483,
+   "text": "stronger."
+  },
+  {
+   "s": 14.483,
+   "e": 14.87,
+   "text": "So with every"
+  },
+  {
+   "s": 14.87,
+   "e": 15.839,
+   "text": "step, they"
+  },
+  {
+   "s": 15.839,
+   "e": 16.35,
+   "text": "carry twice"
+  },
+  {
+   "s": 16.35,
+   "e": 17.557,
+   "text": "the stress."
+  },
+  {
+   "s": 17.557,
+   "e": 18.508,
+   "text": "Trip over,"
+  },
+  {
+   "s": 18.508,
+   "e": 18.93,
+   "text": "and your head"
+  },
+  {
+   "s": 18.93,
+   "e": 19.67,
+   "text": "falls from"
+  },
+  {
+   "s": 19.67,
+   "e": 20.99,
+   "text": "twice as high,"
+  },
+  {
+   "s": 20.99,
+   "e": 21.33,
+   "text": "with eight"
+  },
+  {
+   "s": 21.33,
+   "e": 22.09,
+   "text": "times the"
+  },
+  {
+   "s": 22.09,
+   "e": 22.57,
+   "text": "weight behind"
+  },
+  {
+   "s": 22.57,
+   "e": 23.34,
+   "text": "it."
+  },
+  {
+   "s": 23.35,
+   "e": 24.21,
+   "text": "Your heart has"
+  },
+  {
+   "s": 24.21,
+   "e": 24.91,
+   "text": "to push blood"
+  },
+  {
+   "s": 24.91,
+   "e": 25.89,
+   "text": "twice as high"
+  },
+  {
+   "s": 25.89,
+   "e": 26.69,
+   "text": "to reach your"
+  },
+  {
+   "s": 26.69,
+   "e": 27.475,
+   "text": "brain."
+  },
+  {
+   "s": 27.475,
+   "e": 27.85,
+   "text": "And you'd need"
+  },
+  {
+   "s": 27.85,
+   "e": 28.45,
+   "text": "about five"
+  },
+  {
+   "s": 28.45,
+   "e": 29.11,
+   "text": "times more"
+  },
+  {
+   "s": 29.11,
+   "e": 29.958,
+   "text": "food."
+  },
+  {
+   "s": 29.958,
+   "e": 30.21,
+   "text": "The tallest"
+  },
+  {
+   "s": 30.21,
+   "e": 31.33,
+   "text": "man ever was"
+  },
+  {
+   "s": 31.33,
+   "e": 31.87,
+   "text": "two point"
+  },
+  {
+   "s": 31.87,
+   "e": 33.11,
+   "text": "seven meters,"
+  },
+  {
+   "s": 33.11,
+   "e": 33.57,
+   "text": "and he needed"
+  },
+  {
+   "s": 33.57,
+   "e": 34.51,
+   "text": "leg braces to"
+  },
+  {
+   "s": 34.51,
+   "e": 35.47,
+   "text": "walk."
+  },
+  {
+   "s": 35.47,
+   "e": 36.11,
+   "text": "Bigger isn't"
+  },
+  {
+   "s": 36.11,
+   "e": 37.03,
+   "text": "stronger."
+  },
+  {
+   "s": 37.03,
+   "e": 37.35,
+   "text": "It's just"
+  },
+  {
+   "s": 37.35,
+   "e": 38.45,
+   "text": "heavier."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.67,
+   4.07
+  ],
+  [
+   7.57,
+   7.970000000000001
+  ],
+  [
+   8.622,
+   9.022
+  ],
+  [
+   11.544,
+   11.944
+  ],
+  [
+   17.456999999999997,
+   17.856999999999996
+  ],
+  [
+   23.25,
+   23.65
+  ],
+  [
+   27.375,
+   27.775
+  ],
+  [
+   29.857999999999997,
+   30.257999999999996
+  ],
+  [
+   35.37,
+   35.769999999999996
+  ]
+ ]
+}

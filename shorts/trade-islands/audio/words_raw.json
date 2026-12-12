@@ -1,0 +1,511 @@
+{
+ "text": " Why do countries trade, even when one is better at everything? Picture two islands. Big Island is faster at catching fish, and at picking coconuts. So why would it ever trade? Because every hour spent climbing trees is an hour not spent fishing. Big Island is amazing at fish, but only a little better at coconuts. So Big Island fishes all day. Small Island picks coconuts all day. Then they swap. Together, they end up with more of both. Economists call this comparative advantage. David Ricardo explained it back in 1817. It's why your phone is built by half the planet.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.26,
+   "end": 0.26
+  },
+  {
+   "word": "do",
+   "start": 0.26,
+   "end": 0.5
+  },
+  {
+   "word": "countries",
+   "start": 0.5,
+   "end": 0.98
+  },
+  {
+   "word": "trade,",
+   "start": 0.98,
+   "end": 2.1
+  },
+  {
+   "word": "even",
+   "start": 2.1,
+   "end": 2.1
+  },
+  {
+   "word": "when",
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "word": "one",
+   "start": 2.32,
+   "end": 2.58
+  },
+  {
+   "word": "is",
+   "start": 2.58,
+   "end": 2.76
+  },
+  {
+   "word": "better",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "word": "at",
+   "start": 2.96,
+   "end": 3.24
+  },
+  {
+   "word": "everything?",
+   "start": 3.24,
+   "end": 3.79
+  },
+  {
+   "word": "Picture",
+   "start": 4.44,
+   "end": 4.44
+  },
+  {
+   "word": "two",
+   "start": 4.44,
+   "end": 4.82
+  },
+  {
+   "word": "islands.",
+   "start": 4.82,
+   "end": 5.74
+  },
+  {
+   "word": "Big",
+   "start": 5.78,
+   "end": 5.78
+  },
+  {
+   "word": "Island",
+   "start": 5.78,
+   "end": 6.1
+  },
+  {
+   "word": "is",
+   "start": 6.1,
+   "end": 6.36
+  },
+  {
+   "word": "faster",
+   "start": 6.36,
+   "end": 6.66
+  },
+  {
+   "word": "at",
+   "start": 6.66,
+   "end": 6.94
+  },
+  {
+   "word": "catching",
+   "start": 7.0,
+   "end": 7.28
+  },
+  {
+   "word": "fish,",
+   "start": 7.28,
+   "end": 7.38
+  },
+  {
+   "word": "and",
+   "start": 8.18,
+   "end": 8.34
+  },
+  {
+   "word": "at",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "word": "picking",
+   "start": 8.58,
+   "end": 8.88
+  },
+  {
+   "word": "coconuts.",
+   "start": 8.88,
+   "end": 9.32
+  },
+  {
+   "word": "So",
+   "start": 9.84,
+   "end": 9.94
+  },
+  {
+   "word": "why",
+   "start": 9.94,
+   "end": 10.56
+  },
+  {
+   "word": "would",
+   "start": 10.56,
+   "end": 10.72
+  },
+  {
+   "word": "it",
+   "start": 10.72,
+   "end": 10.82
+  },
+  {
+   "word": "ever",
+   "start": 10.82,
+   "end": 11.02
+  },
+  {
+   "word": "trade?",
+   "start": 11.02,
+   "end": 11.52
+  },
+  {
+   "word": "Because",
+   "start": 11.74,
+   "end": 11.9
+  },
+  {
+   "word": "every",
+   "start": 11.9,
+   "end": 12.38
+  },
+  {
+   "word": "hour",
+   "start": 12.38,
+   "end": 12.72
+  },
+  {
+   "word": "spent",
+   "start": 12.72,
+   "end": 13.04
+  },
+  {
+   "word": "climbing",
+   "start": 13.04,
+   "end": 13.44
+  },
+  {
+   "word": "trees",
+   "start": 13.44,
+   "end": 13.84
+  },
+  {
+   "word": "is",
+   "start": 13.84,
+   "end": 14.44
+  },
+  {
+   "word": "an",
+   "start": 14.44,
+   "end": 14.58
+  },
+  {
+   "word": "hour",
+   "start": 14.58,
+   "end": 14.84
+  },
+  {
+   "word": "not",
+   "start": 14.84,
+   "end": 15.14
+  },
+  {
+   "word": "spent",
+   "start": 15.14,
+   "end": 15.5
+  },
+  {
+   "word": "fishing.",
+   "start": 15.5,
+   "end": 16.22
+  },
+  {
+   "word": "Big",
+   "start": 16.22,
+   "end": 16.32
+  },
+  {
+   "word": "Island",
+   "start": 16.32,
+   "end": 16.58
+  },
+  {
+   "word": "is",
+   "start": 16.58,
+   "end": 16.86
+  },
+  {
+   "word": "amazing",
+   "start": 16.86,
+   "end": 17.32
+  },
+  {
+   "word": "at",
+   "start": 17.32,
+   "end": 17.68
+  },
+  {
+   "word": "fish,",
+   "start": 17.68,
+   "end": 17.78
+  },
+  {
+   "word": "but",
+   "start": 18.42,
+   "end": 18.42
+  },
+  {
+   "word": "only",
+   "start": 18.42,
+   "end": 18.72
+  },
+  {
+   "word": "a",
+   "start": 18.72,
+   "end": 19.02
+  },
+  {
+   "word": "little",
+   "start": 19.02,
+   "end": 19.22
+  },
+  {
+   "word": "better",
+   "start": 19.22,
+   "end": 19.5
+  },
+  {
+   "word": "at",
+   "start": 19.5,
+   "end": 19.74
+  },
+  {
+   "word": "coconuts.",
+   "start": 19.74,
+   "end": 20.14
+  },
+  {
+   "word": "So",
+   "start": 20.68,
+   "end": 20.78
+  },
+  {
+   "word": "Big",
+   "start": 20.78,
+   "end": 21.12
+  },
+  {
+   "word": "Island",
+   "start": 21.12,
+   "end": 21.4
+  },
+  {
+   "word": "fishes",
+   "start": 21.4,
+   "end": 21.72
+  },
+  {
+   "word": "all",
+   "start": 21.72,
+   "end": 21.98
+  },
+  {
+   "word": "day.",
+   "start": 21.98,
+   "end": 22.58
+  },
+  {
+   "word": "Small",
+   "start": 22.58,
+   "end": 22.78
+  },
+  {
+   "word": "Island",
+   "start": 22.78,
+   "end": 23.12
+  },
+  {
+   "word": "picks",
+   "start": 23.12,
+   "end": 23.4
+  },
+  {
+   "word": "coconuts",
+   "start": 23.5,
+   "end": 23.84
+  },
+  {
+   "word": "all",
+   "start": 23.84,
+   "end": 24.02
+  },
+  {
+   "word": "day.",
+   "start": 24.02,
+   "end": 24.56
+  },
+  {
+   "word": "Then",
+   "start": 24.58,
+   "end": 24.76
+  },
+  {
+   "word": "they",
+   "start": 24.76,
+   "end": 25.04
+  },
+  {
+   "word": "swap.",
+   "start": 25.04,
+   "end": 25.74
+  },
+  {
+   "word": "Together,",
+   "start": 26.1,
+   "end": 26.24
+  },
+  {
+   "word": "they",
+   "start": 26.56,
+   "end": 26.56
+  },
+  {
+   "word": "end",
+   "start": 26.56,
+   "end": 26.76
+  },
+  {
+   "word": "up",
+   "start": 26.76,
+   "end": 26.92
+  },
+  {
+   "word": "with",
+   "start": 26.92,
+   "end": 27.04
+  },
+  {
+   "word": "more",
+   "start": 27.06,
+   "end": 27.3
+  },
+  {
+   "word": "of",
+   "start": 27.3,
+   "end": 27.56
+  },
+  {
+   "word": "both.",
+   "start": 27.56,
+   "end": 27.82
+  },
+  {
+   "word": "Economists",
+   "start": 28.54,
+   "end": 28.78
+  },
+  {
+   "word": "call",
+   "start": 28.78,
+   "end": 28.94
+  },
+  {
+   "word": "this",
+   "start": 28.94,
+   "end": 29.14
+  },
+  {
+   "word": "comparative",
+   "start": 29.14,
+   "end": 29.72
+  },
+  {
+   "word": "advantage.",
+   "start": 29.72,
+   "end": 29.96
+  },
+  {
+   "word": "David",
+   "start": 30.96,
+   "end": 31.0
+  },
+  {
+   "word": "Ricardo",
+   "start": 31.0,
+   "end": 31.42
+  },
+  {
+   "word": "explained",
+   "start": 31.42,
+   "end": 31.84
+  },
+  {
+   "word": "it",
+   "start": 31.84,
+   "end": 32.02
+  },
+  {
+   "word": "back",
+   "start": 32.02,
+   "end": 32.22
+  },
+  {
+   "word": "in",
+   "start": 32.22,
+   "end": 32.4
+  },
+  {
+   "word": "1817.",
+   "start": 32.4,
+   "end": 33.44
+  },
+  {
+   "word": "It's",
+   "start": 34.12,
+   "end": 34.26
+  },
+  {
+   "word": "why",
+   "start": 34.26,
+   "end": 34.4
+  },
+  {
+   "word": "your",
+   "start": 34.4,
+   "end": 34.54
+  },
+  {
+   "word": "phone",
+   "start": 34.54,
+   "end": 34.9
+  },
+  {
+   "word": "is",
+   "start": 34.9,
+   "end": 35.24
+  },
+  {
+   "word": "built",
+   "start": 35.24,
+   "end": 35.4
+  },
+  {
+   "word": "by",
+   "start": 35.4,
+   "end": 35.68
+  },
+  {
+   "word": "half",
+   "start": 35.68,
+   "end": 36.08
+  },
+  {
+   "word": "the",
+   "start": 36.08,
+   "end": 36.3
+  },
+  {
+   "word": "planet.",
+   "start": 36.3,
+   "end": 36.64
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

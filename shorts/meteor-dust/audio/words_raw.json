@@ -1,0 +1,461 @@
+{
+ "text": " You've wished on a shooting star. You were wishing on a speck of dust. Most people think it burns up from friction. Wrong. It hits the air about forty times faster than a rifle bullet. So fast, the air can't escape. It gets crushed. Thousands of degrees. The dust boils away, and the air around it glows. Every December, Earth smashes through a trail of this dust. The Geminids. Up to a hundred and twenty an hour. Look up after midnight. Every streak is a speck of dust, outshining the stars.",
+ "words": [
+  {
+   "word": "You've",
+   "start": 0.12,
+   "end": 0.28
+  },
+  {
+   "word": "wished",
+   "start": 0.28,
+   "end": 0.48
+  },
+  {
+   "word": "on",
+   "start": 0.48,
+   "end": 0.88
+  },
+  {
+   "word": "a",
+   "start": 0.88,
+   "end": 0.98
+  },
+  {
+   "word": "shooting",
+   "start": 0.98,
+   "end": 1.18
+  },
+  {
+   "word": "star.",
+   "start": 1.18,
+   "end": 1.68
+  },
+  {
+   "word": "You",
+   "start": 2.44,
+   "end": 2.48
+  },
+  {
+   "word": "were",
+   "start": 2.48,
+   "end": 2.66
+  },
+  {
+   "word": "wishing",
+   "start": 2.66,
+   "end": 2.94
+  },
+  {
+   "word": "on",
+   "start": 2.94,
+   "end": 3.26
+  },
+  {
+   "word": "a",
+   "start": 3.26,
+   "end": 3.36
+  },
+  {
+   "word": "speck",
+   "start": 3.36,
+   "end": 3.7
+  },
+  {
+   "word": "of",
+   "start": 3.7,
+   "end": 3.78
+  },
+  {
+   "word": "dust.",
+   "start": 3.78,
+   "end": 4.18
+  },
+  {
+   "word": "Most",
+   "start": 4.74,
+   "end": 4.84
+  },
+  {
+   "word": "people",
+   "start": 4.84,
+   "end": 5.08
+  },
+  {
+   "word": "think",
+   "start": 5.08,
+   "end": 5.38
+  },
+  {
+   "word": "it",
+   "start": 5.38,
+   "end": 5.5
+  },
+  {
+   "word": "burns",
+   "start": 5.5,
+   "end": 5.76
+  },
+  {
+   "word": "up",
+   "start": 5.76,
+   "end": 6.12
+  },
+  {
+   "word": "from",
+   "start": 6.12,
+   "end": 6.34
+  },
+  {
+   "word": "friction.",
+   "start": 6.34,
+   "end": 6.99
+  },
+  {
+   "word": "Wrong.",
+   "start": 7.4,
+   "end": 7.74
+  },
+  {
+   "word": "It",
+   "start": 8.24,
+   "end": 8.26
+  },
+  {
+   "word": "hits",
+   "start": 8.26,
+   "end": 8.46
+  },
+  {
+   "word": "the",
+   "start": 8.46,
+   "end": 8.66
+  },
+  {
+   "word": "air",
+   "start": 8.66,
+   "end": 8.88
+  },
+  {
+   "word": "about",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "word": "forty",
+   "start": 9.12,
+   "end": 9.48
+  },
+  {
+   "word": "times",
+   "start": 9.48,
+   "end": 9.86
+  },
+  {
+   "word": "faster",
+   "start": 9.86,
+   "end": 10.14
+  },
+  {
+   "word": "than",
+   "start": 10.14,
+   "end": 10.56
+  },
+  {
+   "word": "a",
+   "start": 10.56,
+   "end": 10.64
+  },
+  {
+   "word": "rifle",
+   "start": 10.64,
+   "end": 10.84
+  },
+  {
+   "word": "bullet.",
+   "start": 10.84,
+   "end": 11.42
+  },
+  {
+   "word": "So",
+   "start": 12.34,
+   "end": 12.52
+  },
+  {
+   "word": "fast,",
+   "start": 12.52,
+   "end": 13.18
+  },
+  {
+   "word": "the",
+   "start": 13.38,
+   "end": 13.38
+  },
+  {
+   "word": "air",
+   "start": 13.38,
+   "end": 13.64
+  },
+  {
+   "word": "can't",
+   "start": 13.64,
+   "end": 14.08
+  },
+  {
+   "word": "escape.",
+   "start": 14.08,
+   "end": 14.54
+  },
+  {
+   "word": "It",
+   "start": 14.94,
+   "end": 15.04
+  },
+  {
+   "word": "gets",
+   "start": 15.04,
+   "end": 15.18
+  },
+  {
+   "word": "crushed.",
+   "start": 15.18,
+   "end": 15.53
+  },
+  {
+   "word": "Thousands",
+   "start": 16.14,
+   "end": 16.36
+  },
+  {
+   "word": "of",
+   "start": 16.36,
+   "end": 16.56
+  },
+  {
+   "word": "degrees.",
+   "start": 16.56,
+   "end": 17.11
+  },
+  {
+   "word": "The",
+   "start": 17.62,
+   "end": 17.66
+  },
+  {
+   "word": "dust",
+   "start": 17.66,
+   "end": 17.88
+  },
+  {
+   "word": "boils",
+   "start": 17.88,
+   "end": 18.16
+  },
+  {
+   "word": "away,",
+   "start": 18.16,
+   "end": 18.86
+  },
+  {
+   "word": "and",
+   "start": 19.08,
+   "end": 19.12
+  },
+  {
+   "word": "the",
+   "start": 19.12,
+   "end": 19.22
+  },
+  {
+   "word": "air",
+   "start": 19.22,
+   "end": 19.44
+  },
+  {
+   "word": "around",
+   "start": 19.44,
+   "end": 19.74
+  },
+  {
+   "word": "it",
+   "start": 19.74,
+   "end": 19.88
+  },
+  {
+   "word": "glows.",
+   "start": 19.88,
+   "end": 20.43
+  },
+  {
+   "word": "Every",
+   "start": 21.02,
+   "end": 21.04
+  },
+  {
+   "word": "December,",
+   "start": 21.04,
+   "end": 21.64
+  },
+  {
+   "word": "Earth",
+   "start": 21.94,
+   "end": 22.06
+  },
+  {
+   "word": "smashes",
+   "start": 22.06,
+   "end": 22.64
+  },
+  {
+   "word": "through",
+   "start": 22.64,
+   "end": 22.96
+  },
+  {
+   "word": "a",
+   "start": 22.96,
+   "end": 23.04
+  },
+  {
+   "word": "trail",
+   "start": 23.04,
+   "end": 23.3
+  },
+  {
+   "word": "of",
+   "start": 23.3,
+   "end": 23.54
+  },
+  {
+   "word": "this",
+   "start": 23.54,
+   "end": 23.68
+  },
+  {
+   "word": "dust.",
+   "start": 23.72,
+   "end": 24.0
+  },
+  {
+   "word": "The",
+   "start": 24.72,
+   "end": 24.72
+  },
+  {
+   "word": "Geminids.",
+   "start": 24.72,
+   "end": 25.82
+  },
+  {
+   "word": "Up",
+   "start": 25.82,
+   "end": 25.84
+  },
+  {
+   "word": "to",
+   "start": 25.84,
+   "end": 26.04
+  },
+  {
+   "word": "a",
+   "start": 26.04,
+   "end": 26.16
+  },
+  {
+   "word": "hundred",
+   "start": 26.16,
+   "end": 26.46
+  },
+  {
+   "word": "and",
+   "start": 26.46,
+   "end": 26.88
+  },
+  {
+   "word": "twenty",
+   "start": 26.88,
+   "end": 26.92
+  },
+  {
+   "word": "an",
+   "start": 26.92,
+   "end": 27.16
+  },
+  {
+   "word": "hour.",
+   "start": 27.16,
+   "end": 27.76
+  },
+  {
+   "word": "Look",
+   "start": 28.3,
+   "end": 28.34
+  },
+  {
+   "word": "up",
+   "start": 28.34,
+   "end": 28.6
+  },
+  {
+   "word": "after",
+   "start": 28.6,
+   "end": 28.96
+  },
+  {
+   "word": "midnight.",
+   "start": 28.96,
+   "end": 29.48
+  },
+  {
+   "word": "Every",
+   "start": 30.06,
+   "end": 30.24
+  },
+  {
+   "word": "streak",
+   "start": 30.24,
+   "end": 30.56
+  },
+  {
+   "word": "is",
+   "start": 30.56,
+   "end": 30.84
+  },
+  {
+   "word": "a",
+   "start": 30.84,
+   "end": 30.94
+  },
+  {
+   "word": "speck",
+   "start": 30.94,
+   "end": 31.32
+  },
+  {
+   "word": "of",
+   "start": 31.32,
+   "end": 31.44
+  },
+  {
+   "word": "dust,",
+   "start": 31.44,
+   "end": 31.92
+  },
+  {
+   "word": "outshining",
+   "start": 32.26,
+   "end": 32.78
+  },
+  {
+   "word": "the",
+   "start": 32.78,
+   "end": 33.02
+  },
+  {
+   "word": "stars.",
+   "start": 33.02,
+   "end": 33.58
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

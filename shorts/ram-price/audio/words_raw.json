@@ -1,0 +1,546 @@
+{
+ "text": " A year ago, this computer memory cost under a hundred dollars. Now, it costs about four hundred and fifty. So what happened? The answer is AI. Every AI chip needs a special kind of memory, stacked up like a tiny tower. And that tower is made from the same silicon discs as the memory in your computer. Here's the catch. The tower uses about three times more disc. And AI companies pay far more for it. So the factories followed the money. One big maker even quit selling to regular buyers. New factories take years to build. So for now, your computer waits in line behind a chatbot.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.16,
+   "end": 0.16
+  },
+  {
+   "word": "year",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "word": "ago,",
+   "start": 0.4,
+   "end": 0.98
+  },
+  {
+   "word": "this",
+   "start": 1.42,
+   "end": 1.42
+  },
+  {
+   "word": "computer",
+   "start": 1.42,
+   "end": 1.82
+  },
+  {
+   "word": "memory",
+   "start": 1.82,
+   "end": 2.22
+  },
+  {
+   "word": "cost",
+   "start": 2.22,
+   "end": 2.52
+  },
+  {
+   "word": "under",
+   "start": 2.52,
+   "end": 2.88
+  },
+  {
+   "word": "a",
+   "start": 2.88,
+   "end": 3.06
+  },
+  {
+   "word": "hundred",
+   "start": 3.06,
+   "end": 3.42
+  },
+  {
+   "word": "dollars.",
+   "start": 3.42,
+   "end": 4.06
+  },
+  {
+   "word": "Now,",
+   "start": 4.6,
+   "end": 4.76
+  },
+  {
+   "word": "it",
+   "start": 5.12,
+   "end": 5.12
+  },
+  {
+   "word": "costs",
+   "start": 5.14,
+   "end": 5.34
+  },
+  {
+   "word": "about",
+   "start": 5.34,
+   "end": 5.6
+  },
+  {
+   "word": "four",
+   "start": 5.6,
+   "end": 5.94
+  },
+  {
+   "word": "hundred",
+   "start": 5.94,
+   "end": 6.3
+  },
+  {
+   "word": "and",
+   "start": 6.3,
+   "end": 6.68
+  },
+  {
+   "word": "fifty.",
+   "start": 6.68,
+   "end": 6.96
+  },
+  {
+   "word": "So",
+   "start": 7.54,
+   "end": 7.64
+  },
+  {
+   "word": "what",
+   "start": 7.64,
+   "end": 7.78
+  },
+  {
+   "word": "happened?",
+   "start": 7.78,
+   "end": 8.02
+  },
+  {
+   "word": "The",
+   "start": 8.86,
+   "end": 8.94
+  },
+  {
+   "word": "answer",
+   "start": 8.94,
+   "end": 9.2
+  },
+  {
+   "word": "is",
+   "start": 9.2,
+   "end": 9.9
+  },
+  {
+   "word": "AI.",
+   "start": 9.9,
+   "end": 11.12
+  },
+  {
+   "word": "Every",
+   "start": 11.36,
+   "end": 11.46
+  },
+  {
+   "word": "AI",
+   "start": 11.46,
+   "end": 11.92
+  },
+  {
+   "word": "chip",
+   "start": 11.92,
+   "end": 12.24
+  },
+  {
+   "word": "needs",
+   "start": 12.24,
+   "end": 12.5
+  },
+  {
+   "word": "a",
+   "start": 12.5,
+   "end": 12.72
+  },
+  {
+   "word": "special",
+   "start": 12.72,
+   "end": 13.08
+  },
+  {
+   "word": "kind",
+   "start": 13.08,
+   "end": 13.4
+  },
+  {
+   "word": "of",
+   "start": 13.4,
+   "end": 13.6
+  },
+  {
+   "word": "memory,",
+   "start": 13.6,
+   "end": 13.98
+  },
+  {
+   "word": "stacked",
+   "start": 14.54,
+   "end": 14.56
+  },
+  {
+   "word": "up",
+   "start": 14.56,
+   "end": 14.8
+  },
+  {
+   "word": "like",
+   "start": 14.8,
+   "end": 14.96
+  },
+  {
+   "word": "a",
+   "start": 14.96,
+   "end": 15.12
+  },
+  {
+   "word": "tiny",
+   "start": 15.16,
+   "end": 15.38
+  },
+  {
+   "word": "tower.",
+   "start": 15.38,
+   "end": 15.8
+  },
+  {
+   "word": "And",
+   "start": 16.42,
+   "end": 16.54
+  },
+  {
+   "word": "that",
+   "start": 16.54,
+   "end": 16.72
+  },
+  {
+   "word": "tower",
+   "start": 16.72,
+   "end": 17.1
+  },
+  {
+   "word": "is",
+   "start": 17.1,
+   "end": 17.38
+  },
+  {
+   "word": "made",
+   "start": 17.38,
+   "end": 17.6
+  },
+  {
+   "word": "from",
+   "start": 17.6,
+   "end": 17.8
+  },
+  {
+   "word": "the",
+   "start": 17.8,
+   "end": 17.96
+  },
+  {
+   "word": "same",
+   "start": 17.96,
+   "end": 18.28
+  },
+  {
+   "word": "silicon",
+   "start": 18.28,
+   "end": 18.8
+  },
+  {
+   "word": "discs",
+   "start": 18.8,
+   "end": 19.18
+  },
+  {
+   "word": "as",
+   "start": 19.6,
+   "end": 19.7
+  },
+  {
+   "word": "the",
+   "start": 19.7,
+   "end": 19.88
+  },
+  {
+   "word": "memory",
+   "start": 19.88,
+   "end": 20.2
+  },
+  {
+   "word": "in",
+   "start": 20.2,
+   "end": 20.52
+  },
+  {
+   "word": "your",
+   "start": 20.52,
+   "end": 20.76
+  },
+  {
+   "word": "computer.",
+   "start": 20.76,
+   "end": 21.32
+  },
+  {
+   "word": "Here's",
+   "start": 21.94,
+   "end": 22.18
+  },
+  {
+   "word": "the",
+   "start": 22.18,
+   "end": 22.3
+  },
+  {
+   "word": "catch.",
+   "start": 22.3,
+   "end": 22.58
+  },
+  {
+   "word": "The",
+   "start": 23.22,
+   "end": 23.32
+  },
+  {
+   "word": "tower",
+   "start": 23.32,
+   "end": 23.6
+  },
+  {
+   "word": "uses",
+   "start": 23.6,
+   "end": 23.9
+  },
+  {
+   "word": "about",
+   "start": 23.9,
+   "end": 24.22
+  },
+  {
+   "word": "three",
+   "start": 24.22,
+   "end": 24.58
+  },
+  {
+   "word": "times",
+   "start": 24.58,
+   "end": 25.0
+  },
+  {
+   "word": "more",
+   "start": 25.0,
+   "end": 25.34
+  },
+  {
+   "word": "disc.",
+   "start": 25.34,
+   "end": 25.78
+  },
+  {
+   "word": "And",
+   "start": 26.34,
+   "end": 26.46
+  },
+  {
+   "word": "AI",
+   "start": 26.46,
+   "end": 26.88
+  },
+  {
+   "word": "companies",
+   "start": 26.88,
+   "end": 27.24
+  },
+  {
+   "word": "pay",
+   "start": 27.24,
+   "end": 27.64
+  },
+  {
+   "word": "far",
+   "start": 27.64,
+   "end": 28.04
+  },
+  {
+   "word": "more",
+   "start": 28.04,
+   "end": 28.32
+  },
+  {
+   "word": "for",
+   "start": 28.32,
+   "end": 28.64
+  },
+  {
+   "word": "it.",
+   "start": 28.64,
+   "end": 28.78
+  },
+  {
+   "word": "So",
+   "start": 29.46,
+   "end": 29.56
+  },
+  {
+   "word": "the",
+   "start": 29.56,
+   "end": 29.72
+  },
+  {
+   "word": "factories",
+   "start": 29.86,
+   "end": 30.24
+  },
+  {
+   "word": "followed",
+   "start": 30.24,
+   "end": 30.72
+  },
+  {
+   "word": "the",
+   "start": 30.72,
+   "end": 30.94
+  },
+  {
+   "word": "money.",
+   "start": 30.94,
+   "end": 31.82
+  },
+  {
+   "word": "One",
+   "start": 31.92,
+   "end": 32.0
+  },
+  {
+   "word": "big",
+   "start": 32.0,
+   "end": 32.24
+  },
+  {
+   "word": "maker",
+   "start": 32.24,
+   "end": 32.66
+  },
+  {
+   "word": "even",
+   "start": 32.66,
+   "end": 33.26
+  },
+  {
+   "word": "quit",
+   "start": 33.26,
+   "end": 33.54
+  },
+  {
+   "word": "selling",
+   "start": 33.54,
+   "end": 34.02
+  },
+  {
+   "word": "to",
+   "start": 34.02,
+   "end": 34.32
+  },
+  {
+   "word": "regular",
+   "start": 34.32,
+   "end": 34.76
+  },
+  {
+   "word": "buyers.",
+   "start": 34.76,
+   "end": 35.42
+  },
+  {
+   "word": "New",
+   "start": 36.06,
+   "end": 36.12
+  },
+  {
+   "word": "factories",
+   "start": 36.12,
+   "end": 36.66
+  },
+  {
+   "word": "take",
+   "start": 36.66,
+   "end": 37.02
+  },
+  {
+   "word": "years",
+   "start": 37.02,
+   "end": 37.42
+  },
+  {
+   "word": "to",
+   "start": 37.42,
+   "end": 37.72
+  },
+  {
+   "word": "build.",
+   "start": 37.72,
+   "end": 38.06
+  },
+  {
+   "word": "So",
+   "start": 38.46,
+   "end": 38.6
+  },
+  {
+   "word": "for",
+   "start": 38.6,
+   "end": 38.78
+  },
+  {
+   "word": "now,",
+   "start": 38.78,
+   "end": 39.16
+  },
+  {
+   "word": "your",
+   "start": 39.54,
+   "end": 39.58
+  },
+  {
+   "word": "computer",
+   "start": 39.58,
+   "end": 40.0
+  },
+  {
+   "word": "waits",
+   "start": 40.0,
+   "end": 40.36
+  },
+  {
+   "word": "in",
+   "start": 40.36,
+   "end": 40.58
+  },
+  {
+   "word": "line",
+   "start": 40.58,
+   "end": 40.9
+  },
+  {
+   "word": "behind",
+   "start": 40.9,
+   "end": 41.52
+  },
+  {
+   "word": "a",
+   "start": 41.52,
+   "end": 41.74
+  },
+  {
+   "word": "chatbot.",
+   "start": 41.74,
+   "end": 42.0
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

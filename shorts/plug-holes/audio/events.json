@@ -1,0 +1,412 @@
+{
+ "duration": 36.32,
+ "endHit": 34.52,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 0.78
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.245,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 3.99
+  },
+  {
+   "kind": "riser",
+   "t": 4.19,
+   "gain": -10
+  },
+  {
+   "kind": "plugin",
+   "t": 5.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 1.995
+  },
+  {
+   "kind": "film",
+   "t": 5.885,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 7.45
+  },
+  {
+   "kind": "stamp",
+   "t": 5.685
+  },
+  {
+   "kind": "snap",
+   "t": 12.08
+  },
+  {
+   "kind": "blip",
+   "t": 11.31
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.27
+  },
+  {
+   "kind": "squeeze",
+   "t": 15.31
+  },
+  {
+   "kind": "stamp",
+   "t": 16.83,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 17.85
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.19,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 20.17,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.99
+  },
+  {
+   "kind": "press",
+   "t": 21.11
+  },
+  {
+   "kind": "blip",
+   "t": 21.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.07,
+   "gain": -8
+  },
+  {
+   "kind": "press",
+   "t": 23.99,
+   "gain": -8
+  },
+  {
+   "kind": "ding",
+   "t": 24.47,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.61
+  },
+  {
+   "kind": "padlock",
+   "t": 27.78
+  },
+  {
+   "kind": "blip",
+   "t": 26.27
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.11
+  },
+  {
+   "kind": "blip",
+   "t": 29.87
+  },
+  {
+   "kind": "stamp",
+   "t": 30.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.87
+  },
+  {
+   "kind": "ding",
+   "t": 32.75
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.73
+  },
+  {
+   "kind": "endhit",
+   "t": 34.52
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.195,
+  "finaleAt": 34.52
+ },
+ "captions": [
+  {
+   "s": 0.25,
+   "e": 1.13,
+   "text": "See those little holes"
+  },
+  {
+   "s": 1.13,
+   "e": 2.295,
+   "text": "in your plug?"
+  },
+  {
+   "s": 2.295,
+   "e": 2.81,
+   "text": "Most people"
+  },
+  {
+   "s": 2.81,
+   "e": 3.35,
+   "text": "think they"
+  },
+  {
+   "s": 3.35,
+   "e": 3.99,
+   "text": "click onto"
+  },
+  {
+   "s": 3.99,
+   "e": 5.09,
+   "text": "bumps inside"
+  },
+  {
+   "s": 5.09,
+   "e": 5.985,
+   "text": "the outlet."
+  },
+  {
+   "s": 5.985,
+   "e": 7.137,
+   "text": "That was true,"
+  },
+  {
+   "s": 7.137,
+   "e": 9.57,
+   "text": "back in 1904."
+  },
+  {
+   "s": 9.57,
+   "e": 10.09,
+   "text": "Harvey Hubbell's"
+  },
+  {
+   "s": 10.09,
+   "e": 10.67,
+   "text": "first plugs"
+  },
+  {
+   "s": 10.67,
+   "e": 11.41,
+   "text": "had springs"
+  },
+  {
+   "s": 11.41,
+   "e": 12.17,
+   "text": "that snapped"
+  },
+  {
+   "s": 12.17,
+   "e": 12.67,
+   "text": "into those"
+  },
+  {
+   "s": 12.67,
+   "e": 13.92,
+   "text": "holes."
+  },
+  {
+   "s": 14.01,
+   "e": 14.69,
+   "text": "Today, most"
+  },
+  {
+   "s": 14.69,
+   "e": 15.31,
+   "text": "outlets just"
+  },
+  {
+   "s": 15.31,
+   "e": 16.01,
+   "text": "squeeze the"
+  },
+  {
+   "s": 16.01,
+   "e": 16.8,
+   "text": "prongs."
+  },
+  {
+   "s": 16.83,
+   "e": 17.7,
+   "text": "No bumps."
+  },
+  {
+   "s": 17.75,
+   "e": 19.29,
+   "text": "Pure friction."
+  },
+  {
+   "s": 19.29,
+   "e": 19.95,
+   "text": "So why keep"
+  },
+  {
+   "s": 19.95,
+   "e": 20.82,
+   "text": "the holes?"
+  },
+  {
+   "s": 20.91,
+   "e": 21.43,
+   "text": "Factories use"
+  },
+  {
+   "s": 21.43,
+   "e": 22.05,
+   "text": "them to hold"
+  },
+  {
+   "s": 22.05,
+   "e": 22.57,
+   "text": "the prongs"
+  },
+  {
+   "s": 22.57,
+   "e": 23.23,
+   "text": "still while"
+  },
+  {
+   "s": 23.23,
+   "e": 23.99,
+   "text": "the plastic is"
+  },
+  {
+   "s": 23.99,
+   "e": 24.71,
+   "text": "moulded around"
+  },
+  {
+   "s": 24.71,
+   "e": 25.3,
+   "text": "them."
+  },
+  {
+   "s": 25.41,
+   "e": 26.11,
+   "text": "And they let"
+  },
+  {
+   "s": 26.11,
+   "e": 26.67,
+   "text": "you lock a"
+  },
+  {
+   "s": 26.67,
+   "e": 27.43,
+   "text": "plug, with a"
+  },
+  {
+   "s": 27.43,
+   "e": 28.68,
+   "text": "tiny padlock."
+  },
+  {
+   "s": 29.17,
+   "e": 29.87,
+   "text": "Some people think they"
+  },
+  {
+   "s": 29.87,
+   "e": 30.79,
+   "text": "save metal."
+  },
+  {
+   "s": 30.79,
+   "e": 31.21,
+   "text": "Nobody has"
+  },
+  {
+   "s": 31.21,
+   "e": 32.03,
+   "text": "proven that."
+  },
+  {
+   "s": 32.03,
+   "e": 32.41,
+   "text": "It's a hole"
+  },
+  {
+   "s": 32.41,
+   "e": 33.41,
+   "text": "that outlived"
+  },
+  {
+   "s": 33.41,
+   "e": 34.970000000000006,
+   "text": "its first job."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.195,
+   2.5949999999999998
+  ],
+  [
+   5.885000000000001,
+   6.285000000000001
+  ],
+  [
+   9.47,
+   9.870000000000001
+  ],
+  [
+   13.91,
+   14.31
+  ],
+  [
+   19.189999999999998,
+   19.589999999999996
+  ],
+  [
+   20.81,
+   21.209999999999997
+  ],
+  [
+   25.31,
+   25.709999999999997
+  ],
+  [
+   29.07,
+   29.47
+  ],
+  [
+   31.93,
+   32.33
+  ]
+ ]
+}

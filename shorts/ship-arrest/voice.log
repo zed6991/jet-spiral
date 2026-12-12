@@ -1,0 +1,39 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s401.wav: 35.44s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 401)
+  seed 401: score 98.6 (words 98.6%, long pauses 0, 35.4s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s402.wav: 35.76s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 402)
+  seed 402: score 98.6 (words 98.6%, long pauses 0, 35.8s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s403.wav: 34.64s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 403)
+  seed 403: score 94.1 (words 98.6%, long pauses 3, 34.6s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s404.wav: 35.60s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 404)
+  seed 404: score 92.6 (words 98.6%, long pauses 4, 35.6s)
+best take: seed 401 (score 99.0) -> Narrator.wav
+   voice done in 96s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+35.44s -> 31.53s -> 31.51s (14 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+Align:   0%|          | 0/31.51 [00:00<?, ?sec/s]Align:  69%|██████▉   | 21.82/31.51 [00:00<00:00, 23.77sec/s]Align:  95%|█████████▌| 30.0/31.51 [00:01<00:00, 25.75sec/s] Align: 100%|██████████| 31.51/31.51 [00:01<00:00, 21.75sec/s]
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/alignment.py:211: UserWarning: Failed to align the last 6/104 words after 00:29.700.
+  result = aligner.align(audio, text)
+Adjustment:   0%|          | 0/31.51 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 31.51/31.51 [00:00<00:00, 34899.00sec/s]
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/alignment.py:211: UserWarning: 1/18 segments failed to align.
+  result = aligner.align(audio, text)
+104 words, narration ends 31.91s (16 zero-length words snapped to pauses)
+   align done in 3s
+all done in 99s

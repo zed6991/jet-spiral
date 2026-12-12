@@ -1,0 +1,451 @@
+{
+ "text": " Your tattoo is being eaten... right now. A needle stabs ink deep into your skin. Not the top layer. That falls off every few weeks. Deeper. Down here, your body thinks the ink is a bad guy. So tiny cleaner cells gobble it up. But the ink is too big to chew. So they just... hold it. When a cleaner cell dies, it spits the ink out. A new one gobbles it up. Again... and again... and again. That's why your tattoo never leaves. It's being eaten... right now.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.02,
+   "end": 0.12
+  },
+  {
+   "word": "tattoo",
+   "start": 0.12,
+   "end": 0.3
+  },
+  {
+   "word": "is",
+   "start": 0.3,
+   "end": 0.56
+  },
+  {
+   "word": "being",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "word": "eaten...",
+   "start": 0.72,
+   "end": 1.17
+  },
+  {
+   "word": "right",
+   "start": 1.36,
+   "end": 1.5
+  },
+  {
+   "word": "now.",
+   "start": 1.5,
+   "end": 2.28
+  },
+  {
+   "word": "A",
+   "start": 2.28,
+   "end": 2.34
+  },
+  {
+   "word": "needle",
+   "start": 2.34,
+   "end": 2.58
+  },
+  {
+   "word": "stabs",
+   "start": 2.58,
+   "end": 3.26
+  },
+  {
+   "word": "ink",
+   "start": 3.36,
+   "end": 3.48
+  },
+  {
+   "word": "deep",
+   "start": 3.48,
+   "end": 4.06
+  },
+  {
+   "word": "into",
+   "start": 4.06,
+   "end": 4.34
+  },
+  {
+   "word": "your",
+   "start": 4.34,
+   "end": 4.62
+  },
+  {
+   "word": "skin.",
+   "start": 4.62,
+   "end": 4.72
+  },
+  {
+   "word": "Not",
+   "start": 5.32,
+   "end": 5.42
+  },
+  {
+   "word": "the",
+   "start": 5.42,
+   "end": 5.54
+  },
+  {
+   "word": "top",
+   "start": 5.62,
+   "end": 5.72
+  },
+  {
+   "word": "layer.",
+   "start": 5.72,
+   "end": 6.02
+  },
+  {
+   "word": "That",
+   "start": 6.38,
+   "end": 6.44
+  },
+  {
+   "word": "falls",
+   "start": 6.54,
+   "end": 6.64
+  },
+  {
+   "word": "off",
+   "start": 6.64,
+   "end": 6.92
+  },
+  {
+   "word": "every",
+   "start": 6.92,
+   "end": 7.2
+  },
+  {
+   "word": "few",
+   "start": 7.38,
+   "end": 7.48
+  },
+  {
+   "word": "weeks.",
+   "start": 7.48,
+   "end": 7.7
+  },
+  {
+   "word": "Deeper.",
+   "start": 8.12,
+   "end": 8.84
+  },
+  {
+   "word": "Down",
+   "start": 8.84,
+   "end": 8.92
+  },
+  {
+   "word": "here,",
+   "start": 8.92,
+   "end": 9.24
+  },
+  {
+   "word": "your",
+   "start": 9.34,
+   "end": 9.36
+  },
+  {
+   "word": "body",
+   "start": 9.36,
+   "end": 9.58
+  },
+  {
+   "word": "thinks",
+   "start": 9.58,
+   "end": 9.82
+  },
+  {
+   "word": "the",
+   "start": 9.82,
+   "end": 10.02
+  },
+  {
+   "word": "ink",
+   "start": 10.16,
+   "end": 10.26
+  },
+  {
+   "word": "is",
+   "start": 10.26,
+   "end": 10.52
+  },
+  {
+   "word": "a",
+   "start": 10.52,
+   "end": 10.6
+  },
+  {
+   "word": "bad",
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "word": "guy.",
+   "start": 10.8,
+   "end": 11.3
+  },
+  {
+   "word": "So",
+   "start": 11.7,
+   "end": 11.82
+  },
+  {
+   "word": "tiny",
+   "start": 11.82,
+   "end": 12.14
+  },
+  {
+   "word": "cleaner",
+   "start": 12.36,
+   "end": 12.46
+  },
+  {
+   "word": "cells",
+   "start": 12.46,
+   "end": 12.84
+  },
+  {
+   "word": "gobble",
+   "start": 12.84,
+   "end": 13.5
+  },
+  {
+   "word": "it",
+   "start": 13.5,
+   "end": 13.6
+  },
+  {
+   "word": "up.",
+   "start": 13.6,
+   "end": 13.78
+  },
+  {
+   "word": "But",
+   "start": 14.06,
+   "end": 14.18
+  },
+  {
+   "word": "the",
+   "start": 14.18,
+   "end": 14.28
+  },
+  {
+   "word": "ink",
+   "start": 14.42,
+   "end": 14.52
+  },
+  {
+   "word": "is",
+   "start": 14.52,
+   "end": 14.84
+  },
+  {
+   "word": "too",
+   "start": 14.84,
+   "end": 15.06
+  },
+  {
+   "word": "big",
+   "start": 15.24,
+   "end": 15.34
+  },
+  {
+   "word": "to",
+   "start": 15.34,
+   "end": 15.6
+  },
+  {
+   "word": "chew.",
+   "start": 15.6,
+   "end": 16.04
+  },
+  {
+   "word": "So",
+   "start": 16.22,
+   "end": 16.42
+  },
+  {
+   "word": "they",
+   "start": 16.42,
+   "end": 16.52
+  },
+  {
+   "word": "just...",
+   "start": 16.52,
+   "end": 16.62
+  },
+  {
+   "word": "hold",
+   "start": 17.2,
+   "end": 17.3
+  },
+  {
+   "word": "it.",
+   "start": 17.3,
+   "end": 17.52
+  },
+  {
+   "word": "When",
+   "start": 17.76,
+   "end": 17.8
+  },
+  {
+   "word": "a",
+   "start": 17.8,
+   "end": 17.86
+  },
+  {
+   "word": "cleaner",
+   "start": 17.86,
+   "end": 18.04
+  },
+  {
+   "word": "cell",
+   "start": 18.04,
+   "end": 18.36
+  },
+  {
+   "word": "dies,",
+   "start": 18.36,
+   "end": 18.86
+  },
+  {
+   "word": "it",
+   "start": 19.16,
+   "end": 19.24
+  },
+  {
+   "word": "spits",
+   "start": 19.24,
+   "end": 19.62
+  },
+  {
+   "word": "the",
+   "start": 19.62,
+   "end": 19.8
+  },
+  {
+   "word": "ink",
+   "start": 19.88,
+   "end": 19.98
+  },
+  {
+   "word": "out.",
+   "start": 20.02,
+   "end": 20.47
+  },
+  {
+   "word": "A",
+   "start": 20.78,
+   "end": 20.78
+  },
+  {
+   "word": "new",
+   "start": 20.78,
+   "end": 20.96
+  },
+  {
+   "word": "one",
+   "start": 20.96,
+   "end": 21.16
+  },
+  {
+   "word": "gobbles",
+   "start": 21.16,
+   "end": 21.62
+  },
+  {
+   "word": "it",
+   "start": 21.62,
+   "end": 21.78
+  },
+  {
+   "word": "up.",
+   "start": 21.78,
+   "end": 21.98
+  },
+  {
+   "word": "Again...",
+   "start": 22.38,
+   "end": 22.64
+  },
+  {
+   "word": "and",
+   "start": 23.02,
+   "end": 23.1
+  },
+  {
+   "word": "again...",
+   "start": 23.1,
+   "end": 23.64
+  },
+  {
+   "word": "and",
+   "start": 23.9,
+   "end": 24.0
+  },
+  {
+   "word": "again.",
+   "start": 24.0,
+   "end": 24.5
+  },
+  {
+   "word": "That's",
+   "start": 24.82,
+   "end": 24.96
+  },
+  {
+   "word": "why",
+   "start": 24.98,
+   "end": 25.08
+  },
+  {
+   "word": "your",
+   "start": 25.08,
+   "end": 25.2
+  },
+  {
+   "word": "tattoo",
+   "start": 25.2,
+   "end": 25.44
+  },
+  {
+   "word": "never",
+   "start": 25.44,
+   "end": 25.88
+  },
+  {
+   "word": "leaves.",
+   "start": 25.88,
+   "end": 26.46
+  },
+  {
+   "word": "It's",
+   "start": 26.82,
+   "end": 26.98
+  },
+  {
+   "word": "being",
+   "start": 27.06,
+   "end": 27.18
+  },
+  {
+   "word": "eaten...",
+   "start": 27.18,
+   "end": 27.58
+  },
+  {
+   "word": "right",
+   "start": 28.18,
+   "end": 28.32
+  },
+  {
+   "word": "now.",
+   "start": 28.32,
+   "end": 28.77
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

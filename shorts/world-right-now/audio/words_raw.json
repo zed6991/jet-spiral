@@ -1,0 +1,721 @@
+{
+ "text": " Here's what's happening in the world right now... in under a minute. One. The Strait of Hormuz. A narrow gap of sea where about a fifth of the world's oil sails through. But Iran, eight months into a war with America, has shut it. That's why oil is over a hundred dollars a barrel. Two. America is sending a third aircraft carrier... and up to ten thousand more sailors and Marines. Meanwhile, Iran's money has crashed. One dollar now buys almost two and a half million rials. Three. Twenty-three years after the invasion, the last American troops have left Iraq. Iraq threw a four-day holiday. Four. Russia's army is growing again. Putin's fourth order this year pushes it past one and a half million soldiers. So keep an eye on that tiny strait... because what happens there ends up in your fuel tank.",
+ "words": [
+  {
+   "word": "Here's",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "word": "what's",
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "word": "happening",
+   "start": 0.48,
+   "end": 0.58
+  },
+  {
+   "word": "in",
+   "start": 0.58,
+   "end": 0.72
+  },
+  {
+   "word": "the",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "word": "world",
+   "start": 0.8,
+   "end": 0.94
+  },
+  {
+   "word": "right",
+   "start": 0.94,
+   "end": 1.28
+  },
+  {
+   "word": "now...",
+   "start": 1.28,
+   "end": 1.63
+  },
+  {
+   "word": "in",
+   "start": 1.94,
+   "end": 1.94
+  },
+  {
+   "word": "under",
+   "start": 1.94,
+   "end": 2.2
+  },
+  {
+   "word": "a",
+   "start": 2.2,
+   "end": 2.46
+  },
+  {
+   "word": "minute.",
+   "start": 2.46,
+   "end": 3.02
+  },
+  {
+   "word": "One.",
+   "start": 3.02,
+   "end": 3.46
+  },
+  {
+   "word": "The",
+   "start": 3.46,
+   "end": 3.46
+  },
+  {
+   "word": "Strait",
+   "start": 3.46,
+   "end": 3.64
+  },
+  {
+   "word": "of",
+   "start": 3.64,
+   "end": 3.82
+  },
+  {
+   "word": "Hormuz.",
+   "start": 3.82,
+   "end": 4.27
+  },
+  {
+   "word": "A",
+   "start": 4.84,
+   "end": 4.86
+  },
+  {
+   "word": "narrow",
+   "start": 4.86,
+   "end": 5.02
+  },
+  {
+   "word": "gap",
+   "start": 5.02,
+   "end": 5.36
+  },
+  {
+   "word": "of",
+   "start": 5.36,
+   "end": 5.56
+  },
+  {
+   "word": "sea",
+   "start": 5.68,
+   "end": 5.78
+  },
+  {
+   "word": "where",
+   "start": 5.78,
+   "end": 6.02
+  },
+  {
+   "word": "about",
+   "start": 6.02,
+   "end": 6.18
+  },
+  {
+   "word": "a",
+   "start": 6.18,
+   "end": 6.26
+  },
+  {
+   "word": "fifth",
+   "start": 6.26,
+   "end": 6.54
+  },
+  {
+   "word": "of",
+   "start": 6.54,
+   "end": 6.74
+  },
+  {
+   "word": "the",
+   "start": 6.74,
+   "end": 6.84
+  },
+  {
+   "word": "world's",
+   "start": 6.84,
+   "end": 7.14
+  },
+  {
+   "word": "oil",
+   "start": 7.14,
+   "end": 7.32
+  },
+  {
+   "word": "sails",
+   "start": 7.32,
+   "end": 7.7
+  },
+  {
+   "word": "through.",
+   "start": 7.7,
+   "end": 7.88
+  },
+  {
+   "word": "But",
+   "start": 8.32,
+   "end": 8.42
+  },
+  {
+   "word": "Iran,",
+   "start": 8.42,
+   "end": 8.88
+  },
+  {
+   "word": "eight",
+   "start": 9.18,
+   "end": 9.22
+  },
+  {
+   "word": "months",
+   "start": 9.22,
+   "end": 9.38
+  },
+  {
+   "word": "into",
+   "start": 9.38,
+   "end": 9.6
+  },
+  {
+   "word": "a",
+   "start": 9.6,
+   "end": 9.74
+  },
+  {
+   "word": "war",
+   "start": 9.74,
+   "end": 9.9
+  },
+  {
+   "word": "with",
+   "start": 9.9,
+   "end": 10.06
+  },
+  {
+   "word": "America,",
+   "start": 10.06,
+   "end": 10.46
+  },
+  {
+   "word": "has",
+   "start": 10.7,
+   "end": 10.8
+  },
+  {
+   "word": "shut",
+   "start": 10.8,
+   "end": 11.06
+  },
+  {
+   "word": "it.",
+   "start": 11.06,
+   "end": 11.18
+  },
+  {
+   "word": "That's",
+   "start": 11.56,
+   "end": 11.7
+  },
+  {
+   "word": "why",
+   "start": 11.7,
+   "end": 11.78
+  },
+  {
+   "word": "oil",
+   "start": 11.78,
+   "end": 12.0
+  },
+  {
+   "word": "is",
+   "start": 12.0,
+   "end": 12.24
+  },
+  {
+   "word": "over",
+   "start": 12.24,
+   "end": 12.36
+  },
+  {
+   "word": "a",
+   "start": 12.36,
+   "end": 12.64
+  },
+  {
+   "word": "hundred",
+   "start": 12.64,
+   "end": 12.9
+  },
+  {
+   "word": "dollars",
+   "start": 12.9,
+   "end": 13.22
+  },
+  {
+   "word": "a",
+   "start": 13.22,
+   "end": 13.34
+  },
+  {
+   "word": "barrel.",
+   "start": 13.34,
+   "end": 13.54
+  },
+  {
+   "word": "Two.",
+   "start": 14.09,
+   "end": 14.64
+  },
+  {
+   "word": "America",
+   "start": 14.64,
+   "end": 14.64
+  },
+  {
+   "word": "is",
+   "start": 14.64,
+   "end": 14.86
+  },
+  {
+   "word": "sending",
+   "start": 14.86,
+   "end": 15.04
+  },
+  {
+   "word": "a",
+   "start": 15.04,
+   "end": 15.18
+  },
+  {
+   "word": "third",
+   "start": 15.18,
+   "end": 15.36
+  },
+  {
+   "word": "aircraft",
+   "start": 15.36,
+   "end": 15.68
+  },
+  {
+   "word": "carrier...",
+   "start": 15.68,
+   "end": 16.22
+  },
+  {
+   "word": "and",
+   "start": 16.64,
+   "end": 16.74
+  },
+  {
+   "word": "up",
+   "start": 16.74,
+   "end": 16.82
+  },
+  {
+   "word": "to",
+   "start": 16.82,
+   "end": 16.88
+  },
+  {
+   "word": "ten",
+   "start": 16.88,
+   "end": 17.16
+  },
+  {
+   "word": "thousand",
+   "start": 17.16,
+   "end": 17.48
+  },
+  {
+   "word": "more",
+   "start": 17.48,
+   "end": 17.74
+  },
+  {
+   "word": "sailors",
+   "start": 17.74,
+   "end": 18.0
+  },
+  {
+   "word": "and",
+   "start": 18.14,
+   "end": 18.28
+  },
+  {
+   "word": "Marines.",
+   "start": 18.28,
+   "end": 18.93
+  },
+  {
+   "word": "Meanwhile,",
+   "start": 19.32,
+   "end": 19.66
+  },
+  {
+   "word": "Iran's",
+   "start": 19.66,
+   "end": 19.9
+  },
+  {
+   "word": "money",
+   "start": 19.9,
+   "end": 20.12
+  },
+  {
+   "word": "has",
+   "start": 20.12,
+   "end": 20.26
+  },
+  {
+   "word": "crashed.",
+   "start": 20.26,
+   "end": 20.86
+  },
+  {
+   "word": "One",
+   "start": 21.2,
+   "end": 21.22
+  },
+  {
+   "word": "dollar",
+   "start": 21.22,
+   "end": 21.5
+  },
+  {
+   "word": "now",
+   "start": 21.5,
+   "end": 21.78
+  },
+  {
+   "word": "buys",
+   "start": 21.78,
+   "end": 21.98
+  },
+  {
+   "word": "almost",
+   "start": 21.98,
+   "end": 22.24
+  },
+  {
+   "word": "two",
+   "start": 22.24,
+   "end": 22.54
+  },
+  {
+   "word": "and",
+   "start": 22.54,
+   "end": 22.64
+  },
+  {
+   "word": "a",
+   "start": 22.64,
+   "end": 22.68
+  },
+  {
+   "word": "half",
+   "start": 22.68,
+   "end": 22.9
+  },
+  {
+   "word": "million",
+   "start": 22.9,
+   "end": 23.26
+  },
+  {
+   "word": "rials.",
+   "start": 23.26,
+   "end": 23.66
+  },
+  {
+   "word": "Three.",
+   "start": 24.18,
+   "end": 24.34
+  },
+  {
+   "word": "Twenty-three",
+   "start": 25.06,
+   "end": 25.34
+  },
+  {
+   "word": "years",
+   "start": 25.34,
+   "end": 25.5
+  },
+  {
+   "word": "after",
+   "start": 25.5,
+   "end": 25.74
+  },
+  {
+   "word": "the",
+   "start": 25.74,
+   "end": 25.98
+  },
+  {
+   "word": "invasion,",
+   "start": 25.98,
+   "end": 26.5
+  },
+  {
+   "word": "the",
+   "start": 26.6,
+   "end": 26.64
+  },
+  {
+   "word": "last",
+   "start": 26.72,
+   "end": 26.86
+  },
+  {
+   "word": "American",
+   "start": 26.86,
+   "end": 27.1
+  },
+  {
+   "word": "troops",
+   "start": 27.1,
+   "end": 27.42
+  },
+  {
+   "word": "have",
+   "start": 27.52,
+   "end": 27.62
+  },
+  {
+   "word": "left",
+   "start": 27.62,
+   "end": 27.84
+  },
+  {
+   "word": "Iraq.",
+   "start": 27.84,
+   "end": 28.22
+  },
+  {
+   "word": "Iraq",
+   "start": 28.58,
+   "end": 28.78
+  },
+  {
+   "word": "threw",
+   "start": 28.78,
+   "end": 29.0
+  },
+  {
+   "word": "a",
+   "start": 29.0,
+   "end": 29.1
+  },
+  {
+   "word": "four-day",
+   "start": 29.1,
+   "end": 29.58
+  },
+  {
+   "word": "holiday.",
+   "start": 29.58,
+   "end": 29.98
+  },
+  {
+   "word": "Four.",
+   "start": 30.38,
+   "end": 31.04
+  },
+  {
+   "word": "Russia's",
+   "start": 31.04,
+   "end": 31.14
+  },
+  {
+   "word": "army",
+   "start": 31.14,
+   "end": 31.32
+  },
+  {
+   "word": "is",
+   "start": 31.32,
+   "end": 31.5
+  },
+  {
+   "word": "growing",
+   "start": 31.5,
+   "end": 31.76
+  },
+  {
+   "word": "again.",
+   "start": 31.76,
+   "end": 32.21
+  },
+  {
+   "word": "Putin's",
+   "start": 32.74,
+   "end": 32.88
+  },
+  {
+   "word": "fourth",
+   "start": 32.88,
+   "end": 33.0
+  },
+  {
+   "word": "order",
+   "start": 33.0,
+   "end": 33.34
+  },
+  {
+   "word": "this",
+   "start": 33.34,
+   "end": 33.56
+  },
+  {
+   "word": "year",
+   "start": 33.56,
+   "end": 33.74
+  },
+  {
+   "word": "pushes",
+   "start": 33.74,
+   "end": 33.96
+  },
+  {
+   "word": "it",
+   "start": 33.96,
+   "end": 34.18
+  },
+  {
+   "word": "past",
+   "start": 34.24,
+   "end": 34.34
+  },
+  {
+   "word": "one",
+   "start": 34.34,
+   "end": 34.68
+  },
+  {
+   "word": "and",
+   "start": 34.68,
+   "end": 34.8
+  },
+  {
+   "word": "a",
+   "start": 34.8,
+   "end": 34.86
+  },
+  {
+   "word": "half",
+   "start": 34.86,
+   "end": 35.06
+  },
+  {
+   "word": "million",
+   "start": 35.06,
+   "end": 35.36
+  },
+  {
+   "word": "soldiers.",
+   "start": 35.36,
+   "end": 35.84
+  },
+  {
+   "word": "So",
+   "start": 36.34,
+   "end": 36.44
+  },
+  {
+   "word": "keep",
+   "start": 36.76,
+   "end": 36.86
+  },
+  {
+   "word": "an",
+   "start": 36.86,
+   "end": 37.0
+  },
+  {
+   "word": "eye",
+   "start": 37.0,
+   "end": 37.14
+  },
+  {
+   "word": "on",
+   "start": 37.14,
+   "end": 37.26
+  },
+  {
+   "word": "that",
+   "start": 37.26,
+   "end": 37.36
+  },
+  {
+   "word": "tiny",
+   "start": 37.36,
+   "end": 37.58
+  },
+  {
+   "word": "strait...",
+   "start": 37.58,
+   "end": 37.93
+  },
+  {
+   "word": "because",
+   "start": 38.48,
+   "end": 38.58
+  },
+  {
+   "word": "what",
+   "start": 38.58,
+   "end": 38.74
+  },
+  {
+   "word": "happens",
+   "start": 38.92,
+   "end": 39.02
+  },
+  {
+   "word": "there",
+   "start": 39.02,
+   "end": 39.24
+  },
+  {
+   "word": "ends",
+   "start": 39.24,
+   "end": 39.6
+  },
+  {
+   "word": "up",
+   "start": 39.6,
+   "end": 39.74
+  },
+  {
+   "word": "in",
+   "start": 39.74,
+   "end": 39.84
+  },
+  {
+   "word": "your",
+   "start": 39.84,
+   "end": 39.94
+  },
+  {
+   "word": "fuel",
+   "start": 39.94,
+   "end": 40.12
+  },
+  {
+   "word": "tank.",
+   "start": 40.12,
+   "end": 40.22
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,313 @@
+{
+ "duration": 30.28,
+ "endHit": 28.48,
+ "drop": 13.63,
+ "events": [
+  {
+   "kind": "pin",
+   "t": 0.05,
+   "gain": -15
+  },
+  {
+   "kind": "rip",
+   "t": 2.404,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 2.454,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 4.39,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 6.57,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.33,
+   "gain": -22
+  },
+  {
+   "kind": "zip",
+   "t": 8.57,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 10.43,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 11.93,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.69,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.83,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 14.064,
+   "gain": -15
+  },
+  {
+   "kind": "slap",
+   "t": 14.262,
+   "gain": -15
+  },
+  {
+   "kind": "slap",
+   "t": 14.171,
+   "gain": -15
+  },
+  {
+   "kind": "slap",
+   "t": 14.127,
+   "gain": -15
+  },
+  {
+   "kind": "slap",
+   "t": 14.262,
+   "gain": -15
+  },
+  {
+   "kind": "rip",
+   "t": 15.89,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 17.45,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.43,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.99,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 18.99,
+   "dur": 3.1400000000000006,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 20.55,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.69,
+   "gain": -22
+  },
+  {
+   "kind": "type",
+   "t": 22.75,
+   "dur": 2.34,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 23.39,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.03,
+   "gain": -22
+  },
+  {
+   "kind": "rip",
+   "t": 27.384,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 27.434,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.99,
+   "gain": -22
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 28.48
+ },
+ "captions": [
+  {
+   "s": 0.31,
+   "e": 1.17,
+   "text": "Soap doesn't just wash"
+  },
+  {
+   "s": 1.17,
+   "e": 2.258,
+   "text": "germs off."
+  },
+  {
+   "s": 2.258,
+   "e": 3.53,
+   "text": "It rips them apart."
+  },
+  {
+   "s": 3.53,
+   "e": 4.29,
+   "text": "Lots of germs,"
+  },
+  {
+   "s": 4.29,
+   "e": 5.54,
+   "text": "like flu viruses,"
+  },
+  {
+   "s": 5.581,
+   "e": 6.29,
+   "text": "wear a thin coat"
+  },
+  {
+   "s": 6.29,
+   "e": 7.680000000000001,
+   "text": "made of fat."
+  },
+  {
+   "s": 7.89,
+   "e": 8.57,
+   "text": "Soap is made of"
+  },
+  {
+   "s": 8.57,
+   "e": 9.819999999999999,
+   "text": "tiny tadpoles."
+  },
+  {
+   "s": 10.03,
+   "e": 10.67,
+   "text": "Their heads love"
+  },
+  {
+   "s": 10.67,
+   "e": 11.45,
+   "text": "water."
+  },
+  {
+   "s": 11.45,
+   "e": 13.42,
+   "text": "Their tails love fat."
+  },
+  {
+   "s": 13.63,
+   "e": 14.55,
+   "text": "The tails stab into"
+  },
+  {
+   "s": 14.55,
+   "e": 15.27,
+   "text": "the germ's coat..."
+  },
+  {
+   "s": 15.27,
+   "e": 17.099999999999998,
+   "text": "and pry it open."
+  },
+  {
+   "s": 17.15,
+   "e": 18.01,
+   "text": "The germ falls to"
+  },
+  {
+   "s": 18.01,
+   "e": 18.89,
+   "text": "pieces."
+  },
+  {
+   "s": 18.89,
+   "e": 19.79,
+   "text": "Then water grabs the"
+  },
+  {
+   "s": 19.79,
+   "e": 20.63,
+   "text": "heads and rinses"
+  },
+  {
+   "s": 20.63,
+   "e": 22.04,
+   "text": "everything away."
+  },
+  {
+   "s": 22.23,
+   "e": 23.01,
+   "text": "That's why you scrub"
+  },
+  {
+   "s": 23.01,
+   "e": 24.56,
+   "text": "for twenty seconds."
+  },
+  {
+   "s": 25.19,
+   "e": 26.09,
+   "text": "Soap doesn't just wash"
+  },
+  {
+   "s": 26.09,
+   "e": 27.198,
+   "text": "germs off."
+  },
+  {
+   "s": 27.198,
+   "e": 28.93,
+   "text": "It rips them apart."
+  }
+ ],
+ "moves": [
+  [
+   3.4299999999999997,
+   3.8299999999999996
+  ],
+  [
+   7.79,
+   8.19
+  ],
+  [
+   13.530000000000001,
+   13.930000000000001
+  ],
+  [
+   18.79,
+   19.189999999999998
+  ],
+  [
+   22.13,
+   22.529999999999998
+  ],
+  [
+   25.09,
+   25.49
+  ]
+ ]
+}

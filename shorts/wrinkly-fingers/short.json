@@ -1,0 +1,139 @@
+{
+ "title": "Wrinkly Fingers Are a Superpower",
+ "style": "voxel",
+ "kit": "wrinkly",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Surprising and upbeat. Confident reveal on 'They're a superpower', a little spooky on 'Cut the nerve', sly on 'on purpose', visual and satisfying on 'Like tyre treads', impressed on the marble test, cool punchline on 'That's your rain tyres'.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "nerve",
+   "at": "Cut the nerve-0.1"
+  },
+  {
+   "type": "tip",
+   "at": "After about-0.1"
+  },
+  {
+   "type": "tyre",
+   "at": "Like tyre-0.1"
+  },
+  {
+   "type": "test",
+   "at": "In one test-0.1"
+  },
+  {
+   "type": "end",
+   "at": "So next-0.1"
+  }
+ ],
+ "keywords": [
+  "superpower",
+  "nerve",
+  "wrinkle",
+  "brain",
+  "purpose",
+  "five",
+  "squeeze",
+  "shrinks",
+  "grooves",
+  "tyre",
+  "treads",
+  "grip",
+  "marbles",
+  "faster",
+  "pruney",
+  "rain"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 2377,
+  "file": "audio/music/score.mp3",
+  "drop": "Like tyre treads",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 120,
+  "key": "E major",
+  "prompt": "instrumental, bright upbeat bubbly pool-party video game soundtrack, steel drums, splashy percussion, plucky bass, happy synth lead, satisfying and fresh, catchy hook, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Splashy water whoosh swipe, transition, one-shot",
+  "whooshDown": "Underwater dive whoosh, descending bubbly, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Playful splashy title slam, one-shot",
+  "buzz": "Cartoon wrong answer buzzer, short",
+  "tick": "Timer ding tick, one-shot",
+  "splash": [
+   "Hand splashing up out of bath water",
+   1.0
+  ],
+  "drip": [
+   "Water droplets dripping into a bath",
+   1.5
+  ],
+  "power": [
+   "Video game power-up sound, magical sparkle ascending",
+   1.2
+  ],
+  "xray": [
+   "Sci-fi x-ray scanner hum switching on",
+   0.8
+  ],
+  "snip": [
+   "Scissors snip, sharp metallic cut",
+   0.4
+  ],
+  "zap": [
+   "Small electric nerve zap, quick spark",
+   0.4
+  ],
+  "squish": [
+   "Squishy rubbery squeeze, soft comedic squelch",
+   0.6
+  ],
+  "ridges": [
+   "Rubber stretching and folding into ridges, creaky squeak",
+   0.8
+  ],
+  "tyreS": [
+   "Car tyre rolling through a puddle, splashy road",
+   1.2
+  ],
+  "waterRun": [
+   "Water running and trickling through channels",
+   1.5
+  ],
+  "clink": [
+   "Glass marble clinking into a glass bowl",
+   0.4
+  ],
+  "ding": [
+   "Bright winning game show ding",
+   1.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "bath",
+   "prompt": "Bathroom ambience, gentle water lapping in a bathtub, soft dripping tap, continuous",
+   "db": -30
+  }
+ ]
+}

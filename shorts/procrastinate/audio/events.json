@@ -1,0 +1,550 @@
+{
+ "duration": 46.34,
+ "endHit": 44.34,
+ "drop": 22.25,
+ "events": [
+  {
+   "kind": "buzz",
+   "t": 1.63,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 1.73,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.31,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 3.53,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 3.75,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 3.97,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 4.19,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 4.41,
+   "gain": -18
+  },
+  {
+   "kind": "pin",
+   "t": 4.59,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.48,
+   "gain": -16
+  },
+  {
+   "kind": "zip",
+   "t": 6.01,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 6.95,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 7.77,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 11.745,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 12.59,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 13.37,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 14.27,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 16.51,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.95,
+   "gain": -11
+  },
+  {
+   "kind": "slap",
+   "t": 18.79,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 19.354,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 19.554,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 19.754,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 20.17,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 21.35,
+   "gain": -13
+  },
+  {
+   "kind": "buzz",
+   "t": 22.3,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 22.6,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 22.9,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 23.2,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.8,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 24.2,
+   "gain": -11
+  },
+  {
+   "kind": "slap",
+   "t": 27.23,
+   "gain": -14
+  },
+  {
+   "kind": "type",
+   "t": 28.21,
+   "dur": 1.4,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 29.27,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 30.75,
+   "dur": 1.2,
+   "gain": -15
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.339,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 36.17,
+   "gain": -11
+  },
+  {
+   "kind": "slap",
+   "t": 39.17,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 40.25,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 40.59,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 41.499,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 42.68,
+   "gain": -13
+  },
+  {
+   "kind": "type",
+   "t": 43.13,
+   "dur": 1,
+   "gain": -15
+  },
+  {
+   "kind": "endhit",
+   "t": 44.34
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.4799999999999995,
+  "finaleAt": 44.34
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 1.65,
+   "text": "It's 11 p.m."
+  },
+  {
+   "s": 1.65,
+   "e": 2.25,
+   "text": "The essay's due"
+  },
+  {
+   "s": 2.25,
+   "e": 3.085,
+   "text": "tomorrow."
+  },
+  {
+   "s": 3.085,
+   "e": 3.47,
+   "text": "And you've picked"
+  },
+  {
+   "s": 3.47,
+   "e": 4.39,
+   "text": "up your phone..."
+  },
+  {
+   "s": 4.39,
+   "e": 5.63,
+   "text": "forty-seven times."
+  },
+  {
+   "s": 5.63,
+   "e": 6.11,
+   "text": "You think you're"
+  },
+  {
+   "s": 6.11,
+   "e": 6.85,
+   "text": "lazy."
+  },
+  {
+   "s": 6.85,
+   "e": 7.57,
+   "text": "You're not."
+  },
+  {
+   "s": 7.57,
+   "e": 8.27,
+   "text": "Psychologists say"
+  },
+  {
+   "s": 8.27,
+   "e": 9.35,
+   "text": "procrastination is"
+  },
+  {
+   "s": 9.35,
+   "e": 9.97,
+   "text": "mostly about"
+  },
+  {
+   "s": 9.97,
+   "e": 11.745,
+   "text": "feelings, not time."
+  },
+  {
+   "s": 11.745,
+   "e": 12.23,
+   "text": "The task makes"
+  },
+  {
+   "s": 12.23,
+   "e": 13.37,
+   "text": "you feel bored,"
+  },
+  {
+   "s": 13.37,
+   "e": 14.81,
+   "text": "anxious, or not"
+  },
+  {
+   "s": 14.81,
+   "e": 15.57,
+   "text": "good enough..."
+  },
+  {
+   "s": 15.57,
+   "e": 15.97,
+   "text": "so your brain"
+  },
+  {
+   "s": 15.97,
+   "e": 16.51,
+   "text": "grabs a quick"
+  },
+  {
+   "s": 16.51,
+   "e": 16.95,
+   "text": "hit of relief"
+  },
+  {
+   "s": 16.95,
+   "e": 17.54,
+   "text": "instead."
+  },
+  {
+   "s": 17.95,
+   "e": 18.59,
+   "text": "Scroll."
+  },
+  {
+   "s": 18.59,
+   "e": 19.154,
+   "text": "Snack."
+  },
+  {
+   "s": 19.154,
+   "e": 20.07,
+   "text": "Clean your room."
+  },
+  {
+   "s": 20.07,
+   "e": 20.985,
+   "text": "It's mood repair,"
+  },
+  {
+   "s": 20.985,
+   "e": 21.47,
+   "text": "not a character"
+  },
+  {
+   "s": 21.47,
+   "e": 22.02,
+   "text": "flaw."
+  },
+  {
+   "s": 22.25,
+   "e": 22.59,
+   "text": "So the fix"
+  },
+  {
+   "s": 22.59,
+   "e": 23.82,
+   "text": "isn't more pressure."
+  },
+  {
+   "s": 23.87,
+   "e": 24.75,
+   "text": "It's two things."
+  },
+  {
+   "s": 24.79,
+   "e": 25.53,
+   "text": "First, shrink the"
+  },
+  {
+   "s": 25.53,
+   "e": 26.215,
+   "text": "feeling:"
+  },
+  {
+   "s": 26.215,
+   "e": 26.93,
+   "text": "tell yourself you'll"
+  },
+  {
+   "s": 26.93,
+   "e": 27.59,
+   "text": "just open the"
+  },
+  {
+   "s": 27.59,
+   "e": 28.39,
+   "text": "document and write"
+  },
+  {
+   "s": 28.39,
+   "e": 29.599999999999998,
+   "text": "one ugly sentence."
+  },
+  {
+   "s": 30.07,
+   "e": 30.87,
+   "text": "Second, forgive"
+  },
+  {
+   "s": 30.87,
+   "e": 31.59,
+   "text": "yourself for last"
+  },
+  {
+   "s": 31.59,
+   "e": 32.339,
+   "text": "time."
+  },
+  {
+   "s": 32.339,
+   "e": 33.317,
+   "text": "In one study,"
+  },
+  {
+   "s": 33.317,
+   "e": 34.13,
+   "text": "students who forgave"
+  },
+  {
+   "s": 34.13,
+   "e": 34.87,
+   "text": "themselves for"
+  },
+  {
+   "s": 34.87,
+   "e": 35.47,
+   "text": "putting off studying"
+  },
+  {
+   "s": 35.47,
+   "e": 36.17,
+   "text": "for an exam"
+  },
+  {
+   "s": 36.17,
+   "e": 37.27,
+   "text": "procrastinated less"
+  },
+  {
+   "s": 37.27,
+   "e": 38.07,
+   "text": "before the next"
+  },
+  {
+   "s": 38.07,
+   "e": 38.71,
+   "text": "one."
+  },
+  {
+   "s": 38.71,
+   "e": 39.27,
+   "text": "Guilt keeps you"
+  },
+  {
+   "s": 39.27,
+   "e": 40.05,
+   "text": "stuck."
+  },
+  {
+   "s": 40.05,
+   "e": 40.59,
+   "text": "Kindness gets you"
+  },
+  {
+   "s": 40.59,
+   "e": 41.328,
+   "text": "moving."
+  },
+  {
+   "s": 41.328,
+   "e": 41.89,
+   "text": "So close this"
+  },
+  {
+   "s": 41.89,
+   "e": 42.63,
+   "text": "video..."
+  },
+  {
+   "s": 42.63,
+   "e": 43.19,
+   "text": "and write that"
+  },
+  {
+   "s": 43.19,
+   "e": 44.790000000000006,
+   "text": "one ugly sentence."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.28
+  ],
+  [
+   5.4799999999999995,
+   5.76
+  ],
+  [
+   17.849999999999998,
+   18.13
+  ],
+  [
+   19.97,
+   20.25
+  ],
+  [
+   22.15,
+   22.43
+  ],
+  [
+   24.689999999999998,
+   24.97
+  ],
+  [
+   29.97,
+   30.25
+  ],
+  [
+   38.56,
+   38.84
+  ],
+  [
+   41.228,
+   41.508
+  ]
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "text": " That shiny apple at the store? It's been waxed. But don't panic. Apples make their own wax. It's a natural coat that keeps the water in, so the apple stays crunchy. After picking, apples get washed and brushed. That cleans them, but it scrubs off a lot of their wax. So packers add a thin layer back. It's made from plants, like palm leaves, or even from a tiny bug. It's safe to eat, and it's just one or two drops per apple. That's why store apples shine. They've literally been polished.",
+ "words": [
+  {
+   "word": "That",
+   "start": 0.24,
+   "end": 0.24
+  },
+  {
+   "word": "shiny",
+   "start": 0.24,
+   "end": 0.66
+  },
+  {
+   "word": "apple",
+   "start": 0.66,
+   "end": 1.06
+  },
+  {
+   "word": "at",
+   "start": 1.06,
+   "end": 1.32
+  },
+  {
+   "word": "the",
+   "start": 1.32,
+   "end": 1.42
+  },
+  {
+   "word": "store?",
+   "start": 1.42,
+   "end": 1.96
+  },
+  {
+   "word": "It's",
+   "start": 2.42,
+   "end": 2.52
+  },
+  {
+   "word": "been",
+   "start": 2.52,
+   "end": 2.66
+  },
+  {
+   "word": "waxed.",
+   "start": 2.66,
+   "end": 3.01
+  },
+  {
+   "word": "But",
+   "start": 3.96,
+   "end": 4.06
+  },
+  {
+   "word": "don't",
+   "start": 4.06,
+   "end": 4.36
+  },
+  {
+   "word": "panic.",
+   "start": 4.36,
+   "end": 5.11
+  },
+  {
+   "word": "Apples",
+   "start": 5.14,
+   "end": 5.4
+  },
+  {
+   "word": "make",
+   "start": 5.56,
+   "end": 5.66
+  },
+  {
+   "word": "their",
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "word": "own",
+   "start": 5.86,
+   "end": 6.08
+  },
+  {
+   "word": "wax.",
+   "start": 6.08,
+   "end": 6.6
+  },
+  {
+   "word": "It's",
+   "start": 6.9,
+   "end": 7.0
+  },
+  {
+   "word": "a",
+   "start": 7.0,
+   "end": 7.1
+  },
+  {
+   "word": "natural",
+   "start": 7.1,
+   "end": 7.44
+  },
+  {
+   "word": "coat",
+   "start": 7.44,
+   "end": 7.68
+  },
+  {
+   "word": "that",
+   "start": 7.68,
+   "end": 7.9
+  },
+  {
+   "word": "keeps",
+   "start": 7.98,
+   "end": 8.08
+  },
+  {
+   "word": "the",
+   "start": 8.08,
+   "end": 8.3
+  },
+  {
+   "word": "water",
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "word": "in,",
+   "start": 8.5,
+   "end": 8.66
+  },
+  {
+   "word": "so",
+   "start": 9.18,
+   "end": 9.24
+  },
+  {
+   "word": "the",
+   "start": 9.24,
+   "end": 9.36
+  },
+  {
+   "word": "apple",
+   "start": 9.36,
+   "end": 9.64
+  },
+  {
+   "word": "stays",
+   "start": 9.7,
+   "end": 10.02
+  },
+  {
+   "word": "crunchy.",
+   "start": 10.02,
+   "end": 10.5
+  },
+  {
+   "word": "After",
+   "start": 10.9,
+   "end": 11.14
+  },
+  {
+   "word": "picking,",
+   "start": 11.14,
+   "end": 11.38
+  },
+  {
+   "word": "apples",
+   "start": 12.16,
+   "end": 12.2
+  },
+  {
+   "word": "get",
+   "start": 12.2,
+   "end": 12.44
+  },
+  {
+   "word": "washed",
+   "start": 12.56,
+   "end": 12.84
+  },
+  {
+   "word": "and",
+   "start": 12.84,
+   "end": 13.1
+  },
+  {
+   "word": "brushed.",
+   "start": 13.1,
+   "end": 13.56
+  },
+  {
+   "word": "That",
+   "start": 13.82,
+   "end": 14.08
+  },
+  {
+   "word": "cleans",
+   "start": 14.22,
+   "end": 14.38
+  },
+  {
+   "word": "them,",
+   "start": 14.38,
+   "end": 14.66
+  },
+  {
+   "word": "but",
+   "start": 15.08,
+   "end": 15.1
+  },
+  {
+   "word": "it",
+   "start": 15.1,
+   "end": 15.2
+  },
+  {
+   "word": "scrubs",
+   "start": 15.2,
+   "end": 15.64
+  },
+  {
+   "word": "off",
+   "start": 15.64,
+   "end": 15.88
+  },
+  {
+   "word": "a",
+   "start": 15.88,
+   "end": 16.1
+  },
+  {
+   "word": "lot",
+   "start": 16.1,
+   "end": 16.24
+  },
+  {
+   "word": "of",
+   "start": 16.24,
+   "end": 16.38
+  },
+  {
+   "word": "their",
+   "start": 16.38,
+   "end": 16.52
+  },
+  {
+   "word": "wax.",
+   "start": 16.52,
+   "end": 16.87
+  },
+  {
+   "word": "So",
+   "start": 17.3,
+   "end": 17.44
+  },
+  {
+   "word": "packers",
+   "start": 17.5,
+   "end": 17.9
+  },
+  {
+   "word": "add",
+   "start": 17.9,
+   "end": 18.34
+  },
+  {
+   "word": "a",
+   "start": 18.34,
+   "end": 18.48
+  },
+  {
+   "word": "thin",
+   "start": 18.58,
+   "end": 18.72
+  },
+  {
+   "word": "layer",
+   "start": 18.72,
+   "end": 19.04
+  },
+  {
+   "word": "back.",
+   "start": 19.04,
+   "end": 19.34
+  },
+  {
+   "word": "It's",
+   "start": 19.76,
+   "end": 19.94
+  },
+  {
+   "word": "made",
+   "start": 19.94,
+   "end": 20.08
+  },
+  {
+   "word": "from",
+   "start": 20.08,
+   "end": 20.36
+  },
+  {
+   "word": "plants,",
+   "start": 20.36,
+   "end": 20.94
+  },
+  {
+   "word": "like",
+   "start": 21.18,
+   "end": 21.2
+  },
+  {
+   "word": "palm",
+   "start": 21.36,
+   "end": 21.5
+  },
+  {
+   "word": "leaves,",
+   "start": 21.5,
+   "end": 21.95
+  },
+  {
+   "word": "or",
+   "start": 29.84,
+   "end": 29.98
+  },
+  {
+   "word": "even",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "from",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "a",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "tiny",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "bug.",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "It's",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "safe",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "to",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "eat,",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "and",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "it's",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "just",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "one",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "or",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "two",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "drops",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "per",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "apple.",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "That's",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "why",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "store",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "apples",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "shine.",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "They've",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "literally",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "been",
+   "start": 31.71,
+   "end": 31.71
+  },
+  {
+   "word": "polished.",
+   "start": 31.71,
+   "end": 31.71
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

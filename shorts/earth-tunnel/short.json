@@ -1,0 +1,140 @@
+{
+ "title": "What If You Jumped Through the Earth?",
+ "style": "voxel",
+ "kit": "earth",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Playful thought-experiment energy. Cheeky on 'Ignore the lava', accelerating and thrilled on 'speed up. Faster than a bullet', huge on 'rocket through the middle', slowing down on 'slowing you down', gentle on 'stop. Right at the edge', urgent on 'Grab on', then a conspiratorial mind-blown reveal on 'here's the weird part'.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "cut",
+   "at": "you'd fall-0.1"
+  },
+  {
+   "type": "lava",
+   "at": "Ignore-0.1"
+  },
+  {
+   "type": "fall",
+   "at": "Gravity pulls-0.1"
+  },
+  {
+   "type": "flip",
+   "at": "Then gravity-0.1"
+  },
+  {
+   "type": "pop",
+   "at": "until you-0.1"
+  },
+  {
+   "type": "weird",
+   "at": "And here's-0.1"
+  },
+  {
+   "type": "end",
+   "at": "takes the same-0.1"
+  }
+ ],
+ "keywords": [
+  "Earth",
+  "forty-two",
+  "lava",
+  "gravity",
+  "center",
+  "bullet",
+  "rocket",
+  "flips",
+  "slowing",
+  "stop",
+  "edge",
+  "weird",
+  "tunnel",
+  "London",
+  "Paris"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 6203,
+  "file": "audio/music/score.mp3",
+  "drop": "You rocket",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 124,
+  "key": "F minor",
+  "prompt": "instrumental, epic sci-fi video game soundtrack, deep rumbling synth bass, pulsing arpeggiator, huge cinematic drums, rising tension into an explosive euphoric drop, sense of falling at incredible speed, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Fast airy cinematic whoosh swipe, clean transition, one-shot",
+  "whooshDown": "Deep descending whoosh, falling dive transition, one-shot",
+  "pin": "Bright video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Heavy cinematic title slam hit, one-shot",
+  "boom": "Huge sonic boom impact, deep explosive whoomp, one-shot",
+  "riser": "Fast intense whooshing riser building speed, ends abruptly",
+  "wind": [
+   "Gentle outdoor breeze with birds, sunny meadow",
+   2.0
+  ],
+  "boing": [
+   "Cartoon jump boing, springy hop, one-shot",
+   0.6
+  ],
+  "rumble": [
+   "Deep earth rumble, tectonic low boom rolling",
+   2.0
+  ],
+  "lavaS": [
+   "Bubbling lava, thick molten rock gurgling and hissing",
+   1.5
+  ],
+  "switch": [
+   "Big chunky toggle switch click off, power down thunk",
+   0.6
+  ],
+  "windLoop": [
+   "Extreme rushing wind roaring past at high speed, freefall wind",
+   2.5
+  ],
+  "bulletS": [
+   "Bullet whizzing past, supersonic whizz fly-by",
+   0.8
+  ],
+  "flipS": [
+   "Reverse cymbal swell sucked backwards, rewind whoosh",
+   1.0
+  ],
+  "waves": [
+   "Ocean waves on a sandy beach, seagulls",
+   2.0
+  ],
+  "pop": [
+   "Cartoon cork pop, emerging bloop, one-shot",
+   0.5
+  ]
+ },
+ "ambience": [
+  {
+   "name": "rumble",
+   "prompt": "Deep underground rumble, low subterranean drone with distant rock creaks, continuous ambience",
+   "db": -30,
+   "from": "you'd fall",
+   "to": "until you"
+  }
+ ]
+}

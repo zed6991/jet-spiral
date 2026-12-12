@@ -1,0 +1,511 @@
+{
+ "text": " When a strong earthquake shook central Japan, store windows shattered. But the tall towers stayed standing. How? They don't fight the shaking. Many sit on giant rubber pads, like springs under a car. The ground jolts sideways, but the building above glides slowly and gently. Tall towers also have dampers. They work like shock absorbers, soaking up the sway so the tower settles back to the middle. And Tokyo Skytree copies an idea fourteen hundred years old. A giant pillar down the middle, like old wooden pagodas, which almost never fell. The secret isn't being stiff. It's knowing how to sway.",
+ "words": [
+  {
+   "word": "When",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "word": "a",
+   "start": 0.18,
+   "end": 0.26
+  },
+  {
+   "word": "strong",
+   "start": 0.26,
+   "end": 0.5
+  },
+  {
+   "word": "earthquake",
+   "start": 0.5,
+   "end": 0.98
+  },
+  {
+   "word": "shook",
+   "start": 1.02,
+   "end": 1.38
+  },
+  {
+   "word": "central",
+   "start": 1.38,
+   "end": 1.74
+  },
+  {
+   "word": "Japan,",
+   "start": 1.74,
+   "end": 2.64
+  },
+  {
+   "word": "store",
+   "start": 3.16,
+   "end": 3.22
+  },
+  {
+   "word": "windows",
+   "start": 3.22,
+   "end": 3.68
+  },
+  {
+   "word": "shattered.",
+   "start": 3.68,
+   "end": 4.3
+  },
+  {
+   "word": "But",
+   "start": 4.76,
+   "end": 4.76
+  },
+  {
+   "word": "the",
+   "start": 4.76,
+   "end": 4.88
+  },
+  {
+   "word": "tall",
+   "start": 4.94,
+   "end": 5.1
+  },
+  {
+   "word": "towers",
+   "start": 5.1,
+   "end": 5.6
+  },
+  {
+   "word": "stayed",
+   "start": 5.6,
+   "end": 5.94
+  },
+  {
+   "word": "standing.",
+   "start": 5.94,
+   "end": 6.56
+  },
+  {
+   "word": "How?",
+   "start": 7.14,
+   "end": 7.74
+  },
+  {
+   "word": "They",
+   "start": 7.74,
+   "end": 7.76
+  },
+  {
+   "word": "don't",
+   "start": 7.76,
+   "end": 7.96
+  },
+  {
+   "word": "fight",
+   "start": 7.96,
+   "end": 8.14
+  },
+  {
+   "word": "the",
+   "start": 8.24,
+   "end": 8.34
+  },
+  {
+   "word": "shaking.",
+   "start": 8.34,
+   "end": 8.7
+  },
+  {
+   "word": "Many",
+   "start": 9.3,
+   "end": 9.44
+  },
+  {
+   "word": "sit",
+   "start": 9.44,
+   "end": 9.72
+  },
+  {
+   "word": "on",
+   "start": 9.74,
+   "end": 9.86
+  },
+  {
+   "word": "giant",
+   "start": 9.86,
+   "end": 10.08
+  },
+  {
+   "word": "rubber",
+   "start": 10.08,
+   "end": 10.44
+  },
+  {
+   "word": "pads,",
+   "start": 10.44,
+   "end": 10.84
+  },
+  {
+   "word": "like",
+   "start": 10.92,
+   "end": 11.16
+  },
+  {
+   "word": "springs",
+   "start": 11.36,
+   "end": 11.46
+  },
+  {
+   "word": "under",
+   "start": 11.46,
+   "end": 11.92
+  },
+  {
+   "word": "a",
+   "start": 11.92,
+   "end": 12.1
+  },
+  {
+   "word": "car.",
+   "start": 12.1,
+   "end": 12.52
+  },
+  {
+   "word": "The",
+   "start": 12.88,
+   "end": 12.9
+  },
+  {
+   "word": "ground",
+   "start": 12.9,
+   "end": 13.18
+  },
+  {
+   "word": "jolts",
+   "start": 13.18,
+   "end": 13.68
+  },
+  {
+   "word": "sideways,",
+   "start": 13.68,
+   "end": 14.28
+  },
+  {
+   "word": "but",
+   "start": 14.54,
+   "end": 14.6
+  },
+  {
+   "word": "the",
+   "start": 14.6,
+   "end": 14.7
+  },
+  {
+   "word": "building",
+   "start": 14.8,
+   "end": 15.0
+  },
+  {
+   "word": "above",
+   "start": 15.18,
+   "end": 15.28
+  },
+  {
+   "word": "glides",
+   "start": 15.28,
+   "end": 15.94
+  },
+  {
+   "word": "slowly",
+   "start": 16.12,
+   "end": 16.22
+  },
+  {
+   "word": "and",
+   "start": 16.22,
+   "end": 16.62
+  },
+  {
+   "word": "gently.",
+   "start": 16.62,
+   "end": 17.12
+  },
+  {
+   "word": "Tall",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "towers",
+   "start": 17.6,
+   "end": 17.84
+  },
+  {
+   "word": "also",
+   "start": 17.84,
+   "end": 18.26
+  },
+  {
+   "word": "have",
+   "start": 18.26,
+   "end": 18.64
+  },
+  {
+   "word": "dampers.",
+   "start": 18.64,
+   "end": 19.14
+  },
+  {
+   "word": "They",
+   "start": 19.64,
+   "end": 19.7
+  },
+  {
+   "word": "work",
+   "start": 19.7,
+   "end": 19.86
+  },
+  {
+   "word": "like",
+   "start": 19.86,
+   "end": 20.06
+  },
+  {
+   "word": "shock",
+   "start": 20.06,
+   "end": 20.34
+  },
+  {
+   "word": "absorbers,",
+   "start": 20.34,
+   "end": 20.84
+  },
+  {
+   "word": "soaking",
+   "start": 21.48,
+   "end": 21.64
+  },
+  {
+   "word": "up",
+   "start": 21.64,
+   "end": 21.9
+  },
+  {
+   "word": "the",
+   "start": 21.9,
+   "end": 22.04
+  },
+  {
+   "word": "sway",
+   "start": 22.04,
+   "end": 22.32
+  },
+  {
+   "word": "so",
+   "start": 22.32,
+   "end": 22.66
+  },
+  {
+   "word": "the",
+   "start": 22.66,
+   "end": 22.76
+  },
+  {
+   "word": "tower",
+   "start": 22.88,
+   "end": 23.02
+  },
+  {
+   "word": "settles",
+   "start": 23.02,
+   "end": 23.38
+  },
+  {
+   "word": "back",
+   "start": 23.38,
+   "end": 23.74
+  },
+  {
+   "word": "to",
+   "start": 23.74,
+   "end": 23.92
+  },
+  {
+   "word": "the",
+   "start": 23.92,
+   "end": 24.02
+  },
+  {
+   "word": "middle.",
+   "start": 24.02,
+   "end": 24.34
+  },
+  {
+   "word": "And",
+   "start": 24.7,
+   "end": 24.76
+  },
+  {
+   "word": "Tokyo",
+   "start": 24.86,
+   "end": 25.0
+  },
+  {
+   "word": "Skytree",
+   "start": 25.02,
+   "end": 25.12
+  },
+  {
+   "word": "copies",
+   "start": 25.12,
+   "end": 26.16
+  },
+  {
+   "word": "an",
+   "start": 26.18,
+   "end": 26.28
+  },
+  {
+   "word": "idea",
+   "start": 26.28,
+   "end": 26.6
+  },
+  {
+   "word": "fourteen",
+   "start": 26.6,
+   "end": 27.04
+  },
+  {
+   "word": "hundred",
+   "start": 27.04,
+   "end": 27.7
+  },
+  {
+   "word": "years",
+   "start": 27.7,
+   "end": 27.94
+  },
+  {
+   "word": "old.",
+   "start": 27.94,
+   "end": 28.3
+  },
+  {
+   "word": "A",
+   "start": 28.72,
+   "end": 28.74
+  },
+  {
+   "word": "giant",
+   "start": 28.74,
+   "end": 28.98
+  },
+  {
+   "word": "pillar",
+   "start": 28.98,
+   "end": 29.36
+  },
+  {
+   "word": "down",
+   "start": 29.36,
+   "end": 29.66
+  },
+  {
+   "word": "the",
+   "start": 29.66,
+   "end": 29.82
+  },
+  {
+   "word": "middle,",
+   "start": 29.82,
+   "end": 30.14
+  },
+  {
+   "word": "like",
+   "start": 30.56,
+   "end": 30.62
+  },
+  {
+   "word": "old",
+   "start": 30.62,
+   "end": 30.78
+  },
+  {
+   "word": "wooden",
+   "start": 30.78,
+   "end": 31.06
+  },
+  {
+   "word": "pagodas,",
+   "start": 31.06,
+   "end": 31.64
+  },
+  {
+   "word": "which",
+   "start": 32.06,
+   "end": 32.16
+  },
+  {
+   "word": "almost",
+   "start": 32.16,
+   "end": 32.32
+  },
+  {
+   "word": "never",
+   "start": 32.32,
+   "end": 32.7
+  },
+  {
+   "word": "fell.",
+   "start": 32.7,
+   "end": 33.2
+  },
+  {
+   "word": "The",
+   "start": 33.54,
+   "end": 33.64
+  },
+  {
+   "word": "secret",
+   "start": 33.64,
+   "end": 33.9
+  },
+  {
+   "word": "isn't",
+   "start": 33.9,
+   "end": 34.28
+  },
+  {
+   "word": "being",
+   "start": 34.34,
+   "end": 34.44
+  },
+  {
+   "word": "stiff.",
+   "start": 34.44,
+   "end": 34.94
+  },
+  {
+   "word": "It's",
+   "start": 35.22,
+   "end": 35.48
+  },
+  {
+   "word": "knowing",
+   "start": 35.5,
+   "end": 35.68
+  },
+  {
+   "word": "how",
+   "start": 35.68,
+   "end": 35.98
+  },
+  {
+   "word": "to",
+   "start": 35.98,
+   "end": 36.12
+  },
+  {
+   "word": "sway.",
+   "start": 36.12,
+   "end": 36.56
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,5878 @@
+{
+ "title": "The Narrow Gaps That Run the World",
+ "style": "map",
+ "width": 1920,
+ "voice": "Charon",
+ "tempo": 0.97,
+ "maxGap": 0.6,
+ "chapterGap": 2.6,
+ "direction": "Narrate this long-form YouTube documentary like a top geopolitics explainer channel: calm, confident and authoritative, warm and intelligent, with quiet intensity in the dramatic moments. Measured, natural pace, clear diction, landing each number with weight. Never rushed, never theatrical. Short beats at the ellipses.",
+ "music": {
+  "tracks": [
+   {
+    "file": "audio/music/open.mp3",
+    "at": "start",
+    "prompt": "Instrumental only, no vocals. About 60 seconds, steady throughout, no ending. Tense cinematic documentary underscore: low pulsing synth bass at 90 BPM, ticking clock-like percussion, dark sustained strings, a sense of something going wrong slowly. Minimal and spacious, suitable under narration."
+   },
+   {
+    "file": "audio/music/explore.mp3",
+    "at": "More than eighty",
+    "prompt": "Instrumental only, no vocals. About 60 seconds, steady and loopable, no big ending. Curious, modern documentary underscore like Wendover Productions or Johnny Harris: soft felt piano ostinato, warm analog synth pads, light plucked arpeggios, gentle electronic pulse at 100 BPM. Thoughtful, global, forward-moving, calm enough to sit under narration."
+   },
+   {
+    "file": "audio/music/tension.mp3",
+    "at": "The Strait of Hormuz",
+    "prompt": "Instrumental only, no vocals. About 60 seconds, steady and loopable, no big ending. Dark geopolitical tension underscore: deep taiko and frame drums, low cello ostinato, droning synth, distant metallic hits, 85 BPM, ominous and restrained, suitable under narration. No melody that competes with a voice."
+   },
+   {
+    "file": "audio/music/explore.mp3",
+    "at": "Now travel east",
+    "from": 20
+   },
+   {
+    "file": "audio/music/open.mp3",
+    "at": "The last of the big four",
+    "from": 8
+   },
+   {
+    "file": "audio/music/explore.mp3",
+    "at": "And those are just",
+    "from": 35
+   },
+   {
+    "file": "audio/music/outro.mp3",
+    "at": "Countries are scrambling",
+    "prompt": "Instrumental only, no vocals. About 60 seconds with a gentle resolved ending. Reflective documentary finale: sparse piano, warm strings swelling slowly, soft pulse, hopeful but sober, 80 BPM, suitable under narration."
+   }
+  ],
+  "db": -19
+ },
+ "dateLabel": "DATELINE",
+ "endHit": "last+0.4",
+ "tail": 5.5,
+ "detail": [
+  [
+   31.8,
+   29.0,
+   33.4,
+   32.0
+  ],
+  [
+   54.5,
+   25.0,
+   58.0,
+   27.6
+  ],
+  [
+   42.5,
+   11.5,
+   44.5,
+   13.8
+  ],
+  [
+   102.5,
+   0.6,
+   105.0,
+   2.0
+  ],
+  [
+   -80.5,
+   8.4,
+   -79.2,
+   9.9
+  ],
+  [
+   25.5,
+   39.5,
+   30.0,
+   42.0
+  ],
+  [
+   -7.0,
+   35.5,
+   -4.5,
+   36.5
+  ],
+  [
+   0.5,
+   50.3,
+   2.5,
+   51.5
+  ]
+ ],
+ "camera": [
+  {
+   "at": "start",
+   "lon": 32.52,
+   "lat": 30.12,
+   "span": 2.6,
+   "dur": 1.8
+  },
+  {
+   "at": "For six days",
+   "lon": 32.45,
+   "lat": 30.55,
+   "span": 4.6,
+   "dur": 2.2
+  },
+  {
+   "at": "One ship",
+   "lon": 32.572,
+   "lat": 30.03,
+   "span": 1.0,
+   "dur": 1.4
+  },
+  {
+   "at": "And a traffic jam",
+   "lon": 45,
+   "lat": 22,
+   "span": 190,
+   "dur": 3.2
+  },
+  {
+   "at": "Five years later",
+   "lon": 40,
+   "lat": 25,
+   "span": 230,
+   "dur": 2.5
+  },
+  {
+   "at": "More than eighty",
+   "lon": 30,
+   "lat": 22,
+   "span": 260,
+   "dur": 2.0
+  },
+  {
+   "at": "Continents get in the way",
+   "lon": 55,
+   "lat": 15,
+   "span": 95,
+   "dur": 2.4
+  },
+  {
+   "at": "So ships funnel",
+   "lon": 60,
+   "lat": 12,
+   "span": 70,
+   "dur": 2.2
+  },
+  {
+   "at": "There are about a dozen",
+   "lon": 30,
+   "lat": 25,
+   "span": 250,
+   "dur": 2.2
+  },
+  {
+   "at": "starting with the most dangerous",
+   "lon": 56.4,
+   "lat": 26.4,
+   "span": 40,
+   "dur": 2.0
+  },
+  {
+   "at": "The Strait of Hormuz",
+   "lon": 56.35,
+   "lat": 26.35,
+   "span": 5.5,
+   "dur": 2.4
+  },
+  {
+   "at": "Behind it sits",
+   "lon": 51.5,
+   "lat": 27.3,
+   "span": 17,
+   "dur": 2.4
+  },
+  {
+   "at": "In the first half",
+   "lon": 56.8,
+   "lat": 25.9,
+   "span": 14,
+   "dur": 2.0
+  },
+  {
+   "at": "That's roughly a fifth",
+   "lon": 59.4,
+   "lat": 25.8,
+   "span": 14,
+   "dur": 1.8
+  },
+  {
+   "at": "Nearly nine in ten",
+   "lon": 88,
+   "lat": 18,
+   "span": 75,
+   "dur": 2.6
+  },
+  {
+   "at": "For decades",
+   "lon": 52,
+   "lat": 27.5,
+   "span": 14,
+   "dur": 2.4
+  },
+  {
+   "at": "the nightmare came true",
+   "lon": 55.6,
+   "lat": 26.6,
+   "span": 9,
+   "dur": 2.0
+  },
+  {
+   "at": "Traffic that normally",
+   "lon": 58.8,
+   "lat": 26.3,
+   "span": 9,
+   "dur": 1.8
+  },
+  {
+   "at": "By June",
+   "lon": 52.5,
+   "lat": 27.0,
+   "span": 13,
+   "dur": 2.2
+  },
+  {
+   "at": "The Philippines",
+   "lon": 70,
+   "lat": 24,
+   "span": 150,
+   "dur": 2.6
+  },
+  {
+   "at": "There are escape routes",
+   "lon": 45.5,
+   "lat": 25.5,
+   "span": 22,
+   "dur": 2.4
+  },
+  {
+   "at": "A deal in June",
+   "lon": 55.2,
+   "lat": 26.5,
+   "span": 10,
+   "dur": 2.2
+  },
+  {
+   "at": "As of late September",
+   "lon": 56.35,
+   "lat": 26.45,
+   "span": 6.5,
+   "dur": 2.0
+  },
+  {
+   "at": "largely shut+1.6",
+   "lon": 37.5,
+   "lat": 23.5,
+   "span": 34,
+   "dur": 3.0
+  },
+  {
+   "at": "But to get in from the Indian Ocean",
+   "lon": 43.3,
+   "lat": 12.6,
+   "span": 4.2,
+   "dur": 2.4
+  },
+  {
+   "at": "Together, Suez",
+   "lon": 45,
+   "lat": 27,
+   "span": 130,
+   "dur": 2.8
+  },
+  {
+   "at": "And this isn't the first time",
+   "lon": 32.41,
+   "lat": 30.34,
+   "span": 0.9,
+   "dur": 2.8
+  },
+  {
+   "at": "Then, in November",
+   "lon": 41.5,
+   "lat": 15.5,
+   "span": 16,
+   "dur": 2.4
+  },
+  {
+   "at": "they went around Africa",
+   "lon": 42,
+   "lat": 0,
+   "span": 160,
+   "dur": 3.0
+  },
+  {
+   "at": "Egypt lost",
+   "lon": 31.5,
+   "lat": 28.5,
+   "span": 16,
+   "dur": 2.4
+  },
+  {
+   "at": "Then this July",
+   "lon": 43.2,
+   "lat": 13.0,
+   "span": 7,
+   "dur": 2.2
+  },
+  {
+   "at": "living up to its name+1.5",
+   "lon": 100.8,
+   "lat": 3.4,
+   "span": 13,
+   "dur": 3.4
+  },
+  {
+   "at": "feeding China",
+   "lon": 114,
+   "lat": 22,
+   "span": 55,
+   "dur": 2.2
+  },
+  {
+   "at": "At its southern end",
+   "lon": 103.78,
+   "lat": 1.2,
+   "span": 1.3,
+   "dur": 2.6
+  },
+  {
+   "at": "Chinese leaders",
+   "lon": 104,
+   "lat": 14,
+   "span": 55,
+   "dur": 2.6
+  },
+  {
+   "at": "It's one reason",
+   "lon": 88,
+   "lat": 15,
+   "span": 60,
+   "dur": 2.4
+  },
+  {
+   "at": "Malacca has never been closed",
+   "lon": 101,
+   "lat": 3.6,
+   "span": 16,
+   "dur": 2.4
+  },
+  {
+   "at": "watched stretch of water in Asia+1.4",
+   "lon": -60,
+   "lat": 12,
+   "span": 150,
+   "dur": 3.4
+  },
+  {
+   "at": "The Panama Canal cuts",
+   "lon": -79.73,
+   "lat": 9.2,
+   "span": 1.5,
+   "dur": 3.0
+  },
+  {
+   "at": "saving ships",
+   "lon": -78,
+   "lat": -14,
+   "span": 140,
+   "dur": 2.4
+  },
+  {
+   "at": "France tried first",
+   "lon": -79.72,
+   "lat": 9.15,
+   "span": 2.2,
+   "dur": 2.4
+  },
+  {
+   "at": "But Panama isn't flat",
+   "lon": -79.75,
+   "lat": 9.13,
+   "span": 1.1,
+   "dur": 2.0
+  },
+  {
+   "at": "Ships waited",
+   "lon": -79.8,
+   "lat": 9.55,
+   "span": 2.6,
+   "dur": 1.8
+  },
+  {
+   "at": "This year",
+   "lon": -79.75,
+   "lat": 9.2,
+   "span": 1.6,
+   "dur": 2.0
+  },
+  {
+   "at": "planning a new reservoir",
+   "lon": -79.95,
+   "lat": 9.05,
+   "span": 2.0,
+   "dur": 2.2
+  },
+  {
+   "at": "Even a canal built",
+   "lon": -79.7,
+   "lat": 9.1,
+   "span": 6,
+   "dur": 2.2
+  },
+  {
+   "at": "can run dry+1.4",
+   "lon": 20,
+   "lat": 35,
+   "span": 120,
+   "dur": 3.0
+  },
+  {
+   "at": "Grain from the Black Sea",
+   "lon": 28.6,
+   "lat": 40.9,
+   "span": 5.0,
+   "dur": 2.4
+  },
+  {
+   "at": "The Strait of Gibraltar",
+   "lon": -5.5,
+   "lat": 36.0,
+   "span": 6,
+   "dur": 2.0
+  },
+  {
+   "at": "The Dover Strait",
+   "lon": 1.2,
+   "lat": 50.8,
+   "span": 6,
+   "dur": 2.0
+  },
+  {
+   "at": "And the Taiwan Strait",
+   "lon": 119.8,
+   "lat": 24.2,
+   "span": 9,
+   "dur": 2.4
+  },
+  {
+   "at": "So why should you care",
+   "lon": 35,
+   "lat": 20,
+   "span": 240,
+   "dur": 2.8
+  },
+  {
+   "at": "When insurers",
+   "lon": 52,
+   "lat": 22,
+   "span": 90,
+   "dur": 3.0
+  },
+  {
+   "at": "And when oil jumps",
+   "lon": 35,
+   "lat": 20,
+   "span": 220,
+   "dur": 3.0
+  },
+  {
+   "at": "the food it grows+1.2",
+   "lon": 58,
+   "lat": 22,
+   "span": 70,
+   "dur": 3.0
+  },
+  {
+   "at": "Even shipping over the top",
+   "lon": 95,
+   "lat": 69,
+   "span": 200,
+   "dur": 3.0
+  },
+  {
+   "at": "But geography is stubborn",
+   "lon": 40,
+   "lat": 25,
+   "span": 150,
+   "dur": 2.6
+  },
+  {
+   "at": "For now, the world economy",
+   "lon": 20,
+   "lat": 22,
+   "span": 260,
+   "dur": 2.8
+  },
+  {
+   "at": "Five years ago",
+   "lon": 32.52,
+   "lat": 30.1,
+   "span": 3.0,
+   "dur": 2.8
+  },
+  {
+   "at": "In twenty twenty-six, we're",
+   "lon": 56.3,
+   "lat": 26.4,
+   "span": 6,
+   "dur": 2.6
+  },
+  {
+   "at": "So the next time",
+   "lon": 40,
+   "lat": 22,
+   "span": 240,
+   "dur": 3.2
+  }
+ ],
+ "lanes": [
+  {
+   "pts": [
+    [
+     32.33,
+     31.9
+    ],
+    [
+     32.31,
+     31.27
+    ],
+    [
+     32.32,
+     30.95
+    ],
+    [
+     32.29,
+     30.7
+    ],
+    [
+     32.27,
+     30.58
+    ],
+    [
+     32.34,
+     30.43
+    ],
+    [
+     32.4,
+     30.33
+    ],
+    [
+     32.48,
+     30.25
+    ],
+    [
+     32.57,
+     30.08
+    ],
+    [
+     32.57,
+     29.93
+    ],
+    [
+     32.62,
+     29.7
+    ],
+    [
+     32.75,
+     29.3
+    ]
+   ],
+   "at": "start",
+   "canal": 9,
+   "ships": 16,
+   "period": 26,
+   "color": "white",
+   "size": 1.1,
+   "seed": 5,
+   "block": {
+    "at": "wedged",
+    "pt": 8,
+    "gap": 0.028,
+    "until": "pull it free"
+   },
+   "until": "every single day"
+  },
+  {
+   "pts": [
+    [
+     33.25,
+     28.3
+    ],
+    [
+     32.95,
+     29.1
+    ],
+    [
+     32.7,
+     29.62
+    ],
+    [
+     32.6,
+     29.9
+    ]
+   ],
+   "at": "start",
+   "ships": 8,
+   "period": 10,
+   "color": "white",
+   "size": 1.1,
+   "line": false,
+   "seed": 9,
+   "block": {
+    "at": "wedged",
+    "pt": 3,
+    "gap": 0.07,
+    "until": "pull it free+0.6"
+   },
+   "until": "every single day"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     122.5,
+     26
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     106,
+     5
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     62,
+     12.5
+    ],
+    [
+     52,
+     13
+    ],
+    [
+     45.5,
+     12.3
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     41.5,
+     15
+    ],
+    [
+     38.5,
+     20
+    ],
+    [
+     35,
+     25.5
+    ],
+    [
+     33.5,
+     28.3
+    ],
+    [
+     32.56,
+     29.9
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.31,
+     31.3
+    ],
+    [
+     30,
+     32.8
+    ],
+    [
+     22,
+     34.5
+    ],
+    [
+     12,
+     37.3
+    ],
+    [
+     4,
+     37.5
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.5
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "traffic jam",
+   "ships": 46,
+   "period": 90,
+   "seed": 11,
+   "block": {
+    "at": "traffic jam+0.2",
+    "pt": 22,
+    "gap": 0.006
+   },
+   "until": "Five years later+3"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     122.5,
+     26
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     106,
+     5
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     62,
+     12.5
+    ],
+    [
+     52,
+     13
+    ],
+    [
+     45.5,
+     12.3
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     41.5,
+     15
+    ],
+    [
+     38.5,
+     20
+    ],
+    [
+     35,
+     25.5
+    ],
+    [
+     33.5,
+     28.3
+    ],
+    [
+     32.56,
+     29.9
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.31,
+     31.3
+    ],
+    [
+     30,
+     32.8
+    ],
+    [
+     22,
+     34.5
+    ],
+    [
+     12,
+     37.3
+    ],
+    [
+     4,
+     37.5
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.5
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "More than eighty",
+   "ships": 46,
+   "period": 80,
+   "seed": 21,
+   "until": "starting with the most dangerous"
+  },
+  {
+   "pts": [
+    [
+     50.2,
+     26.8
+    ],
+    [
+     52,
+     26.5
+    ],
+    [
+     54.5,
+     26.2
+    ],
+    [
+     55.8,
+     26.4
+    ],
+    [
+     56.45,
+     26.6
+    ],
+    [
+     56.9,
+     26.1
+    ],
+    [
+     57.8,
+     25.3
+    ],
+    [
+     60,
+     23
+    ],
+    [
+     66,
+     17
+    ],
+    [
+     73,
+     10
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     107,
+     4
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     121.8,
+     30.8
+    ]
+   ],
+   "at": "More than eighty",
+   "ships": 34,
+   "period": 70,
+   "seed": 22,
+   "until": "starting with the most dangerous"
+  },
+  {
+   "pts": [
+    [
+     -74,
+     40.3
+    ],
+    [
+     -73,
+     30
+    ],
+    [
+     -75,
+     20
+    ],
+    [
+     -79.9,
+     9.6
+    ],
+    [
+     -79.5,
+     8.6
+    ],
+    [
+     -90,
+     12
+    ],
+    [
+     -110,
+     20
+    ],
+    [
+     -140,
+     28
+    ],
+    [
+     -170,
+     33
+    ]
+   ],
+   "at": "More than eighty",
+   "ships": 18,
+   "period": 60,
+   "seed": 23,
+   "until": "starting with the most dangerous"
+  },
+  {
+   "pts": [
+    [
+     58.2,
+     24.8
+    ],
+    [
+     57.2,
+     25.8
+    ],
+    [
+     56.7,
+     26.36
+    ],
+    [
+     56.3,
+     26.64
+    ],
+    [
+     55.6,
+     26.48
+    ],
+    [
+     54.5,
+     26.32
+    ],
+    [
+     52.5,
+     26.8
+    ]
+   ],
+   "at": "The actual shipping lanes",
+   "ships": 12,
+   "period": 30,
+   "color": "white",
+   "seed": 31,
+   "until": "Behind it sits"
+  },
+  {
+   "pts": [
+    [
+     52.5,
+     26.6
+    ],
+    [
+     54.5,
+     26.12
+    ],
+    [
+     55.6,
+     26.26
+    ],
+    [
+     56.3,
+     26.47
+    ],
+    [
+     56.55,
+     26.27
+    ],
+    [
+     56.95,
+     25.97
+    ],
+    [
+     57.9,
+     24.9
+    ]
+   ],
+   "at": "The actual shipping lanes",
+   "ships": 12,
+   "period": 30,
+   "color": "gold",
+   "seed": 32,
+   "until": "Behind it sits"
+  },
+  {
+   "pts": [
+    [
+     48.3,
+     29.2
+    ],
+    [
+     49.2,
+     28.3
+    ],
+    [
+     50.3,
+     27.4
+    ],
+    [
+     51.5,
+     27.0
+    ],
+    [
+     53.5,
+     26.6
+    ],
+    [
+     55.5,
+     26.45
+    ],
+    [
+     56.35,
+     26.6
+    ],
+    [
+     56.85,
+     26.2
+    ],
+    [
+     57.8,
+     25.2
+    ],
+    [
+     59.5,
+     23.8
+    ]
+   ],
+   "at": "exactly one way out-0.5",
+   "ships": 14,
+   "period": 26,
+   "seed": 42,
+   "until": "For decades"
+  },
+  {
+   "pts": [
+    [
+     48.9,
+     29.6
+    ],
+    [
+     49.6,
+     28.9
+    ],
+    [
+     50.7,
+     27.9
+    ],
+    [
+     52.3,
+     27.1
+    ],
+    [
+     54.3,
+     26.6
+    ],
+    [
+     55.7,
+     26.5
+    ],
+    [
+     56.4,
+     26.62
+    ],
+    [
+     56.9,
+     26.25
+    ],
+    [
+     57.9,
+     25.3
+    ],
+    [
+     59.7,
+     23.9
+    ]
+   ],
+   "at": "exactly one way out-0.5",
+   "ships": 14,
+   "period": 26,
+   "seed": 35,
+   "until": "For decades"
+  },
+  {
+   "pts": [
+    [
+     50.3,
+     26.75
+    ],
+    [
+     51.4,
+     26.8
+    ],
+    [
+     53.3,
+     26.5
+    ],
+    [
+     55.2,
+     26.35
+    ],
+    [
+     56.3,
+     26.55
+    ],
+    [
+     56.8,
+     26.15
+    ],
+    [
+     57.7,
+     25.2
+    ],
+    [
+     59.4,
+     23.7
+    ]
+   ],
+   "at": "exactly one way out-0.5",
+   "ships": 14,
+   "period": 26,
+   "seed": 63,
+   "until": "For decades"
+  },
+  {
+   "pts": [
+    [
+     51.65,
+     25.95
+    ],
+    [
+     52.8,
+     26.1
+    ],
+    [
+     54.5,
+     26.2
+    ],
+    [
+     55.7,
+     26.35
+    ],
+    [
+     56.33,
+     26.52
+    ],
+    [
+     56.8,
+     26.1
+    ],
+    [
+     57.8,
+     25.15
+    ],
+    [
+     59.5,
+     23.6
+    ]
+   ],
+   "at": "exactly one way out-0.5",
+   "ships": 14,
+   "period": 26,
+   "seed": 35,
+   "until": "For decades"
+  },
+  {
+   "pts": [
+    [
+     55.0,
+     25.1
+    ],
+    [
+     55.5,
+     25.8
+    ],
+    [
+     56.2,
+     26.42
+    ],
+    [
+     56.7,
+     26.18
+    ],
+    [
+     57.7,
+     25.1
+    ],
+    [
+     59.3,
+     23.5
+    ]
+   ],
+   "at": "exactly one way out-0.5",
+   "ships": 14,
+   "period": 26,
+   "seed": 21,
+   "until": "For decades"
+  },
+  {
+   "pts": [
+    [
+     50.2,
+     26.8
+    ],
+    [
+     52,
+     26.5
+    ],
+    [
+     54.5,
+     26.2
+    ],
+    [
+     55.8,
+     26.4
+    ],
+    [
+     56.45,
+     26.6
+    ],
+    [
+     56.9,
+     26.1
+    ],
+    [
+     57.8,
+     25.3
+    ],
+    [
+     60,
+     23
+    ],
+    [
+     66,
+     17
+    ],
+    [
+     73,
+     10
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     107,
+     4
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     121.8,
+     30.8
+    ]
+   ],
+   "at": "In the first half",
+   "ships": 40,
+   "period": 45,
+   "seed": 41,
+   "until": "For decades"
+  },
+  {
+   "pts": [
+    [
+     48.3,
+     29.2
+    ],
+    [
+     49.2,
+     28.3
+    ],
+    [
+     50.3,
+     27.4
+    ],
+    [
+     51.5,
+     27.0
+    ],
+    [
+     53.5,
+     26.6
+    ],
+    [
+     55.5,
+     26.45
+    ],
+    [
+     56.35,
+     26.6
+    ],
+    [
+     56.85,
+     26.2
+    ],
+    [
+     57.8,
+     25.2
+    ],
+    [
+     59.5,
+     23.8
+    ]
+   ],
+   "at": "the US Navy ended up",
+   "ships": 6,
+   "period": 16,
+   "color": "white",
+   "seed": 51,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "pts": [
+    [
+     48.3,
+     29.2
+    ],
+    [
+     49.2,
+     28.3
+    ],
+    [
+     50.3,
+     27.4
+    ],
+    [
+     51.5,
+     27.0
+    ],
+    [
+     53.5,
+     26.6
+    ],
+    [
+     55.5,
+     26.45
+    ],
+    [
+     56.35,
+     26.6
+    ],
+    [
+     56.85,
+     26.2
+    ],
+    [
+     57.8,
+     25.2
+    ],
+    [
+     59.5,
+     23.8
+    ]
+   ],
+   "at": "Then, on the twenty-eighth",
+   "ships": 16,
+   "period": 24,
+   "seed": 66,
+   "block": {
+    "at": "no ship would be allowed",
+    "pt": 6,
+    "gap": 0.022
+   },
+   "until": "A deal in June"
+  },
+  {
+   "pts": [
+    [
+     48.9,
+     29.6
+    ],
+    [
+     49.6,
+     28.9
+    ],
+    [
+     50.7,
+     27.9
+    ],
+    [
+     52.3,
+     27.1
+    ],
+    [
+     54.3,
+     26.6
+    ],
+    [
+     55.7,
+     26.5
+    ],
+    [
+     56.4,
+     26.62
+    ],
+    [
+     56.9,
+     26.25
+    ],
+    [
+     57.9,
+     25.3
+    ],
+    [
+     59.7,
+     23.9
+    ]
+   ],
+   "at": "Then, on the twenty-eighth",
+   "ships": 16,
+   "period": 24,
+   "seed": 55,
+   "block": {
+    "at": "no ship would be allowed",
+    "pt": 6,
+    "gap": 0.022
+   },
+   "until": "A deal in June"
+  },
+  {
+   "pts": [
+    [
+     50.3,
+     26.75
+    ],
+    [
+     51.4,
+     26.8
+    ],
+    [
+     53.3,
+     26.5
+    ],
+    [
+     55.2,
+     26.35
+    ],
+    [
+     56.3,
+     26.55
+    ],
+    [
+     56.8,
+     26.15
+    ],
+    [
+     57.7,
+     25.2
+    ],
+    [
+     59.4,
+     23.7
+    ]
+   ],
+   "at": "Then, on the twenty-eighth",
+   "ships": 16,
+   "period": 24,
+   "seed": 99,
+   "block": {
+    "at": "no ship would be allowed",
+    "pt": 4,
+    "gap": 0.022
+   },
+   "until": "A deal in June"
+  },
+  {
+   "pts": [
+    [
+     51.65,
+     25.95
+    ],
+    [
+     52.8,
+     26.1
+    ],
+    [
+     54.5,
+     26.2
+    ],
+    [
+     55.7,
+     26.35
+    ],
+    [
+     56.33,
+     26.52
+    ],
+    [
+     56.8,
+     26.1
+    ],
+    [
+     57.8,
+     25.15
+    ],
+    [
+     59.5,
+     23.6
+    ]
+   ],
+   "at": "Then, on the twenty-eighth",
+   "ships": 16,
+   "period": 24,
+   "seed": 55,
+   "block": {
+    "at": "no ship would be allowed",
+    "pt": 4,
+    "gap": 0.022
+   },
+   "until": "A deal in June"
+  },
+  {
+   "pts": [
+    [
+     55.0,
+     25.1
+    ],
+    [
+     55.5,
+     25.8
+    ],
+    [
+     56.2,
+     26.42
+    ],
+    [
+     56.7,
+     26.18
+    ],
+    [
+     57.7,
+     25.1
+    ],
+    [
+     59.3,
+     23.5
+    ]
+   ],
+   "at": "Then, on the twenty-eighth",
+   "ships": 16,
+   "period": 24,
+   "seed": 33,
+   "block": {
+    "at": "no ship would be allowed",
+    "pt": 2,
+    "gap": 0.022
+   },
+   "until": "A deal in June"
+  },
+  {
+   "pts": [
+    [
+     48.3,
+     29.2
+    ],
+    [
+     49.2,
+     28.3
+    ],
+    [
+     50.3,
+     27.4
+    ],
+    [
+     51.5,
+     27.0
+    ],
+    [
+     53.5,
+     26.6
+    ],
+    [
+     55.5,
+     26.45
+    ],
+    [
+     56.35,
+     26.6
+    ],
+    [
+     56.85,
+     26.2
+    ],
+    [
+     57.8,
+     25.2
+    ],
+    [
+     59.5,
+     23.8
+    ]
+   ],
+   "at": "A deal in June",
+   "ships": 16,
+   "period": 24,
+   "seed": 78,
+   "block": {
+    "at": "It collapsed within weeks",
+    "pt": 6,
+    "gap": 0.022
+   },
+   "until": "And here's the catch"
+  },
+  {
+   "pts": [
+    [
+     48.9,
+     29.6
+    ],
+    [
+     49.6,
+     28.9
+    ],
+    [
+     50.7,
+     27.9
+    ],
+    [
+     52.3,
+     27.1
+    ],
+    [
+     54.3,
+     26.6
+    ],
+    [
+     55.7,
+     26.5
+    ],
+    [
+     56.4,
+     26.62
+    ],
+    [
+     56.9,
+     26.25
+    ],
+    [
+     57.9,
+     25.3
+    ],
+    [
+     59.7,
+     23.9
+    ]
+   ],
+   "at": "A deal in June",
+   "ships": 16,
+   "period": 24,
+   "seed": 65,
+   "block": {
+    "at": "It collapsed within weeks",
+    "pt": 6,
+    "gap": 0.022
+   },
+   "until": "And here's the catch"
+  },
+  {
+   "pts": [
+    [
+     50.3,
+     26.75
+    ],
+    [
+     51.4,
+     26.8
+    ],
+    [
+     53.3,
+     26.5
+    ],
+    [
+     55.2,
+     26.35
+    ],
+    [
+     56.3,
+     26.55
+    ],
+    [
+     56.8,
+     26.15
+    ],
+    [
+     57.7,
+     25.2
+    ],
+    [
+     59.4,
+     23.7
+    ]
+   ],
+   "at": "A deal in June",
+   "ships": 16,
+   "period": 24,
+   "seed": 117,
+   "block": {
+    "at": "It collapsed within weeks",
+    "pt": 4,
+    "gap": 0.022
+   },
+   "until": "And here's the catch"
+  },
+  {
+   "pts": [
+    [
+     51.65,
+     25.95
+    ],
+    [
+     52.8,
+     26.1
+    ],
+    [
+     54.5,
+     26.2
+    ],
+    [
+     55.7,
+     26.35
+    ],
+    [
+     56.33,
+     26.52
+    ],
+    [
+     56.8,
+     26.1
+    ],
+    [
+     57.8,
+     25.15
+    ],
+    [
+     59.5,
+     23.6
+    ]
+   ],
+   "at": "A deal in June",
+   "ships": 16,
+   "period": 24,
+   "seed": 65,
+   "block": {
+    "at": "It collapsed within weeks",
+    "pt": 4,
+    "gap": 0.022
+   },
+   "until": "And here's the catch"
+  },
+  {
+   "pts": [
+    [
+     55.0,
+     25.1
+    ],
+    [
+     55.5,
+     25.8
+    ],
+    [
+     56.2,
+     26.42
+    ],
+    [
+     56.7,
+     26.18
+    ],
+    [
+     57.7,
+     25.1
+    ],
+    [
+     59.3,
+     23.5
+    ]
+   ],
+   "at": "A deal in June",
+   "ships": 16,
+   "period": 24,
+   "seed": 39,
+   "block": {
+    "at": "It collapsed within weeks",
+    "pt": 2,
+    "gap": 0.022
+   },
+   "until": "And here's the catch"
+  },
+  {
+   "pts": [
+    [
+     45.5,
+     12.25
+    ],
+    [
+     43.9,
+     12.45
+    ],
+    [
+     43.4,
+     12.58
+    ],
+    [
+     42.9,
+     13.2
+    ],
+    [
+     41.8,
+     14.5
+    ]
+   ],
+   "at": "Bab el-Mandeb",
+   "ships": 10,
+   "period": 16,
+   "color": "white",
+   "seed": 61,
+   "until": "Together, Suez"
+  },
+  {
+   "pts": [
+    [
+     32.33,
+     31.9
+    ],
+    [
+     32.31,
+     31.27
+    ],
+    [
+     32.32,
+     30.95
+    ],
+    [
+     32.29,
+     30.7
+    ],
+    [
+     32.27,
+     30.58
+    ],
+    [
+     32.34,
+     30.43
+    ],
+    [
+     32.4,
+     30.33
+    ],
+    [
+     32.48,
+     30.25
+    ],
+    [
+     32.57,
+     30.08
+    ],
+    [
+     32.57,
+     29.93
+    ],
+    [
+     32.62,
+     29.7
+    ],
+    [
+     32.75,
+     29.3
+    ]
+   ],
+   "at": "And this isn't the first time",
+   "canal": 9,
+   "ships": 0,
+   "line": false,
+   "until": "Then, in November"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     122.5,
+     26
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     106,
+     5
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     62,
+     12.5
+    ],
+    [
+     52,
+     13
+    ],
+    [
+     45.5,
+     12.3
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     41.5,
+     15
+    ],
+    [
+     38.5,
+     20
+    ],
+    [
+     35,
+     25.5
+    ],
+    [
+     33.5,
+     28.3
+    ],
+    [
+     32.56,
+     29.9
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.31,
+     31.3
+    ],
+    [
+     30,
+     32.8
+    ],
+    [
+     22,
+     34.5
+    ],
+    [
+     12,
+     37.3
+    ],
+    [
+     4,
+     37.5
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.5
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "Then, in November",
+   "ships": 40,
+   "period": 70,
+   "seed": 71,
+   "thin": {
+    "at": "they went around Africa-1",
+    "keep": 0.08
+   },
+   "until": "they went around Africa+1"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     70,
+     -5
+    ],
+    [
+     55,
+     -20
+    ],
+    [
+     40,
+     -32
+    ],
+    [
+     20,
+     -36.5
+    ],
+    [
+     10,
+     -30
+    ],
+    [
+     3,
+     -10
+    ],
+    [
+     -12,
+     5
+    ],
+    [
+     -19,
+     15
+    ],
+    [
+     -17,
+     28
+    ],
+    [
+     -11,
+     38
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "they went around Africa",
+   "ships": 40,
+   "period": 80,
+   "seed": 72,
+   "until": "Egypt lost"
+  },
+  {
+   "pts": [
+    [
+     95.5,
+     6.3
+    ],
+    [
+     97.5,
+     5.6
+    ],
+    [
+     99.5,
+     3.9
+    ],
+    [
+     100.8,
+     2.8
+    ],
+    [
+     102.2,
+     2.0
+    ],
+    [
+     103.3,
+     1.25
+    ],
+    [
+     103.75,
+     1.2
+    ],
+    [
+     104.2,
+     1.27
+    ],
+    [
+     104.6,
+     1.55
+    ],
+    [
+     106,
+     3
+    ]
+   ],
+   "at": "Now travel east",
+   "ships": 34,
+   "period": 40,
+   "seed": 81,
+   "until": "Malacca has never been closed+30"
+  },
+  {
+   "pts": [
+    [
+     106.1,
+     2.8
+    ],
+    [
+     104.7,
+     1.4
+    ],
+    [
+     104.2,
+     1.18
+    ],
+    [
+     103.75,
+     1.14
+    ],
+    [
+     103.3,
+     1.15
+    ],
+    [
+     102.1,
+     1.85
+    ],
+    [
+     100.7,
+     2.65
+    ],
+    [
+     99.4,
+     3.75
+    ],
+    [
+     97.4,
+     5.45
+    ],
+    [
+     95.4,
+     6.1
+    ]
+   ],
+   "at": "Now travel east",
+   "ships": 34,
+   "period": 40,
+   "color": "white",
+   "seed": 82,
+   "until": "Malacca has never been closed+30"
+  },
+  {
+   "pts": [
+    [
+     103.2,
+     1.12
+    ],
+    [
+     103.55,
+     1.13
+    ],
+    [
+     103.75,
+     1.16
+    ],
+    [
+     104.0,
+     1.2
+    ],
+    [
+     104.3,
+     1.3
+    ]
+   ],
+   "at": "At its southern end",
+   "ships": 22,
+   "period": 14,
+   "size": 2.2,
+   "seed": 87,
+   "until": "Chinese leaders"
+  },
+  {
+   "pts": [
+    [
+     104.3,
+     1.24
+    ],
+    [
+     104.0,
+     1.15
+    ],
+    [
+     103.75,
+     1.12
+    ],
+    [
+     103.55,
+     1.09
+    ],
+    [
+     103.2,
+     1.08
+    ]
+   ],
+   "at": "At its southern end",
+   "ships": 22,
+   "period": 14,
+   "size": 2.2,
+   "color": "white",
+   "seed": 88,
+   "until": "Chinese leaders"
+  },
+  {
+   "pts": [
+    [
+     -79.95,
+     9.75
+    ],
+    [
+     -79.92,
+     9.4
+    ],
+    [
+     -79.915,
+     9.27
+    ],
+    [
+     -79.87,
+     9.2
+    ],
+    [
+     -79.8,
+     9.15
+    ],
+    [
+     -79.72,
+     9.12
+    ],
+    [
+     -79.66,
+     9.08
+    ],
+    [
+     -79.62,
+     9.03
+    ],
+    [
+     -79.59,
+     9.0
+    ],
+    [
+     -79.56,
+     8.93
+    ],
+    [
+     -79.53,
+     8.85
+    ],
+    [
+     -79.5,
+     8.6
+    ]
+   ],
+   "at": "The Panama Canal cuts",
+   "canal": 8,
+   "ships": 10,
+   "period": 34,
+   "color": "white",
+   "seed": 91,
+   "thin": {
+    "at": "to just twenty-two",
+    "keep": 0.55
+   },
+   "until": "Even a canal built by people"
+  },
+  {
+   "pts": [
+    [
+     -79.55,
+     10.7
+    ],
+    [
+     -79.8,
+     10.2
+    ],
+    [
+     -79.93,
+     9.62
+    ]
+   ],
+   "at": "Ships waited",
+   "ships": 14,
+   "period": 8,
+   "color": "white",
+   "seed": 95,
+   "block": {
+    "at": "Ships waited+0.2",
+    "pt": 2,
+    "gap": 0.06
+   },
+   "until": "This year"
+  },
+  {
+   "pts": [
+    [
+     29.6,
+     42.8
+    ],
+    [
+     29.15,
+     41.3
+    ],
+    [
+     29.05,
+     41.1
+    ],
+    [
+     28.98,
+     41.0
+    ],
+    [
+     28.5,
+     40.72
+    ],
+    [
+     27.0,
+     40.45
+    ],
+    [
+     26.5,
+     40.12
+    ],
+    [
+     26.1,
+     39.9
+    ],
+    [
+     25.4,
+     39.4
+    ]
+   ],
+   "at": "Grain from the Black Sea",
+   "ships": 16,
+   "period": 26,
+   "seed": 101,
+   "until": "The Strait of Gibraltar"
+  },
+  {
+   "pts": [
+    [
+     -12,
+     35.8
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     0,
+     36.5
+    ],
+    [
+     5,
+     37.3
+    ]
+   ],
+   "at": "The Strait of Gibraltar",
+   "ships": 14,
+   "period": 22,
+   "seed": 102,
+   "until": "The Dover Strait"
+  },
+  {
+   "pts": [
+    [
+     -5,
+     48.8
+    ],
+    [
+     -1,
+     50.15
+    ],
+    [
+     1.4,
+     50.95
+    ],
+    [
+     3,
+     51.6
+    ],
+    [
+     4,
+     52
+    ]
+   ],
+   "at": "The Dover Strait",
+   "ships": 16,
+   "period": 20,
+   "seed": 103,
+   "until": "And the Taiwan Strait"
+  },
+  {
+   "pts": [
+    [
+     4,
+     52.1
+    ],
+    [
+     2.8,
+     51.75
+    ],
+    [
+     1.2,
+     51.1
+    ],
+    [
+     -1.2,
+     50.35
+    ],
+    [
+     -5.2,
+     49.0
+    ]
+   ],
+   "at": "The Dover Strait",
+   "ships": 16,
+   "period": 20,
+   "color": "white",
+   "seed": 104,
+   "until": "And the Taiwan Strait"
+  },
+  {
+   "pts": [
+    [
+     114,
+     22
+    ],
+    [
+     118,
+     23.4
+    ],
+    [
+     119.6,
+     24.4
+    ],
+    [
+     121.2,
+     26.5
+    ],
+    [
+     122.5,
+     30.5
+    ]
+   ],
+   "at": "And the Taiwan Strait",
+   "ships": 20,
+   "period": 22,
+   "seed": 105,
+   "until": "So why should you care"
+  },
+  {
+   "pts": [
+    [
+     122.3,
+     30.7
+    ],
+    [
+     121,
+     26.8
+    ],
+    [
+     119.4,
+     24.6
+    ],
+    [
+     117.8,
+     23.2
+    ],
+    [
+     114.2,
+     21.8
+    ]
+   ],
+   "at": "And the Taiwan Strait",
+   "ships": 20,
+   "period": 22,
+   "color": "white",
+   "seed": 106,
+   "until": "So why should you care"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     122.5,
+     26
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     106,
+     5
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     62,
+     12.5
+    ],
+    [
+     52,
+     13
+    ],
+    [
+     45.5,
+     12.3
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     41.5,
+     15
+    ],
+    [
+     38.5,
+     20
+    ],
+    [
+     35,
+     25.5
+    ],
+    [
+     33.5,
+     28.3
+    ],
+    [
+     32.56,
+     29.9
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.31,
+     31.3
+    ],
+    [
+     30,
+     32.8
+    ],
+    [
+     22,
+     34.5
+    ],
+    [
+     12,
+     37.3
+    ],
+    [
+     4,
+     37.5
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.5
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "So why should you care",
+   "ships": 34,
+   "period": 80,
+   "seed": 111,
+   "thin": {
+    "at": "When ships sail around Africa",
+    "keep": 0.15
+   },
+   "until": "Countries are scrambling"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     70,
+     -5
+    ],
+    [
+     55,
+     -20
+    ],
+    [
+     40,
+     -32
+    ],
+    [
+     20,
+     -36.5
+    ],
+    [
+     10,
+     -30
+    ],
+    [
+     3,
+     -10
+    ],
+    [
+     -12,
+     5
+    ],
+    [
+     -19,
+     15
+    ],
+    [
+     -17,
+     28
+    ],
+    [
+     -11,
+     38
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "So why should you care",
+   "ships": 34,
+   "period": 80,
+   "seed": 112,
+   "until": "Countries are scrambling"
+  },
+  {
+   "pts": [
+    [
+     -74,
+     40.3
+    ],
+    [
+     -73,
+     30
+    ],
+    [
+     -75,
+     20
+    ],
+    [
+     -79.9,
+     9.6
+    ],
+    [
+     -79.5,
+     8.6
+    ],
+    [
+     -90,
+     12
+    ],
+    [
+     -110,
+     20
+    ],
+    [
+     -140,
+     28
+    ],
+    [
+     -170,
+     33
+    ]
+   ],
+   "at": "So why should you care",
+   "ships": 14,
+   "period": 60,
+   "seed": 113,
+   "until": "Countries are scrambling"
+  },
+  {
+   "pts": [
+    [
+     121.8,
+     30.8
+    ],
+    [
+     122.5,
+     26
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     106,
+     5
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     62,
+     12.5
+    ],
+    [
+     52,
+     13
+    ],
+    [
+     45.5,
+     12.3
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     41.5,
+     15
+    ],
+    [
+     38.5,
+     20
+    ],
+    [
+     35,
+     25.5
+    ],
+    [
+     33.5,
+     28.3
+    ],
+    [
+     32.56,
+     29.9
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.31,
+     31.3
+    ],
+    [
+     30,
+     32.8
+    ],
+    [
+     22,
+     34.5
+    ],
+    [
+     12,
+     37.3
+    ],
+    [
+     4,
+     37.5
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.5
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95
+    ]
+   ],
+   "at": "For now, the world economy",
+   "ships": 40,
+   "period": 80,
+   "seed": 121,
+   "until": "end"
+  },
+  {
+   "pts": [
+    [
+     50.2,
+     26.8
+    ],
+    [
+     52,
+     26.5
+    ],
+    [
+     54.5,
+     26.2
+    ],
+    [
+     55.8,
+     26.4
+    ],
+    [
+     56.45,
+     26.6
+    ],
+    [
+     56.9,
+     26.1
+    ],
+    [
+     57.8,
+     25.3
+    ],
+    [
+     60,
+     23
+    ],
+    [
+     66,
+     17
+    ],
+    [
+     73,
+     10
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     107,
+     4
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     121.8,
+     30.8
+    ]
+   ],
+   "at": "For now, the world economy",
+   "ships": 30,
+   "period": 70,
+   "seed": 122,
+   "until": "end"
+  },
+  {
+   "pts": [
+    [
+     -74,
+     40.3
+    ],
+    [
+     -73,
+     30
+    ],
+    [
+     -75,
+     20
+    ],
+    [
+     -79.9,
+     9.6
+    ],
+    [
+     -79.5,
+     8.6
+    ],
+    [
+     -90,
+     12
+    ],
+    [
+     -110,
+     20
+    ],
+    [
+     -140,
+     28
+    ],
+    [
+     -170,
+     33
+    ]
+   ],
+   "at": "For now, the world economy",
+   "ships": 16,
+   "period": 60,
+   "seed": 123,
+   "until": "end"
+  },
+  {
+   "pts": [
+    [
+     32.33,
+     31.9
+    ],
+    [
+     32.31,
+     31.27
+    ],
+    [
+     32.32,
+     30.95
+    ],
+    [
+     32.29,
+     30.7
+    ],
+    [
+     32.27,
+     30.58
+    ],
+    [
+     32.34,
+     30.43
+    ],
+    [
+     32.4,
+     30.33
+    ],
+    [
+     32.48,
+     30.25
+    ],
+    [
+     32.57,
+     30.08
+    ],
+    [
+     32.57,
+     29.93
+    ],
+    [
+     32.62,
+     29.7
+    ],
+    [
+     32.75,
+     29.3
+    ]
+   ],
+   "at": "Five years ago",
+   "canal": 9,
+   "ships": 0,
+   "line": false,
+   "until": "In twenty twenty-six, we're"
+  }
+ ],
+ "routes": [
+  {
+   "id": "eastwest",
+   "pts": [
+    [
+     49.7,
+     25.95,
+     "pipeline carries oil"
+    ],
+    [
+     47,
+     25.3
+    ],
+    [
+     44,
+     24.8
+    ],
+    [
+     41,
+     24.5
+    ],
+    [
+     38.06,
+     24.09,
+     "Red Sea#1"
+    ]
+   ],
+   "until": "Now travel east"
+  },
+  {
+   "id": "asiaeurope",
+   "pts": [
+    [
+     121.8,
+     30.8,
+     "fastest route"
+    ],
+    [
+     122.5,
+     26
+    ],
+    [
+     117,
+     20
+    ],
+    [
+     112,
+     12
+    ],
+    [
+     106,
+     5
+    ],
+    [
+     104.3,
+     1.3
+    ],
+    [
+     103.4,
+     1.2
+    ],
+    [
+     101.3,
+     2.6
+    ],
+    [
+     98.5,
+     5.5
+    ],
+    [
+     94,
+     6.2
+    ],
+    [
+     86,
+     5.8
+    ],
+    [
+     80.5,
+     5.5
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     62,
+     12.5
+    ],
+    [
+     52,
+     13
+    ],
+    [
+     45.5,
+     12.3
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     41.5,
+     15
+    ],
+    [
+     38.5,
+     20
+    ],
+    [
+     35,
+     25.5
+    ],
+    [
+     33.5,
+     28.3
+    ],
+    [
+     32.56,
+     29.9
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.31,
+     31.3
+    ],
+    [
+     30,
+     32.8
+    ],
+    [
+     22,
+     34.5
+    ],
+    [
+     12,
+     37.3
+    ],
+    [
+     4,
+     37.5
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.5
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95,
+     "Asia and Europe+1.6"
+    ]
+   ],
+   "until": "And this isn't the first time"
+  },
+  {
+   "id": "cape",
+   "pts": [
+    [
+     80.5,
+     5.5,
+     "they went around Africa"
+    ],
+    [
+     70,
+     -5
+    ],
+    [
+     55,
+     -20
+    ],
+    [
+     40,
+     -32
+    ],
+    [
+     20,
+     -36.5
+    ],
+    [
+     10,
+     -30
+    ],
+    [
+     3,
+     -10
+    ],
+    [
+     -12,
+     5
+    ],
+    [
+     -19,
+     15
+    ],
+    [
+     -17,
+     28
+    ],
+    [
+     -11,
+     38
+    ],
+    [
+     -10,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     1.5,
+     51
+    ],
+    [
+     4,
+     51.95,
+     "two weeks"
+    ]
+   ],
+   "until": "Egypt lost"
+  },
+  {
+   "id": "myanmar",
+   "pts": [
+    [
+     93.55,
+     19.43,
+     "pipelines through Myanmar"
+    ],
+    [
+     95,
+     21.5
+    ],
+    [
+     97.5,
+     22.9
+    ],
+    [
+     100.2,
+     24.4
+    ],
+    [
+     102.7,
+     25.04,
+     "ports around+0.5"
+    ]
+   ],
+   "until": "The last of the big four"
+  },
+  {
+   "id": "roundsa",
+   "style": "dash",
+   "pts": [
+    [
+     -74,
+     40.3,
+     "saving ships"
+    ],
+    [
+     -65,
+     20
+    ],
+    [
+     -38,
+     -6
+    ],
+    [
+     -48,
+     -30
+    ],
+    [
+     -64,
+     -52
+    ],
+    [
+     -67,
+     -56.5
+    ],
+    [
+     -75,
+     -52
+    ],
+    [
+     -76,
+     -35
+    ],
+    [
+     -80,
+     -15
+    ],
+    [
+     -92,
+     5
+    ],
+    [
+     -110,
+     20
+    ],
+    [
+     -118,
+     33.5,
+     "South America"
+    ]
+   ],
+   "until": "France tried first+0.5"
+  },
+  {
+   "id": "viapanama",
+   "pts": [
+    [
+     -74,
+     40.3,
+     "a voyage of"
+    ],
+    [
+     -75,
+     25
+    ],
+    [
+     -79.9,
+     9.6
+    ],
+    [
+     -79.5,
+     8.6
+    ],
+    [
+     -92,
+     13
+    ],
+    [
+     -110,
+     20
+    ],
+    [
+     -118,
+     33.5,
+     "thousands of miles"
+    ]
+   ],
+   "until": "France tried first+0.5"
+  },
+  {
+   "id": "adcop",
+   "pts": [
+    [
+     54.25,
+     23.85,
+     "More pipelines"
+    ],
+    [
+     55.2,
+     24.4
+    ],
+    [
+     56.34,
+     25.12,
+     "skip the straits"
+    ]
+   ],
+   "until": "But geography is stubborn"
+  },
+  {
+   "id": "eastwest2",
+   "pts": [
+    [
+     49.7,
+     25.95,
+     "More pipelines"
+    ],
+    [
+     47,
+     25.3
+    ],
+    [
+     44,
+     24.8
+    ],
+    [
+     41,
+     24.5
+    ],
+    [
+     38.06,
+     24.09,
+     "skip the straits"
+    ]
+   ],
+   "until": "But geography is stubborn"
+  },
+  {
+   "id": "nsr",
+   "pts": [
+    [
+     4,
+     52,
+     "over the top of the world"
+    ],
+    [
+     5,
+     60
+    ],
+    [
+     15,
+     69.8
+    ],
+    [
+     33,
+     70.5
+    ],
+    [
+     50,
+     72.3
+    ],
+    [
+     70,
+     74.2
+    ],
+    [
+     90,
+     77.3
+    ],
+    [
+     110,
+     77
+    ],
+    [
+     130,
+     73.8
+    ],
+    [
+     150,
+     72
+    ],
+    [
+     170,
+     70
+    ],
+    [
+     190,
+     65.7
+    ],
+    [
+     182,
+     60
+    ],
+    [
+     165,
+     52
+    ],
+    [
+     150,
+     43
+    ],
+    [
+     141,
+     38,
+     "for part of the year"
+    ]
+   ],
+   "until": "No spare Suez"
+  }
+ ],
+ "markers": [
+  {
+   "at": "Ever Given",
+   "lon": 32.575,
+   "lat": 30.03,
+   "label": "EVER GIVEN",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "sub": "400 metres long",
+   "until": "For six days"
+  },
+  {
+   "at": "handful of narrow gaps+0.00",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+0.28",
+   "lon": 43.4,
+   "lat": 12.6,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+0.56",
+   "lon": 32.45,
+   "lat": 30.4,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+0.84",
+   "lon": 100.5,
+   "lat": 3.2,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+1.12",
+   "lon": -79.7,
+   "lat": 9.1,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+1.40",
+   "lon": 29.05,
+   "lat": 41.1,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+1.68",
+   "lon": -5.6,
+   "lat": 35.95,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+1.96",
+   "lon": 1.4,
+   "lat": 51.0,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "handful of narrow gaps+2.24",
+   "lon": 119.6,
+   "lat": 24.2,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "More than eighty"
+  },
+  {
+   "at": "about a dozen+0.00",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+0.15",
+   "lon": 43.4,
+   "lat": 12.6,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+0.30",
+   "lon": 32.45,
+   "lat": 30.4,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+0.45",
+   "lon": 100.5,
+   "lat": 3.2,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+0.60",
+   "lon": -79.7,
+   "lat": 9.1,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+0.75",
+   "lon": 29.05,
+   "lat": 41.1,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+0.90",
+   "lon": -5.6,
+   "lat": 35.95,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+1.05",
+   "lon": 1.4,
+   "lat": 51.0,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+1.20",
+   "lon": 119.6,
+   "lat": 24.2,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+1.35",
+   "lon": 12.5,
+   "lat": 55.7,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+1.50",
+   "lon": -81,
+   "lat": 24,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "about a dozen+1.65",
+   "lon": 105.9,
+   "lat": -6.0,
+   "label": "",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But four of them"
+  },
+  {
+   "at": "four of them+0.30",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "HORMUZ",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "most dangerous one+0.8"
+  },
+  {
+   "at": "four of them+0.65",
+   "lon": 43.4,
+   "lat": 12.6,
+   "label": "BAB EL-MANDEB / SUEZ",
+   "color": "red",
+   "side": "left",
+   "below": false,
+   "until": "most dangerous one+0.8"
+  },
+  {
+   "at": "four of them+1.00",
+   "lon": 100.5,
+   "lat": 3.2,
+   "label": "MALACCA",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "most dangerous one+0.8"
+  },
+  {
+   "at": "four of them+1.35",
+   "lon": -79.7,
+   "lat": 9.1,
+   "label": "PANAMA",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "most dangerous one+0.8"
+  },
+  {
+   "at": "both sides attacked tankers+0.00",
+   "lon": 50.6,
+   "lat": 27.9,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+0.35",
+   "lon": 51.9,
+   "lat": 27.0,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+0.70",
+   "lon": 53.1,
+   "lat": 26.8,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+1.05",
+   "lon": 50.1,
+   "lat": 28.6,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+1.40",
+   "lon": 52.6,
+   "lat": 27.5,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+1.75",
+   "lon": 54.4,
+   "lat": 26.6,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+2.10",
+   "lon": 49.6,
+   "lat": 29.0,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "both sides attacked tankers+2.45",
+   "lon": 55.3,
+   "lat": 26.5,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "Then, on the twenty-eighth"
+  },
+  {
+   "at": "Drones hit tankers",
+   "lon": 55.9,
+   "lat": 26.1,
+   "label": "TANKERS HIT",
+   "color": "red",
+   "side": "left",
+   "below": true,
+   "until": "By June"
+  },
+  {
+   "at": "Mines went into the water",
+   "lon": 56.55,
+   "lat": 26.72,
+   "label": "MINES",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "By June"
+  },
+  {
+   "at": "The Philippines",
+   "lon": 121.8,
+   "lat": 13.0,
+   "label": "PHILIPPINES",
+   "color": "red",
+   "side": "left",
+   "below": false,
+   "sub": "national energy emergency",
+   "until": "There are escape routes"
+  },
+  {
+   "at": "Slovenia",
+   "lon": 14.8,
+   "lat": 46.1,
+   "label": "SLOVENIA",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "sub": "fuel rationing",
+   "until": "There are escape routes"
+  },
+  {
+   "at": "In Bangladesh",
+   "lon": 90.3,
+   "lat": 23.7,
+   "label": "BANGLADESH",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "sub": "shops close early",
+   "until": "There are escape routes"
+  },
+  {
+   "at": "And Qatar",
+   "lon": 51.2,
+   "lat": 25.3,
+   "label": "QATAR",
+   "color": "red",
+   "side": "left",
+   "below": true,
+   "sub": "LNG force majeure",
+   "until": "There are escape routes"
+  },
+  {
+   "at": "to the Red Sea",
+   "lon": 38.06,
+   "lat": 24.09,
+   "label": "YANBU",
+   "color": "gold",
+   "side": "right",
+   "below": true,
+   "sub": "Red Sea export port",
+   "until": "And here's the catch+2"
+  },
+  {
+   "at": "still largely shut",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "LARGELY SHUT",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "sub": "as of late September 2026",
+   "until": "largely shut+1.4"
+  },
+  {
+   "at": "Suez Canal in the north",
+   "lon": 32.45,
+   "lat": 30.4,
+   "label": "SUEZ CANAL",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "until": "Together, Suez"
+  },
+  {
+   "at": "Its name means",
+   "lon": 43.42,
+   "lat": 12.62,
+   "label": "BAB EL-MANDEB",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "sub": "‘the Gate of Grief’",
+   "until": "Together, Suez"
+  },
+  {
+   "at": "They hijacked",
+   "lon": 41.6,
+   "lat": 15.4,
+   "label": "CAR CARRIER HIJACKED",
+   "color": "red",
+   "side": "left",
+   "below": false,
+   "sub": "Nov 2023",
+   "until": "they went around Africa"
+  },
+  {
+   "at": "They sank",
+   "lon": 43.1,
+   "lat": 13.6,
+   "label": "CARGO SHIPS SUNK",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "they went around Africa"
+  },
+  {
+   "at": "Cape of Good Hope",
+   "lon": 18.47,
+   "lat": -34.36,
+   "label": "CAPE OF GOOD HOPE",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "Egypt lost"
+  },
+  {
+   "at": "In August",
+   "lon": 43.25,
+   "lat": 12.95,
+   "label": "AT LEAST 6 KILLED",
+   "color": "red",
+   "side": "left",
+   "below": false,
+   "sub": "August 2026",
+   "until": "living up to its name+1.2"
+  },
+  {
+   "at": "pipelines through Myanmar",
+   "lon": 93.55,
+   "lat": 19.43,
+   "label": "KYAUKPHYU",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "sub": "pipelines to China",
+   "until": "Malacca has never been closed"
+  },
+  {
+   "at": "ports around the Indian Ocean",
+   "lon": 62.3,
+   "lat": 25.1,
+   "label": "GWADAR",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "until": "Malacca has never been closed"
+  },
+  {
+   "at": "ports around the Indian Ocean+0.3",
+   "lon": 81.1,
+   "lat": 6.1,
+   "label": "HAMBANTOTA",
+   "color": "gold",
+   "side": "right",
+   "below": true,
+   "until": "Malacca has never been closed"
+  },
+  {
+   "at": "opened the canal",
+   "lon": -79.72,
+   "lat": 9.12,
+   "label": "OPENED 1914",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "But Panama isn't flat"
+  },
+  {
+   "at": "giant locks",
+   "lon": -79.92,
+   "lat": 9.27,
+   "label": "GATUN LOCKS",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "until": "Those locks run"
+  },
+  {
+   "at": "giant locks+0.4",
+   "lon": -79.59,
+   "lat": 9.02,
+   "label": "MIRAFLORES LOCKS",
+   "color": "gold",
+   "side": "right",
+   "below": true,
+   "until": "Those locks run"
+  },
+  {
+   "at": "new reservoir",
+   "lon": -80.15,
+   "lat": 8.95,
+   "label": "RIO INDIO",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "sub": "planned reservoir",
+   "until": "Even a canal built"
+  },
+  {
+   "at": "Bosporus",
+   "lon": 29.05,
+   "lat": 41.1,
+   "label": "BOSPORUS",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "sub": "under 1 km wide",
+   "until": "The Strait of Gibraltar"
+  },
+  {
+   "at": "Gibraltar",
+   "lon": -5.6,
+   "lat": 35.95,
+   "label": "GIBRALTAR",
+   "color": "gold",
+   "side": "right",
+   "below": true,
+   "until": "The Dover Strait"
+  },
+  {
+   "at": "Dover",
+   "lon": 1.4,
+   "lat": 51.0,
+   "label": "DOVER STRAIT",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "And the Taiwan Strait"
+  },
+  {
+   "at": "Taiwan Strait",
+   "lon": 119.6,
+   "lat": 24.2,
+   "label": "TAIWAN STRAIT",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "sub": "one of the tensest borders",
+   "until": "So why should you care"
+  },
+  {
+   "at": "Ports on new coasts",
+   "lon": 56.34,
+   "lat": 25.12,
+   "label": "FUJAIRAH",
+   "color": "gold",
+   "side": "right",
+   "below": true,
+   "until": "Even shipping over"
+  },
+  {
+   "at": "Ports on new coasts+0.3",
+   "lon": 62.3,
+   "lat": 25.1,
+   "label": "GWADAR",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "Even shipping over"
+  },
+  {
+   "at": "Northern Sea Route",
+   "lon": 110,
+   "lat": 77,
+   "label": "NORTHERN SEA ROUTE",
+   "color": "gold",
+   "side": "right",
+   "below": true,
+   "sub": "open part of the year",
+   "until": "No spare Suez"
+  },
+  {
+   "at": "no second Strait of Hormuz",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "HORMUZ",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "some of them only"
+  },
+  {
+   "at": "No spare Suez",
+   "lon": 32.45,
+   "lat": 30.4,
+   "label": "SUEZ",
+   "color": "red",
+   "side": "left",
+   "below": false,
+   "until": "some of them only"
+  },
+  {
+   "at": "a few narrow gaps+0.00",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "HORMUZ",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "Five years ago"
+  },
+  {
+   "at": "a few narrow gaps+0.30",
+   "lon": 43.4,
+   "lat": 12.6,
+   "label": "BAB EL-MANDEB",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "until": "Five years ago"
+  },
+  {
+   "at": "a few narrow gaps+0.60",
+   "lon": 100.5,
+   "lat": 3.2,
+   "label": "MALACCA",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "Five years ago"
+  },
+  {
+   "at": "a few narrow gaps+0.90",
+   "lon": -79.7,
+   "lat": 9.1,
+   "label": "PANAMA",
+   "color": "gold",
+   "side": "right",
+   "below": false,
+   "until": "Five years ago"
+  },
+  {
+   "at": "a few narrow gaps+1.20",
+   "lon": 32.45,
+   "lat": 30.4,
+   "label": "SUEZ",
+   "color": "gold",
+   "side": "left",
+   "below": false,
+   "until": "Five years ago"
+  },
+  {
+   "at": "closed on purpose",
+   "lon": 56.4,
+   "lat": 26.5,
+   "label": "",
+   "color": "red",
+   "side": "right",
+   "below": false,
+   "until": "So the next time"
+  }
+ ],
+ "regions": [
+  {
+   "at": "Saudi Arabia",
+   "until": "In the first half",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "Iraq",
+   "until": "In the first half",
+   "countries": [
+    "Iraq"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "Kuwait",
+   "until": "In the first half",
+   "countries": [
+    "Kuwait"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "Qatar",
+   "until": "In the first half",
+   "countries": [
+    "Qatar"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "United Arab Emirates",
+   "until": "In the first half",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "heading to Asia",
+   "until": "For decades",
+   "countries": [
+    "China",
+    "India",
+    "Japan",
+    "South Korea"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "Iran-Iraq war",
+   "until": "But even then",
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "color": "red"
+  },
+  {
+   "at": "the nightmare came true",
+   "until": "By June",
+   "countries": [
+    "Iran"
+   ],
+   "color": "red"
+  },
+  {
+   "at": "Houthi rebels",
+   "until": "they went around Africa",
+   "countries": [
+    "Yemen"
+   ],
+   "color": "red"
+  },
+  {
+   "at": "Egypt lost",
+   "until": "The attacks paused",
+   "countries": [
+    "Egypt"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "new blockade",
+   "until": "Now travel east",
+   "countries": [
+    "Yemen"
+   ],
+   "color": "red"
+  },
+  {
+   "at": "feeding China",
+   "until": "At its southern end",
+   "countries": [
+    "China",
+    "Japan",
+    "South Korea"
+   ],
+   "color": "gold"
+  },
+  {
+   "at": "Chinese leaders",
+   "until": "Malacca has never been closed",
+   "countries": [
+    "China"
+   ],
+   "color": "red"
+  },
+  {
+   "at": "closed on purpose",
+   "until": "So the next time",
+   "countries": [
+    "Iran"
+   ],
+   "color": "red"
+  }
+ ],
+ "places": [
+  {
+   "at": "start+0.5",
+   "lon": 31.95,
+   "lat": 29.72,
+   "text": "EGYPT",
+   "until": "One ship",
+   "kind": "land"
+  },
+  {
+   "at": "start+0.5",
+   "lon": 32.7,
+   "lat": 29.5,
+   "text": "GULF OF SUEZ",
+   "until": "For six days",
+   "size": 28
+  },
+  {
+   "at": "The Strait of Hormuz+0.5",
+   "lon": 55.7,
+   "lat": 27.35,
+   "text": "IRAN",
+   "until": "Behind it sits",
+   "kind": "land"
+  },
+  {
+   "at": "The Strait of Hormuz+0.5",
+   "lon": 56.9,
+   "lat": 25.6,
+   "text": "OMAN",
+   "until": "Behind it sits",
+   "kind": "land"
+  },
+  {
+   "at": "The Strait of Hormuz+1",
+   "lon": 58.3,
+   "lat": 25.4,
+   "text": "GULF OF OMAN",
+   "until": "Behind it sits"
+  },
+  {
+   "at": "The Strait of Hormuz+1",
+   "lon": 54.6,
+   "lat": 26.1,
+   "text": "PERSIAN GULF",
+   "until": "Behind it sits"
+  },
+  {
+   "at": "There are escape routes",
+   "lon": 45,
+   "lat": 23.2,
+   "text": "SAUDI ARABIA",
+   "until": "A deal in June",
+   "kind": "land"
+  },
+  {
+   "at": "And here's the catch+0.5",
+   "lon": 38.6,
+   "lat": 20.8,
+   "text": "RED SEA",
+   "until": "Together, Suez"
+  },
+  {
+   "at": "a strait called",
+   "lon": 44.3,
+   "lat": 13.4,
+   "text": "YEMEN",
+   "until": "Together, Suez",
+   "kind": "land"
+  },
+  {
+   "at": "a strait called",
+   "lon": 42.75,
+   "lat": 11.95,
+   "text": "DJIBOUTI",
+   "until": "Together, Suez",
+   "kind": "land"
+  },
+  {
+   "at": "a strait called",
+   "lon": 42.3,
+   "lat": 13.35,
+   "text": "ERITREA",
+   "until": "Together, Suez",
+   "kind": "land"
+  },
+  {
+   "at": "And this isn't the first time+1.5",
+   "lon": 32.36,
+   "lat": 30.46,
+   "text": "GREAT BITTER LAKE",
+   "until": "Then, in November",
+   "size": 26
+  },
+  {
+   "at": "the Indonesian island",
+   "lon": 101.3,
+   "lat": 5.0,
+   "text": "MALAYSIA",
+   "until": "At its southern end",
+   "kind": "land"
+  },
+  {
+   "at": "the Indonesian island",
+   "lon": 99.3,
+   "lat": 1.6,
+   "text": "SUMATRA",
+   "until": "At its southern end",
+   "kind": "land"
+  },
+  {
+   "at": "Strait of Malacca",
+   "lon": 99.4,
+   "lat": 3.5,
+   "text": "STRAIT OF MALACCA",
+   "until": "At its southern end"
+  },
+  {
+   "at": "near Singapore",
+   "lon": 103.82,
+   "lat": 1.37,
+   "text": "SINGAPORE",
+   "until": "Chinese leaders",
+   "kind": "land"
+  },
+  {
+   "at": "near Singapore",
+   "lon": 104.05,
+   "lat": 1.05,
+   "text": "BATAM",
+   "until": "Chinese leaders",
+   "kind": "land",
+   "size": 30
+  },
+  {
+   "at": "The Panama Canal cuts",
+   "lon": -79.72,
+   "lat": 9.5,
+   "text": "CARIBBEAN SEA",
+   "until": "It was brutally hard",
+   "size": 28
+  },
+  {
+   "at": "The Panama Canal cuts",
+   "lon": -79.42,
+   "lat": 8.86,
+   "text": "PACIFIC OCEAN",
+   "until": "It was brutally hard",
+   "size": 28
+  },
+  {
+   "at": "artificial lake",
+   "lon": -79.86,
+   "lat": 9.2,
+   "text": "GATUN LAKE",
+   "until": "So when the rain stops",
+   "size": 30
+  },
+  {
+   "at": "Arctic ice melts",
+   "lon": 85,
+   "lat": 79,
+   "text": "ARCTIC OCEAN",
+   "until": "No spare Suez"
+  }
+ ],
+ "measures": [
+  {
+   "at": "thirty-three",
+   "until": "The actual shipping lanes",
+   "a": [
+    56.3,
+    26.52
+   ],
+   "b": [
+    56.36,
+    26.82
+   ],
+   "text": "33 KM",
+   "side": -1
+  },
+  {
+   "at": "twenty-nine kilometres",
+   "until": "Its name means",
+   "a": [
+    43.47,
+    12.7
+   ],
+   "b": [
+    43.3,
+    12.47
+   ],
+   "text": "29 KM"
+  },
+  {
+   "at": "eighty kilometres",
+   "until": "saving ships",
+   "a": [
+    -79.92,
+    9.36
+   ],
+   "b": [
+    -79.53,
+    8.92
+   ],
+   "text": "80 KM",
+   "side": -1
+  }
+ ],
+ "vessels": [
+  {
+   "at": "start",
+   "until": "every single day",
+   "lon": 32.572,
+   "lat": 30.03,
+   "rot": -88,
+   "size": 110,
+   "turn": {
+    "at": "pushed sideways",
+    "rot": -18,
+    "dur": 2.2
+   }
+  },
+  {
+   "at": "fifteen cargo ships+0.00",
+   "until": "desert sand",
+   "lon": 32.3266,
+   "lat": 30.393,
+   "rot": -30,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3266,
+   "lat": 30.393,
+   "rot": -30,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.08",
+   "until": "desert sand",
+   "lon": 32.3527,
+   "lat": 30.4088,
+   "rot": 7,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3527,
+   "lat": 30.4088,
+   "rot": 7,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.16",
+   "until": "desert sand",
+   "lon": 32.3452,
+   "lat": 30.3766,
+   "rot": -16,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3452,
+   "lat": 30.3766,
+   "rot": -16,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.24",
+   "until": "desert sand",
+   "lon": 32.3713,
+   "lat": 30.3924,
+   "rot": 21,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3713,
+   "lat": 30.3924,
+   "rot": 21,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.32",
+   "until": "desert sand",
+   "lon": 32.3637,
+   "lat": 30.3601,
+   "rot": -2,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3637,
+   "lat": 30.3601,
+   "rot": -2,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.40",
+   "until": "desert sand",
+   "lon": 32.3898,
+   "lat": 30.3759,
+   "rot": -25,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3898,
+   "lat": 30.3759,
+   "rot": -25,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.48",
+   "until": "desert sand",
+   "lon": 32.3823,
+   "lat": 30.3437,
+   "rot": 12,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.3823,
+   "lat": 30.3437,
+   "rot": 12,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.56",
+   "until": "desert sand",
+   "lon": 32.4084,
+   "lat": 30.3595,
+   "rot": -11,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.4084,
+   "lat": 30.3595,
+   "rot": -11,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.64",
+   "until": "desert sand",
+   "lon": 32.4009,
+   "lat": 30.3273,
+   "rot": 26,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.4009,
+   "lat": 30.3273,
+   "rot": 26,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.72",
+   "until": "desert sand",
+   "lon": 32.427,
+   "lat": 30.3431,
+   "rot": 3,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.427,
+   "lat": 30.3431,
+   "rot": 3,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.80",
+   "until": "desert sand",
+   "lon": 32.4195,
+   "lat": 30.3109,
+   "rot": -20,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.4195,
+   "lat": 30.3109,
+   "rot": -20,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.88",
+   "until": "desert sand",
+   "lon": 32.4455,
+   "lat": 30.3266,
+   "rot": 17,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.4455,
+   "lat": 30.3266,
+   "rot": 17,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+0.96",
+   "until": "desert sand",
+   "lon": 32.438,
+   "lat": 30.2944,
+   "rot": -6,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.438,
+   "lat": 30.2944,
+   "rot": -6,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+1.04",
+   "until": "desert sand",
+   "lon": 32.4641,
+   "lat": 30.3102,
+   "rot": -29,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.4641,
+   "lat": 30.3102,
+   "rot": -29,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "fifteen cargo ships+1.12",
+   "until": "desert sand",
+   "lon": 32.4566,
+   "lat": 30.278,
+   "rot": 8,
+   "size": 40
+  },
+  {
+   "at": "desert sand",
+   "until": "Then, in November",
+   "lon": 32.4566,
+   "lat": 30.278,
+   "rot": 8,
+   "size": 40,
+   "color": "sand"
+  },
+  {
+   "at": "one ship stuck",
+   "until": "In twenty twenty-six, we're",
+   "lon": 32.572,
+   "lat": 30.03,
+   "rot": -18,
+   "size": 110
+  }
+ ],
+ "bars": [
+  {
+   "at": "That's roughly a fifth",
+   "until": "Nearly nine in ten",
+   "kicker": "THROUGH ONE STRAIT",
+   "title": "Hormuz's share of oil",
+   "max": 100,
+   "rows": [
+    {
+     "at": "a fifth",
+     "label": "OF ALL OIL THE WORLD USES",
+     "value": 20,
+     "text": "~20%"
+    },
+    {
+     "at": "a quarter",
+     "label": "OF ALL OIL MOVED BY SEA",
+     "value": 25,
+     "text": "~25%"
+    }
+   ]
+  },
+  {
+   "at": "Traffic that normally",
+   "until": "By June",
+   "kicker": "DAILY TRANSITS",
+   "title": "Ships through Hormuz",
+   "max": 110,
+   "rows": [
+    {
+     "at": "around a hundred",
+     "label": "BEFORE THE WAR",
+     "value": 100,
+     "text": "~100 a day"
+    },
+    {
+     "at": "collapsed to a trickle",
+     "label": "DURING THE CLOSURE",
+     "value": 10,
+     "text": "~10 a day",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "at": "only about a third",
+   "until": "A deal in June",
+   "kicker": "THE BYPASS",
+   "title": "Not nearly enough",
+   "max": 21,
+   "y": 560,
+   "rows": [
+    {
+     "label": "NORMAL FLOW THROUGH HORMUZ",
+     "value": 20.9,
+     "text": "20.9M b/d"
+    },
+    {
+     "label": "EAST-WEST PIPELINE, FULL",
+     "value": 7,
+     "text": "7M b/d",
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "at": "In October twenty twenty-three",
+   "until": "The attacks paused",
+   "kicker": "CONTAINER SHIPS / MONTH",
+   "title": "Through the Suez Canal",
+   "rows": [
+    {
+     "at": "five hundred and eighty-three",
+     "label": "OCTOBER 2023",
+     "value": 583
+    },
+    {
+     "at": "one hundred and twenty",
+     "label": "NOVEMBER 2025",
+     "value": 120,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "at": "It carried",
+   "until": "At its southern end",
+   "kicker": "OIL, MILLION BARRELS A DAY",
+   "title": "Busier than Hormuz",
+   "y": 520,
+   "rows": [
+    {
+     "at": "twenty-three million",
+     "label": "STRAIT OF MALACCA",
+     "value": 23.2,
+     "text": "23.2M"
+    },
+    {
+     "at": "even more than Hormuz",
+     "label": "HORMUZ (BEFORE THE WAR)",
+     "value": 20.9,
+     "text": "20.9M",
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "at": "The canal cut",
+   "until": "This year",
+   "kicker": "DAILY CROSSINGS",
+   "title": "Panama in the drought",
+   "max": 40,
+   "rows": [
+    {
+     "at": "thirty-six",
+     "label": "NORMAL",
+     "value": 36,
+     "text": "~36"
+    },
+    {
+     "at": "twenty-two",
+     "label": "DECEMBER 2023",
+     "value": 22,
+     "text": "22",
+     "color": "red"
+    }
+   ]
+  }
+ ],
+ "counters": [
+  {
+   "at": "For six days",
+   "until": "One ship",
+   "items": [
+    {
+     "at": "six days",
+     "value": 6,
+     "label": "DAYS BLOCKED",
+     "count": 0.6
+    },
+    {
+     "at": "four hundred ships",
+     "value": 400,
+     "suffix": "+",
+     "label": "SHIPS WAITING",
+     "count": 1.2
+    },
+    {
+     "at": "four hundred million",
+     "value": 400,
+     "prefix": "$",
+     "suffix": "M",
+     "label": "OF GOODS PER HOUR",
+     "count": 1.4
+    }
+   ],
+   "y": 200
+  },
+  {
+   "at": "eighty percent",
+   "until": "Continents get in the way",
+   "items": [
+    {
+     "at": "eighty percent",
+     "value": 80,
+     "suffix": "%+",
+     "label": "OF WORLD TRADE (BY VOLUME) GOES BY SEA",
+     "count": 1.2
+    }
+   ]
+  },
+  {
+   "at": "twenty point nine",
+   "until": "That's roughly a fifth",
+   "items": [
+    {
+     "at": "twenty point nine",
+     "value": 20.9,
+     "decimals": 1,
+     "suffix": "M",
+     "label": "BARRELS OF OIL A DAY (H1 2025)",
+     "count": 1.4
+    }
+   ]
+  },
+  {
+   "at": "By June",
+   "until": "The International Energy Agency",
+   "items": [
+    {
+     "at": "thousand ships",
+     "value": 1000,
+     "label": "SHIPS STUCK",
+     "count": 1.0
+    },
+    {
+     "at": "twenty thousand sailors",
+     "value": 20000,
+     "label": "SAILORS",
+     "count": 1.0
+    }
+   ]
+  },
+  {
+   "at": "Oil jumped",
+   "until": "The Philippines",
+   "items": [
+    {
+     "at": "one hundred and eighteen",
+     "value": 118,
+     "from": 70,
+     "prefix": "$",
+     "label": "BRENT CRUDE, PER BARREL",
+     "count": 1.6
+    }
+   ]
+  },
+  {
+   "at": "seven million",
+   "until": "A deal in June",
+   "items": [
+    {
+     "at": "seven million",
+     "value": 7,
+     "suffix": "M",
+     "label": "BARRELS A DAY, MAXIMUM",
+     "count": 1.0
+    }
+   ]
+  },
+  {
+   "at": "roughly twelve percent",
+   "until": "And this isn't the first time",
+   "items": [
+    {
+     "at": "twelve percent",
+     "value": 12,
+     "suffix": "%",
+     "label": "OF GLOBAL TRADE VIA SUEZ",
+     "count": 1.0
+    }
+   ]
+  },
+  {
+   "at": "fifteen cargo ships",
+   "until": "Their crews",
+   "items": [
+    {
+     "at": "fifteen",
+     "value": 15,
+     "label": "SHIPS TRAPPED",
+     "count": 0.6
+    },
+    {
+     "at": "eight years",
+     "value": 8,
+     "label": "YEARS",
+     "count": 0.6
+    }
+   ]
+  },
+  {
+   "at": "The detour",
+   "until": "More fuel",
+   "items": [
+    {
+     "at": "three thousand six hundred",
+     "value": 3600,
+     "prefix": "+",
+     "label": "NAUTICAL MILES",
+     "count": 1.2
+    },
+    {
+     "at": "two weeks",
+     "value": 14,
+     "prefix": "+",
+     "label": "DAYS, ASIA TO EUROPE",
+     "count": 0.8
+    }
+   ]
+  },
+  {
+   "at": "Egypt lost",
+   "until": "In October twenty twenty-three",
+   "items": [
+    {
+     "at": "seven billion",
+     "value": 7,
+     "prefix": "$",
+     "suffix": "BN",
+     "label": "CANAL FEES LOST IN 2024",
+     "count": 1.0
+    }
+   ]
+  },
+  {
+   "at": "In twenty twenty-five, more",
+   "until": "It carried",
+   "items": [
+    {
+     "at": "one hundred and two thousand",
+     "value": 102500,
+     "label": "SHIPS IN 2025",
+     "count": 1.4
+    },
+    {
+     "at": "almost three hundred",
+     "value": 280,
+     "prefix": "~",
+     "label": "EVERY DAY",
+     "count": 0.8
+    }
+   ]
+  },
+  {
+   "at": "Every ship that passes",
+   "until": "So when the rain stops",
+   "items": [
+    {
+     "at": "two hundred million",
+     "value": 200,
+     "suffix": "M",
+     "label": "LITRES OF FRESH WATER PER SHIP",
+     "count": 1.2
+    }
+   ]
+  },
+  {
+   "at": "Between May and August",
+   "until": "The canal says",
+   "items": [
+    {
+     "at": "a third below",
+     "value": 34,
+     "prefix": "-",
+     "suffix": "%",
+     "label": "RAINFALL, MAY TO AUG 2026",
+     "count": 1.0
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "at": "dredgers",
+   "until": "One ship",
+   "kicker": "29 MARCH 2021",
+   "title": "Freed after six days",
+   "text": "dredgers, 14 tugs and a spring tide",
+   "y": 760
+  },
+  {
+   "at": "Your phone",
+   "until": "Continents get in the way",
+   "kicker": "EVERYDAY THINGS",
+   "title": "Weeks at sea",
+   "text": "phones, coffee, fuel...",
+   "y": 700
+  },
+  {
+   "at": "These are chokepoints",
+   "until": "There are about a dozen",
+   "kicker": "DEFINITION",
+   "title": "Chokepoint",
+   "text": "a narrow passage most traffic must squeeze through",
+   "y": 720
+  },
+  {
+   "at": "two channels",
+   "until": "Behind it sits",
+   "kicker": "SHIPPING LANES",
+   "title": "2 × 3 km",
+   "text": "one in, one out",
+   "y": 700
+  },
+  {
+   "at": "Nearly nine in ten",
+   "until": "For decades",
+   "kicker": "WHERE IT GOES",
+   "title": "89% to Asia",
+   "text": "China, India, Japan, South Korea",
+   "y": 720
+  },
+  {
+   "at": "the US Navy ended up",
+   "until": "But even then",
+   "kicker": "1987 - 1988",
+   "title": "Operation Earnest Will",
+   "text": "US Navy escorts reflagged Kuwaiti tankers",
+   "y": 720
+  },
+  {
+   "at": "Insurers pulled out",
+   "until": "Traffic that normally",
+   "kicker": "WAR RISK",
+   "title": "Insurers pull out",
+   "y": 760
+  },
+  {
+   "at": "The International Energy Agency",
+   "until": "Oil jumped",
+   "kicker": "INTERNATIONAL ENERGY AGENCY",
+   "title": "“The largest supply disruption”",
+   "text": "in the history of the global oil market",
+   "y": 720
+  },
+  {
+   "at": "People called them",
+   "until": "Then, in November",
+   "kicker": "1967 - 1975",
+   "title": "The Yellow Fleet",
+   "text": "football, swaps, even an Olympic Games",
+   "y": 720
+  },
+  {
+   "at": "More fuel",
+   "until": "Egypt lost",
+   "kicker": "THE COST",
+   "title": "More fuel. More crew.",
+   "text": "more ships for the same cargo",
+   "y": 720
+  },
+  {
+   "at": "under three kilometres",
+   "until": "Chinese leaders",
+   "kicker": "THE PHILLIPS CHANNEL",
+   "title": "Under 3 km wide",
+   "text": "the main channel off Singapore",
+   "y": 720
+  },
+  {
+   "at": "Malacca Dilemma",
+   "until": "It's one reason",
+   "kicker": "BEIJING'S FEAR",
+   "title": "The Malacca Dilemma",
+   "text": "cut the strait, cut China's oil",
+   "y": 720
+  },
+  {
+   "at": "France tried first",
+   "until": "The United States took over",
+   "kicker": "1881 - 1889",
+   "title": "The French attempt",
+   "text": "an estimated 20,000 workers died",
+   "y": 720
+  },
+  {
+   "at": "Ships are lifted",
+   "until": "Those locks run",
+   "kicker": "THE LOCKS",
+   "title": "+26 metres",
+   "text": "up to Gatun Lake, then back down",
+   "y": 720
+  },
+  {
+   "at": "worst drought",
+   "until": "The canal cut",
+   "kicker": "EL NIÑO",
+   "title": "Worst drought in 70 years",
+   "text": "October 2023: the driest on record",
+   "y": 720
+  },
+  {
+   "at": "that reservoir would flood",
+   "until": "Even a canal built",
+   "kicker": "THE TRADE-OFF",
+   "title": "3,000+ families",
+   "text": "would lose their land",
+   "y": 720
+  },
+  {
+   "at": "They end up in your shopping basket",
+   "until": "When ships sail",
+   "kicker": "WHY IT MATTERS",
+   "title": "From the map to your basket",
+   "y": 720
+  },
+  {
+   "at": "When ships sail around Africa",
+   "until": "When insurers",
+   "kicker": "1 · FREIGHT",
+   "title": "Longer voyages cost more",
+   "text": "fuel and time go into freight rates",
+   "y": 720
+  },
+  {
+   "at": "When insurers",
+   "until": "And when oil jumps",
+   "kicker": "2 · INSURANCE",
+   "title": "War-risk premiums spike",
+   "text": "and get passed down the line",
+   "y": 720
+  },
+  {
+   "at": "And when oil jumps",
+   "until": "the food it grows+1",
+   "kicker": "3 · OIL",
+   "title": "Everything moved costs more",
+   "text": "plane tickets, fertiliser, food",
+   "y": 720
+  }
+ ],
+ "titles": [
+  {
+   "at": "every single day+1.1",
+   "until": "More than eighty+0.6",
+   "kicker": "A DOCUMENTARY",
+   "text": "The Narrow Gaps That Run the World",
+   "sub": "Chokepoints, and the year they were tested"
+  },
+  {
+   "at": "most dangerous one+1.3",
+   "until": "The Strait of Hormuz+1.4",
+   "kicker": "CHOKEPOINT 1 OF 4",
+   "text": "The Strait of Hormuz",
+   "sub": "Iran and Oman"
+  },
+  {
+   "at": "largely shut+1.6",
+   "until": "And here's the catch+1.2",
+   "kicker": "CHOKEPOINT 2 OF 4",
+   "text": "The Red Sea",
+   "sub": "Bab el-Mandeb and the Suez Canal"
+  },
+  {
+   "at": "living up to its name+1.5",
+   "until": "Now travel east+1.0",
+   "kicker": "CHOKEPOINT 3 OF 4",
+   "text": "The Strait of Malacca",
+   "sub": "Malaysia and Sumatra"
+  },
+  {
+   "at": "watched stretch of water in Asia+1.4",
+   "until": "The last of the big four+1.0",
+   "kicker": "CHOKEPOINT 4 OF 4",
+   "text": "The Panama Canal",
+   "sub": "threatened by the weather"
+  },
+  {
+   "at": "can run dry+1.4",
+   "until": "And those are just+0.8",
+   "kicker": "BEYOND THE BIG FOUR",
+   "text": "The Rest of the Map"
+  },
+  {
+   "at": "the food it grows+1.2",
+   "until": "Countries are scrambling+0.8",
+   "kicker": "WHAT COMES NEXT",
+   "text": "Building Around the Choke"
+  },
+  {
+   "at": "to blame+1.0",
+   "until": null,
+   "kicker": "",
+   "text": "The Narrow Gaps That Run the World",
+   "sub": "Current as of late September 2026  ·  Thanks for watching"
+  }
+ ],
+ "dates": [
+  {
+   "at": "start",
+   "text": "23 MARCH 2021"
+  },
+  {
+   "at": "Five years later",
+   "text": "2026"
+  },
+  {
+   "at": "every single day+1",
+   "text": ""
+  },
+  {
+   "at": "nineteen-eighties",
+   "text": "1980s"
+  },
+  {
+   "at": "twenty-eighth of February",
+   "text": "28 FEB 2026"
+  },
+  {
+   "at": "By June",
+   "text": "JUNE 2026"
+  },
+  {
+   "at": "Oil jumped",
+   "text": "MARCH 2026"
+  },
+  {
+   "at": "A deal in June",
+   "text": "JUNE 2026"
+  },
+  {
+   "at": "As of late September",
+   "text": "SEPT 2026"
+  },
+  {
+   "at": "largely shut+1.6",
+   "text": ""
+  },
+  {
+   "at": "June nineteen sixty-seven",
+   "text": "JUNE 1967"
+  },
+  {
+   "at": "Then, in November",
+   "text": "NOV 2023"
+  },
+  {
+   "at": "Egypt lost",
+   "text": "2024"
+  },
+  {
+   "at": "Then this July",
+   "text": "JULY 2026"
+  },
+  {
+   "at": "In August",
+   "text": "AUGUST 2026"
+  },
+  {
+   "at": "living up to its name+1.5",
+   "text": ""
+  },
+  {
+   "at": "France tried first",
+   "text": "1880s"
+  },
+  {
+   "at": "opened the canal",
+   "text": "1914"
+  },
+  {
+   "at": "But Panama isn't flat",
+   "text": ""
+  },
+  {
+   "at": "In twenty twenty-three, El",
+   "text": "2023"
+  },
+  {
+   "at": "This year",
+   "text": "2026"
+  },
+  {
+   "at": "can run dry+1.4",
+   "text": ""
+  }
+ ],
+ "waters": [
+  {
+   "pts": [
+    [
+     32.29,
+     30.43
+    ],
+    [
+     32.33,
+     30.445
+    ],
+    [
+     32.38,
+     30.42
+    ],
+    [
+     32.44,
+     30.37
+    ],
+    [
+     32.49,
+     30.31
+    ],
+    [
+     32.505,
+     30.27
+    ],
+    [
+     32.47,
+     30.255
+    ],
+    [
+     32.42,
+     30.28
+    ],
+    [
+     32.36,
+     30.33
+    ],
+    [
+     32.31,
+     30.38
+    ]
+   ]
+  },
+  {
+   "pts": [
+    [
+     -79.93,
+     9.26
+    ],
+    [
+     -79.87,
+     9.3
+    ],
+    [
+     -79.8,
+     9.255
+    ],
+    [
+     -79.76,
+     9.195
+    ],
+    [
+     -79.72,
+     9.145
+    ],
+    [
+     -79.695,
+     9.1
+    ],
+    [
+     -79.745,
+     9.075
+    ],
+    [
+     -79.82,
+     9.115
+    ],
+    [
+     -79.9,
+     9.1
+    ],
+    [
+     -79.98,
+     9.14
+    ],
+    [
+     -80.02,
+     9.2
+    ]
+   ]
+  }
+ ]
+}

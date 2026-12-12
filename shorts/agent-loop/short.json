@@ -1,0 +1,349 @@
+{
+  "title": "What Does an AI Agent Actually Do?",
+  "style": "reel",
+  "tts": "comfy",
+  "voice": "Narrator",
+  "voice_design": "A deep, confident adult male narrator with a clean American accent, like the voice of a premium Netflix tech documentary trailer. Warm, assured, modern, crisp diction.",
+  "direction": "Gripping and smooth, like a high-end documentary trailer. Intrigued on 'quietly takes dozens of steps', clear and patient explaining each step, quick and rhythmic on 'Think. Act. Check.', a tense hush on 'right before it spends your money', a satisfied knowing finish on 'just a really fast loop', and a soft, weighty landing on 'with one sentence.'",
+  "tts_seed": 11,
+  "tempo": 1.04,
+  "music": {
+    "engine": "ace",
+    "seed": 202,
+    "file": "audio/music/score_202.mp3",
+    "drop": "Then it loops",
+    "seconds": 80,
+    "bpm": 120,
+    "key": "F minor",
+    "prompt": "instrumental, modern cinematic tech documentary trailer score, minimal ticking intro with soft pulsing synth, steady tension build with rising arpeggios, then a massive hard-hitting drop with deep analog bass and punchy electronic drums, sleek premium Apple keynote meets Hans Zimmer, no vocals",
+    "db": -15,
+    "structure": "[Intro - minimal ticking pulse]\n\n[Build - rising tension, arpeggios]\n\n[Drop - huge bass and drums]\n\n[Breakdown]\n\n[Outro - big final hit]",
+    "loop_intro": 16,
+    "drop_at": 17.88
+  },
+  "sfx_ai": true,
+  "tail": 2.4,
+  "keywords": [
+    "agent",
+    "dozens",
+    "steps",
+    "plan",
+    "tools",
+    "browser",
+    "search",
+    "reads",
+    "sold",
+    "loops",
+    "think",
+    "act",
+    "check",
+    "money",
+    "stops",
+    "asks",
+    "loop",
+    "sentence",
+    "tokyo",
+    "cheapest"
+  ],
+  "clips": [
+    {
+      "id": "type1",
+      "at": "start",
+      "q": [
+        "typing on keyboard close up dark 4k",
+        "hands typing laptop night cinematic b roll"
+      ],
+      "want": "close-up of hands typing on a backlit keyboard in a dark room"
+    },
+    {
+      "id": "dc1",
+      "at": "and an AI agent",
+      "q": [
+        "data center server room 4k b roll",
+        "server racks blinking lights cinematic"
+      ],
+      "want": "rows of server racks with blinking lights in a data center",
+      "tr": "glitch"
+    },
+    {
+      "id": "chip",
+      "at": "quietly takes",
+      "q": [
+        "circuit board macro 4k",
+        "microchip macro cinematic b roll"
+      ],
+      "want": "extreme macro of a glowing circuit board or computer chip"
+    },
+    {
+      "id": "city1",
+      "at": "Here's what's really",
+      "q": [
+        "futuristic neon city night 4k drone",
+        "cyberpunk city night aerial 4k"
+      ],
+      "want": "a glowing city skyline at night, cinematic and moody",
+      "tr": "zoom"
+    },
+    {
+      "id": "laptop1",
+      "at": "Say you ask",
+      "q": [
+        "person using laptop at night cinematic b roll",
+        "man working on laptop dark room 4k"
+      ],
+      "want": "a person using a laptop in a dark room, face lit by the screen",
+      "tr": "whip"
+    },
+    {
+      "id": "tokyo",
+      "at": "find me the",
+      "q": [
+        "tokyo night aerial 4k drone",
+        "tokyo shibuya night 4k cinematic"
+      ],
+      "want": "Tokyo at night from above, neon streets"
+    },
+    {
+      "id": "plane1",
+      "at": "First, it",
+      "q": [
+        "airplane flying above clouds sunset 4k",
+        "airplane wing window view clouds 4k"
+      ],
+      "want": "an airplane flying above the clouds, or the view of a wing from the window",
+      "tr": "flash"
+    },
+    {
+      "id": "notebook",
+      "at": "It makes a",
+      "q": [
+        "writing in notebook close up 4k",
+        "writing checklist pen paper close up b roll"
+      ],
+      "want": "close-up of a hand writing a list with a pen in a notebook"
+    },
+    {
+      "id": "gates",
+      "at": "Check the airlines",
+      "q": [
+        "airport planes at gates aerial 4k",
+        "airport tarmac aircraft aerial drone 4k"
+      ],
+      "want": "airliners parked at an airport, seen from above"
+    },
+    {
+      "id": "board1",
+      "at": "Compare the",
+      "q": [
+        "airport departures board stock footage 4k",
+        "flight information display airport b roll"
+      ],
+      "want": "an airport flight information board listing departures, filling the frame"
+    },
+    {
+      "id": "pass",
+      "at": "Pick the cheapest",
+      "q": [
+        "boarding pass stock footage 4k",
+        "passport and ticket airport stock footage"
+      ],
+      "want": "close-up of a passport or boarding pass held in a hand at an airport"
+    },
+    {
+      "id": "robot",
+      "at": "Then it uses",
+      "q": [
+        "robot arm factory 4k",
+        "industrial robot arm cinematic b roll"
+      ],
+      "want": "a robotic arm moving precisely in a factory",
+      "tr": "zoom"
+    },
+    {
+      "id": "screen1",
+      "at": "It opens a",
+      "q": [
+        "laptop screen glow dark room close up",
+        "computer screen web browser close up b roll"
+      ],
+      "want": "a laptop or computer screen glowing in the dark"
+    },
+    {
+      "id": "type2",
+      "at": "types in your",
+      "q": [
+        "typing fast keyboard macro slow motion",
+        "mechanical keyboard typing close up 4k"
+      ],
+      "want": "macro shot of fingers typing fast on a keyboard"
+    },
+    {
+      "id": "enter",
+      "at": "and hits search",
+      "q": [
+        "laptop keyboard finger press slow motion stock footage",
+        "typing enter key close up b roll 4k"
+      ],
+      "want": "a finger pressing a key on a laptop keyboard, macro close-up, realistic"
+    },
+    {
+      "id": "eye",
+      "at": "Next, it reads",
+      "q": [
+        "eye close up macro stock footage 4k free",
+        "human eye opening macro 4k b roll"
+      ],
+      "want": "an extreme close-up of a human eye, clean, no text or watermark",
+      "tr": "whip"
+    },
+    {
+      "id": "empty",
+      "at": "Sold out",
+      "q": [
+        "empty airport terminal 4k",
+        "airport cancelled flights board"
+      ],
+      "want": "an empty airport terminal or a board showing cancelled flights",
+      "tr": "glitch"
+    },
+    {
+      "id": "sunrise",
+      "at": "It changes the",
+      "q": [
+        "sunrise timelapse city 4k",
+        "day to night timelapse 4k"
+      ],
+      "want": "a timelapse of the sun rising over a city"
+    },
+    {
+      "id": "round",
+      "at": "Then it loops",
+      "q": [
+        "roundabout traffic timelapse aerial",
+        "roundabout drone top down 4k"
+      ],
+      "want": "a top-down aerial view of cars circling a roundabout",
+      "tr": "zoom"
+    },
+    {
+      "id": "think",
+      "at": "Think",
+      "q": [
+        "brain neurons animation 4k",
+        "neural network glowing animation 4k"
+      ],
+      "want": "glowing neurons or a neural network, abstract",
+      "tr": "flash"
+    },
+    {
+      "id": "act",
+      "at": "Act",
+      "q": [
+        "hand clicking computer mouse close up stock footage 4k free",
+        "clicking mouse macro b roll"
+      ],
+      "want": "a hand clicking a computer mouse, close-up, no text or watermark",
+      "tr": "flash"
+    },
+    {
+      "id": "check",
+      "at": "Check#2",
+      "q": [
+        "magnifying glass search stock footage 4k",
+        "detective magnifying glass close up b roll"
+      ],
+      "want": "a magnifying glass moving over something, clearly visible",
+      "tr": "flash"
+    },
+    {
+      "id": "hyper",
+      "at": "Over and over",
+      "q": [
+        "city night hyperlapse 4k",
+        "traffic light trails timelapse night 4k"
+      ],
+      "want": "a fast night hyperlapse with streaking traffic light trails"
+    },
+    {
+      "id": "clock",
+      "at": "in about a",
+      "q": [
+        "stopwatch close up 4k",
+        "clock timelapse close up b roll"
+      ],
+      "want": "a ticking stopwatch or clock hands moving"
+    },
+    {
+      "id": "pay",
+      "at": "And right before",
+      "q": [
+        "contactless card payment close up 4k",
+        "tap to pay credit card terminal b roll"
+      ],
+      "want": "a credit card tapping a payment terminal",
+      "tr": "whip"
+    },
+    {
+      "id": "phone",
+      "at": "it stops",
+      "q": [
+        "woman looking at phone at night stock footage 4k",
+        "man looking at smartphone screen close up b roll"
+      ],
+      "want": "a person looking down at their smartphone, face lit by the screen",
+      "tr": "glitch"
+    },
+    {
+      "id": "dc2",
+      "at": "That's an AI",
+      "q": [
+        "supercomputer data center 4k",
+        "ai data center gpus cinematic"
+      ],
+      "want": "a huge, dramatic data center or supercomputer hall",
+      "tr": "zoom"
+    },
+    {
+      "id": "brain",
+      "at": "Not one giant",
+      "q": [
+        "brain hologram 4k",
+        "human brain 3d animation glowing"
+      ],
+      "want": "a glowing brain hologram"
+    },
+    {
+      "id": "coaster",
+      "at": "just a really",
+      "q": [
+        "roller coaster loop pov 4k",
+        "roller coaster loop slow motion"
+      ],
+      "want": "a roller coaster going through a loop",
+      "tr": "whip"
+    },
+    {
+      "id": "type3",
+      "at": "And it all",
+      "q": [
+        "typing on keyboard close up dark 4k",
+        "cursor blinking screen close up"
+      ],
+      "want": "close-up of hands typing on a keyboard in the dark, or a blinking cursor",
+      "tr": "zoom"
+    }
+  ],
+  "scenes": [],
+  "kit": "agent",
+  "sfx": {
+    "type": "Soft fast typing on a modern laptop keyboard, quiet crisp clicky keys, close-up, continuous",
+    "whoosh": "A fast clean cinematic swish transition, airy and smooth, one-shot",
+    "whooshDown": "A deep descending cinematic swoosh, smooth, one-shot",
+    "boom": "A deep modern cinematic sub bass drop impact with a short tail, one-shot",
+    "stamp": "A heavy digital impact thud with a short glitchy crunch, modern UI error hit, one-shot",
+    "riser": "A sleek modern cinematic tension riser, rising synth swell and white noise building to a peak, ends abruptly",
+    "glitch": "A short digital glitch stutter, data corruption transition sound, one-shot",
+    "vibrate": "A smartphone vibrating twice on a desk, buzz buzz, one-shot",
+    "endhit": "A huge modern cinematic trailer hit, deep sub boom with a bright synth stab and a dark reverb tail, one-shot"
+  }
+}

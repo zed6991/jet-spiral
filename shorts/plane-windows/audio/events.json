@@ -1,0 +1,464 @@
+{
+ "duration": 35.48,
+ "endHit": 33.68,
+ "drop": 29.004,
+ "events": [
+  {
+   "kind": "jet",
+   "t": 0,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 0.88
+  },
+  {
+   "kind": "stamp",
+   "t": 1.08,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 2.232,
+   "gain": -16
+  },
+  {
+   "kind": "boom",
+   "t": 2.87,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 4.277
+  },
+  {
+   "kind": "stamp",
+   "t": 4.727,
+   "gain": -10
+  },
+  {
+   "kind": "creak",
+   "t": 6.51,
+   "gain": -12
+  },
+  {
+   "kind": "tear",
+   "t": 7.61,
+   "gain": -6
+  },
+  {
+   "kind": "boom",
+   "t": 7.66,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.38
+  },
+  {
+   "kind": "pump",
+   "t": 10.83,
+   "gain": -10
+  },
+  {
+   "kind": "creak",
+   "t": 12.67,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 12.57
+  },
+  {
+   "kind": "whooshDown",
+   "t": 14.91
+  },
+  {
+   "kind": "creak",
+   "t": 15.93,
+   "gain": -12
+  },
+  {
+   "kind": "creak",
+   "t": 16.63,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 17.3,
+   "gain": -14
+  },
+  {
+   "kind": "tick",
+   "t": 17.5,
+   "gain": -14
+  },
+  {
+   "kind": "tick",
+   "t": 17.7,
+   "gain": -14
+  },
+  {
+   "kind": "tick",
+   "t": 17.9,
+   "gain": -14
+  },
+  {
+   "kind": "tick",
+   "t": 18.1,
+   "gain": -14
+  },
+  {
+   "kind": "tick",
+   "t": 18.3,
+   "gain": -14
+  },
+  {
+   "kind": "whooshDown",
+   "t": 18.609
+  },
+  {
+   "kind": "hum",
+   "t": 19.13,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 18.859
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.307
+  },
+  {
+   "kind": "pin",
+   "t": 21.657
+  },
+  {
+   "kind": "creak",
+   "t": 22.39,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 23.57,
+   "gain": -16
+  },
+  {
+   "kind": "crk",
+   "t": 24.906,
+   "gain": -8
+  },
+  {
+   "kind": "creak",
+   "t": 26.31,
+   "gain": -8
+  },
+  {
+   "kind": "riser",
+   "t": 26.21,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "kind": "tear",
+   "t": 27.39,
+   "gain": -4
+  },
+  {
+   "kind": "boom",
+   "t": 27.41,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.754
+  },
+  {
+   "kind": "grind",
+   "t": 29.34,
+   "gain": -12
+  },
+  {
+   "kind": "ding",
+   "t": 30.11,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.04
+  },
+  {
+   "kind": "stamp",
+   "t": 32.61,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 33.68
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 4.377000000000001,
+  "finaleAt": 33.68
+ },
+ "captions": [
+  {
+   "s": 0.29,
+   "e": 0.71,
+   "text": "Plane windows"
+  },
+  {
+   "s": 0.71,
+   "e": 1.23,
+   "text": "are never"
+  },
+  {
+   "s": 1.23,
+   "e": 2.482,
+   "text": "square."
+  },
+  {
+   "s": 2.482,
+   "e": 2.87,
+   "text": "And the reason"
+  },
+  {
+   "s": 2.87,
+   "e": 4.27,
+   "text": "cost lives."
+  },
+  {
+   "s": 4.477,
+   "e": 5.864,
+   "text": "In 1954,"
+  },
+  {
+   "s": 5.864,
+   "e": 6.31,
+   "text": "the world's"
+  },
+  {
+   "s": 6.31,
+   "e": 6.73,
+   "text": "first jet"
+  },
+  {
+   "s": 6.73,
+   "e": 7.11,
+   "text": "airliner"
+  },
+  {
+   "s": 7.11,
+   "e": 7.61,
+   "text": "started"
+  },
+  {
+   "s": 7.61,
+   "e": 8.27,
+   "text": "breaking apart"
+  },
+  {
+   "s": 8.27,
+   "e": 9.63,
+   "text": "in the sky."
+  },
+  {
+   "s": 9.63,
+   "e": 10.21,
+   "text": "Every flight,"
+  },
+  {
+   "s": 10.21,
+   "e": 10.93,
+   "text": "the cabin gets"
+  },
+  {
+   "s": 10.93,
+   "e": 11.47,
+   "text": "pumped full of"
+  },
+  {
+   "s": 11.47,
+   "e": 12.03,
+   "text": "air, and the"
+  },
+  {
+   "s": 12.03,
+   "e": 12.57,
+   "text": "whole plane"
+  },
+  {
+   "s": 12.57,
+   "e": 13.23,
+   "text": "puffs up like"
+  },
+  {
+   "s": 13.23,
+   "e": 14.08,
+   "text": "a balloon."
+  },
+  {
+   "s": 14.11,
+   "e": 14.81,
+   "text": "Then it lands,"
+  },
+  {
+   "s": 14.81,
+   "e": 15.559999999999999,
+   "text": "and shrinks."
+  },
+  {
+   "s": 15.93,
+   "e": 17.3,
+   "text": "Up, down."
+  },
+  {
+   "s": 17.3,
+   "e": 17.95,
+   "text": "Thousands of"
+  },
+  {
+   "s": 17.95,
+   "e": 18.859,
+   "text": "times."
+  },
+  {
+   "s": 18.859,
+   "e": 19.23,
+   "text": "On a smooth"
+  },
+  {
+   "s": 19.23,
+   "e": 20.05,
+   "text": "curve, that"
+  },
+  {
+   "s": 20.05,
+   "e": 20.33,
+   "text": "stretch"
+  },
+  {
+   "s": 20.33,
+   "e": 21.557,
+   "text": "spreads out."
+  },
+  {
+   "s": 21.557,
+   "e": 21.97,
+   "text": "But a sharp"
+  },
+  {
+   "s": 21.97,
+   "e": 22.77,
+   "text": "corner traps"
+  },
+  {
+   "s": 22.77,
+   "e": 23.37,
+   "text": "it all in"
+  },
+  {
+   "s": 23.37,
+   "e": 24.956,
+   "text": "one tiny spot."
+  },
+  {
+   "s": 24.956,
+   "e": 25.25,
+   "text": "A crack"
+  },
+  {
+   "s": 25.25,
+   "e": 25.95,
+   "text": "starts..."
+  },
+  {
+   "s": 26.41,
+   "e": 27.29,
+   "text": "grows..."
+  },
+  {
+   "s": 27.29,
+   "e": 28.09,
+   "text": "and rips the"
+  },
+  {
+   "s": 28.09,
+   "e": 28.939999999999998,
+   "text": "plane open."
+  },
+  {
+   "s": 29.004,
+   "e": 29.39,
+   "text": "So engineers"
+  },
+  {
+   "s": 29.39,
+   "e": 30.27,
+   "text": "rounded every"
+  },
+  {
+   "s": 30.27,
+   "e": 31.29,
+   "text": "corner."
+  },
+  {
+   "s": 31.29,
+   "e": 31.73,
+   "text": "And that's why"
+  },
+  {
+   "s": 31.73,
+   "e": 32.35,
+   "text": "plane windows"
+  },
+  {
+   "s": 32.35,
+   "e": 32.87,
+   "text": "are never"
+  },
+  {
+   "s": 32.87,
+   "e": 34.13,
+   "text": "square."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.377000000000001,
+   4.777000000000001
+  ],
+  [
+   9.530000000000001,
+   9.930000000000001
+  ],
+  [
+   18.759,
+   19.159
+  ],
+  [
+   24.855999999999998,
+   25.255999999999997
+  ],
+  [
+   28.904,
+   29.304
+  ],
+  [
+   31.189999999999998,
+   31.589999999999996
+  ]
+ ]
+}

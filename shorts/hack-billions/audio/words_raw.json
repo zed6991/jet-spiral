@@ -1,0 +1,431 @@
+{
+ "text": " Hackers just stole six point three billion dollars. And nobody touched a single coin. It happened at Binance, the world's biggest crypto app. Crypto isn't kept in a vault. It's just numbers on computers, guarded by secret codes. So the thieves didn't need a gun. They needed one laptop. They hacked into it, slipped inside, and moved the money out. Most of it was gone in about twenty minutes. The FBI says North Korea did it. The biggest crypto theft ever, done from a keyboard.",
+ "words": [
+  {
+   "word": "Hackers",
+   "start": 0.06,
+   "end": 0.34
+  },
+  {
+   "word": "just",
+   "start": 0.34,
+   "end": 0.54
+  },
+  {
+   "word": "stole",
+   "start": 0.54,
+   "end": 0.78
+  },
+  {
+   "word": "six",
+   "start": 0.78,
+   "end": 1.08
+  },
+  {
+   "word": "point",
+   "start": 1.08,
+   "end": 1.4
+  },
+  {
+   "word": "three",
+   "start": 1.4,
+   "end": 1.74
+  },
+  {
+   "word": "billion",
+   "start": 1.74,
+   "end": 2.28
+  },
+  {
+   "word": "dollars.",
+   "start": 2.28,
+   "end": 3.0
+  },
+  {
+   "word": "And",
+   "start": 3.3,
+   "end": 3.3
+  },
+  {
+   "word": "nobody",
+   "start": 3.3,
+   "end": 3.52
+  },
+  {
+   "word": "touched",
+   "start": 3.52,
+   "end": 3.9
+  },
+  {
+   "word": "a",
+   "start": 3.9,
+   "end": 4.12
+  },
+  {
+   "word": "single",
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "word": "coin.",
+   "start": 4.34,
+   "end": 4.89
+  },
+  {
+   "word": "It",
+   "start": 5.34,
+   "end": 5.36
+  },
+  {
+   "word": "happened",
+   "start": 5.36,
+   "end": 5.6
+  },
+  {
+   "word": "at",
+   "start": 5.6,
+   "end": 5.8
+  },
+  {
+   "word": "Binance,",
+   "start": 5.8,
+   "end": 6.26
+  },
+  {
+   "word": "the",
+   "start": 6.76,
+   "end": 6.78
+  },
+  {
+   "word": "world's",
+   "start": 6.8,
+   "end": 7.16
+  },
+  {
+   "word": "biggest",
+   "start": 7.32,
+   "end": 7.5
+  },
+  {
+   "word": "crypto",
+   "start": 7.5,
+   "end": 7.82
+  },
+  {
+   "word": "app.",
+   "start": 7.82,
+   "end": 8.62
+  },
+  {
+   "word": "Crypto",
+   "start": 8.86,
+   "end": 8.9
+  },
+  {
+   "word": "isn't",
+   "start": 8.9,
+   "end": 9.16
+  },
+  {
+   "word": "kept",
+   "start": 9.16,
+   "end": 9.34
+  },
+  {
+   "word": "in",
+   "start": 9.34,
+   "end": 9.54
+  },
+  {
+   "word": "a",
+   "start": 9.54,
+   "end": 9.6
+  },
+  {
+   "word": "vault.",
+   "start": 9.6,
+   "end": 9.92
+  },
+  {
+   "word": "It's",
+   "start": 10.4,
+   "end": 10.52
+  },
+  {
+   "word": "just",
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "word": "numbers",
+   "start": 10.66,
+   "end": 10.96
+  },
+  {
+   "word": "on",
+   "start": 10.96,
+   "end": 11.28
+  },
+  {
+   "word": "computers,",
+   "start": 11.28,
+   "end": 12.02
+  },
+  {
+   "word": "guarded",
+   "start": 12.16,
+   "end": 12.3
+  },
+  {
+   "word": "by",
+   "start": 12.3,
+   "end": 12.56
+  },
+  {
+   "word": "secret",
+   "start": 12.56,
+   "end": 12.82
+  },
+  {
+   "word": "codes.",
+   "start": 12.82,
+   "end": 12.92
+  },
+  {
+   "word": "So",
+   "start": 13.74,
+   "end": 13.84
+  },
+  {
+   "word": "the",
+   "start": 13.84,
+   "end": 13.96
+  },
+  {
+   "word": "thieves",
+   "start": 13.96,
+   "end": 14.2
+  },
+  {
+   "word": "didn't",
+   "start": 14.2,
+   "end": 14.64
+  },
+  {
+   "word": "need",
+   "start": 14.64,
+   "end": 14.74
+  },
+  {
+   "word": "a",
+   "start": 14.74,
+   "end": 14.82
+  },
+  {
+   "word": "gun.",
+   "start": 14.82,
+   "end": 15.12
+  },
+  {
+   "word": "They",
+   "start": 15.62,
+   "end": 15.66
+  },
+  {
+   "word": "needed",
+   "start": 15.66,
+   "end": 15.84
+  },
+  {
+   "word": "one",
+   "start": 15.84,
+   "end": 16.1
+  },
+  {
+   "word": "laptop.",
+   "start": 16.1,
+   "end": 16.7
+  },
+  {
+   "word": "They",
+   "start": 17.06,
+   "end": 17.16
+  },
+  {
+   "word": "hacked",
+   "start": 17.16,
+   "end": 17.32
+  },
+  {
+   "word": "into",
+   "start": 17.32,
+   "end": 17.56
+  },
+  {
+   "word": "it,",
+   "start": 17.56,
+   "end": 17.84
+  },
+  {
+   "word": "slipped",
+   "start": 18.24,
+   "end": 18.32
+  },
+  {
+   "word": "inside,",
+   "start": 18.32,
+   "end": 19.02
+  },
+  {
+   "word": "and",
+   "start": 19.28,
+   "end": 19.32
+  },
+  {
+   "word": "moved",
+   "start": 19.32,
+   "end": 19.5
+  },
+  {
+   "word": "the",
+   "start": 19.5,
+   "end": 19.74
+  },
+  {
+   "word": "money",
+   "start": 19.74,
+   "end": 19.88
+  },
+  {
+   "word": "out.",
+   "start": 19.88,
+   "end": 20.26
+  },
+  {
+   "word": "Most",
+   "start": 20.64,
+   "end": 20.78
+  },
+  {
+   "word": "of",
+   "start": 20.78,
+   "end": 20.96
+  },
+  {
+   "word": "it",
+   "start": 20.96,
+   "end": 21.06
+  },
+  {
+   "word": "was",
+   "start": 21.06,
+   "end": 21.2
+  },
+  {
+   "word": "gone",
+   "start": 21.32,
+   "end": 21.42
+  },
+  {
+   "word": "in",
+   "start": 21.42,
+   "end": 21.7
+  },
+  {
+   "word": "about",
+   "start": 21.7,
+   "end": 21.86
+  },
+  {
+   "word": "twenty",
+   "start": 21.86,
+   "end": 22.18
+  },
+  {
+   "word": "minutes.",
+   "start": 22.18,
+   "end": 22.58
+  },
+  {
+   "word": "The",
+   "start": 23.36,
+   "end": 23.42
+  },
+  {
+   "word": "FBI",
+   "start": 23.42,
+   "end": 23.42
+  },
+  {
+   "word": "says",
+   "start": 23.42,
+   "end": 23.82
+  },
+  {
+   "word": "North",
+   "start": 23.82,
+   "end": 24.08
+  },
+  {
+   "word": "Korea",
+   "start": 24.08,
+   "end": 24.32
+  },
+  {
+   "word": "did",
+   "start": 24.32,
+   "end": 24.7
+  },
+  {
+   "word": "it.",
+   "start": 24.7,
+   "end": 24.8
+  },
+  {
+   "word": "The",
+   "start": 25.42,
+   "end": 25.44
+  },
+  {
+   "word": "biggest",
+   "start": 25.44,
+   "end": 25.62
+  },
+  {
+   "word": "crypto",
+   "start": 25.62,
+   "end": 25.96
+  },
+  {
+   "word": "theft",
+   "start": 25.96,
+   "end": 26.38
+  },
+  {
+   "word": "ever,",
+   "start": 26.38,
+   "end": 26.68
+  },
+  {
+   "word": "done",
+   "start": 27.2,
+   "end": 27.22
+  },
+  {
+   "word": "from",
+   "start": 27.24,
+   "end": 27.42
+  },
+  {
+   "word": "a",
+   "start": 27.44,
+   "end": 27.54
+  },
+  {
+   "word": "keyboard.",
+   "start": 27.54,
+   "end": 27.99
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

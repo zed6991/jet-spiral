@@ -1,0 +1,214 @@
+{
+ "title": "What's Actually Cracking in Your Knuckles?",
+ "style": "collage",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "tts_seed": 23,
+ "tempo": 1.08,
+ "captionSize": 92,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "kit": "knuckle",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Curious on the opening question, a sly reveal on 'It's not your bones', soft and close on the fluid, building tension on 'pull the joint apart', a sharp punchy 'Crack!', amazed on the MRI, patient on 'twenty minutes', a serious question on 'arthritis?', comic disbelief on 'for sixty years', triumphant on 'No arthritis in either hand', amused on the prize, then a cheeky dare on 'Go on. Crack them.'",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "bones",
+   "at": "It's not-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "joint",
+   "at": "Between-0.1"
+  },
+  {
+   "type": "pop",
+   "at": "When you-0.1",
+   "tr": "slide"
+  },
+  {
+   "type": "mri",
+   "at": "Scientists-0.1"
+  },
+  {
+   "type": "cool",
+   "at": "And you-0.1"
+  },
+  {
+   "type": "doctor",
+   "at": "But does-0.1"
+  },
+  {
+   "type": "checked",
+   "at": "Then he-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Go on-0.1"
+  }
+ ],
+ "keywords": [
+  "crack",
+  "knuckles",
+  "bones",
+  "fluid",
+  "apart",
+  "pressure",
+  "bubble",
+  "Crack!",
+  "MRI",
+  "twenty",
+  "minutes",
+  "melt",
+  "arthritis?",
+  "left",
+  "sixty",
+  "No",
+  "prize"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4404,
+  "file": "audio/music/score.mp3",
+  "drop": "Crack!",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 100,
+  "key": "F major",
+  "prompt": "instrumental, quirky comedic video game soundtrack, snappy finger snaps and woodblock percussion, bouncy upright bass, playful clarinet and marimba, punchy hip hop drums, cheeky and curious, no vocals",
+  "db": -15
+ },
+ "sfx": {
+  "whoosh": "Quick paper swish, a sheet of paper swiped fast through the air, one-shot",
+  "pin": "Bright cheerful bell ding, one-shot",
+  "stamp": "A heavy rubber stamp slammed hard onto paper on a wooden desk, one-shot thud",
+  "boom": "Deep cartoon bass thump with a sharp crack, one-shot",
+  "endhit": "Warm playful glockenspiel and pizzicato sting, short ending flourish, one-shot",
+  "pop": [
+   "Loud knuckle crack pop, crisp joint popping sound, close up, one-shot",
+   0.35
+  ],
+  "xray": [
+   "Sci-fi x-ray scanner hum and zap, short",
+   0.8
+  ],
+  "squish": [
+   "Soft wet squish, slippery gel, cartoon",
+   0.5
+  ],
+  "stretch": [
+   "Rubbery stretching creak, pulling apart, cartoon",
+   1.0
+  ],
+  "down": [
+   "Descending synth pressure drop whoosh, video game",
+   0.8
+  ],
+  "bubble": [
+   "Single big bubble forming, quick blooping swell, one-shot",
+   0.5
+  ],
+  "mriS": [
+   "MRI machine knocking and humming, rhythmic electronic thumps",
+   2.0
+  ],
+  "beep": [
+   "Medical monitor beep, single tone",
+   0.5
+  ],
+  "buzzer": [
+   "Video game locked action error buzzer, short",
+   0.6
+  ],
+  "tick": [
+   "Fast clock ticking countdown, video game timer",
+   2.0
+  ],
+  "fizz": [
+   "Soft fizzing bubbles dissolving, gentle",
+   1.2
+  ],
+  "flip": [
+   "Calendar pages flipping fast, rapid paper fluttering",
+   1.4
+  ],
+  "ding": [
+   "Bright correct answer ding, game show",
+   0.8
+  ],
+  "clunk": [
+   "Heavy golden trophy landing on a wooden desk, thunk",
+   0.6
+  ],
+  "cheer": [
+   "Small crowd cheering and applauding, celebration",
+   2.0
+  ]
+ },
+ "cutouts": {
+  "hands": {
+   "prompt": "two hands with fingers interlocked, palms turned outward, stretching to crack the knuckles, close-up",
+   "seed": 61
+  },
+  "bones": {
+   "prompt": "two white human finger bones, anatomical model, laid end to end horizontally with a small gap between the joint ends",
+   "seed": 62,
+   "w": 1216,
+   "h": 640
+  },
+  "gauge": {
+   "prompt": "a vintage round brass pressure gauge dial with a needle and white face",
+   "seed": 63
+  },
+  "mri": {
+   "prompt": "a white hospital MRI scanner machine with a patient table, three-quarter view",
+   "seed": 64,
+   "w": 1216,
+   "h": 832
+  },
+  "tv": {
+   "prompt": "a vintage 1960s wooden television set with a blank grey screen, front view",
+   "seed": 65
+  },
+  "clock": {
+   "prompt": "a red vintage twin bell alarm clock, front view",
+   "seed": 66
+  },
+  "old_hands": {
+   "prompt": "an elderly person's wrinkled hands resting together, close-up",
+   "seed": 67
+  },
+  "doctor": {
+   "prompt": "a smiling male doctor with a head mirror and stethoscope holding up his left hand, waist-up. vintage black and white photograph, 1950s, high contrast, film grain",
+   "seed": 68,
+   "w": 832,
+   "h": 1216
+  },
+  "trophy": {
+   "prompt": "a shiny gold trophy cup with two handles on a black base",
+   "seed": 69
+  },
+  "scientist": {
+   "prompt": "a scientist in a white lab coat and thick glasses holding a clipboard and pointing up with one finger, waist-up. vintage black and white photograph, 1950s, high contrast, film grain",
+   "seed": 8,
+   "w": 832,
+   "h": 1216
+  },
+  "calendar": {
+   "prompt": "a vintage tear-off desk calendar pad, blank pages",
+   "seed": 70
+  }
+ },
+ "prints": {
+  "xray": {
+   "src": "pd/xray.jpg",
+   "max": 1200
+  }
+ }
+}

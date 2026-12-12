@@ -1,0 +1,15 @@
+Title: Why Does Delhi's Air Get Trapped Every November? 🏙️ #shorts
+Category: 27
+
+Description:
+On Saturday 7 November 2026, the night before Diwali, Delhi's air quality index hit 369 ("very poor" on the CPCB scale), the worst reading for a Diwali eve since 2016. Farm fires in Punjab and Haryana were at their highest of the season, and the ground wind fell calm after sunset.
+
+Why it gets trapped: normally, air warmed by the ground rises and mixes, carrying smoke up and away. On cold, clear, still winter nights the ground loses heat fast, so the air touching it becomes colder than the air above. That is a temperature inversion: the warmer layer on top acts like a lid, and the smoke from traffic, farm fires and fireworks stays in the shallow cold layer near the ground. With little wind to blow it sideways, it keeps building up.
+
+Rendered entirely in code (a physically based raymarcher with a hand-made cardboard look, no AI video). AI-generated narration. The city is a simplified cardboard model, not a map of Delhi.
+#delhi #airpollution #smog #science #shorts
+
+Sources (checked 9 Nov 2026):
+- Hindustan Times via NewsBeep, Delhi breathes worst air on Diwali eve in 10 years (8 Nov 2026): https://www.newsbeep.com/us/909975/
+- Outlook India, Why Does Delhi's Air Pollution Get Worse In Winter? https://www.outlookindia.com/national/why-delhi-air-pollution-worsens-in-winter-science-behind-smog
+- Wikipedia, Inversion (meteorology): https://en.wikipedia.org/wiki/Inversion_(meteorology)

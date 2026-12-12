@@ -1,0 +1,12 @@
+Title: Your Brain on Ultra-Processed Food 🎮 #shorts
+
+Description:
+Scientists took 20 people with depression and changed one thing: their food. After four weeks on a diet low in ultra-processed food, their depression scores dropped. In a hospital test, people on ultra-processed food ate about 500 extra calories a day without noticing. People who eat more of it score worse on attention tests. One theory: it wears down your gut's protective lining and the inflammation reaches your brain. The studies are small and show links, not proof, but this level is cheap to test.
+
+Every frame is 8-bit pixel art drawn by code.
+#ultraprocessedfood #brain #health #shorts
+
+Facts (checked 12 Oct 2026):
+- UCSF pilot, JAMA Psychiatry (Sep 2026): 20 adults with depression, 4 weeks usual diet vs 4 weeks low-UPF diet (crossover); UPF intake cut by more than 85%; moderate-to-large improvements on three depression measures; gut-lining/inflammation mechanism is a hypothesis; larger trial planned ([UCSF](https://www.ucsf.edu/news/2026/09/432646/could-quitting-ultra-processed-food-boost-your-mental-health), [Deseret News](https://www.deseret.com/lifestyle/2026/09/24/could-quitting-ultra-processed-food-boost-mental-health-jama-study-ucsf/))
+- NIH inpatient trial (Hall et al., Cell Metabolism 2019): ~500 kcal/day more eaten on the ultra-processed diet, with weight gain ([NIDDK](https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/study-finds-that-ultra-processed-foods))
+- Monash cross-sectional study (2026): each 10% more UPF linked to lower attention scores ([Monash](https://www.monash.edu/news/articles/ultra-processed-foods-damage-your-focus-even-if-you-eat-healthy), [Alzheimer's & Dementia: DADM](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/dad2.70335))

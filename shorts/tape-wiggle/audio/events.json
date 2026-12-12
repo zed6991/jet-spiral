@@ -1,0 +1,492 @@
+{
+ "duration": 40.12,
+ "endHit": 38.32,
+ "drop": null,
+ "events": [
+  {
+   "kind": "rattle",
+   "t": 0.02
+  },
+  {
+   "kind": "riser",
+   "t": 0.05,
+   "gain": -8
+  },
+  {
+   "kind": "rattle",
+   "t": 1.1,
+   "gain": -3
+  },
+  {
+   "kind": "clack",
+   "t": 2.61
+  },
+  {
+   "kind": "rattle",
+   "t": 3.464
+  },
+  {
+   "kind": "stamp",
+   "t": 4.87
+  },
+  {
+   "kind": "stamp",
+   "t": 3.164
+  },
+  {
+   "kind": "clack",
+   "t": 6.51,
+   "gain": -2
+  },
+  {
+   "kind": "clack",
+   "t": 7.01,
+   "gain": -3
+  },
+  {
+   "kind": "clack",
+   "t": 7.51,
+   "gain": -4
+  },
+  {
+   "kind": "ding",
+   "t": 8.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.398
+  },
+  {
+   "kind": "pull",
+   "t": 10.537
+  },
+  {
+   "kind": "thunk",
+   "t": 11.42
+  },
+  {
+   "kind": "pull",
+   "t": 11.91,
+   "gain": -5
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.57
+  },
+  {
+   "kind": "clack",
+   "t": 13.71
+  },
+  {
+   "kind": "blip",
+   "t": 15.17
+  },
+  {
+   "kind": "ding",
+   "t": 16.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.702
+  },
+  {
+   "kind": "pull",
+   "t": 18.21,
+   "gain": -4
+  },
+  {
+   "kind": "thunk",
+   "t": 18.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.81
+  },
+  {
+   "kind": "clack",
+   "t": 20.58
+  },
+  {
+   "kind": "blip",
+   "t": 21.71
+  },
+  {
+   "kind": "ding",
+   "t": 22.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.67
+  },
+  {
+   "kind": "ding",
+   "t": 23.74,
+   "gain": -3
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.06,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 24.36
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.39
+  },
+  {
+   "kind": "glue",
+   "t": 25.66
+  },
+  {
+   "kind": "stamp",
+   "t": 27.91
+  },
+  {
+   "kind": "blip",
+   "t": 29.11
+  },
+  {
+   "kind": "stamp",
+   "t": 25.31
+  },
+  {
+   "kind": "blip",
+   "t": 31.11
+  },
+  {
+   "kind": "nail",
+   "t": 32.49
+  },
+  {
+   "kind": "pull",
+   "t": 33.49
+  },
+  {
+   "kind": "ding",
+   "t": 34.11,
+   "gain": -3
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.57
+  },
+  {
+   "kind": "rattle",
+   "t": 35.87
+  },
+  {
+   "kind": "ding",
+   "t": 37.77
+  },
+  {
+   "kind": "rattle",
+   "t": 39.22,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.97
+  },
+  {
+   "kind": "endhit",
+   "t": 38.32
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.364,
+  "finaleAt": 38.32
+ },
+ "captions": [
+  {
+   "s": 0.29,
+   "e": 0.87,
+   "text": "Wiggle the tip"
+  },
+  {
+   "s": 0.87,
+   "e": 1.41,
+   "text": "of your tape"
+  },
+  {
+   "s": 1.41,
+   "e": 2.31,
+   "text": "measure."
+  },
+  {
+   "s": 2.53,
+   "e": 3.464,
+   "text": "It's loose."
+  },
+  {
+   "s": 3.464,
+   "e": 4.45,
+   "text": "It looks broken."
+  },
+  {
+   "s": 4.87,
+   "e": 5.698,
+   "text": "It's not."
+  },
+  {
+   "s": 5.698,
+   "e": 6.41,
+   "text": "The tip is"
+  },
+  {
+   "s": 6.41,
+   "e": 6.87,
+   "text": "built to"
+  },
+  {
+   "s": 6.87,
+   "e": 7.75,
+   "text": "slide, by"
+  },
+  {
+   "s": 7.75,
+   "e": 8.67,
+   "text": "exactly its"
+  },
+  {
+   "s": 8.67,
+   "e": 9.87,
+   "text": "own thickness."
+  },
+  {
+   "s": 9.87,
+   "e": 11.037,
+   "text": "Here's why."
+  },
+  {
+   "s": 11.037,
+   "e": 11.49,
+   "text": "Hook it over"
+  },
+  {
+   "s": 11.49,
+   "e": 12.23,
+   "text": "a board and"
+  },
+  {
+   "s": 12.23,
+   "e": 13.002,
+   "text": "pull."
+  },
+  {
+   "s": 13.002,
+   "e": 13.63,
+   "text": "The tip slides"
+  },
+  {
+   "s": 13.63,
+   "e": 14.66,
+   "text": "out."
+  },
+  {
+   "s": 15.07,
+   "e": 15.49,
+   "text": "Now zero"
+  },
+  {
+   "s": 15.49,
+   "e": 16.23,
+   "text": "starts at the"
+  },
+  {
+   "s": 16.23,
+   "e": 17.01,
+   "text": "inside of the"
+  },
+  {
+   "s": 17.01,
+   "e": 18.11,
+   "text": "hook."
+  },
+  {
+   "s": 18.11,
+   "e": 18.85,
+   "text": "Next, push it"
+  },
+  {
+   "s": 18.85,
+   "e": 19.27,
+   "text": "against a"
+  },
+  {
+   "s": 19.27,
+   "e": 19.97,
+   "text": "wall."
+  },
+  {
+   "s": 19.97,
+   "e": 20.61,
+   "text": "The tip slides"
+  },
+  {
+   "s": 20.61,
+   "e": 21.59,
+   "text": "in."
+  },
+  {
+   "s": 21.59,
+   "e": 22.01,
+   "text": "Now zero"
+  },
+  {
+   "s": 22.01,
+   "e": 22.71,
+   "text": "starts at the"
+  },
+  {
+   "s": 22.71,
+   "e": 23.69,
+   "text": "outside."
+  },
+  {
+   "s": 23.69,
+   "e": 24.21,
+   "text": "Both answers"
+  },
+  {
+   "s": 24.21,
+   "e": 24.73,
+   "text": "come out"
+  },
+  {
+   "s": 24.73,
+   "e": 25.48,
+   "text": "right."
+  },
+  {
+   "s": 25.61,
+   "e": 26.56,
+   "text": "Glue it still,"
+  },
+  {
+   "s": 26.675,
+   "e": 27.21,
+   "text": "and one would"
+  },
+  {
+   "s": 27.21,
+   "e": 27.91,
+   "text": "always be"
+  },
+  {
+   "s": 27.91,
+   "e": 28.81,
+   "text": "wrong, by"
+  },
+  {
+   "s": 28.81,
+   "e": 29.87,
+   "text": "about a sixteenth of"
+  },
+  {
+   "s": 29.87,
+   "e": 30.84,
+   "text": "an inch."
+  },
+  {
+   "s": 30.87,
+   "e": 32.29,
+   "text": "And that little slot?"
+  },
+  {
+   "s": 32.29,
+   "e": 32.87,
+   "text": "It grabs a"
+  },
+  {
+   "s": 32.87,
+   "e": 33.71,
+   "text": "nail, so you"
+  },
+  {
+   "s": 33.71,
+   "e": 34.11,
+   "text": "can measure"
+  },
+  {
+   "s": 34.11,
+   "e": 35.11,
+   "text": "alone."
+  },
+  {
+   "s": 35.17,
+   "e": 35.87,
+   "text": "So don't fix"
+  },
+  {
+   "s": 35.87,
+   "e": 36.73,
+   "text": "the wiggle."
+  },
+  {
+   "s": 36.73,
+   "e": 37.45,
+   "text": "The wiggle"
+  },
+  {
+   "s": 37.45,
+   "e": 37.77,
+   "text": "keeps it"
+  },
+  {
+   "s": 37.77,
+   "e": 38.77,
+   "text": "honest."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.364,
+   3.764
+  ],
+  [
+   5.598000000000001,
+   5.998000000000001
+  ],
+  [
+   9.77,
+   10.17
+  ],
+  [
+   12.902000000000001,
+   13.302000000000001
+  ],
+  [
+   18.009999999999998,
+   18.409999999999997
+  ],
+  [
+   19.869999999999997,
+   20.269999999999996
+  ],
+  [
+   23.59,
+   23.99
+  ],
+  [
+   25.509999999999998,
+   25.909999999999997
+  ],
+  [
+   30.77,
+   31.169999999999998
+  ],
+  [
+   35.07,
+   35.47
+  ]
+ ]
+}

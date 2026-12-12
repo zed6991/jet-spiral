@@ -1,0 +1,35 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 24s in ComfyUI
+Narrator_s601.wav: 42.16s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 601)
+  seed 601: score 84.5 (words 100.0%, long pauses 5, 42.2s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s602.wav: 40.32s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 602)
+  seed 602: score 94.5 (words 98.5%, long pauses 1, 40.3s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s603.wav: 35.92s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 603)
+  seed 603: score 100.0 (words 100.0%, long pauses 0, 35.9s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s604.wav: 34.96s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 604)
+  seed 604: score 99.5 (words 99.5%, long pauses 0, 35.0s)
+best take: seed 604 (score 100.0) -> Narrator.wav
+   voice done in 99s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+34.96s -> 32.60s -> 32.57s (12 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+Align:   0%|          | 0/32.57 [00:00<?, ?sec/s]Align:  68%|██████▊   | 22.2/32.57 [00:00<00:00, 24.10sec/s]Align: 100%|█████████▉| 32.54/32.57 [00:01<00:00, 28.42sec/s]Align: 100%|██████████| 32.57/32.57 [00:01<00:00, 27.44sec/s]
+Adjustment:   0%|          | 0/32.54 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 32.54/32.54 [00:00<00:00, 34249.10sec/s]
+100 words, narration ends 32.18s (11 zero-length words snapped to pauses)
+   align done in 3s
+all done in 102s

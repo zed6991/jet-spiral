@@ -1,0 +1,441 @@
+{
+ "duration": 31.06,
+ "endHit": 29.26,
+ "drop": 9.91,
+ "events": [
+  {
+   "kind": "wind",
+   "t": 0,
+   "gain": -18
+  },
+  {
+   "kind": "boing",
+   "t": 0.42,
+   "gain": -10
+  },
+  {
+   "kind": "whooshDown",
+   "t": 1.13
+  },
+  {
+   "kind": "pin",
+   "t": 1.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 1.94
+  },
+  {
+   "kind": "rumble",
+   "t": 2.09,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 3.1,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.64
+  },
+  {
+   "kind": "lavaS",
+   "t": 3.89,
+   "gain": -12
+  },
+  {
+   "kind": "switch",
+   "t": 4.63,
+   "gain": -8
+  },
+  {
+   "kind": "whooshDown",
+   "t": 5.492
+  },
+  {
+   "kind": "windLoop",
+   "t": 7.59,
+   "gain": -10
+  },
+  {
+   "kind": "bulletS",
+   "t": 8.87,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 9.31,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "kind": "boom",
+   "t": 10.81,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 11.05,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.5
+  },
+  {
+   "kind": "flipS",
+   "t": 13.49,
+   "gain": -8
+  },
+  {
+   "kind": "whooshDown",
+   "t": 16.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.808
+  },
+  {
+   "kind": "waves",
+   "t": 16.958,
+   "gain": -16
+  },
+  {
+   "kind": "pop",
+   "t": 17.45,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 18.43,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 20.562
+  },
+  {
+   "kind": "whooshDown",
+   "t": 21.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.954
+  },
+  {
+   "kind": "riser",
+   "t": 22.804,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "kind": "stamp",
+   "t": 23.64,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 26.03
+  },
+  {
+   "kind": "pin",
+   "t": 26.63
+  },
+  {
+   "kind": "stamp",
+   "t": 27.35,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.1
+  },
+  {
+   "kind": "stamp",
+   "t": 28.6,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 29.26
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   2.19,
+   17.058
+  ]
+ ],
+ "board": {
+  "start": 2.09,
+  "finaleAt": 29.26
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.73,
+   "text": "If you jumped"
+  },
+  {
+   "s": 0.73,
+   "e": 1.23,
+   "text": "into a hole"
+  },
+  {
+   "s": 1.23,
+   "e": 1.61,
+   "text": "through the"
+  },
+  {
+   "s": 1.61,
+   "e": 2.25,
+   "text": "Earth, you'd"
+  },
+  {
+   "s": 2.25,
+   "e": 2.61,
+   "text": "fall for"
+  },
+  {
+   "s": 2.61,
+   "e": 3.15,
+   "text": "forty-two"
+  },
+  {
+   "s": 3.15,
+   "e": 3.89,
+   "text": "minutes."
+  },
+  {
+   "s": 3.89,
+   "e": 4.33,
+   "text": "Ignore the"
+  },
+  {
+   "s": 4.33,
+   "e": 4.95,
+   "text": "lava for a"
+  },
+  {
+   "s": 4.95,
+   "e": 5.692,
+   "text": "second."
+  },
+  {
+   "s": 5.692,
+   "e": 6.29,
+   "text": "Gravity pulls"
+  },
+  {
+   "s": 6.29,
+   "e": 6.89,
+   "text": "you toward the"
+  },
+  {
+   "s": 6.89,
+   "e": 7.89,
+   "text": "center, so you"
+  },
+  {
+   "s": 7.89,
+   "e": 8.87,
+   "text": "speed up."
+  },
+  {
+   "s": 8.87,
+   "e": 9.33,
+   "text": "Faster than a"
+  },
+  {
+   "s": 9.33,
+   "e": 9.91,
+   "text": "bullet."
+  },
+  {
+   "s": 9.91,
+   "e": 10.25,
+   "text": "You rocket"
+  },
+  {
+   "s": 10.25,
+   "e": 10.71,
+   "text": "through the"
+  },
+  {
+   "s": 10.71,
+   "e": 11.05,
+   "text": "middle at"
+  },
+  {
+   "s": 11.05,
+   "e": 11.23,
+   "text": "eight"
+  },
+  {
+   "s": 11.23,
+   "e": 11.89,
+   "text": "kilometres a"
+  },
+  {
+   "s": 11.89,
+   "e": 12.75,
+   "text": "second."
+  },
+  {
+   "s": 12.75,
+   "e": 13.49,
+   "text": "Then gravity"
+  },
+  {
+   "s": 13.49,
+   "e": 14.54,
+   "text": "flips."
+  },
+  {
+   "s": 14.55,
+   "e": 14.99,
+   "text": "Now it pulls"
+  },
+  {
+   "s": 14.99,
+   "e": 16,
+   "text": "you back,"
+  },
+  {
+   "s": 16.01,
+   "e": 16.37,
+   "text": "slowing you"
+  },
+  {
+   "s": 16.37,
+   "e": 17.058,
+   "text": "down..."
+  },
+  {
+   "s": 17.058,
+   "e": 17.55,
+   "text": "until you pop"
+  },
+  {
+   "s": 17.55,
+   "e": 18.09,
+   "text": "out the other"
+  },
+  {
+   "s": 18.09,
+   "e": 19.53,
+   "text": "side and stop."
+  },
+  {
+   "s": 19.53,
+   "e": 19.89,
+   "text": "Right at the"
+  },
+  {
+   "s": 19.89,
+   "e": 20.562,
+   "text": "edge."
+  },
+  {
+   "s": 20.562,
+   "e": 21.477,
+   "text": "Grab on,"
+  },
+  {
+   "s": 21.477,
+   "e": 21.89,
+   "text": "or you fall"
+  },
+  {
+   "s": 21.89,
+   "e": 22.53,
+   "text": "all the way"
+  },
+  {
+   "s": 22.53,
+   "e": 23.204,
+   "text": "back."
+  },
+  {
+   "s": 23.204,
+   "e": 23.69,
+   "text": "And here's the"
+  },
+  {
+   "s": 23.69,
+   "e": 24.631,
+   "text": "weird part."
+  },
+  {
+   "s": 24.631,
+   "e": 25.07,
+   "text": "Any straight"
+  },
+  {
+   "s": 25.07,
+   "e": 26.03,
+   "text": "tunnel, even"
+  },
+  {
+   "s": 26.03,
+   "e": 26.63,
+   "text": "London to"
+  },
+  {
+   "s": 26.63,
+   "e": 27.45,
+   "text": "Paris, takes"
+  },
+  {
+   "s": 27.45,
+   "e": 27.95,
+   "text": "the same"
+  },
+  {
+   "s": 27.95,
+   "e": 28.65,
+   "text": "forty-two"
+  },
+  {
+   "s": 28.65,
+   "e": 29.71,
+   "text": "minutes."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.09,
+   2.4899999999999998
+  ],
+  [
+   3.79,
+   4.19
+  ],
+  [
+   5.5920000000000005,
+   5.992000000000001
+  ],
+  [
+   12.65,
+   13.05
+  ],
+  [
+   16.958,
+   17.357999999999997
+  ],
+  [
+   23.104,
+   23.503999999999998
+  ],
+  [
+   27.25,
+   27.65
+  ]
+ ]
+}

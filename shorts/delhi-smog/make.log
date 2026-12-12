@@ -1,0 +1,70 @@
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/delhi-smog score
+  ACE-Step 1.5: 34s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 7411)
+   music done in 34s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/delhi-smog
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+30 events, duration 35.57s, end hit 33.77s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/delhi-smog/audio/events.json
+   events done in 2s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/delhi-smog
+  Stable Audio 3: blip: 8s in ComfyUI
+  Stable Audio 3: car: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: fire: 4s in ComfyUI
+  Stable Audio 3: firework: 4s in ComfyUI
+  Stable Audio 3: paper: 28s in ComfyUI
+  Stable Audio 3: riser: 26s in ComfyUI
+  Stable Audio 3: stamp: 24s in ComfyUI
+  Stable Audio 3: whoosh: 24s in ComfyUI
+  Stable Audio 3: wind: 26s in ComfyUI
+AI sfx pack: 31 files in /Users/zaeed/one-shot-video-local/shorts/delhi-smog/audio/sfx
+   sfx done in 158s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/delhi-smog
+music: drops [35.48, 40.95]; track starts at 0.00s; jumps to 40.95s on the final hit
+narration over bed: min 6.5 dB, median 23.2 dB
+30 sound events; measured -13.27 LUFS -> /Users/zaeed/one-shot-video-local/shorts/delhi-smog/audio/mix.wav
+   mix done in 6s
+== check
+FAIL  word 'the' at 18.21s has a 0.06s timing: the aligner guessed, so cues near it may drift
+info  loudness -13.9 LUFS, true peak -1.6 dBFS
+1 failure(s), 0 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/delhi-smog 1080 /Users/zaeed/one-shot-video-local/shorts/delhi-smog/out/delhi-smog.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1067  142s  eta 2376s
+frame 120/1067  273s  eta 2156s
+TargetCloseError: Protocol error (Runtime.callFunctionOn): Target closed
+    at CallbackRegistry.clear (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/common/CallbackRegistry.js:88:36)
+    at CdpCDPSession.onClosed (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/CdpSession.js:121:25)
+    at #onClose (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/Connection.js:217:21)
+    at WebSocket.<anonymous> (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/node/NodeWebSocketTransport.js:54:30)
+    at callListener (/Users/zaeed/one-shot-video/node_modules/ws/lib/event-target.js:290:14)
+    at WebSocket.onClose (/Users/zaeed/one-shot-video/node_modules/ws/lib/event-target.js:220:9)
+    at WebSocket.emit (node:events:514:28)
+    at WebSocket.emitClose (/Users/zaeed/one-shot-video/node_modules/ws/lib/websocket.js:279:10)
+    at Socket.socketOnClose (/Users/zaeed/one-shot-video/node_modules/ws/lib/websocket.js:1360:15)
+    at Socket.emit (node:events:514:28) {
+  cause: ProtocolError
+      at <instance_members_initializer> (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/common/CallbackRegistry.js:108:14)
+      at new Callback (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/common/CallbackRegistry.js:112:16)
+      at CallbackRegistry.create (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/common/CallbackRegistry.js:27:26)
+      at Connection._rawSend (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/Connection.js:125:26)
+      at CdpCDPSession.send (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/CdpSession.js:72:14)
+      at #evaluate (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:374:50)
+      at ExecutionContext.evaluate (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:288:36)
+      at IsolatedWorld.evaluate (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:104:30)
+      at CdpFrame.evaluate (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:43)
+      at CdpFrame.<anonymous> (file:///Users/zaeed/one-shot-video/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)
+}

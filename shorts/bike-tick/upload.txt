@@ -1,0 +1,13 @@
+Title: Why Does Your Bike Tick When You Stop Pedalling? 🚲 #shorts
+Category: 27
+
+Description:
+Inside the back wheel's hub is a ring with slanted teeth, and inside that ring are small hinged hooks called pawls, each pushed outward by a tiny spring. The pawls sit on the part your pedals turn. When you pedal, they catch against the steep side of the teeth, so the wheel has to turn with you. When you stop pedalling, the wheel keeps rolling but the pawls stay still: the gentle slopes of the teeth slide over them and push them down, and the springs snap them back up into the next gap. Every snap is a tick, so the faster the wheel turns, the faster it ticks. This one-way clutch is called a freewheel (or freehub); William Van Anden patented one for velocipedes in 1869.
+
+Rendered entirely in code (a physically based raymarcher with a hand-made cardboard look, no AI video). AI-generated narration. The cardboard model is simplified for clarity (real hubs vary in the number of pawls and teeth).
+#bike #cycling #howitworks #engineering #shorts
+
+Sources (checked 9 Nov 2026):
+- Wikipedia, Freewheel: https://en.wikipedia.org/wiki/Freewheel
+- Wikipedia, Ratchet (device): https://en.wikipedia.org/wiki/Ratchet_(device)
+- Sheldon Brown's Bicycle Glossary, Freehub / Freewheel: https://www.sheldonbrown.com/gloss_e-f.html

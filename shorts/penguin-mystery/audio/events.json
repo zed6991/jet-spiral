@@ -1,0 +1,354 @@
+{
+ "duration": 33.94,
+ "endHit": 32.14,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 3.61
+  },
+  {
+   "kind": "stamp",
+   "t": 4.21
+  },
+  {
+   "kind": "stamp",
+   "t": 6.83
+  },
+  {
+   "kind": "whooshDown",
+   "t": 8.53
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.786
+  },
+  {
+   "kind": "stamp",
+   "t": 10.97
+  },
+  {
+   "kind": "blip",
+   "t": 12.45
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.91
+  },
+  {
+   "kind": "buzz",
+   "t": 15.13
+  },
+  {
+   "kind": "blip",
+   "t": 16.65
+  },
+  {
+   "kind": "stamp",
+   "t": 18.19
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.97
+  },
+  {
+   "kind": "riser",
+   "t": 22.91
+  },
+  {
+   "kind": "ding",
+   "t": 23.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.13
+  },
+  {
+   "kind": "stamp",
+   "t": 25.73
+  },
+  {
+   "kind": "stamp",
+   "t": 27.87
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.53
+  },
+  {
+   "kind": "stamp",
+   "t": 30.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.06
+  },
+  {
+   "kind": "endhit",
+   "t": 32.14
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.886,
+  "finaleAt": 32.14
+ },
+ "captions": [
+  {
+   "s": 0.2,
+   "e": 0.63,
+   "text": "Scientists"
+  },
+  {
+   "s": 0.63,
+   "e": 1.15,
+   "text": "sailed to"
+  },
+  {
+   "s": 1.15,
+   "e": 1.95,
+   "text": "Antarctica to"
+  },
+  {
+   "s": 1.95,
+   "e": 2.31,
+   "text": "check on"
+  },
+  {
+   "s": 2.31,
+   "e": 2.8600000000000003,
+   "text": "penguins."
+  },
+  {
+   "s": 3.216,
+   "e": 3.45,
+   "text": "What they"
+  },
+  {
+   "s": 3.45,
+   "e": 4.21,
+   "text": "found was a"
+  },
+  {
+   "s": 4.21,
+   "e": 4.986,
+   "text": "mystery."
+  },
+  {
+   "s": 4.986,
+   "e": 5.63,
+   "text": "On one stretch"
+  },
+  {
+   "s": 5.63,
+   "e": 6.462,
+   "text": "of beach,"
+  },
+  {
+   "s": 6.462,
+   "e": 7.13,
+   "text": "more than five"
+  },
+  {
+   "s": 7.13,
+   "e": 7.85,
+   "text": "hundred dead"
+  },
+  {
+   "s": 7.85,
+   "e": 8.68,
+   "text": "penguins,"
+  },
+  {
+   "s": 8.73,
+   "e": 9.19,
+   "text": "hidden under"
+  },
+  {
+   "s": 9.19,
+   "e": 9.92,
+   "text": "the snow."
+  },
+  {
+   "s": 10.11,
+   "e": 10.49,
+   "text": "Everyone"
+  },
+  {
+   "s": 10.49,
+   "e": 11.43,
+   "text": "suspected bird"
+  },
+  {
+   "s": 11.43,
+   "e": 12.17,
+   "text": "flu."
+  },
+  {
+   "s": 12.17,
+   "e": 12.69,
+   "text": "It had just"
+  },
+  {
+   "s": 12.69,
+   "e": 13.27,
+   "text": "arrived in"
+  },
+  {
+   "s": 13.27,
+   "e": 14.17,
+   "text": "Antarctica."
+  },
+  {
+   "s": 14.17,
+   "e": 15.01,
+   "text": "But the tests"
+  },
+  {
+   "s": 15.01,
+   "e": 15.68,
+   "text": "were weird."
+  },
+  {
+   "s": 15.89,
+   "e": 16.33,
+   "text": "There was only"
+  },
+  {
+   "s": 16.33,
+   "e": 17.15,
+   "text": "a tiny bit"
+  },
+  {
+   "s": 17.15,
+   "e": 18.14,
+   "text": "of virus."
+  },
+  {
+   "s": 18.19,
+   "e": 18.77,
+   "text": "Not enough to"
+  },
+  {
+   "s": 18.77,
+   "e": 19.39,
+   "text": "kill this many"
+  },
+  {
+   "s": 19.39,
+   "e": 20.24,
+   "text": "birds."
+  },
+  {
+   "s": 20.33,
+   "e": 20.77,
+   "text": "So scientists"
+  },
+  {
+   "s": 20.77,
+   "e": 22.19,
+   "text": "looked closer,"
+  },
+  {
+   "s": 22.19,
+   "e": 22.45,
+   "text": "under a"
+  },
+  {
+   "s": 22.45,
+   "e": 23.06,
+   "text": "microscope."
+  },
+  {
+   "s": 23.33,
+   "e": 23.81,
+   "text": "And there it"
+  },
+  {
+   "s": 23.81,
+   "e": 24.56,
+   "text": "was."
+  },
+  {
+   "s": 24.59,
+   "e": 25.56,
+   "text": "Not a virus."
+  },
+  {
+   "s": 25.73,
+   "e": 26.71,
+   "text": "Bacteria."
+  },
+  {
+   "s": 26.71,
+   "e": 27.71,
+   "text": "A bird disease"
+  },
+  {
+   "s": 27.71,
+   "e": 28.45,
+   "text": "called avian"
+  },
+  {
+   "s": 28.45,
+   "e": 29.26,
+   "text": "cholera."
+  },
+  {
+   "s": 29.26,
+   "e": 30.01,
+   "text": "And nobody had"
+  },
+  {
+   "s": 30.01,
+   "e": 30.61,
+   "text": "checked for it"
+  },
+  {
+   "s": 30.61,
+   "e": 30.97,
+   "text": "there in"
+  },
+  {
+   "s": 30.97,
+   "e": 31.49,
+   "text": "twenty five"
+  },
+  {
+   "s": 31.49,
+   "e": 32.59,
+   "text": "years."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.886,
+   5.2860000000000005
+  ],
+  [
+   10.01,
+   10.41
+  ],
+  [
+   14.07,
+   14.47
+  ],
+  [
+   20.229999999999997,
+   20.629999999999995
+  ],
+  [
+   25.63,
+   26.029999999999998
+  ],
+  [
+   29.16,
+   29.56
+  ]
+ ]
+}

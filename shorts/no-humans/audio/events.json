@@ -1,0 +1,385 @@
+{
+ "duration": 43.04,
+ "endHit": 41.04,
+ "drop": 23.169,
+ "events": [
+  {
+   "kind": "trans",
+   "t": 2
+  },
+  {
+   "kind": "powerdown",
+   "t": 4.65
+  },
+  {
+   "kind": "trans",
+   "t": 5.88
+  },
+  {
+   "kind": "drip",
+   "t": 6.63
+  },
+  {
+   "kind": "flood",
+   "t": 8.21
+  },
+  {
+   "kind": "trans",
+   "t": 10.66
+  },
+  {
+   "kind": "trans",
+   "t": 14.28
+  },
+  {
+   "kind": "trans",
+   "t": 19.24
+  },
+  {
+   "kind": "collapse",
+   "t": 21.75
+  },
+  {
+   "kind": "trans",
+   "t": 22.719
+  },
+  {
+   "kind": "trans",
+   "t": 24.433
+  },
+  {
+   "kind": "trans",
+   "t": 28.2
+  },
+  {
+   "kind": "boom",
+   "t": 28.65
+  },
+  {
+   "kind": "trans",
+   "t": 32.3
+  },
+  {
+   "kind": "trans",
+   "t": 35.36
+  },
+  {
+   "kind": "endhit",
+   "t": 41.04
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 2.35,
+  "finaleAt": 41.04
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.71,
+   "text": "What if every"
+  },
+  {
+   "s": 0.71,
+   "e": 1.43,
+   "text": "human vanished"
+  },
+  {
+   "s": 1.43,
+   "e": 2.45,
+   "text": "tomorrow?"
+  },
+  {
+   "s": 2.45,
+   "e": 3.41,
+   "text": "Within hours,"
+  },
+  {
+   "s": 3.41,
+   "e": 3.83,
+   "text": "with no one"
+  },
+  {
+   "s": 3.83,
+   "e": 4.33,
+   "text": "running the power"
+  },
+  {
+   "s": 4.33,
+   "e": 5.01,
+   "text": "stations, the"
+  },
+  {
+   "s": 5.01,
+   "e": 5.69,
+   "text": "lights start going"
+  },
+  {
+   "s": 5.69,
+   "e": 6.33,
+   "text": "out."
+  },
+  {
+   "s": 6.33,
+   "e": 6.95,
+   "text": "Within two days,"
+  },
+  {
+   "s": 6.95,
+   "e": 7.91,
+   "text": "New York's subway"
+  },
+  {
+   "s": 7.91,
+   "e": 9.11,
+   "text": "tunnels flood,"
+  },
+  {
+   "s": 9.11,
+   "e": 9.73,
+   "text": "because no one"
+  },
+  {
+   "s": 9.73,
+   "e": 10.21,
+   "text": "is running the"
+  },
+  {
+   "s": 10.21,
+   "e": 11.11,
+   "text": "pumps."
+  },
+  {
+   "s": 11.11,
+   "e": 11.57,
+   "text": "Within a few"
+  },
+  {
+   "s": 11.57,
+   "e": 12.35,
+   "text": "years, nature"
+  },
+  {
+   "s": 12.35,
+   "e": 13.11,
+   "text": "moves in."
+  },
+  {
+   "s": 13.11,
+   "e": 13.73,
+   "text": "We've already seen"
+  },
+  {
+   "s": 13.73,
+   "e": 14.399999999999999,
+   "text": "it happen."
+  },
+  {
+   "s": 14.73,
+   "e": 15.81,
+   "text": "Around Chernobyl,"
+  },
+  {
+   "s": 15.81,
+   "e": 16.97,
+   "text": "wolves, boar and"
+  },
+  {
+   "s": 16.97,
+   "e": 17.89,
+   "text": "wild horses now"
+  },
+  {
+   "s": 17.89,
+   "e": 18.55,
+   "text": "roam the empty"
+  },
+  {
+   "s": 18.55,
+   "e": 19.46,
+   "text": "towns."
+  },
+  {
+   "s": 19.69,
+   "e": 20.15,
+   "text": "After a century"
+  },
+  {
+   "s": 20.15,
+   "e": 20.98,
+   "text": "or two,"
+  },
+  {
+   "s": 21.01,
+   "e": 21.75,
+   "text": "many steel bridges"
+  },
+  {
+   "s": 21.75,
+   "e": 23.169,
+   "text": "rust and fall."
+  },
+  {
+   "s": 23.169,
+   "e": 23.87,
+   "text": "Cities become"
+  },
+  {
+   "s": 23.87,
+   "e": 24.68,
+   "text": "forests."
+  },
+  {
+   "s": 24.883,
+   "e": 25.29,
+   "text": "In a few"
+  },
+  {
+   "s": 25.29,
+   "e": 26.29,
+   "text": "thousand years,"
+  },
+  {
+   "s": 26.53,
+   "e": 27.39,
+   "text": "most buildings are"
+  },
+  {
+   "s": 27.39,
+   "e": 28.56,
+   "text": "mounds of rubble."
+  },
+  {
+   "s": 28.65,
+   "e": 29.31,
+   "text": "So what lasts"
+  },
+  {
+   "s": 29.31,
+   "e": 30.12,
+   "text": "the longest?"
+  },
+  {
+   "s": 30.15,
+   "e": 31.12,
+   "text": "Our plastic."
+  },
+  {
+   "s": 31.35,
+   "e": 32.75,
+   "text": "Bronze statues."
+  },
+  {
+   "s": 32.75,
+   "e": 33.25,
+   "text": "Mount Rushmore"
+  },
+  {
+   "s": 33.25,
+   "e": 34.11,
+   "text": "could stand for"
+  },
+  {
+   "s": 34.11,
+   "e": 34.59,
+   "text": "hundreds of"
+  },
+  {
+   "s": 34.59,
+   "e": 35.01,
+   "text": "thousands of"
+  },
+  {
+   "s": 35.01,
+   "e": 35.74,
+   "text": "years."
+  },
+  {
+   "s": 35.81,
+   "e": 36.09,
+   "text": "And on the"
+  },
+  {
+   "s": 36.09,
+   "e": 37.17,
+   "text": "Moon, with no"
+  },
+  {
+   "s": 37.17,
+   "e": 37.87,
+   "text": "wind to wipe"
+  },
+  {
+   "s": 37.87,
+   "e": 38.800000000000004,
+   "text": "them away..."
+  },
+  {
+   "s": 38.83,
+   "e": 39.15,
+   "text": "our footprints"
+  },
+  {
+   "s": 39.15,
+   "e": 40.39,
+   "text": "could last for"
+  },
+  {
+   "s": 40.39,
+   "e": 41.49,
+   "text": "millions."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.35,
+   2.75
+  ],
+  [
+   6.23,
+   6.630000000000001
+  ],
+  [
+   11.01,
+   11.41
+  ],
+  [
+   14.63,
+   15.030000000000001
+  ],
+  [
+   19.59,
+   19.99
+  ],
+  [
+   23.069,
+   23.468999999999998
+  ],
+  [
+   24.782999999999998,
+   25.182999999999996
+  ],
+  [
+   28.549999999999997,
+   28.949999999999996
+  ],
+  [
+   32.65,
+   33.05
+  ],
+  [
+   35.71,
+   36.11
+  ]
+ ]
+}

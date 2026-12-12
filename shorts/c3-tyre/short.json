@@ -1,0 +1,74 @@
+{
+ "title": "c3-tyre",
+ "style": "cinema3d",
+ "voice": "Fenrir",
+ "tempo": 1.06,
+ "direction": "Narrate like a viral 3D-animation fact channel on YouTube Shorts: deep, intriguing, confident and fast, as if revealing a secret. Punchy emphasis on key words, crisp and clear. Only short beats at the ellipses.",
+ "kit": "tyre",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -15,
+  "drop": "On a dry",
+  "prompt": "Instrumental only, no vocals. About 30 seconds. Suspenseful cinematic underscore for a viral 3D animation fact short: low pulsing synth bass, ticking percussion, airy mysterious pads, a subtle riser and a deep hit around 3 seconds, then steady intrigue, 100 BPM, polished and modern. Variation: rain textures and a driving pulse."
+ },
+ "scenes": [
+  {
+   "type": "hero",
+   "at": "start"
+  },
+  {
+   "type": "dry",
+   "at": "On a dry",
+   "best": "grips best",
+   "slicks": "slicks"
+  },
+  {
+   "type": "smooth",
+   "at": "But add rain",
+   "film": "thin film",
+   "ride": "ride up"
+  },
+  {
+   "type": "aqua",
+   "at": "That's aquaplaning",
+   "grip": "touching"
+  },
+  {
+   "type": "grooves",
+   "at": "The grooves",
+   "chan": "drainage"
+  },
+  {
+   "type": "below",
+   "at": "As the tyre rolls",
+   "out": "squeeze",
+   "litres": "litres"
+  },
+  {
+   "type": "grip",
+   "at": "So the rubber"
+  },
+  {
+   "type": "worn",
+   "at": "And that's why",
+   "worn": "worn-out"
+  }
+ ],
+ "ambience": [
+  {
+   "name": "wind",
+   "to": "But add rain",
+   "db": -34
+  },
+  {
+   "name": "rain",
+   "from": "But add rain",
+   "db": -25
+  }
+ ],
+ "motionBlur": {
+  "samples": 6,
+  "shutter": 0.5
+ },
+ "tail": 2.0
+}

@@ -1,0 +1,571 @@
+{
+ "text": " Same mirror as Hubble... so why is NASA's new telescope such a big deal? Hubble sees the sky like you're looking through a straw. Roman sees a hundred times more sky in one shot. It's a window instead of a straw. Inside are eighteen sensors making three hundred million pixels... so it can survey the universe a thousand times faster. It launched a month ago, and it's parked a million miles from Earth, beaming home one point four terabytes every day. Its big mission? Dark energy... the mystery push that makes the universe expand faster and faster. The first pictures arrive in early twenty twenty-seven. Same mirror as Hubble... a whole new universe.",
+ "words": [
+  {
+   "word": "Same",
+   "start": 0.5,
+   "end": 0.64
+  },
+  {
+   "word": "mirror",
+   "start": 0.64,
+   "end": 0.96
+  },
+  {
+   "word": "as",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": "Hubble...",
+   "start": 1.2,
+   "end": 1.5
+  },
+  {
+   "word": "so",
+   "start": 1.96,
+   "end": 1.98
+  },
+  {
+   "word": "why",
+   "start": 1.98,
+   "end": 2.24
+  },
+  {
+   "word": "is",
+   "start": 2.24,
+   "end": 2.48
+  },
+  {
+   "word": "NASA's",
+   "start": 2.48,
+   "end": 2.9
+  },
+  {
+   "word": "new",
+   "start": 2.9,
+   "end": 3.12
+  },
+  {
+   "word": "telescope",
+   "start": 3.12,
+   "end": 3.5
+  },
+  {
+   "word": "such",
+   "start": 3.5,
+   "end": 3.94
+  },
+  {
+   "word": "a",
+   "start": 3.94,
+   "end": 4.08
+  },
+  {
+   "word": "big",
+   "start": 4.08,
+   "end": 4.18
+  },
+  {
+   "word": "deal?",
+   "start": 4.18,
+   "end": 4.5
+  },
+  {
+   "word": "Hubble",
+   "start": 5.1,
+   "end": 5.2
+  },
+  {
+   "word": "sees",
+   "start": 5.2,
+   "end": 5.48
+  },
+  {
+   "word": "the",
+   "start": 5.48,
+   "end": 5.66
+  },
+  {
+   "word": "sky",
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "word": "like",
+   "start": 5.86,
+   "end": 6.2
+  },
+  {
+   "word": "you're",
+   "start": 6.2,
+   "end": 6.38
+  },
+  {
+   "word": "looking",
+   "start": 6.38,
+   "end": 6.6
+  },
+  {
+   "word": "through",
+   "start": 6.6,
+   "end": 6.78
+  },
+  {
+   "word": "a",
+   "start": 6.78,
+   "end": 6.88
+  },
+  {
+   "word": "straw.",
+   "start": 6.88,
+   "end": 7.38
+  },
+  {
+   "word": "Roman",
+   "start": 7.82,
+   "end": 8.14
+  },
+  {
+   "word": "sees",
+   "start": 8.14,
+   "end": 8.4
+  },
+  {
+   "word": "a",
+   "start": 8.4,
+   "end": 8.6
+  },
+  {
+   "word": "hundred",
+   "start": 8.6,
+   "end": 8.84
+  },
+  {
+   "word": "times",
+   "start": 8.84,
+   "end": 9.16
+  },
+  {
+   "word": "more",
+   "start": 9.16,
+   "end": 9.5
+  },
+  {
+   "word": "sky",
+   "start": 9.5,
+   "end": 9.84
+  },
+  {
+   "word": "in",
+   "start": 9.84,
+   "end": 10.1
+  },
+  {
+   "word": "one",
+   "start": 10.1,
+   "end": 10.26
+  },
+  {
+   "word": "shot.",
+   "start": 10.26,
+   "end": 10.6
+  },
+  {
+   "word": "It's",
+   "start": 11.06,
+   "end": 11.08
+  },
+  {
+   "word": "a",
+   "start": 11.08,
+   "end": 11.2
+  },
+  {
+   "word": "window",
+   "start": 11.2,
+   "end": 11.44
+  },
+  {
+   "word": "instead",
+   "start": 11.44,
+   "end": 11.8
+  },
+  {
+   "word": "of",
+   "start": 11.8,
+   "end": 12.0
+  },
+  {
+   "word": "a",
+   "start": 12.0,
+   "end": 12.08
+  },
+  {
+   "word": "straw.",
+   "start": 12.08,
+   "end": 12.58
+  },
+  {
+   "word": "Inside",
+   "start": 13.1,
+   "end": 13.18
+  },
+  {
+   "word": "are",
+   "start": 13.18,
+   "end": 13.44
+  },
+  {
+   "word": "eighteen",
+   "start": 13.44,
+   "end": 13.7
+  },
+  {
+   "word": "sensors",
+   "start": 13.7,
+   "end": 14.36
+  },
+  {
+   "word": "making",
+   "start": 14.36,
+   "end": 14.7
+  },
+  {
+   "word": "three",
+   "start": 14.7,
+   "end": 15.08
+  },
+  {
+   "word": "hundred",
+   "start": 15.08,
+   "end": 15.6
+  },
+  {
+   "word": "million",
+   "start": 15.6,
+   "end": 15.96
+  },
+  {
+   "word": "pixels...",
+   "start": 15.96,
+   "end": 16.36
+  },
+  {
+   "word": "so",
+   "start": 16.92,
+   "end": 17.02
+  },
+  {
+   "word": "it",
+   "start": 17.02,
+   "end": 17.1
+  },
+  {
+   "word": "can",
+   "start": 17.1,
+   "end": 17.18
+  },
+  {
+   "word": "survey",
+   "start": 17.18,
+   "end": 17.44
+  },
+  {
+   "word": "the",
+   "start": 17.44,
+   "end": 17.6
+  },
+  {
+   "word": "universe",
+   "start": 17.6,
+   "end": 17.94
+  },
+  {
+   "word": "a",
+   "start": 17.94,
+   "end": 18.2
+  },
+  {
+   "word": "thousand",
+   "start": 18.2,
+   "end": 18.5
+  },
+  {
+   "word": "times",
+   "start": 18.5,
+   "end": 18.92
+  },
+  {
+   "word": "faster.",
+   "start": 18.92,
+   "end": 19.57
+  },
+  {
+   "word": "It",
+   "start": 20.04,
+   "end": 20.06
+  },
+  {
+   "word": "launched",
+   "start": 20.06,
+   "end": 20.2
+  },
+  {
+   "word": "a",
+   "start": 20.2,
+   "end": 20.38
+  },
+  {
+   "word": "month",
+   "start": 20.38,
+   "end": 20.5
+  },
+  {
+   "word": "ago,",
+   "start": 20.5,
+   "end": 20.85
+  },
+  {
+   "word": "and",
+   "start": 21.1,
+   "end": 21.14
+  },
+  {
+   "word": "it's",
+   "start": 21.14,
+   "end": 21.24
+  },
+  {
+   "word": "parked",
+   "start": 21.24,
+   "end": 21.4
+  },
+  {
+   "word": "a",
+   "start": 21.4,
+   "end": 21.54
+  },
+  {
+   "word": "million",
+   "start": 21.54,
+   "end": 21.82
+  },
+  {
+   "word": "miles",
+   "start": 21.82,
+   "end": 22.16
+  },
+  {
+   "word": "from",
+   "start": 22.16,
+   "end": 22.42
+  },
+  {
+   "word": "Earth,",
+   "start": 22.42,
+   "end": 22.84
+  },
+  {
+   "word": "beaming",
+   "start": 22.84,
+   "end": 23.02
+  },
+  {
+   "word": "home",
+   "start": 23.02,
+   "end": 23.18
+  },
+  {
+   "word": "one",
+   "start": 23.18,
+   "end": 23.54
+  },
+  {
+   "word": "point",
+   "start": 23.54,
+   "end": 23.86
+  },
+  {
+   "word": "four",
+   "start": 24.0,
+   "end": 24.1
+  },
+  {
+   "word": "terabytes",
+   "start": 24.1,
+   "end": 24.62
+  },
+  {
+   "word": "every",
+   "start": 24.62,
+   "end": 25.06
+  },
+  {
+   "word": "day.",
+   "start": 25.06,
+   "end": 25.42
+  },
+  {
+   "word": "Its",
+   "start": 25.8,
+   "end": 25.8
+  },
+  {
+   "word": "big",
+   "start": 25.82,
+   "end": 25.92
+  },
+  {
+   "word": "mission?",
+   "start": 25.92,
+   "end": 26.17
+  },
+  {
+   "word": "Dark",
+   "start": 26.76,
+   "end": 26.86
+  },
+  {
+   "word": "energy...",
+   "start": 26.86,
+   "end": 27.24
+  },
+  {
+   "word": "the",
+   "start": 27.7,
+   "end": 27.74
+  },
+  {
+   "word": "mystery",
+   "start": 27.74,
+   "end": 28.04
+  },
+  {
+   "word": "push",
+   "start": 28.04,
+   "end": 28.4
+  },
+  {
+   "word": "that",
+   "start": 28.4,
+   "end": 28.6
+  },
+  {
+   "word": "makes",
+   "start": 28.6,
+   "end": 28.74
+  },
+  {
+   "word": "the",
+   "start": 28.74,
+   "end": 28.88
+  },
+  {
+   "word": "universe",
+   "start": 28.88,
+   "end": 29.1
+  },
+  {
+   "word": "expand",
+   "start": 29.1,
+   "end": 29.32
+  },
+  {
+   "word": "faster",
+   "start": 29.32,
+   "end": 30.1
+  },
+  {
+   "word": "and",
+   "start": 30.1,
+   "end": 30.32
+  },
+  {
+   "word": "faster.",
+   "start": 30.32,
+   "end": 30.66
+  },
+  {
+   "word": "The",
+   "start": 31.22,
+   "end": 31.22
+  },
+  {
+   "word": "first",
+   "start": 31.26,
+   "end": 31.36
+  },
+  {
+   "word": "pictures",
+   "start": 31.36,
+   "end": 31.58
+  },
+  {
+   "word": "arrive",
+   "start": 31.58,
+   "end": 31.88
+  },
+  {
+   "word": "in",
+   "start": 31.88,
+   "end": 32.06
+  },
+  {
+   "word": "early",
+   "start": 32.06,
+   "end": 32.26
+  },
+  {
+   "word": "twenty",
+   "start": 32.26,
+   "end": 32.62
+  },
+  {
+   "word": "twenty-seven.",
+   "start": 32.62,
+   "end": 33.17
+  },
+  {
+   "word": "Same",
+   "start": 33.86,
+   "end": 33.86
+  },
+  {
+   "word": "mirror",
+   "start": 33.86,
+   "end": 34.1
+  },
+  {
+   "word": "as",
+   "start": 34.1,
+   "end": 34.28
+  },
+  {
+   "word": "Hubble...",
+   "start": 34.28,
+   "end": 34.62
+  },
+  {
+   "word": "a",
+   "start": 34.82,
+   "end": 34.92
+  },
+  {
+   "word": "whole",
+   "start": 34.92,
+   "end": 35.1
+  },
+  {
+   "word": "new",
+   "start": 35.1,
+   "end": 35.36
+  },
+  {
+   "word": "universe.",
+   "start": 35.36,
+   "end": 35.96
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

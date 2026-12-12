@@ -1,0 +1,113 @@
+{
+ "tts": "clone",
+ "voice": "Narrator",
+ "tts_temperature": 0.75,
+ "tts_cfg": 0.32,
+ "tts_gap": 0.45,
+ "voice_fx": "natural",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "style": "real",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "tts_takes": 4,
+ "tts_window": [
+  30,
+  36
+ ],
+ "title": "You've Been Wishing on Dust ☄️",
+ "kit": "meteor",
+ "tts_seed": 3143,
+ "music": {
+  "engine": "ace",
+  "seed": 6211,
+  "file": "audio/music/score.mp3",
+  "seconds": 46,
+  "bpm": 96,
+  "key": "D minor",
+  "db": -16,
+  "prompt": "instrumental, cinematic space documentary, shimmering synth arpeggio, soft deep pulse, airy pads, sense of wonder, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "roar": "Distant low rumbling rushing roar of a fireball through air, one-shot",
+  "seep": "Soft hiss of air compressing, one-shot",
+  "sizzle": "Hot sizzling crackle of rock vaporising, short, one-shot",
+  "zip": "Faint quick sparkling whoosh of a shooting star, one-shot"
+ },
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "scale",
+   "at": "You were-0.05",
+   "tr": "flash",
+   "fill": 7.0,
+   "backdrop": [
+    0.3,
+    0.34,
+    0.42
+   ]
+  },
+  {
+   "type": "myth",
+   "at": "Most people-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "speed",
+   "at": "It hits-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "pile",
+   "at": "So fast-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "crush",
+   "at": "It gets-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "boil",
+   "at": "The dust boils-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "earth",
+   "at": "Every December-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "sky",
+   "at": "The Geminids-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "tip",
+   "at": "Look up-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "end",
+   "at": "Every streak-0.1",
+   "tr": "zoom"
+  }
+ ],
+ "voice_ref": "L3000",
+ "tts_exaggeration": 0.55,
+ "naturalPauses": true,
+ "maxGap": 0.32
+}

@@ -1,0 +1,186 @@
+{
+ "title": "Your Toilet Doesn't Push. It Sucks.",
+ "style": "collage",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 92,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "kit": "toilet",
+ "direction": "Fun, punchy storytelling for a scrolling audience. A playful reveal on 'It sucks it away', secretive on 'Hidden behind the bowl', building on 'climbs up and over the hump', a big release on 'falls down the other side', delighted on 'a giant slurp through a straw', proud on 'That's a siphon', comic on 'Gurgle', clever on 'It's a plug', then a cheeky finish on the last line.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "suck",
+   "at": "It sucks-0.12",
+   "tr": "cut"
+  },
+  {
+   "type": "pipe",
+   "at": "Hidden-0.1"
+  },
+  {
+   "type": "flush",
+   "at": "When you-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "siphon",
+   "at": "Now that-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "define",
+   "at": "That's a-0.1"
+  },
+  {
+   "type": "gurgle",
+   "at": "Then air-0.1"
+  },
+  {
+   "type": "plug",
+   "at": "The water left-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "end",
+   "at": "So every-0.1"
+  }
+ ],
+ "keywords": [
+  "push",
+  "sucks",
+  "hump",
+  "flush",
+  "tank",
+  "once",
+  "over",
+  "falls",
+  "pulls",
+  "slurp",
+  "straw",
+  "siphon",
+  "air",
+  "Gurgle",
+  "stops",
+  "plug",
+  "sewer",
+  "smell"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4505,
+  "file": "audio/music/score.mp3",
+  "drop": "falls down",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 108,
+  "key": "G major",
+  "prompt": "instrumental, goofy bubbly video game soundtrack, tuba bass, water drop plucks, bubbly synth blips, marimba, bouncy funky drums, silly and upbeat, no vocals",
+  "db": -15
+ },
+ "sfx": {
+  "whoosh": "Quick paper swish, a sheet of paper swiped fast through the air, one-shot",
+  "pin": "Bright cheerful bell ding, one-shot",
+  "stamp": "A heavy rubber stamp slammed hard onto paper on a wooden desk, one-shot thud",
+  "endhit": "Goofy cartoon bubbly bloop jingle ending, one-shot",
+  "handleS": [
+   "Toilet flush handle press, plastic lever click, one-shot",
+   0.4
+  ],
+  "flushS": [
+   "Toilet flushing, powerful water rush swirling down",
+   3.0
+  ],
+  "gurgleS": [
+   "Toilet gurgle, air bubbles glugging at the end of a flush",
+   1.2
+  ],
+  "quack": [
+   "Rubber duck squeak, single cute squeeze, one-shot",
+   0.4
+  ],
+  "splashS": [
+   "Water splash, object plopping into water, cartoon",
+   0.6
+  ],
+  "roar": [
+   "Rushing water roaring through a pipe, powerful suction",
+   3.0
+  ],
+  "slurpS": [
+   "Giant comedic slurp through a straw, long and loud",
+   1.0
+  ],
+  "refill": [
+   "Toilet tank refilling, water trickling and hissing, gentle",
+   2.5
+  ],
+  "stinkS": [
+   "Cartoon stinky gas hiss, comedic, short",
+   0.8
+  ],
+  "bonk": [
+   "Cartoon bonk, something bouncing off a wall, boing",
+   0.5
+  ],
+  "fallS": [
+   "Cartoon falling whistle descending, short",
+   0.6
+  ],
+  "pop": [
+   "Short cartoon pop, bubbly and bright, one-shot",
+   0.4
+  ],
+  "buzzer": [
+   "Wrong answer buzzer, game show, short",
+   0.6
+  ]
+ },
+ "cutouts": {
+  "toilet": {
+   "prompt": "a white porcelain toilet with the lid up, side view facing left",
+   "seed": 81
+  },
+  "duck": {
+   "prompt": "a classic yellow rubber duck, side view facing left",
+   "seed": 82
+  },
+  "straw": {
+   "prompt": "a bendy red and white striped drinking straw, vertical",
+   "seed": 83,
+   "w": 512,
+   "h": 1280
+  },
+  "camel": {
+   "prompt": "a camel with one big hump standing, side view facing left, full body",
+   "seed": 84
+  },
+  "lever": {
+   "prompt": "a chrome toilet flush handle lever",
+   "seed": 85
+  },
+  "shake": {
+   "prompt": "a tall glass of pink strawberry milkshake with a red and white striped straw",
+   "seed": 86,
+   "w": 768,
+   "h": 1152
+  },
+  "plug": {
+   "prompt": "a black rubber sink plug stopper with a metal ring",
+   "seed": 87
+  },
+  "peg": {
+   "prompt": "a wooden clothes peg clothespin",
+   "seed": 88
+  }
+ }
+}

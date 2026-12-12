@@ -1,0 +1,13 @@
+Title: How Does a Clicky Pen Know When to Stay Out? 🖊️ #shorts
+Category: 27
+
+Description:
+A spring inside a clicky pen is always pushing the ink cartridge back up. On top of the cartridge sits a small spinner (a rotating cam) with slanted teeth. The inside of the barrel has slanted teeth too, with gaps between them that alternate: short ones and long ones. Each click pushes the spinner down, and the slants twist it a little. When you let go, the spring pushes it back up and the slants guide it into the next gap. In a short gap it gets stuck low, so the tip stays out. The next click twists it into a long gap, the spring pushes it all the way up, and the tip hides. One part that turns a step at a time gives the pen two stable positions.
+
+Rendered entirely in code (a physically based raymarcher with a hand-made cardboard look, no AI video). AI-generated narration. The "unrolled" wall is a simplified diagram of the cam track; real pens differ in the number and shape of teeth.
+#pen #howitworks #engineering #science #shorts
+
+Sources (checked 9 Nov 2026):
+- Wikipedia, Retractable pen: https://en.wikipedia.org/wiki/Retractable_pen
+- Make: magazine, "How Does a Retractable Pen Work?" (2015): https://web.archive.org/web/20201108095332/https://makezine.com/2015/12/01/retractable-pen-work/
+- Wikipedia, Ballpoint pen: https://en.wikipedia.org/wiki/Ballpoint_pen

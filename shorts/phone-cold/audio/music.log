@@ -1,0 +1,6 @@
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/phone-cold score
+  ACE-Step 1.5: 38s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 3107)
+   music done in 38s
+all done in 38s

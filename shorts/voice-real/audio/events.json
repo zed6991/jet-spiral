@@ -1,0 +1,363 @@
+{
+ "duration": 32.2,
+ "endHit": 30.4,
+ "drop": null,
+ "events": [
+  {
+   "kind": "pop",
+   "t": 0.05
+  },
+  {
+   "kind": "buzz",
+   "t": 0.86
+  },
+  {
+   "kind": "stamp",
+   "t": 2.06
+  },
+  {
+   "kind": "ding",
+   "t": 2.49
+  },
+  {
+   "kind": "pop",
+   "t": 5.18
+  },
+  {
+   "kind": "draw",
+   "t": 6.75
+  },
+  {
+   "kind": "pop",
+   "t": 7.59
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.142
+  },
+  {
+   "kind": "hum",
+   "t": 9.15
+  },
+  {
+   "kind": "pop",
+   "t": 10.71
+  },
+  {
+   "kind": "ding",
+   "t": 12.89
+  },
+  {
+   "kind": "hum",
+   "t": 15.21
+  },
+  {
+   "kind": "stamp",
+   "t": 16.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.97
+  },
+  {
+   "kind": "radio",
+   "t": 19.29
+  },
+  {
+   "kind": "pop",
+   "t": 18.22
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.162
+  },
+  {
+   "kind": "mic",
+   "t": 21.09
+  },
+  {
+   "kind": "pop",
+   "t": 22.33
+  },
+  {
+   "kind": "buzz",
+   "t": 23.42
+  },
+  {
+   "kind": "buzz",
+   "t": 24.309
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.83
+  },
+  {
+   "kind": "mic",
+   "t": 25.246
+  },
+  {
+   "kind": "buzz",
+   "t": 26.12
+  },
+  {
+   "kind": "riser",
+   "t": 27.31
+  },
+  {
+   "kind": "stamp",
+   "t": 29.42
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.116
+  },
+  {
+   "kind": "endhit",
+   "t": 30.4
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.222,
+  "finaleAt": 30.4
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.81,
+   "text": "That voice on"
+  },
+  {
+   "s": 0.81,
+   "e": 1.83,
+   "text": "the recording?"
+  },
+  {
+   "s": 1.83,
+   "e": 2.11,
+   "text": "That's the"
+  },
+  {
+   "s": 2.11,
+   "e": 3.1900000000000004,
+   "text": "real you."
+  },
+  {
+   "s": 3.322,
+   "e": 4.01,
+   "text": "When you talk,"
+  },
+  {
+   "s": 4.01,
+   "e": 4.43,
+   "text": "your voice"
+  },
+  {
+   "s": 4.43,
+   "e": 4.95,
+   "text": "reaches your"
+  },
+  {
+   "s": 4.95,
+   "e": 6.38,
+   "text": "ears two ways."
+  },
+  {
+   "s": 6.574,
+   "e": 6.95,
+   "text": "Through the"
+  },
+  {
+   "s": 6.95,
+   "e": 7.59,
+   "text": "air, like"
+  },
+  {
+   "s": 7.59,
+   "e": 8.15,
+   "text": "everyone else"
+  },
+  {
+   "s": 8.15,
+   "e": 9.059999999999999,
+   "text": "hears it."
+  },
+  {
+   "s": 9.15,
+   "e": 9.61,
+   "text": "And through"
+  },
+  {
+   "s": 9.61,
+   "e": 10.59,
+   "text": "your skull."
+  },
+  {
+   "s": 10.59,
+   "e": 11.17,
+   "text": "Your bones"
+  },
+  {
+   "s": 11.17,
+   "e": 11.79,
+   "text": "carry the"
+  },
+  {
+   "s": 11.79,
+   "e": 12.47,
+   "text": "sound straight"
+  },
+  {
+   "s": 12.47,
+   "e": 13.07,
+   "text": "to your inner"
+  },
+  {
+   "s": 13.07,
+   "e": 14.21,
+   "text": "ear, and bone"
+  },
+  {
+   "s": 14.21,
+   "e": 14.77,
+   "text": "makes your"
+  },
+  {
+   "s": 14.77,
+   "e": 15.31,
+   "text": "voice sound"
+  },
+  {
+   "s": 15.31,
+   "e": 16.15,
+   "text": "deeper and"
+  },
+  {
+   "s": 16.15,
+   "e": 17.02,
+   "text": "richer."
+  },
+  {
+   "s": 17.342,
+   "e": 18.11,
+   "text": "So inside your"
+  },
+  {
+   "s": 18.11,
+   "e": 18.55,
+   "text": "own head,"
+  },
+  {
+   "s": 18.55,
+   "e": 19.47,
+   "text": "you sound like"
+  },
+  {
+   "s": 19.47,
+   "e": 20.58,
+   "text": "a radio host."
+  },
+  {
+   "s": 21.01,
+   "e": 21.19,
+   "text": "But a"
+  },
+  {
+   "s": 21.19,
+   "e": 21.81,
+   "text": "recording only"
+  },
+  {
+   "s": 21.81,
+   "e": 22.33,
+   "text": "catches the"
+  },
+  {
+   "s": 22.33,
+   "e": 23.279999999999998,
+   "text": "air part."
+  },
+  {
+   "s": 23.47,
+   "e": 24.359,
+   "text": "No bone."
+  },
+  {
+   "s": 24.359,
+   "e": 25.279999999999998,
+   "text": "No bass."
+  },
+  {
+   "s": 25.296,
+   "e": 26.01,
+   "text": "So it's not"
+  },
+  {
+   "s": 26.01,
+   "e": 26.17,
+   "text": "the"
+  },
+  {
+   "s": 26.17,
+   "e": 26.86,
+   "text": "microphone."
+  },
+  {
+   "s": 27.35,
+   "e": 27.71,
+   "text": "It's the first"
+  },
+  {
+   "s": 27.71,
+   "e": 28.21,
+   "text": "time you've"
+  },
+  {
+   "s": 28.21,
+   "e": 28.77,
+   "text": "ever heard"
+  },
+  {
+   "s": 28.77,
+   "e": 29.33,
+   "text": "yourself the"
+  },
+  {
+   "s": 29.33,
+   "e": 29.95,
+   "text": "way everyone"
+  },
+  {
+   "s": 29.95,
+   "e": 30.849999999999998,
+   "text": "else does."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.222,
+   3.622
+  ],
+  [
+   9.05,
+   9.450000000000001
+  ],
+  [
+   17.241999999999997,
+   17.641999999999996
+  ],
+  [
+   20.91,
+   21.31
+  ],
+  [
+   25.195999999999998,
+   25.595999999999997
+  ]
+ ]
+}

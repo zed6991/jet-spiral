@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What's the Point?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #16110d; }
+  body { display: grid; place-items: center; }
+  #stage { width: min(100vw, 177.78vh); height: auto; display: block; }
+  #play { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 700 28px 'Caveat', cursive;
+    padding: 14px 34px; border: 0; border-radius: 6px; background: #f4ead3; color: #2a2220; cursor: pointer;
+    box-shadow: 3px 5px 14px rgba(0,0,0,.35); }
+  body.render #play { display: none; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="play">▶ Play (with sound)</button>
+<script>if (location.search.includes('render')) document.body.classList.add('render');</script>
+<script src="js/core.js"></script>
+<script src="js/paper.js"></script>
+<script src="js/ink.js"></script>
+<script src="js/pip.js"></script>
+<script src="js/props.js"></script>
+<script src="js/letters.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/post.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

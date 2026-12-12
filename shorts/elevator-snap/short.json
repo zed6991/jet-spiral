@@ -1,0 +1,209 @@
+{
+ "title": "What If Your Elevator Cable Snaps?",
+ "style": "collage",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 92,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "kit": "lift",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Alarming on 'Your elevator cable just snapped', calm and sly on 'Don't panic', grand storytelling on 1854, a dramatic command on 'Cut the rope', a punchy 'Whack!', tense on 'It dropped... a few inches', triumphant on 'And stopped', confident on 'even safer', quick and clear on the brakes, then a dry joke on the last line.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "otis",
+   "at": "In 1854-0.1"
+  },
+  {
+   "type": "cut",
+   "at": "Cut the rope-0.12",
+   "tr": "cut"
+  },
+  {
+   "type": "teeth",
+   "at": "Steel teeth-0.1"
+  },
+  {
+   "type": "cables",
+   "at": "Today-0.1",
+   "tr": "slide"
+  },
+  {
+   "type": "brake",
+   "at": "And if it-0.1"
+  },
+  {
+   "type": "end",
+   "at": "So the scariest-0.1"
+  }
+ ],
+ "keywords": [
+  "snapped",
+  "panic",
+  "1854",
+  "Otis",
+  "rope",
+  "Whack!",
+  "inches",
+  "stopped",
+  "teeth",
+  "rails",
+  "safer",
+  "cables",
+  "whole",
+  "fast",
+  "wheel",
+  "brakes",
+  "Clamps",
+  "Stop",
+  "music"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4202,
+  "file": "audio/music/score.mp3",
+  "drop": "Today it's",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 112,
+  "key": "C minor",
+  "prompt": "instrumental, cinematic video game adventure soundtrack, tense ticking strings and pizzicato, deep toms, then a confident heroic brass and synth hook with punchy drums, playful and bold, no vocals",
+  "db": -15
+ },
+ "sfx": {
+  "whoosh": "Quick paper swish, a sheet of paper swiped fast through the air, one-shot",
+  "pin": "Bright cheerful bell ding, one-shot",
+  "stamp": "A heavy rubber stamp slammed hard onto paper on a wooden desk, one-shot thud",
+  "endhit": "Elevator arrival ding, bright bell chime, one-shot",
+  "ding": [
+   "Elevator arrival ding, bright bell chime, one-shot",
+   1.0
+  ],
+  "hum": [
+   "Elevator interior hum, smooth motor whir moving, continuous",
+   3.0
+  ],
+  "snap": [
+   "Thick steel cable snapping with a loud twang and metal whip crack",
+   0.8
+  ],
+  "fallS": [
+   "Elevator falling fast, rushing air and rattling metal, short",
+   1.0
+  ],
+  "screech": [
+   "Metal brakes screeching on steel rails with grinding sparks",
+   1.0
+  ],
+  "clunk": [
+   "Heavy metal clunk, mechanism locking hard, one-shot",
+   0.6
+  ],
+  "crowdS": [
+   "Victorian crowd murmuring in a large exhibition hall, continuous",
+   4.0
+  ],
+  "creak": [
+   "Wooden platform creaking and rope pulley squeaking, rising",
+   1.2
+  ],
+  "axe": [
+   "Axe chopping through a thick rope, sharp thwack, one-shot",
+   0.6
+  ],
+  "gasp": [
+   "Crowd gasping in shock, one-shot",
+   1.0
+  ],
+  "slowmo": [
+   "Slow motion deep whoosh, time slowing down, low rumble",
+   1.5
+  ],
+  "cheer": [
+   "Crowd cheering and applauding, hats off, excited",
+   2.5
+  ],
+  "spring": [
+   "Metal spring boing release, cartoon, one-shot",
+   0.6
+  ],
+  "whir": [
+   "Fast spinning metal wheel whirring, rising pitch",
+   1.2
+  ],
+  "muzak": [
+   "Cheesy elevator bossa nova lounge music, soft vibraphone",
+   4.0
+  ],
+  "pop": [
+   "Short cartoon pop, bubbly and bright, one-shot",
+   0.4
+  ],
+  "snip": [
+   "Big steel scissors snipping shut, sharp metallic snip, one-shot",
+   0.5
+  ],
+  "click": [
+   "Mechanical latch click, crisp metal trip, one-shot",
+   0.4
+  ]
+ },
+ "cutouts": {
+  "man": {
+   "prompt": "a businessman in a grey suit and tie screaming in terror with both hands raised, full body, standing, facing camera",
+   "seed": 31,
+   "w": 768,
+   "h": 1344
+  },
+  "scissors": {
+   "prompt": "a big pair of open steel tailor scissors with black handles",
+   "seed": 32
+  },
+  "axe": {
+   "prompt": "an old wooden handled axe with a steel blade, side view",
+   "seed": 33,
+   "w": 768,
+   "h": 1152
+  },
+  "crowd": {
+   "prompt": "a crowd of Victorian men in top hats and women in bonnets looking up in amazement, 1850s, waist-up, sepia antique photograph",
+   "seed": 34,
+   "w": 1344,
+   "h": 768
+  },
+  "cable": {
+   "prompt": "a coil of thick braided steel wire rope cable",
+   "seed": 35
+  },
+  "strongman": {
+   "prompt": "a 1900s circus strongman with a handlebar mustache in a striped leotard lifting a heavy barbell above his head, full body. vintage black and white photograph, 1950s, high contrast, film grain",
+   "seed": 36,
+   "w": 832,
+   "h": 1216
+  },
+  "wheel": {
+   "prompt": "a cast iron flywheel pulley wheel with six spokes, flat front view",
+   "seed": 37
+  },
+  "speaker": {
+   "prompt": "a vintage brass gramophone with a large horn, side view",
+   "seed": 38
+  }
+ },
+ "prints": {
+  "otis1854": {
+   "src": "pd/otis1854.jpg"
+  },
+  "patent": {
+   "src": "pd/patent.jpg"
+  }
+ }
+}

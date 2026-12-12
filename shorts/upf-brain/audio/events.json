@@ -1,0 +1,581 @@
+{
+ "duration": 51.84,
+ "endHit": 49.64,
+ "drop": 8.85,
+ "events": [
+  {
+   "kind": "type",
+   "t": 0.89,
+   "dur": 0.9,
+   "gain": -16
+  },
+  {
+   "kind": "stamp",
+   "t": 2.95,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 4.196,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.9,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 6.67,
+   "gain": -11
+  },
+  {
+   "kind": "riser",
+   "t": 6.97,
+   "dur": 0.6,
+   "gain": -15
+  },
+  {
+   "kind": "stamp",
+   "t": 8.85,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 10.09,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 10.89,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 11.75,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 13.09,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 13.71,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 14.51,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 15.31,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 16.61,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 18.09,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 19.023,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 20.81,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.19,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 23.77,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 24.61,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 26.51,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 27.21,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 24.81,
+   "dur": 1.6,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 28.01,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 28.81,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 30.99,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 32.19,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 33.23,
+   "gain": -12
+  },
+  {
+   "kind": "boom",
+   "t": 34.423,
+   "gain": -15
+  },
+  {
+   "kind": "boom",
+   "t": 35.87,
+   "gain": -15
+  },
+  {
+   "kind": "riser",
+   "t": 36.79,
+   "dur": 1.580000000000004,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 38.37,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 39.25,
+   "dur": 1.0599999999999965,
+   "gain": -16
+  },
+  {
+   "kind": "type",
+   "t": 40.79,
+   "dur": 1.2,
+   "gain": -16
+  },
+  {
+   "kind": "stamp",
+   "t": 41.77,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 43.23,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 44.418,
+   "gain": -11
+  },
+  {
+   "kind": "zip",
+   "t": 45.9,
+   "gain": -10
+  },
+  {
+   "kind": "riser",
+   "t": 47.07,
+   "dur": 1.3449999999999946,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 49.03,
+   "gain": -9
+  },
+  {
+   "kind": "endhit",
+   "t": 49.64
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 7.532,
+  "finaleAt": 49.64
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.89,
+   "text": "Scientists took"
+  },
+  {
+   "s": 0.89,
+   "e": 1.53,
+   "text": "twenty people"
+  },
+  {
+   "s": 1.53,
+   "e": 1.65,
+   "text": "with"
+  },
+  {
+   "s": 1.65,
+   "e": 2.57,
+   "text": "depression..."
+  },
+  {
+   "s": 2.57,
+   "e": 3.39,
+   "text": "and changed one"
+  },
+  {
+   "s": 3.39,
+   "e": 4.04,
+   "text": "thing."
+  },
+  {
+   "s": 4.196,
+   "e": 5.05,
+   "text": "Their food."
+  },
+  {
+   "s": 5.05,
+   "e": 5.37,
+   "text": "Four weeks"
+  },
+  {
+   "s": 5.37,
+   "e": 5.93,
+   "text": "later, their"
+  },
+  {
+   "s": 5.93,
+   "e": 6.21,
+   "text": "depression"
+  },
+  {
+   "s": 6.21,
+   "e": 6.87,
+   "text": "scores had"
+  },
+  {
+   "s": 6.87,
+   "e": 7.632,
+   "text": "dropped."
+  },
+  {
+   "s": 7.632,
+   "e": 8.07,
+   "text": "The food they"
+  },
+  {
+   "s": 8.07,
+   "e": 8.85,
+   "text": "cut?"
+  },
+  {
+   "s": 8.85,
+   "e": 10.19,
+   "text": "Ultra-processed."
+  },
+  {
+   "s": 10.19,
+   "e": 10.47,
+   "text": "Made in"
+  },
+  {
+   "s": 10.47,
+   "e": 11.55,
+   "text": "factories, from"
+  },
+  {
+   "s": 11.55,
+   "e": 12.05,
+   "text": "stuff you'd"
+  },
+  {
+   "s": 12.05,
+   "e": 12.79,
+   "text": "never keep in"
+  },
+  {
+   "s": 12.79,
+   "e": 13.44,
+   "text": "your kitchen."
+  },
+  {
+   "s": 13.71,
+   "e": 14.299999999999999,
+   "text": "Chips."
+  },
+  {
+   "s": 14.51,
+   "e": 15.08,
+   "text": "Nuggets."
+  },
+  {
+   "s": 15.31,
+   "e": 16.36,
+   "text": "Fizzy drinks."
+  },
+  {
+   "s": 16.61,
+   "e": 18.01,
+   "text": "Sugary cereals."
+  },
+  {
+   "s": 18.01,
+   "e": 19.023,
+   "text": "They're soft,"
+  },
+  {
+   "s": 19.023,
+   "e": 20.01,
+   "text": "fast to eat,"
+  },
+  {
+   "s": 20.01,
+   "e": 20.71,
+   "text": "and built to"
+  },
+  {
+   "s": 20.71,
+   "e": 21.759999999999998,
+   "text": "taste amazing."
+  },
+  {
+   "s": 22.13,
+   "e": 22.85,
+   "text": "In one hospital"
+  },
+  {
+   "s": 22.85,
+   "e": 24.13,
+   "text": "test, people on"
+  },
+  {
+   "s": 24.13,
+   "e": 24.91,
+   "text": "these foods ate"
+  },
+  {
+   "s": 24.91,
+   "e": 25.87,
+   "text": "five hundred"
+  },
+  {
+   "s": 25.87,
+   "e": 26.95,
+   "text": "extra calories a"
+  },
+  {
+   "s": 26.95,
+   "e": 27.625,
+   "text": "day..."
+  },
+  {
+   "s": 27.625,
+   "e": 28.01,
+   "text": "without even"
+  },
+  {
+   "s": 28.01,
+   "e": 28.91,
+   "text": "noticing."
+  },
+  {
+   "s": 28.91,
+   "e": 29.77,
+   "text": "And your brain?"
+  },
+  {
+   "s": 29.79,
+   "e": 30.31,
+   "text": "People who eat"
+  },
+  {
+   "s": 30.31,
+   "e": 30.99,
+   "text": "more of them"
+  },
+  {
+   "s": 30.99,
+   "e": 32.09,
+   "text": "score worse on"
+  },
+  {
+   "s": 32.09,
+   "e": 32.980000000000004,
+   "text": "focus tests."
+  },
+  {
+   "s": 33.33,
+   "e": 34.176,
+   "text": "One idea:"
+  },
+  {
+   "s": 34.176,
+   "e": 34.75,
+   "text": "they wear down"
+  },
+  {
+   "s": 34.75,
+   "e": 35.67,
+   "text": "your gut's"
+  },
+  {
+   "s": 35.67,
+   "e": 35.79,
+   "text": "protective"
+  },
+  {
+   "s": 35.79,
+   "e": 36.69,
+   "text": "lining..."
+  },
+  {
+   "s": 36.69,
+   "e": 37.07,
+   "text": "and slow"
+  },
+  {
+   "s": 37.07,
+   "e": 37.77,
+   "text": "inflammation"
+  },
+  {
+   "s": 37.77,
+   "e": 38.65,
+   "text": "reaches your"
+  },
+  {
+   "s": 38.65,
+   "e": 39.35,
+   "text": "brain."
+  },
+  {
+   "s": 39.35,
+   "e": 39.91,
+   "text": "The studies are"
+  },
+  {
+   "s": 39.91,
+   "e": 40.61,
+   "text": "small."
+  },
+  {
+   "s": 40.61,
+   "e": 41.720000000000006,
+   "text": "They show links,"
+  },
+  {
+   "s": 41.77,
+   "e": 42.53,
+   "text": "not proof."
+  },
+  {
+   "s": 42.53,
+   "e": 43.01,
+   "text": "But this level"
+  },
+  {
+   "s": 43.01,
+   "e": 43.67,
+   "text": "is cheap to"
+  },
+  {
+   "s": 43.67,
+   "e": 44.418,
+   "text": "test."
+  },
+  {
+   "s": 44.418,
+   "e": 45.27,
+   "text": "Swap one packet"
+  },
+  {
+   "s": 45.27,
+   "e": 45.95,
+   "text": "a day for"
+  },
+  {
+   "s": 45.95,
+   "e": 46.87,
+   "text": "real food..."
+  },
+  {
+   "s": 46.87,
+   "e": 47.49,
+   "text": "and see how"
+  },
+  {
+   "s": 47.49,
+   "e": 48.315,
+   "text": "you feel."
+  },
+  {
+   "s": 48.315,
+   "e": 49.03,
+   "text": "Player one..."
+  },
+  {
+   "s": 49.03,
+   "e": 50.09,
+   "text": "ready?"
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.3
+  ],
+  [
+   7.532,
+   7.832
+  ],
+  [
+   17.91,
+   18.21
+  ],
+  [
+   28.81,
+   29.11
+  ],
+  [
+   33.23,
+   33.529999999999994
+  ],
+  [
+   39.25,
+   39.55
+  ],
+  [
+   42.43,
+   42.73
+  ]
+ ]
+}

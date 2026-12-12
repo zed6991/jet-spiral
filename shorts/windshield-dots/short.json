@@ -1,0 +1,105 @@
+{
+ "title": "Why Your Windshield Has Black Dots",
+ "style": "real",
+ "kit": "windshield",
+ "tts": "clone",
+ "voice": "L3000",
+ "voice_ref": "L3000",
+ "voice_fx": "natural",
+ "tts_takes": 3,
+ "tts_seed": 6173,
+ "tts_temperature": 0.8,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seed": 8443,
+  "seconds": 46,
+  "bpm": 104,
+  "key": "E minor",
+  "db": -16,
+  "prompt": "instrumental, smooth curious road-trip documentary, warm electric piano, clean muted guitar, round bass, steady light drums, building tension then bright release, cinematic, no vocals"
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "glue": "Thick sealant squeezed from a nozzle, soft squelch, one-shot",
+  "sun": "Warm shimmering heat swell, one-shot",
+  "bake": "Short hot sizzle, one-shot",
+  "oven": "Industrial furnace roar swelling, low, one-shot",
+  "creak": "Glass creaking softly under stress, one-shot",
+  "warp": "Deep bending wobble sound, one-shot",
+  "dots": "Quick run of tiny soft pops, one-shot",
+  "car": "Car driving past smoothly, short, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "glue",
+   "at": "It starts-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "sun",
+   "at": "But sunlight-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "band",
+   "at": "So a black-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "another",
+   "at": "That fixed-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "oven",
+   "at": "To get-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "heat",
+   "at": "And black-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "warp",
+   "at": "That sudden-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "dots",
+   "at": "So the band-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "gentle",
+   "at": "Now the-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "clear",
+   "at": "And the view-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "end",
+   "at": "Big dots-0.1"
+  }
+ ]
+}

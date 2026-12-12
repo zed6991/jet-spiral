@@ -1,0 +1,16 @@
+See the square holes in your USB plug?
+They're not decoration.
+Look inside the port.
+Little metal springs are waiting, bent like fingers.
+Push the plug in, and the springs ride over the metal.
+Then they drop into the holes.
+Click.
+That's what stops it falling out.
+But the springs are curved, so a good pull still slides it free.
+And there's another trick inside.
+The metal shell touches first, to carry away static.
+Then the two outer pins bring the power.
+The middle pins sit further back, so data connects last.
+All that, in one push.
+So those holes aren't empty.
+They're how your USB holds on.

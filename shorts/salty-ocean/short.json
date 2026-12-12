@@ -1,0 +1,143 @@
+{
+ "title": "Why Is the Ocean Salty?",
+ "style": "voxel",
+ "kit": "salty",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Curious and surprising. Puzzled on the opening question, sly on 'Plot twist', calm and flowing on the rain and rivers, dramatic on 'the salt can't leave. It's trapped', rhythmic chant on 'Rain, rivers, sun', huge and awed on the final line.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "twist",
+   "at": "Plot twist-0.1"
+  },
+  {
+   "type": "rain",
+   "at": "Rain is-0.1"
+  },
+  {
+   "type": "salt",
+   "at": "It picks-0.1"
+  },
+  {
+   "type": "sun",
+   "at": "Then the sun-0.1"
+  },
+  {
+   "type": "cycle",
+   "at": "Rain, rivers-0.1"
+  },
+  {
+   "type": "bury",
+   "at": "Dry out-0.1"
+  }
+ ],
+ "keywords": [
+  "salty",
+  "ocean",
+  "twist",
+  "tiny",
+  "acidic",
+  "rocks",
+  "salt",
+  "rivers",
+  "sea",
+  "sun",
+  "vapour",
+  "trapped",
+  "millions",
+  "years",
+  "bury",
+  "continent",
+  "deep"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4562,
+  "file": "audio/music/score.mp3",
+  "drop": "Rain, rivers, sun",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 112,
+  "key": "D major",
+  "prompt": "instrumental, uplifting adventure video game soundtrack, flowing harp and marimba arpeggios, warm strings, ocean wave textures, steady driving drums, building to a huge majestic hook, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Airy nature whoosh swipe, transition, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Big adventure game title slam, one-shot",
+  "buzz": "Cartoon denied buzzer, short",
+  "riser": "Epic orchestral riser swell, ends abruptly",
+  "riverS": [
+   "Babbling river stream",
+   1.5
+  ],
+  "waves": [
+   "Ocean waves crashing on a beach",
+   1.8
+  ],
+  "rainS": [
+   "Rain shower starting, pattering on rocks",
+   2.0
+  ],
+  "fizzS": [
+   "Fizzing bubbling acid dissolving, effervescent hiss",
+   1.2
+  ],
+  "sparkle": [
+   "Magical sparkle twinkle, crystals shimmering",
+   1.0
+  ],
+  "splash": [
+   "Water splash into the sea",
+   0.8
+  ],
+  "heatS": [
+   "Heat shimmer whoosh, sun warming, soft sizzle",
+   1.2
+  ],
+  "steam": [
+   "Steam rising hiss, vapour whoosh upward",
+   1.2
+  ],
+  "lock": [
+   "Heavy cage door slam and lock click",
+   0.6
+  ],
+  "timelapse": [
+   "Fast forward timelapse whoosh, accelerating sci-fi rewind",
+   2.0
+  ],
+  "drain": [
+   "Huge drain gurgling, water draining away",
+   2.0
+  ],
+  "rumbleS": [
+   "Deep rumbling rising mass, earthquake rumble swell",
+   2.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "nature",
+   "prompt": "Gentle river stream flowing with distant ocean waves and birds, continuous nature ambience",
+   "db": -30
+  }
+ ]
+}

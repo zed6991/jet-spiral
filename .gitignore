@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+
+# Rendered outputs & intermediate media (regenerable)
+out/
+**/out/
+*.mp4
+*.wav
+*.mp3
+
+# Derived by mix.py for check.py
+**/audio/mix_stats.json
+
+# daily runner logs
+logs/
+
+# YouTube OAuth (engine/tools/youtube.py)
+client_secret*.json
+youtube_token.json
+youtube_analytics_token.json
+youtube_token*.json
+
+# macOS
+.DS_Store
+
+# b-roll frames pulled from YouTube clips by broll.py (regenerable, third-party footage)
+**/broll/
+
+# yt_insights.py output
+insights.json
+
+# large 3D models: run tools/fetch_models.sh
+engine/web/assets/models/*.stl
+env.sh
+node_modules
+.venv/
+
+# rendered Blender test frames (regenerable)
+blender_test/frames*/

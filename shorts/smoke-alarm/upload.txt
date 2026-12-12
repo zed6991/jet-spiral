@@ -1,0 +1,12 @@
+Title: Why Is Your Smoke Alarm Radioactive? ☢️ #shorts
+
+Description:
+Many smoke alarms hide a tiny speck of americium-241, a metal made inside nuclear reactors: less than a millionth of a gram. It fires out alpha particles that knock electrons off the air, so a tiny electric current flows between two metal plates, day and night. When smoke drifts in, the smoke particles grab the charged air, the current drops, and the alarm goes off. Alpha particles can't even get through paper, so they stay sealed inside. Your smoke alarm isn't smelling for smoke. It's listening for silence.
+
+Animated entirely in code.
+#smokealarm #science #howitworks #shorts
+
+Facts (checked 12 Oct 2026):
+- Ionisation alarms use americium-241 as an alpha source; alpha particles ionise air between two charged plates, and smoke disrupts the ion current, triggering the alarm; the source is sealed in foil and ceramic; no health threat when undamaged ([US EPA RadTown](https://19january2025snapshot.epa.gov/radtown/americium-ionization-smoke-detectors), [NSW EPA](https://www.epa.nsw.gov.au/Your-environment/Radiation/protection-information/household-smoke-detectors))
+- About 0.28 micrograms of americium-241 (~0.9 microcurie) per detector ([US Fire Administration via NC DEQ](https://deq.nc.gov/us-fire-administration-techtalk-v1n2-1209/open))
+- Many (not all) alarms are ionisation type; photoelectric alarms use light instead

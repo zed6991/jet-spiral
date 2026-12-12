@@ -1,0 +1,460 @@
+{
+ "duration": 55.17,
+ "endHit": 51.169999999999995,
+ "drop": 17.03,
+ "events": [
+  {
+   "kind": "marker",
+   "t": 0.31,
+   "dur": 1,
+   "gain": -25
+  },
+  {
+   "kind": "stamp",
+   "t": 0.53,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.02,
+   "dur": 1,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 5.87,
+   "dur": 0.9,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 7.07,
+   "dur": 0.9,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.14,
+   "dur": 1,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 8.17,
+   "dur": 0.6,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 9.69,
+   "dur": 1.4,
+   "gain": -26
+  },
+  {
+   "kind": "type",
+   "t": 10.09,
+   "dur": 0.28,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 10.29,
+   "dur": 0.25,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 10.85,
+   "dur": 0.35000000000000003,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 11.53,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "marker",
+   "t": 13.13,
+   "dur": 1,
+   "gain": -26
+  },
+  {
+   "kind": "type",
+   "t": 13.13,
+   "dur": 0.31500000000000006,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 14.53,
+   "dur": 0.9100000000000001,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.48,
+   "dur": 1,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 17.03,
+   "dur": 1.2,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 17.03,
+   "dur": 0.8,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 17.03,
+   "dur": 0.8,
+   "gain": -26
+  },
+  {
+   "kind": "type",
+   "t": 17.53,
+   "dur": 0.385,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 19.77,
+   "dur": 0.42000000000000004,
+   "gain": -27
+  },
+  {
+   "kind": "slap",
+   "t": 21.77,
+   "gain": -17
+  },
+  {
+   "kind": "marker",
+   "t": 22.69,
+   "dur": 0.8,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 22.69,
+   "dur": 0.8,
+   "gain": -26
+  },
+  {
+   "kind": "type",
+   "t": 24.43,
+   "dur": 0.385,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 25.99,
+   "dur": 0.7000000000000001,
+   "gain": -27
+  },
+  {
+   "kind": "stamp",
+   "t": 27.37,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.79,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 31.79,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.86,
+   "dur": 1,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 35.41,
+   "dur": 1.2,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 35.41,
+   "dur": 0.8,
+   "gain": -26
+  },
+  {
+   "kind": "type",
+   "t": 35.41,
+   "dur": 0.28,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 35.43,
+   "dur": 0.385,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 36.57,
+   "dur": 0.7000000000000001,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 38.41,
+   "dur": 0.8750000000000001,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 38.9,
+   "dur": 1,
+   "gain": -24
+  },
+  {
+   "kind": "type",
+   "t": 39.67,
+   "dur": 0.25,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 41.59,
+   "dur": 1.0799999999999912,
+   "gain": -26
+  },
+  {
+   "kind": "whoosh",
+   "t": 43.44,
+   "dur": 1,
+   "gain": -24
+  },
+  {
+   "kind": "marker",
+   "t": 44.99,
+   "dur": 1.2,
+   "gain": -25
+  },
+  {
+   "kind": "pin",
+   "t": 44.99,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 47.55,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 49.05,
+   "gain": -20
+  },
+  {
+   "kind": "whooshDown",
+   "t": 52.27,
+   "dur": 1,
+   "gain": -24
+  }
+ ],
+ "board": {
+  "start": 0.31,
+  "finaleAt": 51.169999999999995
+ },
+ "captions": [
+  {
+   "s": 0.31,
+   "e": 2.67,
+   "text": "In nineteen fourteen, engineers opened a"
+  },
+  {
+   "s": 2.67,
+   "e": 5.03,
+   "text": "shortcut that cut about eight thousand miles"
+  },
+  {
+   "s": 5.03,
+   "e": 6.87,
+   "text": "off the voyage from New York to"
+  },
+  {
+   "s": 6.87,
+   "e": 8.17,
+   "text": "San Francisco."
+  },
+  {
+   "s": 8.17,
+   "e": 9.39,
+   "text": "The Panama Canal."
+  },
+  {
+   "s": 9.39,
+   "e": 10.49,
+   "text": "But there was a problem."
+  },
+  {
+   "s": 10.49,
+   "e": 12.57,
+   "text": "The middle of Panama sits twenty-six meters"
+  },
+  {
+   "s": 12.57,
+   "e": 14.71,
+   "text": "above the sea, and ships can't climb"
+  },
+  {
+   "s": 14.71,
+   "e": 15.25,
+   "text": "hills..."
+  },
+  {
+   "s": 15.25,
+   "e": 17.03,
+   "text": "so the canal lifts them."
+  },
+  {
+   "s": 17.03,
+   "e": 18.39,
+   "text": "Here's how a lock works."
+  },
+  {
+   "s": 18.39,
+   "e": 20.87,
+   "text": "A ship sails into a concrete chamber,"
+  },
+  {
+   "s": 20.87,
+   "e": 22.69,
+   "text": "and the gates close behind it."
+  },
+  {
+   "s": 22.69,
+   "e": 24.69,
+   "text": "Valves open, and water from the lake"
+  },
+  {
+   "s": 24.69,
+   "e": 27.35,
+   "text": "above pours in by gravity alone."
+  },
+  {
+   "s": 27.35,
+   "e": 28.21,
+   "text": "No pumps."
+  },
+  {
+   "s": 28.21,
+   "e": 30.31,
+   "text": "The water rises, and the ship rises"
+  },
+  {
+   "s": 30.31,
+   "e": 31.25,
+   "text": "with it."
+  },
+  {
+   "s": 31.25,
+   "e": 32.79,
+   "text": "Then the front gates open, and the"
+  },
+  {
+   "s": 32.79,
+   "e": 35.330000000000005,
+   "text": "ship sails out, one step higher."
+  },
+  {
+   "s": 35.41,
+   "e": 36.47,
+   "text": "Three steps up."
+  },
+  {
+   "s": 36.47,
+   "e": 37.71,
+   "text": "Across Gatun Lake."
+  },
+  {
+   "s": 37.71,
+   "e": 39.67,
+   "text": "Then three steps down, to the other"
+  },
+  {
+   "s": 39.67,
+   "e": 40.45,
+   "text": "ocean."
+  },
+  {
+   "s": 40.45,
+   "e": 42.37,
+   "text": "Each crossing sends around two hundred"
+  },
+  {
+   "s": 42.37,
+   "e": 44.27,
+   "text": "million liters of fresh water out to"
+  },
+  {
+   "s": 44.27,
+   "e": 44.99,
+   "text": "sea."
+  },
+  {
+   "s": 44.99,
+   "e": 47.01,
+   "text": "And in twenty ten, the canal passed"
+  },
+  {
+   "s": 47.01,
+   "e": 48.93,
+   "text": "its one millionth ship..."
+  },
+  {
+   "s": 49.05,
+   "e": 51.769999999999996,
+   "text": "still lifting them with nothing but water."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.8
+  ],
+  [
+   4.0200000000000005,
+   5.5200000000000005
+  ],
+  [
+   8.139999999999999,
+   9.639999999999999
+  ],
+  [
+   15.48,
+   16.98
+  ],
+  [
+   33.86,
+   35.36
+  ],
+  [
+   38.900000000000006,
+   40.400000000000006
+  ],
+  [
+   43.440000000000005,
+   44.940000000000005
+  ],
+  [
+   52.269999999999996,
+   53.769999999999996
+  ]
+ ]
+}

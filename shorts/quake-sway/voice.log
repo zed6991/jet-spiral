@@ -1,0 +1,31 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 360s in ComfyUI
+Narrator_s103.wav: 46.88s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 103)
+  seed 103: score 83.0 (words 98.0%, long pauses 10)
+  Qwen3-TTS (VoiceDesign 1.7B): 167s in ComfyUI
+Narrator_s104.wav: 42.16s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 104)
+  seed 104: score 89.5 (words 97.0%, long pauses 5)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s105.wav: 43.76s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 105)
+  seed 105: score 86.5 (words 98.5%, long pauses 8)
+best take: seed 104 (score 90.0) -> Narrator.wav
+   voice done in 558s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+42.16s -> 36.86s -> 36.84s (14 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/quake-sway
+Align:   0%|          | 0/36.84 [00:00<?, ?sec/s]Align:  68%|██████▊   | 25.0/36.84 [00:00<00:00, 31.83sec/s]Align: 100%|█████████▉| 36.82/36.84 [00:00<00:00, 42.65sec/s]Align: 100%|██████████| 36.84/36.84 [00:00<00:00, 39.90sec/s]
+Adjustment:   0%|          | 0/36.82 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 36.82/36.82 [00:00<00:00, 35058.86sec/s]
+101 words, narration ends 36.71s (7 zero-length words snapped to pauses)
+   align done in 3s
+all done in 561s
+EXIT 0

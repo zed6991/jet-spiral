@@ -1,0 +1,496 @@
+{
+ "text": " See that tiny door on your Christmas lights plug? It's not for batteries. Slide it open. Inside are tiny glass tubes, called fuses. Each fuse has a thin wire running through it. All the power for your lights squeezes through that wire. Plug in too many strings, and the wire gets hot. Really hot. So it melts. On purpose. The power stops, before the cord can overheat. Your lights go dark, but that's the fuse doing its job. And many sets come with a spare. So if your lights die, unplug them first. Then check the tiny door.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.24,
+   "end": 0.34
+  },
+  {
+   "word": "that",
+   "start": 0.34,
+   "end": 0.5
+  },
+  {
+   "word": "tiny",
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "word": "door",
+   "start": 0.7,
+   "end": 1.04
+  },
+  {
+   "word": "on",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "word": "your",
+   "start": 1.22,
+   "end": 1.32
+  },
+  {
+   "word": "Christmas",
+   "start": 1.46,
+   "end": 1.58
+  },
+  {
+   "word": "lights",
+   "start": 1.58,
+   "end": 1.96
+  },
+  {
+   "word": "plug?",
+   "start": 1.96,
+   "end": 2.41
+  },
+  {
+   "word": "It's",
+   "start": 2.76,
+   "end": 2.84
+  },
+  {
+   "word": "not",
+   "start": 2.84,
+   "end": 3.0
+  },
+  {
+   "word": "for",
+   "start": 3.0,
+   "end": 3.18
+  },
+  {
+   "word": "batteries.",
+   "start": 3.18,
+   "end": 3.58
+  },
+  {
+   "word": "Slide",
+   "start": 4.26,
+   "end": 4.28
+  },
+  {
+   "word": "it",
+   "start": 4.28,
+   "end": 4.44
+  },
+  {
+   "word": "open.",
+   "start": 4.44,
+   "end": 4.84
+  },
+  {
+   "word": "Inside",
+   "start": 5.46,
+   "end": 5.46
+  },
+  {
+   "word": "are",
+   "start": 5.46,
+   "end": 5.84
+  },
+  {
+   "word": "tiny",
+   "start": 5.84,
+   "end": 6.14
+  },
+  {
+   "word": "glass",
+   "start": 6.14,
+   "end": 6.4
+  },
+  {
+   "word": "tubes,",
+   "start": 6.4,
+   "end": 7.02
+  },
+  {
+   "word": "called",
+   "start": 7.24,
+   "end": 7.3
+  },
+  {
+   "word": "fuses.",
+   "start": 7.3,
+   "end": 8.05
+  },
+  {
+   "word": "Each",
+   "start": 8.5,
+   "end": 8.68
+  },
+  {
+   "word": "fuse",
+   "start": 8.68,
+   "end": 8.92
+  },
+  {
+   "word": "has",
+   "start": 8.92,
+   "end": 9.26
+  },
+  {
+   "word": "a",
+   "start": 9.26,
+   "end": 9.38
+  },
+  {
+   "word": "thin",
+   "start": 9.52,
+   "end": 9.62
+  },
+  {
+   "word": "wire",
+   "start": 9.62,
+   "end": 10.0
+  },
+  {
+   "word": "running",
+   "start": 10.0,
+   "end": 10.32
+  },
+  {
+   "word": "through",
+   "start": 10.32,
+   "end": 10.64
+  },
+  {
+   "word": "it.",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "word": "All",
+   "start": 11.5,
+   "end": 11.6
+  },
+  {
+   "word": "the",
+   "start": 11.6,
+   "end": 11.74
+  },
+  {
+   "word": "power",
+   "start": 11.74,
+   "end": 12.0
+  },
+  {
+   "word": "for",
+   "start": 12.0,
+   "end": 12.32
+  },
+  {
+   "word": "your",
+   "start": 12.32,
+   "end": 12.42
+  },
+  {
+   "word": "lights",
+   "start": 12.42,
+   "end": 12.62
+  },
+  {
+   "word": "squeezes",
+   "start": 12.62,
+   "end": 13.36
+  },
+  {
+   "word": "through",
+   "start": 13.36,
+   "end": 13.58
+  },
+  {
+   "word": "that",
+   "start": 13.58,
+   "end": 13.8
+  },
+  {
+   "word": "wire.",
+   "start": 13.8,
+   "end": 14.35
+  },
+  {
+   "word": "Plug",
+   "start": 14.88,
+   "end": 14.88
+  },
+  {
+   "word": "in",
+   "start": 14.88,
+   "end": 15.08
+  },
+  {
+   "word": "too",
+   "start": 15.08,
+   "end": 15.32
+  },
+  {
+   "word": "many",
+   "start": 15.32,
+   "end": 15.52
+  },
+  {
+   "word": "strings,",
+   "start": 15.52,
+   "end": 16.3
+  },
+  {
+   "word": "and",
+   "start": 16.48,
+   "end": 16.56
+  },
+  {
+   "word": "the",
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "word": "wire",
+   "start": 16.64,
+   "end": 16.88
+  },
+  {
+   "word": "gets",
+   "start": 16.88,
+   "end": 17.16
+  },
+  {
+   "word": "hot.",
+   "start": 17.16,
+   "end": 17.62
+  },
+  {
+   "word": "Really",
+   "start": 18.08,
+   "end": 18.34
+  },
+  {
+   "word": "hot.",
+   "start": 18.34,
+   "end": 18.7
+  },
+  {
+   "word": "So",
+   "start": 19.22,
+   "end": 19.32
+  },
+  {
+   "word": "it",
+   "start": 19.32,
+   "end": 19.46
+  },
+  {
+   "word": "melts.",
+   "start": 19.46,
+   "end": 19.81
+  },
+  {
+   "word": "On",
+   "start": 20.44,
+   "end": 20.52
+  },
+  {
+   "word": "purpose.",
+   "start": 20.52,
+   "end": 21.02
+  },
+  {
+   "word": "The",
+   "start": 21.66,
+   "end": 21.7
+  },
+  {
+   "word": "power",
+   "start": 21.8,
+   "end": 21.9
+  },
+  {
+   "word": "stops,",
+   "start": 21.9,
+   "end": 22.7
+  },
+  {
+   "word": "before",
+   "start": 22.7,
+   "end": 22.9
+  },
+  {
+   "word": "the",
+   "start": 22.9,
+   "end": 23.1
+  },
+  {
+   "word": "cord",
+   "start": 23.1,
+   "end": 23.32
+  },
+  {
+   "word": "can",
+   "start": 23.32,
+   "end": 23.56
+  },
+  {
+   "word": "overheat.",
+   "start": 23.56,
+   "end": 24.11
+  },
+  {
+   "word": "Your",
+   "start": 24.84,
+   "end": 24.9
+  },
+  {
+   "word": "lights",
+   "start": 24.9,
+   "end": 25.14
+  },
+  {
+   "word": "go",
+   "start": 25.14,
+   "end": 25.38
+  },
+  {
+   "word": "dark,",
+   "start": 25.38,
+   "end": 25.78
+  },
+  {
+   "word": "but",
+   "start": 26.28,
+   "end": 26.28
+  },
+  {
+   "word": "that's",
+   "start": 26.36,
+   "end": 26.56
+  },
+  {
+   "word": "the",
+   "start": 26.56,
+   "end": 26.68
+  },
+  {
+   "word": "fuse",
+   "start": 26.68,
+   "end": 26.92
+  },
+  {
+   "word": "doing",
+   "start": 26.92,
+   "end": 27.3
+  },
+  {
+   "word": "its",
+   "start": 27.3,
+   "end": 27.5
+  },
+  {
+   "word": "job.",
+   "start": 27.5,
+   "end": 27.6
+  },
+  {
+   "word": "And",
+   "start": 28.44,
+   "end": 28.52
+  },
+  {
+   "word": "many",
+   "start": 28.52,
+   "end": 28.7
+  },
+  {
+   "word": "sets",
+   "start": 28.7,
+   "end": 29.08
+  },
+  {
+   "word": "come",
+   "start": 29.08,
+   "end": 29.34
+  },
+  {
+   "word": "with",
+   "start": 29.34,
+   "end": 29.5
+  },
+  {
+   "word": "a",
+   "start": 29.5,
+   "end": 29.58
+  },
+  {
+   "word": "spare.",
+   "start": 29.58,
+   "end": 30.03
+  },
+  {
+   "word": "So",
+   "start": 30.44,
+   "end": 30.54
+  },
+  {
+   "word": "if",
+   "start": 30.54,
+   "end": 30.64
+  },
+  {
+   "word": "your",
+   "start": 30.64,
+   "end": 30.7
+  },
+  {
+   "word": "lights",
+   "start": 30.7,
+   "end": 30.92
+  },
+  {
+   "word": "die,",
+   "start": 30.92,
+   "end": 31.66
+  },
+  {
+   "word": "unplug",
+   "start": 31.68,
+   "end": 31.92
+  },
+  {
+   "word": "them",
+   "start": 31.92,
+   "end": 32.14
+  },
+  {
+   "word": "first.",
+   "start": 32.14,
+   "end": 32.69
+  },
+  {
+   "word": "Then",
+   "start": 33.12,
+   "end": 33.22
+  },
+  {
+   "word": "check",
+   "start": 33.22,
+   "end": 33.44
+  },
+  {
+   "word": "the",
+   "start": 33.44,
+   "end": 33.68
+  },
+  {
+   "word": "tiny",
+   "start": 33.68,
+   "end": 33.88
+  },
+  {
+   "word": "door.",
+   "start": 33.88,
+   "end": 34.24
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

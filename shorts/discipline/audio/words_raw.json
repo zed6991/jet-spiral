@@ -1,0 +1,821 @@
+{
+ "text": " Motivation is a liar. It shows up on day one... loud, certain, unstoppable. Then it quietly leaves. Strava looked at millions of workouts. The drop-off hits by the middle of January. They even gave it a name: Quitter's Day. Motivation is a feeling. And feelings are weather. So what do disciplined people have that the rest of us don't? Here's the surprise. Researchers found people with strong self-control don't fight temptation more. They fight it less. Their habits do the work. Picture a field of tall grass. Day one, every step is a struggle. But walk the same line tomorrow... and the next day... and the grass begins to give. In one study, new habits took around sixty-six days to feel automatic. After that, you don't decide to go. Your feet already know the way. That's discipline. Not forcing yourself every morning. Building a path... so you don't have to. So don't wait to feel ready. Pick your line. And walk it. Today.",
+ "words": [
+  {
+   "word": "Motivation",
+   "start": 0.12,
+   "end": 0.38
+  },
+  {
+   "word": "is",
+   "start": 0.38,
+   "end": 0.9
+  },
+  {
+   "word": "a",
+   "start": 0.92,
+   "end": 1.02
+  },
+  {
+   "word": "liar.",
+   "start": 1.02,
+   "end": 2.02
+  },
+  {
+   "word": "It",
+   "start": 2.02,
+   "end": 2.02
+  },
+  {
+   "word": "shows",
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "word": "up",
+   "start": 2.2,
+   "end": 2.46
+  },
+  {
+   "word": "on",
+   "start": 2.46,
+   "end": 2.64
+  },
+  {
+   "word": "day",
+   "start": 2.64,
+   "end": 2.82
+  },
+  {
+   "word": "one...",
+   "start": 2.82,
+   "end": 3.27
+  },
+  {
+   "word": "loud,",
+   "start": 3.64,
+   "end": 4.02
+  },
+  {
+   "word": "certain,",
+   "start": 4.46,
+   "end": 4.9
+  },
+  {
+   "word": "unstoppable.",
+   "start": 5.1,
+   "end": 5.66
+  },
+  {
+   "word": "Then",
+   "start": 6.32,
+   "end": 6.34
+  },
+  {
+   "word": "it",
+   "start": 6.34,
+   "end": 6.46
+  },
+  {
+   "word": "quietly",
+   "start": 6.46,
+   "end": 6.68
+  },
+  {
+   "word": "leaves.",
+   "start": 6.68,
+   "end": 7.23
+  },
+  {
+   "word": "Strava",
+   "start": 7.96,
+   "end": 8.28
+  },
+  {
+   "word": "looked",
+   "start": 8.28,
+   "end": 8.46
+  },
+  {
+   "word": "at",
+   "start": 8.46,
+   "end": 8.58
+  },
+  {
+   "word": "millions",
+   "start": 8.64,
+   "end": 8.82
+  },
+  {
+   "word": "of",
+   "start": 8.82,
+   "end": 9.28
+  },
+  {
+   "word": "workouts.",
+   "start": 9.28,
+   "end": 9.54
+  },
+  {
+   "word": "The",
+   "start": 10.22,
+   "end": 10.24
+  },
+  {
+   "word": "drop-off",
+   "start": 10.24,
+   "end": 10.68
+  },
+  {
+   "word": "hits",
+   "start": 10.68,
+   "end": 10.92
+  },
+  {
+   "word": "by",
+   "start": 10.92,
+   "end": 11.14
+  },
+  {
+   "word": "the",
+   "start": 11.14,
+   "end": 11.24
+  },
+  {
+   "word": "middle",
+   "start": 11.24,
+   "end": 11.44
+  },
+  {
+   "word": "of",
+   "start": 11.44,
+   "end": 11.58
+  },
+  {
+   "word": "January.",
+   "start": 11.58,
+   "end": 12.1
+  },
+  {
+   "word": "They",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "word": "even",
+   "start": 12.64,
+   "end": 12.84
+  },
+  {
+   "word": "gave",
+   "start": 12.84,
+   "end": 13.08
+  },
+  {
+   "word": "it",
+   "start": 13.08,
+   "end": 13.24
+  },
+  {
+   "word": "a",
+   "start": 13.24,
+   "end": 13.32
+  },
+  {
+   "word": "name:",
+   "start": 13.32,
+   "end": 13.66
+  },
+  {
+   "word": "Quitter's",
+   "start": 14.1,
+   "end": 14.38
+  },
+  {
+   "word": "Day.",
+   "start": 14.38,
+   "end": 14.48
+  },
+  {
+   "word": "Motivation",
+   "start": 15.08,
+   "end": 15.3
+  },
+  {
+   "word": "is",
+   "start": 15.3,
+   "end": 15.76
+  },
+  {
+   "word": "a",
+   "start": 15.76,
+   "end": 15.86
+  },
+  {
+   "word": "feeling.",
+   "start": 15.86,
+   "end": 16.28
+  },
+  {
+   "word": "And",
+   "start": 16.72,
+   "end": 16.78
+  },
+  {
+   "word": "feelings",
+   "start": 16.78,
+   "end": 17.06
+  },
+  {
+   "word": "are",
+   "start": 17.06,
+   "end": 17.8
+  },
+  {
+   "word": "weather.",
+   "start": 17.8,
+   "end": 18.68
+  },
+  {
+   "word": "So",
+   "start": 18.68,
+   "end": 18.7
+  },
+  {
+   "word": "what",
+   "start": 18.7,
+   "end": 18.84
+  },
+  {
+   "word": "do",
+   "start": 18.84,
+   "end": 18.98
+  },
+  {
+   "word": "disciplined",
+   "start": 18.98,
+   "end": 19.3
+  },
+  {
+   "word": "people",
+   "start": 19.3,
+   "end": 19.78
+  },
+  {
+   "word": "have",
+   "start": 19.78,
+   "end": 20.1
+  },
+  {
+   "word": "that",
+   "start": 20.1,
+   "end": 20.28
+  },
+  {
+   "word": "the",
+   "start": 20.32,
+   "end": 20.42
+  },
+  {
+   "word": "rest",
+   "start": 20.42,
+   "end": 20.54
+  },
+  {
+   "word": "of",
+   "start": 20.54,
+   "end": 20.76
+  },
+  {
+   "word": "us",
+   "start": 20.76,
+   "end": 20.86
+  },
+  {
+   "word": "don't?",
+   "start": 20.86,
+   "end": 21.22
+  },
+  {
+   "word": "Here's",
+   "start": 21.64,
+   "end": 21.82
+  },
+  {
+   "word": "the",
+   "start": 21.82,
+   "end": 21.92
+  },
+  {
+   "word": "surprise.",
+   "start": 21.92,
+   "end": 22.37
+  },
+  {
+   "word": "Researchers",
+   "start": 23.54,
+   "end": 23.54
+  },
+  {
+   "word": "found",
+   "start": 23.54,
+   "end": 23.9
+  },
+  {
+   "word": "people",
+   "start": 23.9,
+   "end": 24.2
+  },
+  {
+   "word": "with",
+   "start": 24.2,
+   "end": 24.5
+  },
+  {
+   "word": "strong",
+   "start": 24.5,
+   "end": 24.76
+  },
+  {
+   "word": "self-control",
+   "start": 24.76,
+   "end": 25.46
+  },
+  {
+   "word": "don't",
+   "start": 25.46,
+   "end": 26.2
+  },
+  {
+   "word": "fight",
+   "start": 26.2,
+   "end": 26.4
+  },
+  {
+   "word": "temptation",
+   "start": 26.4,
+   "end": 26.7
+  },
+  {
+   "word": "more.",
+   "start": 26.7,
+   "end": 27.82
+  },
+  {
+   "word": "They",
+   "start": 27.82,
+   "end": 27.84
+  },
+  {
+   "word": "fight",
+   "start": 27.84,
+   "end": 28.02
+  },
+  {
+   "word": "it",
+   "start": 28.02,
+   "end": 28.18
+  },
+  {
+   "word": "less.",
+   "start": 28.18,
+   "end": 28.63
+  },
+  {
+   "word": "Their",
+   "start": 29.06,
+   "end": 29.06
+  },
+  {
+   "word": "habits",
+   "start": 29.06,
+   "end": 29.32
+  },
+  {
+   "word": "do",
+   "start": 29.32,
+   "end": 29.6
+  },
+  {
+   "word": "the",
+   "start": 29.6,
+   "end": 29.72
+  },
+  {
+   "word": "work.",
+   "start": 29.72,
+   "end": 29.82
+  },
+  {
+   "word": "Picture",
+   "start": 30.48,
+   "end": 30.66
+  },
+  {
+   "word": "a",
+   "start": 30.66,
+   "end": 30.8
+  },
+  {
+   "word": "field",
+   "start": 30.8,
+   "end": 31.04
+  },
+  {
+   "word": "of",
+   "start": 31.04,
+   "end": 31.26
+  },
+  {
+   "word": "tall",
+   "start": 31.26,
+   "end": 31.44
+  },
+  {
+   "word": "grass.",
+   "start": 31.44,
+   "end": 31.99
+  },
+  {
+   "word": "Day",
+   "start": 32.46,
+   "end": 32.48
+  },
+  {
+   "word": "one,",
+   "start": 32.48,
+   "end": 32.9
+  },
+  {
+   "word": "every",
+   "start": 33.28,
+   "end": 33.44
+  },
+  {
+   "word": "step",
+   "start": 33.44,
+   "end": 33.78
+  },
+  {
+   "word": "is",
+   "start": 33.78,
+   "end": 33.96
+  },
+  {
+   "word": "a",
+   "start": 33.96,
+   "end": 34.04
+  },
+  {
+   "word": "struggle.",
+   "start": 34.04,
+   "end": 34.4
+  },
+  {
+   "word": "But",
+   "start": 34.82,
+   "end": 34.88
+  },
+  {
+   "word": "walk",
+   "start": 34.88,
+   "end": 35.08
+  },
+  {
+   "word": "the",
+   "start": 35.08,
+   "end": 35.32
+  },
+  {
+   "word": "same",
+   "start": 35.32,
+   "end": 35.56
+  },
+  {
+   "word": "line",
+   "start": 35.56,
+   "end": 35.86
+  },
+  {
+   "word": "tomorrow...",
+   "start": 35.86,
+   "end": 36.46
+  },
+  {
+   "word": "and",
+   "start": 36.8,
+   "end": 36.9
+  },
+  {
+   "word": "the",
+   "start": 36.9,
+   "end": 37.0
+  },
+  {
+   "word": "next",
+   "start": 37.0,
+   "end": 37.18
+  },
+  {
+   "word": "day...",
+   "start": 37.18,
+   "end": 37.46
+  },
+  {
+   "word": "and",
+   "start": 37.78,
+   "end": 37.88
+  },
+  {
+   "word": "the",
+   "start": 37.88,
+   "end": 37.98
+  },
+  {
+   "word": "grass",
+   "start": 37.98,
+   "end": 38.2
+  },
+  {
+   "word": "begins",
+   "start": 38.2,
+   "end": 38.58
+  },
+  {
+   "word": "to",
+   "start": 38.6,
+   "end": 38.92
+  },
+  {
+   "word": "give.",
+   "start": 38.92,
+   "end": 39.6
+  },
+  {
+   "word": "In",
+   "start": 39.6,
+   "end": 39.64
+  },
+  {
+   "word": "one",
+   "start": 39.64,
+   "end": 39.82
+  },
+  {
+   "word": "study,",
+   "start": 39.82,
+   "end": 40.27
+  },
+  {
+   "word": "new",
+   "start": 40.66,
+   "end": 40.72
+  },
+  {
+   "word": "habits",
+   "start": 40.72,
+   "end": 41.0
+  },
+  {
+   "word": "took",
+   "start": 41.0,
+   "end": 41.32
+  },
+  {
+   "word": "around",
+   "start": 41.32,
+   "end": 41.54
+  },
+  {
+   "word": "sixty-six",
+   "start": 41.54,
+   "end": 42.32
+  },
+  {
+   "word": "days",
+   "start": 42.46,
+   "end": 42.56
+  },
+  {
+   "word": "to",
+   "start": 42.56,
+   "end": 42.82
+  },
+  {
+   "word": "feel",
+   "start": 42.82,
+   "end": 43.04
+  },
+  {
+   "word": "automatic.",
+   "start": 43.04,
+   "end": 43.69
+  },
+  {
+   "word": "After",
+   "start": 44.2,
+   "end": 44.3
+  },
+  {
+   "word": "that,",
+   "start": 44.3,
+   "end": 44.7
+  },
+  {
+   "word": "you",
+   "start": 44.96,
+   "end": 45.06
+  },
+  {
+   "word": "don't",
+   "start": 45.06,
+   "end": 45.32
+  },
+  {
+   "word": "decide",
+   "start": 45.32,
+   "end": 45.54
+  },
+  {
+   "word": "to",
+   "start": 45.54,
+   "end": 45.76
+  },
+  {
+   "word": "go.",
+   "start": 45.76,
+   "end": 46.31
+  },
+  {
+   "word": "Your",
+   "start": 46.68,
+   "end": 46.7
+  },
+  {
+   "word": "feet",
+   "start": 46.7,
+   "end": 46.96
+  },
+  {
+   "word": "already",
+   "start": 46.96,
+   "end": 47.42
+  },
+  {
+   "word": "know",
+   "start": 47.42,
+   "end": 47.74
+  },
+  {
+   "word": "the",
+   "start": 47.74,
+   "end": 47.9
+  },
+  {
+   "word": "way.",
+   "start": 47.9,
+   "end": 48.6
+  },
+  {
+   "word": "That's",
+   "start": 48.6,
+   "end": 48.76
+  },
+  {
+   "word": "discipline.",
+   "start": 48.76,
+   "end": 49.68
+  },
+  {
+   "word": "Not",
+   "start": 49.68,
+   "end": 49.7
+  },
+  {
+   "word": "forcing",
+   "start": 49.7,
+   "end": 50.04
+  },
+  {
+   "word": "yourself",
+   "start": 50.04,
+   "end": 50.52
+  },
+  {
+   "word": "every",
+   "start": 50.52,
+   "end": 50.82
+  },
+  {
+   "word": "morning.",
+   "start": 50.82,
+   "end": 51.4
+  },
+  {
+   "word": "Building",
+   "start": 52.02,
+   "end": 52.22
+  },
+  {
+   "word": "a",
+   "start": 52.22,
+   "end": 52.4
+  },
+  {
+   "word": "path...",
+   "start": 52.4,
+   "end": 52.78
+  },
+  {
+   "word": "so",
+   "start": 53.22,
+   "end": 53.32
+  },
+  {
+   "word": "you",
+   "start": 53.32,
+   "end": 53.48
+  },
+  {
+   "word": "don't",
+   "start": 53.48,
+   "end": 53.84
+  },
+  {
+   "word": "have",
+   "start": 53.84,
+   "end": 54.06
+  },
+  {
+   "word": "to.",
+   "start": 54.06,
+   "end": 54.18
+  },
+  {
+   "word": "So",
+   "start": 54.76,
+   "end": 54.86
+  },
+  {
+   "word": "don't",
+   "start": 54.86,
+   "end": 55.14
+  },
+  {
+   "word": "wait",
+   "start": 55.14,
+   "end": 55.3
+  },
+  {
+   "word": "to",
+   "start": 55.3,
+   "end": 55.5
+  },
+  {
+   "word": "feel",
+   "start": 55.58,
+   "end": 55.68
+  },
+  {
+   "word": "ready.",
+   "start": 55.68,
+   "end": 56.12
+  },
+  {
+   "word": "Pick",
+   "start": 56.48,
+   "end": 56.54
+  },
+  {
+   "word": "your",
+   "start": 56.54,
+   "end": 56.7
+  },
+  {
+   "word": "line.",
+   "start": 56.7,
+   "end": 57.1
+  },
+  {
+   "word": "And",
+   "start": 57.42,
+   "end": 57.52
+  },
+  {
+   "word": "walk",
+   "start": 57.52,
+   "end": 57.72
+  },
+  {
+   "word": "it.",
+   "start": 57.72,
+   "end": 57.84
+  },
+  {
+   "word": "Today.",
+   "start": 58.36,
+   "end": 58.66
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

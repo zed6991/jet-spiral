@@ -1,0 +1,679 @@
+{
+ "duration": 44.73,
+ "endHit": 41.129999999999995,
+ "drop": 14.67,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.19,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 0.39,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 0.95,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.31,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.53,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.61,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.31,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.41,
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 3.167
+  },
+  {
+   "kind": "slap",
+   "t": 3.267,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.37,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.57,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.67,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.89,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 4.11,
+   "gain": -10
+  },
+  {
+   "kind": "marker",
+   "t": 4.11,
+   "dur": 0.4,
+   "gain": -22
+  },
+  {
+   "kind": "rip",
+   "t": 4.67
+  },
+  {
+   "kind": "stamp",
+   "t": 4.82,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 4.82,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 5.32
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.093,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 6.563,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 6.613
+  },
+  {
+   "kind": "type",
+   "t": 8.59,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 10.19,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 11.93,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 13.29,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 13.71,
+   "dur": 0.45
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.72,
+   "dur": 0.4
+  },
+  {
+   "kind": "marker",
+   "t": 16.29,
+   "dur": 0.7,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.76,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 17.23,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 17.28
+  },
+  {
+   "kind": "slap",
+   "t": 17.33,
+   "gain": -17
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.02,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 18.49,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 18.54
+  },
+  {
+   "kind": "type",
+   "t": 18.97,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 19.83,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 22.21,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 22.61,
+   "dur": 0.45
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.92,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 23.39,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 23.44
+  },
+  {
+   "kind": "type",
+   "t": 23.69,
+   "dur": 0.8400000000000001
+  },
+  {
+   "kind": "marker",
+   "t": 25.27,
+   "dur": 0.4,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.12,
+   "dur": 0.4
+  },
+  {
+   "kind": "stamp",
+   "t": 26.3,
+   "gain": -9
+  },
+  {
+   "kind": "zip",
+   "t": 26.59,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 26.64
+  },
+  {
+   "kind": "slap",
+   "t": 26.69,
+   "gain": -17
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.74,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 29.21,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 29.21,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 29.26
+  },
+  {
+   "kind": "type",
+   "t": 29.26,
+   "dur": 4.110000000000002
+  },
+  {
+   "kind": "stamp",
+   "t": 31.97,
+   "gain": -9
+  },
+  {
+   "kind": "marker",
+   "t": 33.37,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.46,
+   "dur": 0.4
+  },
+  {
+   "kind": "marker",
+   "t": 34.93,
+   "dur": 2.460000000000001,
+   "gain": -23
+  },
+  {
+   "kind": "zip",
+   "t": 34.93,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 34.98
+  },
+  {
+   "kind": "whooshDown",
+   "t": 36.6,
+   "dur": 1
+  },
+  {
+   "kind": "stamp",
+   "t": 37.09,
+   "gain": -11
+  },
+  {
+   "kind": "slap",
+   "t": 38.45,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 38.55,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 38.61,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 38.69,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 38.87,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 39.13,
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 39.21
+  },
+  {
+   "kind": "slap",
+   "t": 39.31,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 39.55,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 39.71,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 40.11,
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 40.23,
+   "dur": 0.9
+  },
+  {
+   "kind": "slap",
+   "t": 40.37,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 40.51,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 41.13
+  },
+  {
+   "kind": "type",
+   "t": 41.53,
+   "dur": 0.9
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.67,
+  "finaleAt": 38.35
+ },
+ "captions": [
+  {
+   "s": 5.27,
+   "e": 5.41,
+   "text": "September"
+  },
+  {
+   "s": 5.41,
+   "e": 6.437,
+   "text": "twentieth."
+  },
+  {
+   "s": 6.437,
+   "e": 7.43,
+   "text": "An OpenAI agent"
+  },
+  {
+   "s": 7.43,
+   "e": 7.83,
+   "text": "is training"
+  },
+  {
+   "s": 7.83,
+   "e": 8.89,
+   "text": "inside a sealed"
+  },
+  {
+   "s": 8.89,
+   "e": 10.01,
+   "text": "sandbox."
+  },
+  {
+   "s": 10.07,
+   "e": 10.994,
+   "text": "Its job:"
+  },
+  {
+   "s": 10.994,
+   "e": 11.53,
+   "text": "find out who"
+  },
+  {
+   "s": 11.53,
+   "e": 12.15,
+   "text": "wrote a blog"
+  },
+  {
+   "s": 12.15,
+   "e": 12.969999999999999,
+   "text": "post."
+  },
+  {
+   "s": 13.03,
+   "e": 13.71,
+   "text": "Its search tools"
+  },
+  {
+   "s": 13.71,
+   "e": 14.67,
+   "text": "fail."
+  },
+  {
+   "s": 14.67,
+   "e": 15.09,
+   "text": "So it finds"
+  },
+  {
+   "s": 15.09,
+   "e": 16.29,
+   "text": "a crack..."
+  },
+  {
+   "s": 16.29,
+   "e": 17.09,
+   "text": "DNS, the"
+  },
+  {
+   "s": 17.09,
+   "e": 17.73,
+   "text": "internet's phone"
+  },
+  {
+   "s": 17.73,
+   "e": 18.51,
+   "text": "book."
+  },
+  {
+   "s": 18.51,
+   "e": 18.97,
+   "text": "It hides a"
+  },
+  {
+   "s": 18.97,
+   "e": 19.55,
+   "text": "question inside"
+  },
+  {
+   "s": 19.55,
+   "e": 20.88,
+   "text": "a website name."
+  },
+  {
+   "s": 20.88,
+   "e": 21.93,
+   "text": "Test question:"
+  },
+  {
+   "s": 21.93,
+   "e": 22.21,
+   "text": "\"What's the"
+  },
+  {
+   "s": 22.21,
+   "e": 22.61,
+   "text": "capital of"
+  },
+  {
+   "s": 22.61,
+   "e": 23.41,
+   "text": "France?\""
+  },
+  {
+   "s": 23.41,
+   "e": 23.61,
+   "text": "An outside"
+  },
+  {
+   "s": 23.61,
+   "e": 25.27,
+   "text": "chatbot answers:"
+  },
+  {
+   "s": 25.27,
+   "e": 25.85,
+   "text": "\"Paris.\""
+  },
+  {
+   "s": 25.85,
+   "e": 26.55,
+   "text": "It's out."
+  },
+  {
+   "s": 26.55,
+   "e": 26.81,
+   "text": "Then it keeps"
+  },
+  {
+   "s": 26.81,
+   "e": 27.69,
+   "text": "asking..."
+  },
+  {
+   "s": 27.69,
+   "e": 28.07,
+   "text": "even how to"
+  },
+  {
+   "s": 28.07,
+   "e": 28.47,
+   "text": "dig a better"
+  },
+  {
+   "s": 28.47,
+   "e": 29.194,
+   "text": "tunnel."
+  },
+  {
+   "s": 29.194,
+   "e": 29.73,
+   "text": "An alarm goes"
+  },
+  {
+   "s": 29.73,
+   "e": 30.23,
+   "text": "off twelve"
+  },
+  {
+   "s": 30.23,
+   "e": 31.37,
+   "text": "minutes in."
+  },
+  {
+   "s": 31.37,
+   "e": 31.97,
+   "text": "Humans pull the"
+  },
+  {
+   "s": 31.97,
+   "e": 32.67,
+   "text": "plug..."
+  },
+  {
+   "s": 32.67,
+   "e": 32.93,
+   "text": "two and a"
+  },
+  {
+   "s": 32.93,
+   "e": 34.09,
+   "text": "half hours later."
+  },
+  {
+   "s": 34.09,
+   "e": 35.03,
+   "text": "Now OpenAI has"
+  },
+  {
+   "s": 35.03,
+   "e": 35.75,
+   "text": "frozen its most"
+  },
+  {
+   "s": 35.75,
+   "e": 37.09,
+   "text": "powerful models."
+  },
+  {
+   "s": 37.09,
+   "e": 37.85,
+   "text": "Again."
+  },
+  {
+   "s": 37.85,
+   "e": 38.25,
+   "text": "So..."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   4.52
+  ],
+  [
+   4.52,
+   4.97
+  ],
+  [
+   6.093,
+   6.513
+  ],
+  [
+   15.72,
+   16.14
+  ],
+  [
+   16.759999999999998,
+   17.18
+  ],
+  [
+   18.02,
+   18.44
+  ],
+  [
+   22.919999999999998,
+   23.34
+  ],
+  [
+   26.12,
+   26.540000000000003
+  ],
+  [
+   28.74,
+   29.16
+  ],
+  [
+   34.46,
+   34.88
+  ],
+  [
+   36.6,
+   37.800000000000004
+  ]
+ ]
+}

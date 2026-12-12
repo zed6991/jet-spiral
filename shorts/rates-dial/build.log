@@ -1,0 +1,79 @@
+== sfx
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\sfx_ai.py C:\Users\User\one-shot-video\shorts\rates-dial
+  Stable Audio 3: bell: 6s in ComfyUI
+  Stable Audio 3: coin: 6s in ComfyUI
+AI sfx pack: 31 files in C:\Users\User\one-shot-video\shorts\rates-dial\audio\sfx
+   sfx done in 14s
+== mix
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\mix.py C:\Users\User\one-shot-video\shorts\rates-dial
+music: drops []; track starts at 0.00s
+narration over bed: min 8.4 dB, median 21.5 dB
+41 sound events; measured -12.84 LUFS -> C:\Users\User\one-shot-video\shorts\rates-dial\audio\mix.wav
+   mix done in 4s
+== check
+FAIL  word 'When' at 0.31s has a 0.00s timing: the aligner guessed, so cues near it may drift
+WARN  dead moment 2.75-6.21s (3.5s with no camera move or sound): add a stamp, note or focus
+info  loudness -13.9 LUFS, true peak -2.0 dBFS
+1 failure(s), 1 warning(s)
+   check done in 0s
+== layout
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+0 failure(s), 0 warning(s)
+   layout done in 19s
+== render
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\render.js C:\Users\User\one-shot-video\shorts\rates-dial 1080 C:\Users\User\one-shot-video\shorts\rates-dial\out\rates-dial.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/2434  69s  eta 2740s
+frame 120/2434  78s  eta 1505s
+frame 180/2434  87s  eta 1090s
+frame 240/2434  96s  eta 876s
+frame 300/2434  105s  eta 744s
+frame 360/2434  113s  eta 654s
+frame 420/2434  123s  eta 589s
+frame 480/2434  133s  eta 541s
+frame 540/2434  143s  eta 500s
+frame 600/2434  152s  eta 464s
+frame 660/2434  161s  eta 432s
+frame 720/2434  170s  eta 406s
+frame 780/2434  180s  eta 382s
+frame 840/2434  189s  eta 359s
+frame 900/2434  198s  eta 338s
+frame 960/2434  207s  eta 318s
+frame 1020/2434  216s  eta 299s
+frame 1080/2434  224s  eta 281s
+frame 1140/2434  233s  eta 265s
+frame 1200/2434  242s  eta 249s
+frame 1260/2434  252s  eta 234s
+frame 1320/2434  268s  eta 226s
+frame 1380/2434  285s  eta 218s
+frame 1440/2434  303s  eta 209s
+frame 1500/2434  321s  eta 200s
+frame 1560/2434  340s  eta 190s
+frame 1620/2434  356s  eta 179s
+frame 1680/2434  372s  eta 167s
+frame 1740/2434  389s  eta 155s
+frame 1800/2434  406s  eta 143s
+frame 1860/2434  422s  eta 130s
+frame 1920/2434  438s  eta 117s
+frame 1980/2434  455s  eta 104s
+frame 2040/2434  472s  eta 91s
+frame 2100/2434  489s  eta 78s
+frame 2160/2434  505s  eta 64s
+frame 2220/2434  522s  eta 50s
+frame 2280/2434  538s  eta 36s
+frame 2340/2434  555s  eta 22s
+frame 2400/2434  581s  eta 8s
+upscaled master -> C:\Users\User\one-shot-video\shorts\rates-dial\out\rates-dial_1440.mp4
+done 1080px x 2434 frames, 6 workers -> C:\Users\User\one-shot-video\shorts\rates-dial\out\rates-dial.mp4 in 646s
+   render done in 665s
+== qc
+info  rates-dial.mp4: 1080x1920, 60 fps, 40.6s, mean brightness 92/255, 0% near-black frames
+0 failure(s), 0 warning(s)
+   qc done in 1s
+all done in 703s

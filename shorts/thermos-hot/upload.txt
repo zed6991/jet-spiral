@@ -1,0 +1,13 @@
+Title: How a Thermos Keeps Coffee Hot for Hours 🔥🧊 #shorts
+Category: 27
+
+Description:
+A vacuum flask is really two bottles, one inside the other, joined only at the neck. Almost all the air between them has been pumped out. Heat normally travels by conduction and convection through stuff like air and metal, but a vacuum has almost nothing to carry it. The walls facing the gap are shiny, so heat radiation is reflected back. The thin neck (plus the stopper) is the only real way left for heat to get in or out, which is why hot drinks stay hot and cold drinks stay cold.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The cutaway is a simplified illustration.
+#thermos #vacuumflask #howitworks #science #shorts
+
+Sources (checked 30 Nov 2026):
+- Wikipedia, Vacuum flask: https://en.wikipedia.org/wiki/Vacuum_flask
+- Explain That Stuff, Vacuum flasks: https://www.explainthatstuff.com/vacuumflasks.html
+- HowStuffWorks, How Thermoses (Vacuum Flasks) Work: https://home.howstuffworks.com/thermos.htm

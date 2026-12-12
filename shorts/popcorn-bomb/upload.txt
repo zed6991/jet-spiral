@@ -1,0 +1,11 @@
+Title: Every Popcorn Kernel Is a Tiny Bomb 💥 #shorts
+
+Description:
+Why does popcorn pop? Each kernel has a little water inside and a tough, sealed shell. Heat turns the water into steam, the pressure climbs to about nine times normal air pressure, and the shell bursts. The soft starch inside puffs out into a foam and sets as it cools.
+
+Every frame is 8-bit pixel art drawn by code.
+#popcorn #science #physics #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- Kernels pop at about 177-180 °C, which for water is about 931 kPa (135 psi), roughly 9 times normal air pressure; best moisture is about 12.5-14% ([Cereal Chemistry review, 1992](https://www.cerealsgrains.org/publications/cc/backissues/1992/Documents/69_567.pdf))
+- Most kernels pop around 180 °C (Virot & Ponomarenko, 2015) ([NBC News](https://www.nbcnews.com/science/weird-science/scientists-reveal-secret-acrobatic-pop-behind-popcorn-n304576))

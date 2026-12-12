@@ -1,0 +1,13 @@
+Title: Why Countries Trade (Even When One Is Better at Everything) 🏝️ #shorts
+Category: 27
+
+Description:
+Big Island catches 6 fish or picks 3 coconuts an hour; Small Island manages 1 fish or 2 coconuts. Big Island is better at both, but every hour it spends on coconuts costs it 6 fish, while Small Island gives up only half a fish per coconut. So Big Island fishes, Small Island picks coconuts, and they swap. With 8 hours each: if Big Island splits its day 6 hours fish / 2 hours coconuts and Small Island splits 4/4, together they make 40 fish and 14 coconuts. If each specialises fully, they make 48 fish and 16 coconuts: more of both. This is comparative advantage, set out by David Ricardo in 1817 in On the Principles of Political Economy and Taxation (his example was English cloth and Portuguese wine). It's a big reason why products like phones are made from parts built all over the world. The island numbers are an illustration.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#economics #trade #comparativeadvantage #howtheworldworks #shorts
+
+Sources (checked 30 Nov 2026):
+- Wikipedia, Comparative advantage: https://en.wikipedia.org/wiki/Comparative_advantage
+- CEPR VoxEU, Ricardo and comparative advantage at 200: https://cepr.org/article/ricardo-and-comparative-advantage-200
+- Wikipedia, On the Principles of Political Economy and Taxation: https://en.wikipedia.org/wiki/On_the_Principles_of_Political_Economy_and_Taxation

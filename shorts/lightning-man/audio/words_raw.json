@@ -1,0 +1,451 @@
+{
+ "text": " This man was struck by lightning seven times. And lived. Roy Sullivan was a park ranger in the mountains of Virginia. Lightning looks for the easiest path to the ground. And up there, that was usually Roy. Strike one took his toenail. Two burned off his eyebrows. Three scorched his shoulder. Four and five set his hair on fire. Six hit his ankle. Seven, while he was fishing. Doctors confirmed every single one. And lightning even struck his wife... while she was hanging laundry. Struck by lightning, seven times.",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.04,
+   "end": 0.14
+  },
+  {
+   "word": "man",
+   "start": 0.14,
+   "end": 0.38
+  },
+  {
+   "word": "was",
+   "start": 0.38,
+   "end": 0.58
+  },
+  {
+   "word": "struck",
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "word": "by",
+   "start": 0.82,
+   "end": 1.1
+  },
+  {
+   "word": "lightning",
+   "start": 1.1,
+   "end": 1.36
+  },
+  {
+   "word": "seven",
+   "start": 1.36,
+   "end": 1.9
+  },
+  {
+   "word": "times.",
+   "start": 1.9,
+   "end": 2.55
+  },
+  {
+   "word": "And",
+   "start": 3.08,
+   "end": 3.08
+  },
+  {
+   "word": "lived.",
+   "start": 3.08,
+   "end": 4.0
+  },
+  {
+   "word": "Roy",
+   "start": 4.0,
+   "end": 4.0
+  },
+  {
+   "word": "Sullivan",
+   "start": 4.0,
+   "end": 4.24
+  },
+  {
+   "word": "was",
+   "start": 4.24,
+   "end": 4.54
+  },
+  {
+   "word": "a",
+   "start": 4.54,
+   "end": 4.64
+  },
+  {
+   "word": "park",
+   "start": 4.64,
+   "end": 4.8
+  },
+  {
+   "word": "ranger",
+   "start": 4.8,
+   "end": 5.08
+  },
+  {
+   "word": "in",
+   "start": 5.08,
+   "end": 5.4
+  },
+  {
+   "word": "the",
+   "start": 5.4,
+   "end": 5.46
+  },
+  {
+   "word": "mountains",
+   "start": 5.46,
+   "end": 5.76
+  },
+  {
+   "word": "of",
+   "start": 5.76,
+   "end": 5.96
+  },
+  {
+   "word": "Virginia.",
+   "start": 5.96,
+   "end": 6.56
+  },
+  {
+   "word": "Lightning",
+   "start": 6.96,
+   "end": 7.04
+  },
+  {
+   "word": "looks",
+   "start": 7.04,
+   "end": 7.3
+  },
+  {
+   "word": "for",
+   "start": 7.3,
+   "end": 7.58
+  },
+  {
+   "word": "the",
+   "start": 7.58,
+   "end": 7.66
+  },
+  {
+   "word": "easiest",
+   "start": 7.66,
+   "end": 8.08
+  },
+  {
+   "word": "path",
+   "start": 8.08,
+   "end": 8.46
+  },
+  {
+   "word": "to",
+   "start": 8.46,
+   "end": 8.7
+  },
+  {
+   "word": "the",
+   "start": 8.7,
+   "end": 8.78
+  },
+  {
+   "word": "ground.",
+   "start": 8.78,
+   "end": 9.02
+  },
+  {
+   "word": "And",
+   "start": 9.02,
+   "end": 9.64
+  },
+  {
+   "word": "up",
+   "start": 9.64,
+   "end": 9.74
+  },
+  {
+   "word": "there,",
+   "start": 9.74,
+   "end": 10.14
+  },
+  {
+   "word": "that",
+   "start": 10.46,
+   "end": 10.52
+  },
+  {
+   "word": "was",
+   "start": 10.52,
+   "end": 10.64
+  },
+  {
+   "word": "usually",
+   "start": 10.64,
+   "end": 11.12
+  },
+  {
+   "word": "Roy.",
+   "start": 11.12,
+   "end": 12.34
+  },
+  {
+   "word": "Strike",
+   "start": 12.34,
+   "end": 12.34
+  },
+  {
+   "word": "one",
+   "start": 12.34,
+   "end": 12.68
+  },
+  {
+   "word": "took",
+   "start": 12.68,
+   "end": 13.08
+  },
+  {
+   "word": "his",
+   "start": 13.08,
+   "end": 13.34
+  },
+  {
+   "word": "toenail.",
+   "start": 13.34,
+   "end": 14.19
+  },
+  {
+   "word": "Two",
+   "start": 14.28,
+   "end": 14.32
+  },
+  {
+   "word": "burned",
+   "start": 14.32,
+   "end": 14.94
+  },
+  {
+   "word": "off",
+   "start": 14.94,
+   "end": 15.18
+  },
+  {
+   "word": "his",
+   "start": 15.18,
+   "end": 15.38
+  },
+  {
+   "word": "eyebrows.",
+   "start": 15.38,
+   "end": 15.98
+  },
+  {
+   "word": "Three",
+   "start": 16.54,
+   "end": 16.54
+  },
+  {
+   "word": "scorched",
+   "start": 16.54,
+   "end": 17.16
+  },
+  {
+   "word": "his",
+   "start": 17.18,
+   "end": 17.28
+  },
+  {
+   "word": "shoulder.",
+   "start": 17.28,
+   "end": 18.26
+  },
+  {
+   "word": "Four",
+   "start": 18.26,
+   "end": 18.28
+  },
+  {
+   "word": "and",
+   "start": 18.28,
+   "end": 18.52
+  },
+  {
+   "word": "five",
+   "start": 18.52,
+   "end": 18.86
+  },
+  {
+   "word": "set",
+   "start": 18.86,
+   "end": 19.2
+  },
+  {
+   "word": "his",
+   "start": 19.2,
+   "end": 19.36
+  },
+  {
+   "word": "hair",
+   "start": 19.36,
+   "end": 19.62
+  },
+  {
+   "word": "on",
+   "start": 19.62,
+   "end": 19.82
+  },
+  {
+   "word": "fire.",
+   "start": 19.82,
+   "end": 20.47
+  },
+  {
+   "word": "Six",
+   "start": 20.68,
+   "end": 20.8
+  },
+  {
+   "word": "hit",
+   "start": 20.8,
+   "end": 21.18
+  },
+  {
+   "word": "his",
+   "start": 21.18,
+   "end": 21.3
+  },
+  {
+   "word": "ankle.",
+   "start": 21.3,
+   "end": 22.12
+  },
+  {
+   "word": "Seven,",
+   "start": 22.27,
+   "end": 22.62
+  },
+  {
+   "word": "while",
+   "start": 22.94,
+   "end": 22.96
+  },
+  {
+   "word": "he",
+   "start": 22.96,
+   "end": 23.1
+  },
+  {
+   "word": "was",
+   "start": 23.1,
+   "end": 23.22
+  },
+  {
+   "word": "fishing.",
+   "start": 23.22,
+   "end": 23.57
+  },
+  {
+   "word": "Doctors",
+   "start": 24.42,
+   "end": 24.42
+  },
+  {
+   "word": "confirmed",
+   "start": 24.42,
+   "end": 24.72
+  },
+  {
+   "word": "every",
+   "start": 24.72,
+   "end": 25.4
+  },
+  {
+   "word": "single",
+   "start": 25.48,
+   "end": 25.84
+  },
+  {
+   "word": "one.",
+   "start": 25.84,
+   "end": 26.28
+  },
+  {
+   "word": "And",
+   "start": 26.74,
+   "end": 26.78
+  },
+  {
+   "word": "lightning",
+   "start": 26.78,
+   "end": 27.0
+  },
+  {
+   "word": "even",
+   "start": 27.0,
+   "end": 27.5
+  },
+  {
+   "word": "struck",
+   "start": 27.5,
+   "end": 27.8
+  },
+  {
+   "word": "his",
+   "start": 27.8,
+   "end": 28.08
+  },
+  {
+   "word": "wife...",
+   "start": 28.08,
+   "end": 28.5
+  },
+  {
+   "word": "while",
+   "start": 28.82,
+   "end": 28.92
+  },
+  {
+   "word": "she",
+   "start": 28.92,
+   "end": 29.14
+  },
+  {
+   "word": "was",
+   "start": 29.14,
+   "end": 29.28
+  },
+  {
+   "word": "hanging",
+   "start": 29.28,
+   "end": 29.62
+  },
+  {
+   "word": "laundry.",
+   "start": 29.62,
+   "end": 30.17
+  },
+  {
+   "word": "Struck",
+   "start": 31.02,
+   "end": 31.26
+  },
+  {
+   "word": "by",
+   "start": 31.26,
+   "end": 31.5
+  },
+  {
+   "word": "lightning,",
+   "start": 31.5,
+   "end": 32.5
+  },
+  {
+   "word": "seven",
+   "start": 32.52,
+   "end": 32.72
+  },
+  {
+   "word": "times.",
+   "start": 32.72,
+   "end": 33.32
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

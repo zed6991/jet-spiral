@@ -1,0 +1,61 @@
+{
+ "title": "c3-manhole",
+ "style": "cinema3d",
+ "voice": "Fenrir",
+ "tempo": 1.0,
+ "direction": "Narrate like a viral 3D-animation fact channel on YouTube Shorts: deep, intriguing, confident and fast, as if revealing a secret. Punchy emphasis on key words, crisp and clear. Only short beats at the ellipses.",
+ "kit": "manhole",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -14,
+  "drop": "Try a square",
+  "prompt": "Instrumental only, no vocals. About 30 seconds. Suspenseful cinematic underscore for a viral 3D animation fact short: low pulsing synth bass, ticking percussion, airy mysterious pads, a subtle riser and a deep hit around 3 seconds, then steady intrigue, 100 BPM, polished and modern. Variation: playful urban tension with metallic percussion."
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "at": "start"
+  },
+  {
+   "type": "square",
+   "at": "Try a square"
+  },
+  {
+   "type": "tip",
+   "at": "Tip it",
+   "diag": "diagonal"
+  },
+  {
+   "type": "shaft",
+   "at": "That's a heavy"
+  },
+  {
+   "type": "circle",
+   "at": "A circle",
+   "never": "never fall"
+  },
+  {
+   "type": "align",
+   "at": "It doesn't need"
+  },
+  {
+   "type": "soil",
+   "at": "And a round shaft"
+  },
+  {
+   "type": "roll",
+   "at": "Bonus"
+  }
+ ],
+ "ambience": [
+  {
+   "name": "city",
+   "db": -26
+  }
+ ],
+ "motionBlur": {
+  "samples": 6,
+  "shutter": 0.5
+ },
+ "tail": 2.4
+}

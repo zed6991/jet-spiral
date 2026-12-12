@@ -1,0 +1,6 @@
+numpy
+scipy
+soundfile
+requests
+# optional: free local forced alignment for engine/tools/align.py (else it uses the paid API)
+stable-ts

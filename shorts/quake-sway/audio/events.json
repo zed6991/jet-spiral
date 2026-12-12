@@ -1,0 +1,411 @@
+{
+ "duration": 38.76,
+ "endHit": 36.96,
+ "drop": null,
+ "events": [
+  {
+   "kind": "rumble",
+   "t": 0
+  },
+  {
+   "kind": "glass",
+   "t": 3.68
+  },
+  {
+   "kind": "stamp",
+   "t": 5.75
+  },
+  {
+   "kind": "rumble",
+   "t": 7.19
+  },
+  {
+   "kind": "creak",
+   "t": 7.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.09
+  },
+  {
+   "kind": "thunk",
+   "t": 10.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.25
+  },
+  {
+   "kind": "rumble",
+   "t": 12.903
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.803
+  },
+  {
+   "kind": "creak",
+   "t": 17.72
+  },
+  {
+   "kind": "ding",
+   "t": 20.21
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.42
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.752
+  },
+  {
+   "kind": "riser",
+   "t": 26.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.652
+  },
+  {
+   "kind": "stamp",
+   "t": 29.08
+  },
+  {
+   "kind": "creak",
+   "t": 31.21
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.659
+  },
+  {
+   "kind": "stamp",
+   "t": 35.78
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.49
+  },
+  {
+   "kind": "endhit",
+   "t": 36.96
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 7.19,
+  "finaleAt": 36.96
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.65,
+   "text": "When a strong"
+  },
+  {
+   "s": 0.65,
+   "e": 1.17,
+   "text": "earthquake"
+  },
+  {
+   "s": 1.17,
+   "e": 1.89,
+   "text": "shook central"
+  },
+  {
+   "s": 1.89,
+   "e": 3.37,
+   "text": "Japan, store"
+  },
+  {
+   "s": 3.37,
+   "e": 3.83,
+   "text": "windows"
+  },
+  {
+   "s": 3.83,
+   "e": 4.877,
+   "text": "shattered."
+  },
+  {
+   "s": 4.877,
+   "e": 5.25,
+   "text": "But the tall"
+  },
+  {
+   "s": 5.25,
+   "e": 6.09,
+   "text": "towers stayed"
+  },
+  {
+   "s": 6.09,
+   "e": 7.16,
+   "text": "standing."
+  },
+  {
+   "s": 7.29,
+   "e": 7.848,
+   "text": "How?"
+  },
+  {
+   "s": 7.848,
+   "e": 8.11,
+   "text": "They don't"
+  },
+  {
+   "s": 8.11,
+   "e": 8.49,
+   "text": "fight the"
+  },
+  {
+   "s": 8.49,
+   "e": 9.299999999999999,
+   "text": "shaking."
+  },
+  {
+   "s": 9.45,
+   "e": 10.01,
+   "text": "Many sit on"
+  },
+  {
+   "s": 10.01,
+   "e": 10.59,
+   "text": "giant rubber"
+  },
+  {
+   "s": 10.59,
+   "e": 11.51,
+   "text": "pads, like"
+  },
+  {
+   "s": 11.51,
+   "e": 12.07,
+   "text": "springs under"
+  },
+  {
+   "s": 12.07,
+   "e": 13.003,
+   "text": "a car."
+  },
+  {
+   "s": 13.003,
+   "e": 13.33,
+   "text": "The ground"
+  },
+  {
+   "s": 13.33,
+   "e": 13.83,
+   "text": "jolts"
+  },
+  {
+   "s": 13.83,
+   "e": 14.75,
+   "text": "sideways, but"
+  },
+  {
+   "s": 14.75,
+   "e": 15.33,
+   "text": "the building"
+  },
+  {
+   "s": 15.33,
+   "e": 16.27,
+   "text": "above glides"
+  },
+  {
+   "s": 16.27,
+   "e": 16.77,
+   "text": "slowly and"
+  },
+  {
+   "s": 16.77,
+   "e": 17.62,
+   "text": "gently."
+  },
+  {
+   "s": 17.62,
+   "e": 17.99,
+   "text": "Tall towers"
+  },
+  {
+   "s": 17.99,
+   "e": 18.79,
+   "text": "also have"
+  },
+  {
+   "s": 18.79,
+   "e": 19.74,
+   "text": "dampers."
+  },
+  {
+   "s": 19.79,
+   "e": 20.21,
+   "text": "They work like"
+  },
+  {
+   "s": 20.21,
+   "e": 20.49,
+   "text": "shock"
+  },
+  {
+   "s": 20.49,
+   "e": 21.439999999999998,
+   "text": "absorbers,"
+  },
+  {
+   "s": 21.63,
+   "e": 22.19,
+   "text": "soaking up the"
+  },
+  {
+   "s": 22.19,
+   "e": 23.03,
+   "text": "sway so the"
+  },
+  {
+   "s": 23.03,
+   "e": 23.53,
+   "text": "tower settles"
+  },
+  {
+   "s": 23.53,
+   "e": 24.17,
+   "text": "back to the"
+  },
+  {
+   "s": 24.17,
+   "e": 24.852,
+   "text": "middle."
+  },
+  {
+   "s": 24.852,
+   "e": 25.17,
+   "text": "And Tokyo"
+  },
+  {
+   "s": 25.17,
+   "e": 26.33,
+   "text": "Skytree copies"
+  },
+  {
+   "s": 26.33,
+   "e": 26.75,
+   "text": "an idea"
+  },
+  {
+   "s": 26.75,
+   "e": 27.19,
+   "text": "fourteen"
+  },
+  {
+   "s": 27.19,
+   "e": 28.09,
+   "text": "hundred years"
+  },
+  {
+   "s": 28.09,
+   "e": 28.859,
+   "text": "old."
+  },
+  {
+   "s": 28.859,
+   "e": 29.51,
+   "text": "A giant pillar"
+  },
+  {
+   "s": 29.51,
+   "e": 29.97,
+   "text": "down the"
+  },
+  {
+   "s": 29.97,
+   "e": 30.789,
+   "text": "middle, like"
+  },
+  {
+   "s": 30.789,
+   "e": 31.21,
+   "text": "old wooden"
+  },
+  {
+   "s": 31.21,
+   "e": 32.31,
+   "text": "pagodas, which"
+  },
+  {
+   "s": 32.31,
+   "e": 32.85,
+   "text": "almost never"
+  },
+  {
+   "s": 32.85,
+   "e": 33.69,
+   "text": "fell."
+  },
+  {
+   "s": 33.69,
+   "e": 34.05,
+   "text": "The secret"
+  },
+  {
+   "s": 34.05,
+   "e": 34.59,
+   "text": "isn't being"
+  },
+  {
+   "s": 34.59,
+   "e": 35.37,
+   "text": "stiff."
+  },
+  {
+   "s": 35.37,
+   "e": 35.83,
+   "text": "It's knowing"
+  },
+  {
+   "s": 35.83,
+   "e": 37.410000000000004,
+   "text": "how to sway."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   7.19,
+   7.590000000000001
+  ],
+  [
+   9.35,
+   9.75
+  ],
+  [
+   12.903,
+   13.303
+  ],
+  [
+   17.52,
+   17.919999999999998
+  ],
+  [
+   24.752,
+   25.151999999999997
+  ],
+  [
+   28.759,
+   29.159
+  ],
+  [
+   33.589999999999996,
+   33.989999999999995
+  ]
+ ]
+}

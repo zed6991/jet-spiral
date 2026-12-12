@@ -1,0 +1,400 @@
+{
+ "duration": 47.32,
+ "endHit": 45.32,
+ "drop": 28.13,
+ "events": [
+  {
+   "kind": "boom",
+   "t": 0.15
+  },
+  {
+   "kind": "trans",
+   "t": 2.78
+  },
+  {
+   "kind": "trans",
+   "t": 8.18
+  },
+  {
+   "kind": "trans",
+   "t": 13.82
+  },
+  {
+   "kind": "boom",
+   "t": 16.21
+  },
+  {
+   "kind": "trans",
+   "t": 17.82
+  },
+  {
+   "kind": "trans",
+   "t": 22.011
+  },
+  {
+   "kind": "trans",
+   "t": 27.68
+  },
+  {
+   "kind": "stomp",
+   "t": 28.53
+  },
+  {
+   "kind": "stomp",
+   "t": 29.33
+  },
+  {
+   "kind": "roar",
+   "t": 29.41
+  },
+  {
+   "kind": "impact",
+   "t": 33.56
+  },
+  {
+   "kind": "rumble",
+   "t": 33.91
+  },
+  {
+   "kind": "eruption",
+   "t": 36.194
+  },
+  {
+   "kind": "trans",
+   "t": 39
+  },
+  {
+   "kind": "boom",
+   "t": 41.59
+  },
+  {
+   "kind": "boom",
+   "t": 43.35
+  },
+  {
+   "kind": "endhit",
+   "t": 45.32
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 3.13,
+  "finaleAt": 45.32
+ },
+ "captions": [
+  {
+   "s": 0.17,
+   "e": 0.53,
+   "text": "What if you"
+  },
+  {
+   "s": 0.53,
+   "e": 1.09,
+   "text": "woke up two"
+  },
+  {
+   "s": 1.09,
+   "e": 1.71,
+   "text": "hundred million"
+  },
+  {
+   "s": 1.71,
+   "e": 2.68,
+   "text": "years ago?"
+  },
+  {
+   "s": 3.23,
+   "e": 3.63,
+   "text": "First thing you'd"
+  },
+  {
+   "s": 3.63,
+   "e": 4.451,
+   "text": "notice:"
+  },
+  {
+   "s": 4.451,
+   "e": 5.46,
+   "text": "there's no grass."
+  },
+  {
+   "s": 5.73,
+   "e": 6.87,
+   "text": "Not one blade."
+  },
+  {
+   "s": 6.87,
+   "e": 7.53,
+   "text": "Grass hasn't even"
+  },
+  {
+   "s": 7.53,
+   "e": 8.559999999999999,
+   "text": "evolved yet."
+  },
+  {
+   "s": 8.63,
+   "e": 10.02,
+   "text": "No flowers either."
+  },
+  {
+   "s": 10.15,
+   "e": 11.15,
+   "text": "Just ferns,"
+  },
+  {
+   "s": 11.15,
+   "e": 12.19,
+   "text": "conifers, and"
+  },
+  {
+   "s": 12.19,
+   "e": 12.99,
+   "text": "strange palm-like"
+  },
+  {
+   "s": 12.99,
+   "e": 13.76,
+   "text": "cycads."
+  },
+  {
+   "s": 14.27,
+   "e": 14.85,
+   "text": "Almost all the"
+  },
+  {
+   "s": 14.85,
+   "e": 15.49,
+   "text": "land on Earth"
+  },
+  {
+   "s": 15.49,
+   "e": 16.21,
+   "text": "is one giant"
+  },
+  {
+   "s": 16.21,
+   "e": 17.14,
+   "text": "continent:"
+  },
+  {
+   "s": 17.23,
+   "e": 18.14,
+   "text": "Pangaea."
+  },
+  {
+   "s": 18.27,
+   "e": 18.67,
+   "text": "Its heart is"
+  },
+  {
+   "s": 18.67,
+   "e": 19.35,
+   "text": "so far from"
+  },
+  {
+   "s": 19.35,
+   "e": 20.1,
+   "text": "the sea,"
+  },
+  {
+   "s": 20.1,
+   "e": 21.18,
+   "text": "it's a vast,"
+  },
+  {
+   "s": 21.31,
+   "e": 22.14,
+   "text": "scorching desert."
+  },
+  {
+   "s": 22.461,
+   "e": 23.11,
+   "text": "The air holds"
+  },
+  {
+   "s": 23.11,
+   "e": 24.15,
+   "text": "several times more"
+  },
+  {
+   "s": 24.15,
+   "e": 25.14,
+   "text": "carbon dioxide."
+  },
+  {
+   "s": 25.558,
+   "e": 26.03,
+   "text": "And a day"
+  },
+  {
+   "s": 26.03,
+   "e": 26.99,
+   "text": "lasts about"
+  },
+  {
+   "s": 26.99,
+   "e": 27.33,
+   "text": "twenty-three"
+  },
+  {
+   "s": 27.33,
+   "e": 28.12,
+   "text": "hours."
+  },
+  {
+   "s": 28.13,
+   "e": 28.45,
+   "text": "Then you hear"
+  },
+  {
+   "s": 28.45,
+   "e": 29,
+   "text": "footsteps."
+  },
+  {
+   "s": 29.41,
+   "e": 30.17,
+   "text": "Dinosaurs are just"
+  },
+  {
+   "s": 30.17,
+   "e": 31.097,
+   "text": "taking over."
+  },
+  {
+   "s": 31.097,
+   "e": 32.07,
+   "text": "Some plant-eaters"
+  },
+  {
+   "s": 32.07,
+   "e": 32.73,
+   "text": "already weigh"
+  },
+  {
+   "s": 32.73,
+   "e": 34,
+   "text": "twelve tonnes."
+  },
+  {
+   "s": 34.01,
+   "e": 34.51,
+   "text": "But the ground"
+  },
+  {
+   "s": 34.51,
+   "e": 36.194,
+   "text": "is tearing apart."
+  },
+  {
+   "s": 36.194,
+   "e": 36.61,
+   "text": "Giant volcanic"
+  },
+  {
+   "s": 36.61,
+   "e": 37.79,
+   "text": "eruptions are"
+  },
+  {
+   "s": 37.79,
+   "e": 38.61,
+   "text": "splitting Pangaea"
+  },
+  {
+   "s": 38.61,
+   "e": 39.38,
+   "text": "open..."
+  },
+  {
+   "s": 39.45,
+   "e": 39.93,
+   "text": "and they've just"
+  },
+  {
+   "s": 39.93,
+   "e": 40.49,
+   "text": "set off one"
+  },
+  {
+   "s": 40.49,
+   "e": 40.99,
+   "text": "of the five"
+  },
+  {
+   "s": 40.99,
+   "e": 41.71,
+   "text": "biggest mass"
+  },
+  {
+   "s": 41.71,
+   "e": 42.57,
+   "text": "extinctions in"
+  },
+  {
+   "s": 42.57,
+   "e": 43.35,
+   "text": "history."
+  },
+  {
+   "s": 43.35,
+   "e": 43.73,
+   "text": "Welcome to the"
+  },
+  {
+   "s": 43.73,
+   "e": 44.46,
+   "text": "past."
+  },
+  {
+   "s": 44.49,
+   "e": 45.77,
+   "text": "Don't stay long."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.13,
+   3.53
+  ],
+  [
+   8.530000000000001,
+   8.930000000000001
+  ],
+  [
+   14.17,
+   14.57
+  ],
+  [
+   18.169999999999998,
+   18.569999999999997
+  ],
+  [
+   22.360999999999997,
+   22.760999999999996
+  ],
+  [
+   28.029999999999998,
+   28.429999999999996
+  ],
+  [
+   33.91,
+   34.309999999999995
+  ],
+  [
+   39.35,
+   39.75
+  ]
+ ]
+}

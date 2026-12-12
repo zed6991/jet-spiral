@@ -1,0 +1,506 @@
+{
+ "text": " How does a clicky pen know when to stay out? Inside, a spring is always pushing the ink back up. On top of it sits a little spinner. Let's unroll the tube, so we can see it flat. The wall has slanted teeth, with gaps between them. Short gaps, and long gaps. Click. The button pushes the spinner down, and the slants twist it along. Let go, and it lands in a short gap. Stuck. Pen out. Click again. It twists to the next gap, a long one. The spring shoots it up. Pen in. One little spinner, taking turns.",
+ "words": [
+  {
+   "word": "How",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "does",
+   "start": 0.2,
+   "end": 0.28
+  },
+  {
+   "word": "a",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "clicky",
+   "start": 0.4,
+   "end": 0.66
+  },
+  {
+   "word": "pen",
+   "start": 0.66,
+   "end": 0.86
+  },
+  {
+   "word": "know",
+   "start": 0.86,
+   "end": 1.1
+  },
+  {
+   "word": "when",
+   "start": 1.1,
+   "end": 1.22
+  },
+  {
+   "word": "to",
+   "start": 1.22,
+   "end": 1.32
+  },
+  {
+   "word": "stay",
+   "start": 1.32,
+   "end": 1.48
+  },
+  {
+   "word": "out?",
+   "start": 1.48,
+   "end": 1.98
+  },
+  {
+   "word": "Inside,",
+   "start": 2.76,
+   "end": 2.92
+  },
+  {
+   "word": "a",
+   "start": 3.26,
+   "end": 3.26
+  },
+  {
+   "word": "spring",
+   "start": 3.42,
+   "end": 3.52
+  },
+  {
+   "word": "is",
+   "start": 3.52,
+   "end": 3.9
+  },
+  {
+   "word": "always",
+   "start": 3.9,
+   "end": 4.22
+  },
+  {
+   "word": "pushing",
+   "start": 4.22,
+   "end": 4.72
+  },
+  {
+   "word": "the",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "word": "ink",
+   "start": 4.88,
+   "end": 5.02
+  },
+  {
+   "word": "back",
+   "start": 5.02,
+   "end": 5.28
+  },
+  {
+   "word": "up.",
+   "start": 5.28,
+   "end": 5.38
+  },
+  {
+   "word": "On",
+   "start": 6.06,
+   "end": 6.24
+  },
+  {
+   "word": "top",
+   "start": 6.3,
+   "end": 6.44
+  },
+  {
+   "word": "of",
+   "start": 6.44,
+   "end": 6.58
+  },
+  {
+   "word": "it",
+   "start": 6.58,
+   "end": 6.68
+  },
+  {
+   "word": "sits",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "word": "a",
+   "start": 6.88,
+   "end": 7.14
+  },
+  {
+   "word": "little",
+   "start": 7.14,
+   "end": 7.26
+  },
+  {
+   "word": "spinner.",
+   "start": 7.26,
+   "end": 7.71
+  },
+  {
+   "word": "Let's",
+   "start": 8.2,
+   "end": 8.32
+  },
+  {
+   "word": "unroll",
+   "start": 8.32,
+   "end": 8.6
+  },
+  {
+   "word": "the",
+   "start": 8.6,
+   "end": 8.76
+  },
+  {
+   "word": "tube,",
+   "start": 8.76,
+   "end": 8.98
+  },
+  {
+   "word": "so",
+   "start": 8.98,
+   "end": 9.34
+  },
+  {
+   "word": "we",
+   "start": 9.34,
+   "end": 9.44
+  },
+  {
+   "word": "can",
+   "start": 9.44,
+   "end": 9.56
+  },
+  {
+   "word": "see",
+   "start": 9.66,
+   "end": 9.76
+  },
+  {
+   "word": "it",
+   "start": 9.76,
+   "end": 9.88
+  },
+  {
+   "word": "flat.",
+   "start": 9.88,
+   "end": 10.28
+  },
+  {
+   "word": "The",
+   "start": 10.6,
+   "end": 10.62
+  },
+  {
+   "word": "wall",
+   "start": 10.62,
+   "end": 10.82
+  },
+  {
+   "word": "has",
+   "start": 10.82,
+   "end": 11.16
+  },
+  {
+   "word": "slanted",
+   "start": 11.16,
+   "end": 11.6
+  },
+  {
+   "word": "teeth,",
+   "start": 11.6,
+   "end": 12.02
+  },
+  {
+   "word": "with",
+   "start": 12.04,
+   "end": 12.4
+  },
+  {
+   "word": "gaps",
+   "start": 12.52,
+   "end": 12.62
+  },
+  {
+   "word": "between",
+   "start": 12.62,
+   "end": 13.12
+  },
+  {
+   "word": "them.",
+   "start": 13.12,
+   "end": 13.24
+  },
+  {
+   "word": "Short",
+   "start": 14.1,
+   "end": 14.24
+  },
+  {
+   "word": "gaps,",
+   "start": 14.24,
+   "end": 14.54
+  },
+  {
+   "word": "and",
+   "start": 15.06,
+   "end": 15.16
+  },
+  {
+   "word": "long",
+   "start": 15.16,
+   "end": 15.32
+  },
+  {
+   "word": "gaps.",
+   "start": 15.32,
+   "end": 15.56
+  },
+  {
+   "word": "Click.",
+   "start": 16.34,
+   "end": 16.48
+  },
+  {
+   "word": "The",
+   "start": 16.88,
+   "end": 16.9
+  },
+  {
+   "word": "button",
+   "start": 16.9,
+   "end": 17.14
+  },
+  {
+   "word": "pushes",
+   "start": 17.14,
+   "end": 17.44
+  },
+  {
+   "word": "the",
+   "start": 17.44,
+   "end": 17.66
+  },
+  {
+   "word": "spinner",
+   "start": 17.66,
+   "end": 17.96
+  },
+  {
+   "word": "down,",
+   "start": 17.96,
+   "end": 18.22
+  },
+  {
+   "word": "and",
+   "start": 18.22,
+   "end": 18.56
+  },
+  {
+   "word": "the",
+   "start": 18.56,
+   "end": 18.66
+  },
+  {
+   "word": "slants",
+   "start": 18.66,
+   "end": 19.1
+  },
+  {
+   "word": "twist",
+   "start": 19.28,
+   "end": 19.38
+  },
+  {
+   "word": "it",
+   "start": 19.38,
+   "end": 19.62
+  },
+  {
+   "word": "along.",
+   "start": 19.62,
+   "end": 20.0
+  },
+  {
+   "word": "Let",
+   "start": 20.3,
+   "end": 20.38
+  },
+  {
+   "word": "go,",
+   "start": 20.38,
+   "end": 20.94
+  },
+  {
+   "word": "and",
+   "start": 21.14,
+   "end": 21.14
+  },
+  {
+   "word": "it",
+   "start": 21.14,
+   "end": 21.22
+  },
+  {
+   "word": "lands",
+   "start": 21.22,
+   "end": 21.48
+  },
+  {
+   "word": "in",
+   "start": 21.48,
+   "end": 21.76
+  },
+  {
+   "word": "a",
+   "start": 21.76,
+   "end": 21.84
+  },
+  {
+   "word": "short",
+   "start": 21.84,
+   "end": 22.06
+  },
+  {
+   "word": "gap.",
+   "start": 22.06,
+   "end": 22.61
+  },
+  {
+   "word": "Stuck.",
+   "start": 23.06,
+   "end": 23.22
+  },
+  {
+   "word": "Pen",
+   "start": 23.7,
+   "end": 23.76
+  },
+  {
+   "word": "out.",
+   "start": 23.76,
+   "end": 24.48
+  },
+  {
+   "word": "Click",
+   "start": 24.48,
+   "end": 24.5
+  },
+  {
+   "word": "again.",
+   "start": 24.5,
+   "end": 24.94
+  },
+  {
+   "word": "It",
+   "start": 25.34,
+   "end": 25.4
+  },
+  {
+   "word": "twists",
+   "start": 25.48,
+   "end": 25.58
+  },
+  {
+   "word": "to",
+   "start": 25.58,
+   "end": 25.86
+  },
+  {
+   "word": "the",
+   "start": 25.86,
+   "end": 25.92
+  },
+  {
+   "word": "next",
+   "start": 25.92,
+   "end": 26.08
+  },
+  {
+   "word": "gap,",
+   "start": 26.08,
+   "end": 26.18
+  },
+  {
+   "word": "a",
+   "start": 26.8,
+   "end": 26.88
+  },
+  {
+   "word": "long",
+   "start": 26.88,
+   "end": 27.1
+  },
+  {
+   "word": "one.",
+   "start": 27.1,
+   "end": 27.3
+  },
+  {
+   "word": "The",
+   "start": 27.8,
+   "end": 27.82
+  },
+  {
+   "word": "spring",
+   "start": 27.82,
+   "end": 28.08
+  },
+  {
+   "word": "shoots",
+   "start": 28.08,
+   "end": 28.52
+  },
+  {
+   "word": "it",
+   "start": 28.52,
+   "end": 28.8
+  },
+  {
+   "word": "up.",
+   "start": 28.8,
+   "end": 28.92
+  },
+  {
+   "word": "Pen",
+   "start": 29.34,
+   "end": 29.42
+  },
+  {
+   "word": "in.",
+   "start": 29.42,
+   "end": 29.7
+  },
+  {
+   "word": "One",
+   "start": 30.14,
+   "end": 30.24
+  },
+  {
+   "word": "little",
+   "start": 30.24,
+   "end": 30.44
+  },
+  {
+   "word": "spinner,",
+   "start": 30.44,
+   "end": 31.04
+  },
+  {
+   "word": "taking",
+   "start": 31.34,
+   "end": 31.54
+  },
+  {
+   "word": "turns.",
+   "start": 31.54,
+   "end": 32.04
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,395 @@
+{
+ "duration": 34.76,
+ "endHit": 32.96,
+ "drop": null,
+ "events": [
+  {
+   "kind": "blob",
+   "t": 0.3
+  },
+  {
+   "kind": "stamp",
+   "t": 1.1
+  },
+  {
+   "kind": "stamp",
+   "t": 2.02
+  },
+  {
+   "kind": "hum",
+   "t": 3.01
+  },
+  {
+   "kind": "blob",
+   "t": 4.97
+  },
+  {
+   "kind": "whooshDown",
+   "t": 6.29
+  },
+  {
+   "kind": "tick",
+   "t": 7.23
+  },
+  {
+   "kind": "blob",
+   "t": 9.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.09
+  },
+  {
+   "kind": "hum",
+   "t": 10.742
+  },
+  {
+   "kind": "blob",
+   "t": 12.67
+  },
+  {
+   "kind": "riser",
+   "t": 14.23
+  },
+  {
+   "kind": "blob",
+   "t": 14.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.592
+  },
+  {
+   "kind": "wind",
+   "t": 16.77
+  },
+  {
+   "kind": "tick",
+   "t": 18.41
+  },
+  {
+   "kind": "whooshDown",
+   "t": 20.49
+  },
+  {
+   "kind": "blob",
+   "t": 20.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.77
+  },
+  {
+   "kind": "hum",
+   "t": 21.684
+  },
+  {
+   "kind": "blip",
+   "t": 23.37
+  },
+  {
+   "kind": "blip",
+   "t": 24.19
+  },
+  {
+   "kind": "blip",
+   "t": 24.73
+  },
+  {
+   "kind": "blip",
+   "t": 25.37
+  },
+  {
+   "kind": "stamp",
+   "t": 25.42
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.484
+  },
+  {
+   "kind": "wind",
+   "t": 27.01
+  },
+  {
+   "kind": "rumble",
+   "t": 28.53
+  },
+  {
+   "kind": "stamp",
+   "t": 29.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.998
+  },
+  {
+   "kind": "blob",
+   "t": 31.15
+  },
+  {
+   "kind": "stamp",
+   "t": 31.42
+  },
+  {
+   "kind": "hum",
+   "t": 32.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.75
+  },
+  {
+   "kind": "endhit",
+   "t": 32.96
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 6.19,
+  "finaleAt": 32.96
+ },
+ "captions": [
+  {
+   "s": 0.17,
+   "e": 0.85,
+   "text": "A lava lamp"
+  },
+  {
+   "s": 0.85,
+   "e": 1.77,
+   "text": "has no motor"
+  },
+  {
+   "s": 1.77,
+   "e": 3.03,
+   "text": "and no pump."
+  },
+  {
+   "s": 3.03,
+   "e": 3.39,
+   "text": "Just a light"
+  },
+  {
+   "s": 3.39,
+   "e": 3.9400000000000004,
+   "text": "bulb."
+  },
+  {
+   "s": 4.131,
+   "e": 4.65,
+   "text": "So how does"
+  },
+  {
+   "s": 4.65,
+   "e": 5.39,
+   "text": "the wax keep"
+  },
+  {
+   "s": 5.39,
+   "e": 6.29,
+   "text": "moving?"
+  },
+  {
+   "s": 6.29,
+   "e": 6.91,
+   "text": "Cold wax is"
+  },
+  {
+   "s": 6.91,
+   "e": 7.57,
+   "text": "a tiny bit"
+  },
+  {
+   "s": 7.57,
+   "e": 8.15,
+   "text": "heavier than"
+  },
+  {
+   "s": 8.15,
+   "e": 8.55,
+   "text": "the liquid"
+  },
+  {
+   "s": 8.55,
+   "e": 9.29,
+   "text": "around it,"
+  },
+  {
+   "s": 9.29,
+   "e": 9.71,
+   "text": "so it sits"
+  },
+  {
+   "s": 9.71,
+   "e": 10.792,
+   "text": "at the bottom."
+  },
+  {
+   "s": 10.792,
+   "e": 11.65,
+   "text": "The bulb warms"
+  },
+  {
+   "s": 11.65,
+   "e": 12.367,
+   "text": "it up."
+  },
+  {
+   "s": 12.367,
+   "e": 12.77,
+   "text": "Warm wax"
+  },
+  {
+   "s": 12.77,
+   "e": 13.69,
+   "text": "swells, gets"
+  },
+  {
+   "s": 13.69,
+   "e": 14.73,
+   "text": "lighter, and"
+  },
+  {
+   "s": 14.73,
+   "e": 15.05,
+   "text": "starts to"
+  },
+  {
+   "s": 15.05,
+   "e": 16.23,
+   "text": "rise. Up at the"
+  },
+  {
+   "s": 16.23,
+   "e": 17.33,
+   "text": "top, far from"
+  },
+  {
+   "s": 17.33,
+   "e": 18.01,
+   "text": "the heat,"
+  },
+  {
+   "s": 18.01,
+   "e": 19.295,
+   "text": "it cools down."
+  },
+  {
+   "s": 19.295,
+   "e": 20.69,
+   "text": "It gets heavier again,"
+  },
+  {
+   "s": 20.69,
+   "e": 21.684,
+   "text": "and sinks."
+  },
+  {
+   "s": 21.684,
+   "e": 22.01,
+   "text": "Then the bulb"
+  },
+  {
+   "s": 22.01,
+   "e": 22.55,
+   "text": "heats it"
+  },
+  {
+   "s": 22.55,
+   "e": 23.37,
+   "text": "again."
+  },
+  {
+   "s": 23.37,
+   "e": 24.73,
+   "text": "Rise, cool,"
+  },
+  {
+   "s": 24.73,
+   "e": 26.198,
+   "text": "sink, repeat."
+  },
+  {
+   "s": 26.198,
+   "e": 26.75,
+   "text": "The same trick"
+  },
+  {
+   "s": 26.75,
+   "e": 27.51,
+   "text": "moves the air"
+  },
+  {
+   "s": 27.51,
+   "e": 28.603,
+   "text": "in our sky,"
+  },
+  {
+   "s": 28.603,
+   "e": 28.95,
+   "text": "and the hot"
+  },
+  {
+   "s": 28.95,
+   "e": 29.63,
+   "text": "rock deep"
+  },
+  {
+   "s": 29.63,
+   "e": 30.31,
+   "text": "inside the"
+  },
+  {
+   "s": 30.31,
+   "e": 30.95,
+   "text": "Earth."
+  },
+  {
+   "s": 30.95,
+   "e": 31.37,
+   "text": "It's a tiny"
+  },
+  {
+   "s": 31.37,
+   "e": 32.07,
+   "text": "weather system"
+  },
+  {
+   "s": 32.07,
+   "e": 33.410000000000004,
+   "text": "on your desk."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   6.19,
+   6.590000000000001
+  ],
+  [
+   10.692,
+   11.092
+  ],
+  [
+   15.870000000000001,
+   16.27
+  ],
+  [
+   21.584,
+   21.983999999999998
+  ],
+  [
+   26.098,
+   26.497999999999998
+  ],
+  [
+   30.849999999999998,
+   31.249999999999996
+  ]
+ ]
+}

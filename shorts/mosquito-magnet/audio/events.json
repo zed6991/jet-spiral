@@ -1,0 +1,413 @@
+{
+ "duration": 34.46,
+ "endHit": 32.66,
+ "drop": null,
+ "events": [
+  {
+   "kind": "buzzM",
+   "t": 0.02
+  },
+  {
+   "kind": "pop",
+   "t": 1.85
+  },
+  {
+   "kind": "stamp",
+   "t": 2.88
+  },
+  {
+   "kind": "slap",
+   "t": 3.23
+  },
+  {
+   "kind": "stamp",
+   "t": 4.066
+  },
+  {
+   "kind": "pop",
+   "t": 5.57
+  },
+  {
+   "kind": "pop",
+   "t": 7.53
+  },
+  {
+   "kind": "tick",
+   "t": 9.99
+  },
+  {
+   "kind": "buzzM",
+   "t": 11.23
+  },
+  {
+   "kind": "sniff",
+   "t": 12.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.636
+  },
+  {
+   "kind": "riser",
+   "t": 13.328
+  },
+  {
+   "kind": "stamp",
+   "t": 14.27
+  },
+  {
+   "kind": "buzzM",
+   "t": 15.19
+  },
+  {
+   "kind": "pop",
+   "t": 15.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.248
+  },
+  {
+   "kind": "tick",
+   "t": 17.25
+  },
+  {
+   "kind": "tick",
+   "t": 17.98
+  },
+  {
+   "kind": "tick",
+   "t": 18.16
+  },
+  {
+   "kind": "tick",
+   "t": 18.34
+  },
+  {
+   "kind": "stamp",
+   "t": 20.34
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.917
+  },
+  {
+   "kind": "pop",
+   "t": 21.476
+  },
+  {
+   "kind": "stamp",
+   "t": 22.76
+  },
+  {
+   "kind": "pop",
+   "t": 26.53
+  },
+  {
+   "kind": "sniff",
+   "t": 25.03
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.296
+  },
+  {
+   "kind": "buzz",
+   "t": 28.14
+  },
+  {
+   "kind": "buzz",
+   "t": 29.25
+  },
+  {
+   "kind": "sniff",
+   "t": 31.71
+  },
+  {
+   "kind": "stamp",
+   "t": 31.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.51
+  },
+  {
+   "kind": "endhit",
+   "t": 32.66
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.7159999999999997,
+  "finaleAt": 32.66
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.43,
+   "text": "If mosquitoes"
+  },
+  {
+   "s": 0.43,
+   "e": 1.85,
+   "text": "always go for"
+  },
+  {
+   "s": 1.85,
+   "e": 2.828,
+   "text": "you, you're"
+  },
+  {
+   "s": 2.828,
+   "e": 3.33,
+   "text": "not imagining"
+  },
+  {
+   "s": 3.33,
+   "e": 3.816,
+   "text": "it."
+  },
+  {
+   "s": 3.816,
+   "e": 5.07,
+   "text": "In 2022,"
+  },
+  {
+   "s": 5.07,
+   "e": 5.57,
+   "text": "scientists at"
+  },
+  {
+   "s": 5.57,
+   "e": 5.77,
+   "text": "Rockefeller"
+  },
+  {
+   "s": 5.77,
+   "e": 6.91,
+   "text": "University had"
+  },
+  {
+   "s": 6.91,
+   "e": 7.53,
+   "text": "people wear"
+  },
+  {
+   "s": 7.53,
+   "e": 8.17,
+   "text": "nylon"
+  },
+  {
+   "s": 8.17,
+   "e": 9.19,
+   "text": "stockings on"
+  },
+  {
+   "s": 9.19,
+   "e": 9.99,
+   "text": "their arms for"
+  },
+  {
+   "s": 9.99,
+   "e": 10.943,
+   "text": "hours."
+  },
+  {
+   "s": 10.943,
+   "e": 11.33,
+   "text": "Then they let"
+  },
+  {
+   "s": 11.33,
+   "e": 11.51,
+   "text": "mosquitoes"
+  },
+  {
+   "s": 11.51,
+   "e": 12.47,
+   "text": "choose between"
+  },
+  {
+   "s": 12.47,
+   "e": 13.428,
+   "text": "the smells."
+  },
+  {
+   "s": 13.428,
+   "e": 14.11,
+   "text": "One person was"
+  },
+  {
+   "s": 14.11,
+   "e": 14.55,
+   "text": "a hundred"
+  },
+  {
+   "s": 14.55,
+   "e": 15.19,
+   "text": "times more"
+  },
+  {
+   "s": 15.19,
+   "e": 15.49,
+   "text": "attractive"
+  },
+  {
+   "s": 15.49,
+   "e": 16.19,
+   "text": "than the least"
+  },
+  {
+   "s": 16.19,
+   "e": 17.06,
+   "text": "popular."
+  },
+  {
+   "s": 17.097,
+   "e": 17.95,
+   "text": "And it lasted."
+  },
+  {
+   "s": 17.98,
+   "e": 18.29,
+   "text": "Three years"
+  },
+  {
+   "s": 18.29,
+   "e": 19.05,
+   "text": "later, the"
+  },
+  {
+   "s": 19.05,
+   "e": 19.59,
+   "text": "same people"
+  },
+  {
+   "s": 19.59,
+   "e": 20.29,
+   "text": "were still"
+  },
+  {
+   "s": 20.29,
+   "e": 20.39,
+   "text": "mosquito"
+  },
+  {
+   "s": 20.39,
+   "e": 21.279999999999998,
+   "text": "magnets."
+  },
+  {
+   "s": 21.476,
+   "e": 22.35,
+   "text": "Their secret?"
+  },
+  {
+   "s": 22.35,
+   "e": 22.81,
+   "text": "Lots of"
+  },
+  {
+   "s": 22.81,
+   "e": 23.39,
+   "text": "carboxylic"
+  },
+  {
+   "s": 23.39,
+   "e": 24.05,
+   "text": "acids on their"
+  },
+  {
+   "s": 24.05,
+   "e": 24.93,
+   "text": "skin, oily"
+  },
+  {
+   "s": 24.93,
+   "e": 25.71,
+   "text": "smells made"
+  },
+  {
+   "s": 25.71,
+   "e": 26.43,
+   "text": "with help from"
+  },
+  {
+   "s": 26.43,
+   "e": 27.64,
+   "text": "skin microbes."
+  },
+  {
+   "s": 27.69,
+   "e": 28.09,
+   "text": "It's not your"
+  },
+  {
+   "s": 28.09,
+   "e": 28.77,
+   "text": "blood type."
+  },
+  {
+   "s": 28.77,
+   "e": 29.25,
+   "text": "It's not sweet"
+  },
+  {
+   "s": 29.25,
+   "e": 29.97,
+   "text": "blood."
+  },
+  {
+   "s": 29.97,
+   "e": 30.41,
+   "text": "Mosquitoes"
+  },
+  {
+   "s": 30.41,
+   "e": 30.89,
+   "text": "aren't tasting"
+  },
+  {
+   "s": 30.89,
+   "e": 31.71,
+   "text": "you."
+  },
+  {
+   "s": 31.71,
+   "e": 31.81,
+   "text": "They're"
+  },
+  {
+   "s": 31.81,
+   "e": 33.11,
+   "text": "smelling you."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.7159999999999997,
+   4.116
+  ],
+  [
+   13.328000000000001,
+   13.728000000000002
+  ],
+  [
+   16.997,
+   17.397
+  ],
+  [
+   21.375999999999998,
+   21.775999999999996
+  ],
+  [
+   27.59,
+   27.99
+  ]
+ ]
+}

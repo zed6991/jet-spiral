@@ -1,0 +1,431 @@
+{
+ "duration": 36.58,
+ "endHit": 34.78,
+ "drop": null,
+ "events": [
+  {
+   "kind": "shutter",
+   "t": 0.3
+  },
+  {
+   "kind": "flash",
+   "t": 0.32
+  },
+  {
+   "kind": "creepy",
+   "t": 0.55
+  },
+  {
+   "kind": "stamp",
+   "t": 2.37
+  },
+  {
+   "kind": "creepy",
+   "t": 3.77
+  },
+  {
+   "kind": "heartbeat",
+   "t": 5.04
+  },
+  {
+   "kind": "stamp",
+   "t": 5.24
+  },
+  {
+   "kind": "heartbeat",
+   "t": 5.84
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.57
+  },
+  {
+   "kind": "whooshDown",
+   "t": 6.097
+  },
+  {
+   "kind": "riser",
+   "t": 7.03
+  },
+  {
+   "kind": "tick",
+   "t": 8.41
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.897
+  },
+  {
+   "kind": "shutter",
+   "t": 9.74
+  },
+  {
+   "kind": "flash",
+   "t": 9.79
+  },
+  {
+   "kind": "stamp",
+   "t": 11.16
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.198
+  },
+  {
+   "kind": "riser",
+   "t": 13.51
+  },
+  {
+   "kind": "ding",
+   "t": 15.48
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.048
+  },
+  {
+   "kind": "heartbeat",
+   "t": 16.79
+  },
+  {
+   "kind": "heartbeat",
+   "t": 17.64
+  },
+  {
+   "kind": "stamp",
+   "t": 18.86
+  },
+  {
+   "kind": "heartbeat",
+   "t": 19.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.19
+  },
+  {
+   "kind": "ding",
+   "t": 22.47
+  },
+  {
+   "kind": "shutter",
+   "t": 24.4
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.99
+  },
+  {
+   "kind": "flash",
+   "t": 26.21
+  },
+  {
+   "kind": "flash",
+   "t": 27.74
+  },
+  {
+   "kind": "tick",
+   "t": 28.19
+  },
+  {
+   "kind": "shutter",
+   "t": 29.54
+  },
+  {
+   "kind": "flash",
+   "t": 29.59
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.09
+  },
+  {
+   "kind": "meow",
+   "t": 29.99
+  },
+  {
+   "kind": "flash",
+   "t": 31
+  },
+  {
+   "kind": "stamp",
+   "t": 32.76
+  },
+  {
+   "kind": "ding",
+   "t": 33.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.69
+  },
+  {
+   "kind": "endhit",
+   "t": 34.78
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.67,
+  "finaleAt": 34.78
+ },
+ "captions": [
+  {
+   "s": 0.25,
+   "e": 0.71,
+   "text": "Why do people"
+  },
+  {
+   "s": 0.71,
+   "e": 1.35,
+   "text": "get glowing"
+  },
+  {
+   "s": 1.35,
+   "e": 2.27,
+   "text": "red eyes in"
+  },
+  {
+   "s": 2.27,
+   "e": 3.6,
+   "text": "flash photos?"
+  },
+  {
+   "s": 3.77,
+   "e": 4.17,
+   "text": "It's not a"
+  },
+  {
+   "s": 4.17,
+   "e": 4.97,
+   "text": "demon."
+  },
+  {
+   "s": 4.97,
+   "e": 5.94,
+   "text": "It's your blood."
+  },
+  {
+   "s": 6.097,
+   "e": 7.23,
+   "text": "In a dark room, your"
+  },
+  {
+   "s": 7.23,
+   "e": 7.65,
+   "text": "pupils open"
+  },
+  {
+   "s": 7.65,
+   "e": 8.67,
+   "text": "wide to catch"
+  },
+  {
+   "s": 8.67,
+   "e": 9.59,
+   "text": "more light."
+  },
+  {
+   "s": 9.59,
+   "e": 9.97,
+   "text": "Then the flash"
+  },
+  {
+   "s": 9.97,
+   "e": 11.43,
+   "text": "fires, way too"
+  },
+  {
+   "s": 11.43,
+   "e": 12.21,
+   "text": "fast for them"
+  },
+  {
+   "s": 12.21,
+   "e": 13.239999999999998,
+   "text": "to close."
+  },
+  {
+   "s": 13.248,
+   "e": 13.81,
+   "text": "The light shoots"
+  },
+  {
+   "s": 13.81,
+   "e": 14.33,
+   "text": "straight"
+  },
+  {
+   "s": 14.33,
+   "e": 14.77,
+   "text": "through the"
+  },
+  {
+   "s": 14.77,
+   "e": 15.43,
+   "text": "pupil to the"
+  },
+  {
+   "s": 15.43,
+   "e": 15.93,
+   "text": "back of your"
+  },
+  {
+   "s": 15.93,
+   "e": 16.59,
+   "text": "eye."
+  },
+  {
+   "s": 16.59,
+   "e": 16.97,
+   "text": "And the back"
+  },
+  {
+   "s": 16.97,
+   "e": 17.55,
+   "text": "of your eye"
+  },
+  {
+   "s": 17.55,
+   "e": 18.39,
+   "text": "is packed with"
+  },
+  {
+   "s": 18.39,
+   "e": 19.27,
+   "text": "tiny blood"
+  },
+  {
+   "s": 19.27,
+   "e": 20.02,
+   "text": "vessels."
+  },
+  {
+   "s": 20.19,
+   "e": 21.19,
+   "text": "The light bounces off"
+  },
+  {
+   "s": 21.19,
+   "e": 21.83,
+   "text": "all that red"
+  },
+  {
+   "s": 21.83,
+   "e": 22.53,
+   "text": "and comes"
+  },
+  {
+   "s": 22.53,
+   "e": 23.25,
+   "text": "straight back"
+  },
+  {
+   "s": 23.25,
+   "e": 24.19,
+   "text": "out, right"
+  },
+  {
+   "s": 24.19,
+   "e": 25.29,
+   "text": "into the camera."
+  },
+  {
+   "s": 25.29,
+   "e": 25.49,
+   "text": "That's why"
+  },
+  {
+   "s": 25.49,
+   "e": 26.11,
+   "text": "some cameras"
+  },
+  {
+   "s": 26.11,
+   "e": 27.79,
+   "text": "flash twice. The first"
+  },
+  {
+   "s": 27.79,
+   "e": 28.77,
+   "text": "flash shrinks"
+  },
+  {
+   "s": 28.77,
+   "e": 29.7,
+   "text": "your pupils."
+  },
+  {
+   "s": 29.89,
+   "e": 31.23,
+   "text": "And cats? They glow"
+  },
+  {
+   "s": 31.23,
+   "e": 32.43,
+   "text": "green, because"
+  },
+  {
+   "s": 32.43,
+   "e": 32.81,
+   "text": "they have a"
+  },
+  {
+   "s": 32.81,
+   "e": 33.59,
+   "text": "mirror inside"
+  },
+  {
+   "s": 33.59,
+   "e": 35.230000000000004,
+   "text": "their eyes."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.67,
+   4.07
+  ],
+  [
+   5.997000000000001,
+   6.397000000000001
+  ],
+  [
+   9.49,
+   9.89
+  ],
+  [
+   13.148,
+   13.548
+  ],
+  [
+   16.49,
+   16.889999999999997
+  ],
+  [
+   20.09,
+   20.49
+  ],
+  [
+   25.189999999999998,
+   25.589999999999996
+  ],
+  [
+   29.79,
+   30.189999999999998
+  ]
+ ]
+}

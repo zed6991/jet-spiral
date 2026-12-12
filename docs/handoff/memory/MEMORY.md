@@ -1,0 +1,16 @@
+- [Shorts style preferences](shorts-style-preferences.md) — flat kinetic style, explain like 12, 30-40 s, built for views
+- [Shorts topic taste](shorts-topic-taste.md) — everyday "always wondered how" mechanisms; list of topics already made
+- [Lock In Mix music](lockin-mix-music.md) — music playlist channel, liked lofi-synthwave/synth-drill/ambient-grind, Lyria Pro ~$1.60/hr
+- [GPU benchmark results](gpu-benchmark-results.md) — Runpod 5090/5080/3090 vs M1 Ultra for YuE2/Qwen; results file + kit paths
+- [Mograph world news](mograph-world-news.md) — wants wow motion-graphics news explainers; mograph WebGL style, world-right-now
+- [Channel performance](channel-performance.md) — case-file true stories (737 views) beat how-it-works (4-31); Oct 2026
+- [Local ComfyUI audio](local-comfyui-audio.md) — Qwen3-TTS via MLX node, ACE-Step music (needs --bf16-unet), Stable Audio 3 SFX
+- [Cat explainer channel](cat-explainer-channel.md) — Milo the cat professor, 'cat' style + shorts/cat-inflation, test plan
+- [Reel b-roll pipeline](reel-broll-pipeline.md) — automated YouTube-clip edits (broll.py + reel style), 2 s muted clips, agent-loop Short
+- [What-if epic series](whatif-epic-series.md) — 5 hypothetical Shorts, epic style (AI plates + 3D), scheduled 8-12 Nov 2026
+- [Collage remake](collage-remake.md) — 5 Shorts redone in cut-out collage style after voxel was rejected; paused 27 Oct, 2 of 5 still need images
+- [Render quality upgrades](render-quality-upgrades.md) — fps 60, best-of-N voice takes, hq vocal chain (30 Oct); check collage-remake before suggesting voxel
+- [Clay remake](clay-remake.md) — 31 Oct: 5 voxel Shorts remade in clay 3D style (cy-*.js kits); plus 5 new pop-style (2D mograph) Shorts; all 10 scheduled 13-22 Nov
+- [Real style](real-style.md) — 1 Nov: photoreal WebGL raymarcher house style; junior-narration batch; 6 Nov trending batch (market, RAM, GTA, Sticky Keys, comet) scheduled 9-13 Nov, next free slot 14 Nov; 8 Nov batches filled 14-22 Nov (next free 23 Nov); 9 Nov cardboard zipper 23 Nov, bike-tick 24, pen-click 25; ship-arrest/delhi-smog/dwarf-planet 26-28 Nov with female voice (next free 29 Nov); 11 Nov motion batch jet/ship/fever/winter 29 Nov-2 Dec with whip/zoom/flash transitions (next free 3 Dec); 14 Nov quality pass on `feat/quality-pass` (brightness, 60 fps, layout/qc gates, 1440p), those 4 re-uploaded with new IDs; model detail standard applies to new Shorts only
+- [Trend-short workflow](trend-short-workflow.md) — /trend-short: on-demand fully automatic trending-curiosity Short (curiosity.py + skill)
+- [Voice bake-off](voice-bakeoff.md) — 15 Nov: cloned real LibriVox readers on Qwen/Chatterbox/VoxCPM2/CSM to sound less AI; owner's pick pending

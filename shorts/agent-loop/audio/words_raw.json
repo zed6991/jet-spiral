@@ -1,0 +1,666 @@
+{
+ "text": " You type one sentence... and an AI agent quietly takes dozens of steps. Here's what's really going on.  Say you ask it: find me the cheapest flight to Tokyo.  First, it doesn't answer. It makes a plan. Check the airlines. Compare the prices. Pick the cheapest.  Then it uses tools. It opens a browser, types in your dates, and hits search... just like you would.  Next, it reads what comes back. Sold out? No problem. It changes the plan, and tries the next day.  Then it loops. Think. Act. Check. Over and over, dozens of times, in about a minute.  And right before it spends your money... it stops, and asks you.  That's an AI agent. Not one giant brain... just a really fast loop.  And it all starts... with one sentence.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.06,
+   "end": 0.08
+  },
+  {
+   "word": "type",
+   "start": 0.08,
+   "end": 0.26
+  },
+  {
+   "word": "one",
+   "start": 0.26,
+   "end": 0.54
+  },
+  {
+   "word": "sentence...",
+   "start": 0.54,
+   "end": 0.94
+  },
+  {
+   "word": "and",
+   "start": 1.6,
+   "end": 1.64
+  },
+  {
+   "word": "an",
+   "start": 1.64,
+   "end": 1.76
+  },
+  {
+   "word": "AI",
+   "start": 1.76,
+   "end": 2.04
+  },
+  {
+   "word": "agent",
+   "start": 2.04,
+   "end": 2.6
+  },
+  {
+   "word": "quietly",
+   "start": 2.84,
+   "end": 2.94
+  },
+  {
+   "word": "takes",
+   "start": 2.94,
+   "end": 3.54
+  },
+  {
+   "word": "dozens",
+   "start": 3.7,
+   "end": 3.8
+  },
+  {
+   "word": "of",
+   "start": 3.8,
+   "end": 4.18
+  },
+  {
+   "word": "steps.",
+   "start": 4.18,
+   "end": 4.46
+  },
+  {
+   "word": "Here's",
+   "start": 5.18,
+   "end": 5.36
+  },
+  {
+   "word": "what's",
+   "start": 5.36,
+   "end": 5.58
+  },
+  {
+   "word": "really",
+   "start": 5.7,
+   "end": 5.84
+  },
+  {
+   "word": "going",
+   "start": 5.84,
+   "end": 6.14
+  },
+  {
+   "word": "on.",
+   "start": 6.14,
+   "end": 6.6
+  },
+  {
+   "word": "Say",
+   "start": 7.12,
+   "end": 7.22
+  },
+  {
+   "word": "you",
+   "start": 7.22,
+   "end": 7.32
+  },
+  {
+   "word": "ask",
+   "start": 7.32,
+   "end": 7.54
+  },
+  {
+   "word": "it:",
+   "start": 7.54,
+   "end": 7.64
+  },
+  {
+   "word": "find",
+   "start": 8.34,
+   "end": 8.52
+  },
+  {
+   "word": "me",
+   "start": 8.52,
+   "end": 8.7
+  },
+  {
+   "word": "the",
+   "start": 8.7,
+   "end": 8.86
+  },
+  {
+   "word": "cheapest",
+   "start": 8.98,
+   "end": 9.2
+  },
+  {
+   "word": "flight",
+   "start": 9.5,
+   "end": 9.6
+  },
+  {
+   "word": "to",
+   "start": 9.6,
+   "end": 9.92
+  },
+  {
+   "word": "Tokyo.",
+   "start": 9.92,
+   "end": 10.37
+  },
+  {
+   "word": "First,",
+   "start": 10.76,
+   "end": 11.16
+  },
+  {
+   "word": "it",
+   "start": 11.4,
+   "end": 11.42
+  },
+  {
+   "word": "doesn't",
+   "start": 11.42,
+   "end": 11.82
+  },
+  {
+   "word": "answer.",
+   "start": 11.82,
+   "end": 12.12
+  },
+  {
+   "word": "It",
+   "start": 12.62,
+   "end": 12.72
+  },
+  {
+   "word": "makes",
+   "start": 12.72,
+   "end": 12.88
+  },
+  {
+   "word": "a",
+   "start": 12.88,
+   "end": 13.1
+  },
+  {
+   "word": "plan.",
+   "start": 13.1,
+   "end": 13.65
+  },
+  {
+   "word": "Check",
+   "start": 14.08,
+   "end": 14.1
+  },
+  {
+   "word": "the",
+   "start": 14.1,
+   "end": 14.32
+  },
+  {
+   "word": "airlines.",
+   "start": 14.32,
+   "end": 14.82
+  },
+  {
+   "word": "Compare",
+   "start": 15.32,
+   "end": 15.56
+  },
+  {
+   "word": "the",
+   "start": 15.56,
+   "end": 15.78
+  },
+  {
+   "word": "prices.",
+   "start": 15.78,
+   "end": 16.38
+  },
+  {
+   "word": "Pick",
+   "start": 16.78,
+   "end": 16.84
+  },
+  {
+   "word": "the",
+   "start": 16.84,
+   "end": 17.02
+  },
+  {
+   "word": "cheapest.",
+   "start": 17.02,
+   "end": 17.44
+  },
+  {
+   "word": "Then",
+   "start": 17.9,
+   "end": 18.1
+  },
+  {
+   "word": "it",
+   "start": 18.1,
+   "end": 18.4
+  },
+  {
+   "word": "uses",
+   "start": 18.4,
+   "end": 18.66
+  },
+  {
+   "word": "tools.",
+   "start": 18.66,
+   "end": 19.16
+  },
+  {
+   "word": "It",
+   "start": 19.62,
+   "end": 19.7
+  },
+  {
+   "word": "opens",
+   "start": 19.7,
+   "end": 19.9
+  },
+  {
+   "word": "a",
+   "start": 19.9,
+   "end": 20.08
+  },
+  {
+   "word": "browser,",
+   "start": 20.08,
+   "end": 20.58
+  },
+  {
+   "word": "types",
+   "start": 20.92,
+   "end": 21.12
+  },
+  {
+   "word": "in",
+   "start": 21.12,
+   "end": 21.3
+  },
+  {
+   "word": "your",
+   "start": 21.3,
+   "end": 21.42
+  },
+  {
+   "word": "dates,",
+   "start": 21.42,
+   "end": 21.74
+  },
+  {
+   "word": "and",
+   "start": 22.18,
+   "end": 22.28
+  },
+  {
+   "word": "hits",
+   "start": 22.28,
+   "end": 22.52
+  },
+  {
+   "word": "search...",
+   "start": 22.52,
+   "end": 22.96
+  },
+  {
+   "word": "just",
+   "start": 23.32,
+   "end": 23.54
+  },
+  {
+   "word": "like",
+   "start": 23.66,
+   "end": 23.76
+  },
+  {
+   "word": "you",
+   "start": 23.76,
+   "end": 23.96
+  },
+  {
+   "word": "would.",
+   "start": 23.96,
+   "end": 24.51
+  },
+  {
+   "word": "Next,",
+   "start": 24.9,
+   "end": 25.0
+  },
+  {
+   "word": "it",
+   "start": 25.48,
+   "end": 25.48
+  },
+  {
+   "word": "reads",
+   "start": 25.56,
+   "end": 25.7
+  },
+  {
+   "word": "what",
+   "start": 25.7,
+   "end": 25.96
+  },
+  {
+   "word": "comes",
+   "start": 25.96,
+   "end": 26.2
+  },
+  {
+   "word": "back.",
+   "start": 26.2,
+   "end": 26.6
+  },
+  {
+   "word": "Sold",
+   "start": 27.08,
+   "end": 27.12
+  },
+  {
+   "word": "out?",
+   "start": 27.12,
+   "end": 27.5
+  },
+  {
+   "word": "No",
+   "start": 27.8,
+   "end": 27.9
+  },
+  {
+   "word": "problem.",
+   "start": 27.9,
+   "end": 28.3
+  },
+  {
+   "word": "It",
+   "start": 28.92,
+   "end": 29.0
+  },
+  {
+   "word": "changes",
+   "start": 29.12,
+   "end": 29.28
+  },
+  {
+   "word": "the",
+   "start": 29.28,
+   "end": 29.64
+  },
+  {
+   "word": "plan,",
+   "start": 29.64,
+   "end": 30.1
+  },
+  {
+   "word": "and",
+   "start": 30.38,
+   "end": 30.48
+  },
+  {
+   "word": "tries",
+   "start": 30.48,
+   "end": 30.74
+  },
+  {
+   "word": "the",
+   "start": 30.74,
+   "end": 31.02
+  },
+  {
+   "word": "next",
+   "start": 31.02,
+   "end": 31.18
+  },
+  {
+   "word": "day.",
+   "start": 31.18,
+   "end": 31.6
+  },
+  {
+   "word": "Then",
+   "start": 31.9,
+   "end": 32.04
+  },
+  {
+   "word": "it",
+   "start": 32.04,
+   "end": 32.12
+  },
+  {
+   "word": "loops.",
+   "start": 32.12,
+   "end": 32.47
+  },
+  {
+   "word": "Think.",
+   "start": 32.98,
+   "end": 33.48
+  },
+  {
+   "word": "Act.",
+   "start": 33.48,
+   "end": 33.64
+  },
+  {
+   "word": "Check.",
+   "start": 34.04,
+   "end": 34.28
+  },
+  {
+   "word": "Over",
+   "start": 34.64,
+   "end": 34.88
+  },
+  {
+   "word": "and",
+   "start": 34.88,
+   "end": 35.16
+  },
+  {
+   "word": "over,",
+   "start": 35.16,
+   "end": 35.48
+  },
+  {
+   "word": "dozens",
+   "start": 35.88,
+   "end": 36.08
+  },
+  {
+   "word": "of",
+   "start": 36.08,
+   "end": 36.34
+  },
+  {
+   "word": "times,",
+   "start": 36.34,
+   "end": 36.6
+  },
+  {
+   "word": "in",
+   "start": 37.06,
+   "end": 37.16
+  },
+  {
+   "word": "about",
+   "start": 37.16,
+   "end": 37.36
+  },
+  {
+   "word": "a",
+   "start": 37.36,
+   "end": 37.54
+  },
+  {
+   "word": "minute.",
+   "start": 37.54,
+   "end": 37.84
+  },
+  {
+   "word": "And",
+   "start": 38.4,
+   "end": 38.5
+  },
+  {
+   "word": "right",
+   "start": 38.5,
+   "end": 38.68
+  },
+  {
+   "word": "before",
+   "start": 38.68,
+   "end": 38.94
+  },
+  {
+   "word": "it",
+   "start": 39.02,
+   "end": 39.22
+  },
+  {
+   "word": "spends",
+   "start": 39.32,
+   "end": 39.42
+  },
+  {
+   "word": "your",
+   "start": 39.42,
+   "end": 39.68
+  },
+  {
+   "word": "money...",
+   "start": 39.68,
+   "end": 39.98
+  },
+  {
+   "word": "it",
+   "start": 40.2,
+   "end": 40.38
+  },
+  {
+   "word": "stops,",
+   "start": 40.38,
+   "end": 40.72
+  },
+  {
+   "word": "and",
+   "start": 41.16,
+   "end": 41.26
+  },
+  {
+   "word": "asks",
+   "start": 41.26,
+   "end": 41.44
+  },
+  {
+   "word": "you.",
+   "start": 41.44,
+   "end": 41.88
+  },
+  {
+   "word": "That's",
+   "start": 42.26,
+   "end": 42.46
+  },
+  {
+   "word": "an",
+   "start": 42.46,
+   "end": 42.54
+  },
+  {
+   "word": "AI",
+   "start": 42.54,
+   "end": 42.78
+  },
+  {
+   "word": "agent.",
+   "start": 42.78,
+   "end": 43.34
+  },
+  {
+   "word": "Not",
+   "start": 43.72,
+   "end": 43.96
+  },
+  {
+   "word": "one",
+   "start": 43.96,
+   "end": 44.26
+  },
+  {
+   "word": "giant",
+   "start": 44.26,
+   "end": 44.66
+  },
+  {
+   "word": "brain...",
+   "start": 44.66,
+   "end": 45.28
+  },
+  {
+   "word": "just",
+   "start": 45.66,
+   "end": 45.76
+  },
+  {
+   "word": "a",
+   "start": 45.86,
+   "end": 45.96
+  },
+  {
+   "word": "really",
+   "start": 45.96,
+   "end": 46.28
+  },
+  {
+   "word": "fast",
+   "start": 46.28,
+   "end": 46.7
+  },
+  {
+   "word": "loop.",
+   "start": 46.7,
+   "end": 47.2
+  },
+  {
+   "word": "And",
+   "start": 47.56,
+   "end": 47.62
+  },
+  {
+   "word": "it",
+   "start": 47.62,
+   "end": 47.7
+  },
+  {
+   "word": "all",
+   "start": 47.7,
+   "end": 47.92
+  },
+  {
+   "word": "starts...",
+   "start": 47.92,
+   "end": 48.4
+  },
+  {
+   "word": "with",
+   "start": 48.78,
+   "end": 48.92
+  },
+  {
+   "word": "one",
+   "start": 48.92,
+   "end": 49.12
+  },
+  {
+   "word": "sentence.",
+   "start": 49.12,
+   "end": 49.46
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

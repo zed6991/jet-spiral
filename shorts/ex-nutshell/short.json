@@ -1,0 +1,39 @@
+{
+ "title": "ex-nutshell",
+ "voice": "Charon",
+ "tempo": 1.0,
+ "direction": "Narrate like the calm, warm, quietly optimistic narrator of a beloved animated science channel. Gentle wonder, clear diction, unhurried but never slow, a tiny smile on the last line. Short beats at the ellipses.",
+ "style": "nutshell",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -15,
+  "drop": "Every day",
+  "prompt": "Instrumental only, no vocals. About 30 seconds. Gentle, wondrous animated-science underscore in the style of Kurzgesagt: warm analog synth pads, soft glassy plucks and celesta arpeggios, a slow heartbeat-like pulse, 90 BPM, curious and optimistic, cosmic and intimate. Soft intro, a gentle lift around 3 seconds, calm resolution."
+ },
+ "scenes": [
+  {
+   "type": "body",
+   "at": "start"
+  },
+  {
+   "type": "field",
+   "at": "Every day",
+   "count": [
+    "about",
+    "billion+0.3"
+   ],
+   "die": "die",
+   "born": "new ones"
+  },
+  {
+   "type": "clock",
+   "at": "That's"
+  },
+  {
+   "type": "twins",
+   "at": "So technically",
+   "you": "you're not",
+   "zoomOut": true
+  }
+ ]
+}

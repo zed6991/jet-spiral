@@ -1,0 +1,210 @@
+{
+ "style": "mograph",
+ "title": "What's Happening in the World Right Now",
+ "tts": "local",
+ "voice": "Ryan",
+ "tempo": 1.06,
+ "tail": 2.4,
+ "direction": "Narrate like a sharp, modern world-news explainer on YouTube Shorts: confident, clear, urgent but calm, a trusted anchor talking to a smart teenager. Fast and punchy. Hit the numbers ('One.', 'Two.', 'Three.', 'Four.') like chapter beats with a tiny pause after each. Only short beats at the ellipses. Deliver the last line slower, with weight.",
+ "highlights": [
+  [
+   "Russia"
+  ],
+  [
+   "South Africa"
+  ],
+  [
+   "Panama"
+  ],
+  [
+   "United States of America"
+  ]
+ ],
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -21,
+  "drop": "One.",
+  "prompt": "Instrumental only, no vocals. About 60 seconds. Modern premium news-briefing underscore: tight pulsing synth bass, ticking hi-hats, cinematic hybrid percussion, glassy arpeggios, subtle orchestral tension strings, 122 BPM, urgent and sleek like a high-end documentary title sequence. A short tense intro, a clean drop around 4 seconds, steady driving momentum with small accent hits every 8 bars, and a big final low boom hit near the end followed by a soft ringing tail.",
+  "engine": "local",
+  "seconds": 60
+ },
+ "keywords": [
+  "Africa",
+  "America",
+  "Four",
+  "One",
+  "Panama",
+  "Russia",
+  "South",
+  "States",
+  "Three",
+  "Two",
+  "United"
+ ],
+ "scenes": [
+  {
+   "type": "wHook",
+   "at": "start",
+   "world": "world",
+   "right": "right now",
+   "minute": "in under"
+  },
+  {
+   "type": "wChapter",
+   "at": "One.",
+   "num": "01",
+   "title": "RUSSIA"
+  },
+  {
+   "type": "wStory",
+   "at": "President Trump says",
+   "place": {
+    "lon": 39.7,
+    "lat": 47.2,
+    "dist": 2.2
+   },
+   "hi": 0,
+   "color": "orange",
+   "kicker": "Russian diesel deal",
+   "title": [
+    "DIESEL DEAL",
+    "WITH RUSSIA"
+   ],
+   "stats": [
+    {
+     "at": "three hundred thousand tonnes",
+     "value": "300,000",
+     "label": "tonnes of diesel at once",
+     "style": "count"
+    }
+   ],
+   "stamp": {
+    "text": "GIFT TO PUTIN",
+    "at": "a gift to Putin"
+   },
+   "callout": {
+    "lon": 40.2,
+    "lat": 47.5,
+    "label": "ROSTOV REGION",
+    "sub": "Fuel site set ablaze by drone",
+    "at": "a Ukrainian drone"
+   }
+  },
+  {
+   "type": "wChapter",
+   "at": "Two.",
+   "num": "02",
+   "title": "SOUTH AFRICA"
+  },
+  {
+   "type": "wStory",
+   "at": "South African lawyer",
+   "place": {
+    "lon": 24.7,
+    "lat": -29.0,
+    "dist": 2.2
+   },
+   "hi": 1,
+   "color": "blue",
+   "kicker": "Nobel Peace Prize",
+   "title": [
+    "PILLAY WINS",
+    "NOBEL PRIZE"
+   ],
+   "label": {
+    "text": "SOUTH AFRICA",
+    "lon": 24.7,
+    "lat": -29.0,
+    "at": "South African lawyer"
+   },
+   "stats": [],
+   "stamp": {
+    "text": "NEVER HEARD",
+    "at": "never heard of her"
+   }
+  },
+  {
+   "type": "wChapter",
+   "at": "Three.",
+   "num": "03",
+   "title": "PANAMA"
+  },
+  {
+   "type": "wStory",
+   "at": "A magnitude seven point seven",
+   "place": {
+    "lon": -80.6,
+    "lat": 7.9,
+    "dist": 2.2
+   },
+   "hi": 2,
+   "color": "red",
+   "kicker": "Major Earthquake",
+   "title": [
+    "PANAMA",
+    "QUAKE"
+   ],
+   "stats": [
+    {
+     "at": "seven point seven",
+     "value": "7.7",
+     "label": "earthquake magnitude",
+     "style": "slot"
+    }
+   ],
+   "callout": {
+    "lon": -80.37,
+    "lat": 8.52,
+    "label": "PENONOM\u00c9",
+    "sub": "Cathedral wall collapsed",
+    "at": "a cathedral wall collapsed"
+   }
+  },
+  {
+   "type": "wChapter",
+   "at": "Four.",
+   "num": "04",
+   "title": "UNITED STATES "
+  },
+  {
+   "type": "wStory",
+   "at": "Hurricane Isaias",
+   "place": {
+    "lon": -86.0,
+    "lat": 30.5,
+    "dist": 2.2
+   },
+   "hi": 3,
+   "color": "red",
+   "kicker": "Gulf Coast Landfall",
+   "title": [
+    "HURRICANE",
+    "ISAIAS HITS"
+   ],
+   "stats": [],
+   "stamp": {
+    "text": "EVACUATIONS",
+    "at": "ordered evacuations"
+   },
+   "callout": {
+    "lon": -87.2,
+    "lat": 30.4,
+    "label": "GULF COAST",
+    "sub": "Florida and Alabama evacuate",
+    "at": "Florida and Alabama"
+   }
+  },
+  {
+   "type": "wEnd",
+   "at": "the world is",
+   "line": [
+    "the world is",
+    "feeling the pressure."
+   ]
+  }
+ ],
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.5
+ }
+}

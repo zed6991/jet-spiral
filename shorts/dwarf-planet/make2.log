@@ -1,0 +1,20 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+37 events, duration 34.34s, end hit 32.54s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+AI sfx pack: 28 files in /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/dwarf-planet
+music: drops []; track starts at 0.00s
+narration over bed: min 8.3 dB, median 27.9 dB
+37 sound events; measured -12.79 LUFS -> /Users/zaeed/one-shot-video-local/shorts/dwarf-planet/audio/mix.wav
+   mix done in 5s
+== check
+info  loudness -13.8 LUFS, true peak -2.1 dBFS
+0 failure(s), 0 warning(s)
+   check done in 0s
+all done in 7s

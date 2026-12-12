@@ -1,0 +1,561 @@
+{
+ "text": " There might be something radioactive on your ceiling right now. Many smoke alarms hide a tiny speck of americium... a metal made inside nuclear reactors. It's less than a millionth of a gram. So why is it there? The americium fires out tiny particles that knock electrons off the air. That lets a tiny electric current flow between two metal plates. Day and night, that current never stops. Until smoke drifts in. Smoke particles grab the charged air, the current drops... and the alarm screams. And don't worry. Those particles can't even get through paper, so they stay sealed inside. Your smoke alarm isn't smelling for smoke. It's listening for silence.",
+ "words": [
+  {
+   "word": "There",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "might",
+   "start": 0.16,
+   "end": 0.36
+  },
+  {
+   "word": "be",
+   "start": 0.36,
+   "end": 0.62
+  },
+  {
+   "word": "something",
+   "start": 0.62,
+   "end": 1.22
+  },
+  {
+   "word": "radioactive",
+   "start": 1.22,
+   "end": 1.92
+  },
+  {
+   "word": "on",
+   "start": 1.92,
+   "end": 2.66
+  },
+  {
+   "word": "your",
+   "start": 2.66,
+   "end": 2.78
+  },
+  {
+   "word": "ceiling",
+   "start": 2.78,
+   "end": 3.06
+  },
+  {
+   "word": "right",
+   "start": 3.06,
+   "end": 3.42
+  },
+  {
+   "word": "now.",
+   "start": 3.42,
+   "end": 4.32
+  },
+  {
+   "word": "Many",
+   "start": 4.36,
+   "end": 4.36
+  },
+  {
+   "word": "smoke",
+   "start": 4.36,
+   "end": 4.62
+  },
+  {
+   "word": "alarms",
+   "start": 4.62,
+   "end": 4.9
+  },
+  {
+   "word": "hide",
+   "start": 4.9,
+   "end": 5.32
+  },
+  {
+   "word": "a",
+   "start": 5.32,
+   "end": 5.46
+  },
+  {
+   "word": "tiny",
+   "start": 5.46,
+   "end": 5.72
+  },
+  {
+   "word": "speck",
+   "start": 5.72,
+   "end": 6.36
+  },
+  {
+   "word": "of",
+   "start": 6.36,
+   "end": 6.44
+  },
+  {
+   "word": "americium...",
+   "start": 6.44,
+   "end": 6.9
+  },
+  {
+   "word": "a",
+   "start": 7.44,
+   "end": 7.54
+  },
+  {
+   "word": "metal",
+   "start": 7.54,
+   "end": 7.8
+  },
+  {
+   "word": "made",
+   "start": 7.8,
+   "end": 8.1
+  },
+  {
+   "word": "inside",
+   "start": 8.26,
+   "end": 8.5
+  },
+  {
+   "word": "nuclear",
+   "start": 8.56,
+   "end": 9.0
+  },
+  {
+   "word": "reactors.",
+   "start": 9.0,
+   "end": 9.54
+  },
+  {
+   "word": "It's",
+   "start": 10.2,
+   "end": 10.3
+  },
+  {
+   "word": "less",
+   "start": 10.3,
+   "end": 10.46
+  },
+  {
+   "word": "than",
+   "start": 10.46,
+   "end": 10.66
+  },
+  {
+   "word": "a",
+   "start": 10.66,
+   "end": 10.76
+  },
+  {
+   "word": "millionth",
+   "start": 10.76,
+   "end": 11.28
+  },
+  {
+   "word": "of",
+   "start": 11.28,
+   "end": 11.34
+  },
+  {
+   "word": "a",
+   "start": 11.34,
+   "end": 11.44
+  },
+  {
+   "word": "gram.",
+   "start": 11.44,
+   "end": 11.84
+  },
+  {
+   "word": "So",
+   "start": 12.2,
+   "end": 12.3
+  },
+  {
+   "word": "why",
+   "start": 12.3,
+   "end": 12.48
+  },
+  {
+   "word": "is",
+   "start": 12.48,
+   "end": 12.62
+  },
+  {
+   "word": "it",
+   "start": 12.62,
+   "end": 12.72
+  },
+  {
+   "word": "there?",
+   "start": 12.72,
+   "end": 13.07
+  },
+  {
+   "word": "The",
+   "start": 13.44,
+   "end": 13.46
+  },
+  {
+   "word": "americium",
+   "start": 13.46,
+   "end": 14.0
+  },
+  {
+   "word": "fires",
+   "start": 14.0,
+   "end": 14.36
+  },
+  {
+   "word": "out",
+   "start": 14.36,
+   "end": 14.72
+  },
+  {
+   "word": "tiny",
+   "start": 14.72,
+   "end": 15.08
+  },
+  {
+   "word": "particles",
+   "start": 15.08,
+   "end": 15.54
+  },
+  {
+   "word": "that",
+   "start": 15.54,
+   "end": 16.04
+  },
+  {
+   "word": "knock",
+   "start": 16.1,
+   "end": 16.24
+  },
+  {
+   "word": "electrons",
+   "start": 16.24,
+   "end": 16.6
+  },
+  {
+   "word": "off",
+   "start": 16.76,
+   "end": 17.14
+  },
+  {
+   "word": "the",
+   "start": 17.14,
+   "end": 17.3
+  },
+  {
+   "word": "air.",
+   "start": 17.3,
+   "end": 17.68
+  },
+  {
+   "word": "That",
+   "start": 17.86,
+   "end": 18.04
+  },
+  {
+   "word": "lets",
+   "start": 18.1,
+   "end": 18.2
+  },
+  {
+   "word": "a",
+   "start": 18.2,
+   "end": 18.36
+  },
+  {
+   "word": "tiny",
+   "start": 18.56,
+   "end": 18.68
+  },
+  {
+   "word": "electric",
+   "start": 18.68,
+   "end": 19.04
+  },
+  {
+   "word": "current",
+   "start": 19.04,
+   "end": 19.58
+  },
+  {
+   "word": "flow",
+   "start": 19.58,
+   "end": 19.94
+  },
+  {
+   "word": "between",
+   "start": 20.22,
+   "end": 20.32
+  },
+  {
+   "word": "two",
+   "start": 20.32,
+   "end": 20.64
+  },
+  {
+   "word": "metal",
+   "start": 20.64,
+   "end": 20.96
+  },
+  {
+   "word": "plates.",
+   "start": 20.96,
+   "end": 21.34
+  },
+  {
+   "word": "Day",
+   "start": 21.88,
+   "end": 21.98
+  },
+  {
+   "word": "and",
+   "start": 21.98,
+   "end": 22.18
+  },
+  {
+   "word": "night,",
+   "start": 22.18,
+   "end": 22.54
+  },
+  {
+   "word": "that",
+   "start": 22.92,
+   "end": 22.98
+  },
+  {
+   "word": "current",
+   "start": 23.14,
+   "end": 23.26
+  },
+  {
+   "word": "never",
+   "start": 23.78,
+   "end": 23.88
+  },
+  {
+   "word": "stops.",
+   "start": 23.88,
+   "end": 24.34
+  },
+  {
+   "word": "Until",
+   "start": 25.14,
+   "end": 25.36
+  },
+  {
+   "word": "smoke",
+   "start": 25.36,
+   "end": 25.72
+  },
+  {
+   "word": "drifts",
+   "start": 25.72,
+   "end": 26.2
+  },
+  {
+   "word": "in.",
+   "start": 26.2,
+   "end": 27.08
+  },
+  {
+   "word": "Smoke",
+   "start": 27.08,
+   "end": 27.1
+  },
+  {
+   "word": "particles",
+   "start": 27.1,
+   "end": 27.42
+  },
+  {
+   "word": "grab",
+   "start": 27.54,
+   "end": 27.92
+  },
+  {
+   "word": "the",
+   "start": 27.92,
+   "end": 28.26
+  },
+  {
+   "word": "charged",
+   "start": 28.4,
+   "end": 28.5
+  },
+  {
+   "word": "air,",
+   "start": 28.5,
+   "end": 29.02
+  },
+  {
+   "word": "the",
+   "start": 29.38,
+   "end": 29.38
+  },
+  {
+   "word": "current",
+   "start": 29.38,
+   "end": 29.56
+  },
+  {
+   "word": "drops...",
+   "start": 29.56,
+   "end": 29.74
+  },
+  {
+   "word": "and",
+   "start": 30.44,
+   "end": 30.54
+  },
+  {
+   "word": "the",
+   "start": 30.54,
+   "end": 30.64
+  },
+  {
+   "word": "alarm",
+   "start": 30.64,
+   "end": 30.9
+  },
+  {
+   "word": "screams.",
+   "start": 30.9,
+   "end": 31.55
+  },
+  {
+   "word": "And",
+   "start": 31.94,
+   "end": 32.0
+  },
+  {
+   "word": "don't",
+   "start": 32.0,
+   "end": 32.26
+  },
+  {
+   "word": "worry.",
+   "start": 32.26,
+   "end": 32.64
+  },
+  {
+   "word": "Those",
+   "start": 32.92,
+   "end": 33.04
+  },
+  {
+   "word": "particles",
+   "start": 33.04,
+   "end": 33.3
+  },
+  {
+   "word": "can't",
+   "start": 33.3,
+   "end": 33.9
+  },
+  {
+   "word": "even",
+   "start": 33.9,
+   "end": 34.1
+  },
+  {
+   "word": "get",
+   "start": 34.1,
+   "end": 34.32
+  },
+  {
+   "word": "through",
+   "start": 34.32,
+   "end": 34.54
+  },
+  {
+   "word": "paper,",
+   "start": 34.54,
+   "end": 34.86
+  },
+  {
+   "word": "so",
+   "start": 35.5,
+   "end": 35.6
+  },
+  {
+   "word": "they",
+   "start": 35.6,
+   "end": 35.7
+  },
+  {
+   "word": "stay",
+   "start": 35.7,
+   "end": 35.92
+  },
+  {
+   "word": "sealed",
+   "start": 36.2,
+   "end": 36.4
+  },
+  {
+   "word": "inside.",
+   "start": 36.4,
+   "end": 36.9
+  },
+  {
+   "word": "Your",
+   "start": 37.34,
+   "end": 37.44
+  },
+  {
+   "word": "smoke",
+   "start": 37.44,
+   "end": 37.7
+  },
+  {
+   "word": "alarm",
+   "start": 37.7,
+   "end": 37.92
+  },
+  {
+   "word": "isn't",
+   "start": 37.92,
+   "end": 38.42
+  },
+  {
+   "word": "smelling",
+   "start": 38.42,
+   "end": 38.7
+  },
+  {
+   "word": "for",
+   "start": 38.7,
+   "end": 39.1
+  },
+  {
+   "word": "smoke.",
+   "start": 39.1,
+   "end": 39.48
+  },
+  {
+   "word": "It's",
+   "start": 39.78,
+   "end": 40.0
+  },
+  {
+   "word": "listening",
+   "start": 40.04,
+   "end": 40.2
+  },
+  {
+   "word": "for",
+   "start": 40.2,
+   "end": 40.6
+  },
+  {
+   "word": "silence.",
+   "start": 40.6,
+   "end": 41.02
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

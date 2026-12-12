@@ -1,0 +1,14 @@
+Title: Why GTA 6 Took 13 Years 🎮 #shorts
+Category: 27
+
+Description:
+GTA V launched in September 2013. GTA VI is due on November 19, 2026 (date as of 6 Nov 2026). Reporting based on Bloomberg says Rockstar's main push came after Red Dead Redemption 2 shipped in 2018, then COVID-19, a huge 2022 leak and the sheer scale of blending many gameplay systems slowed it down. The pair counts are simple maths used as an illustration, not numbers from Rockstar: n systems make n(n-1)/2 possible pairs, so 10 make 45, 100 make 4,950, and doubling the systems roughly quadruples the pairs. Not affiliated with Rockstar Games or Take-Two. The city here is an original render and contains no game footage.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#gta6 #gtavi #gaming #gamedev #rockstargames #shorts
+
+Sources (checked 6 Nov 2026):
+- GTABoom on the Bloomberg report: https://www.gtaboom.com/gta-6-took-eight-years-three-bosses-two-delays-and-a-stunned-ceo-to-make-34f1
+- Khel Now on the Bloomberg report: https://khelnow.com/gaming/bloomberg-reveals-why-gta-6-took-more-than-8-years-in-development-report-202610
+- Insider Gaming, release date status: https://insider-gaming.com/gta-6-delayed-again-release/
+- ESPN, GTA VI release date: https://africa.espn.com/gaming/story/_/id/44965809/grand-theft-auto-vi-gta-6-release-date

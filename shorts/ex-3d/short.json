@@ -1,0 +1,54 @@
+{
+ "title": "ex-3d",
+ "voice": "Fenrir",
+ "tempo": 1.06,
+ "direction": "Narrate like a viral 3D-animation fact channel on YouTube Shorts: deep, intriguing, confident and fast, as if revealing a secret. Punchy emphasis on key words, crisp and clear. Only short beats at the ellipses.",
+ "style": "cinema3d",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -14,
+  "drop": "Every window",
+  "prompt": "Instrumental only, no vocals. About 30 seconds. Suspenseful cinematic underscore for a viral 3D animation fact short: low pulsing synth bass, ticking clock percussion, airy mysterious pads, a subtle riser and a deep hit around 3 seconds, then steady intrigue, 100 BPM, polished and modern."
+ },
+ "scenes": [
+  {
+   "type": "window",
+   "at": "start",
+   "hole": "hole"
+  },
+  {
+   "type": "macro",
+   "at": "It's not"
+  },
+  {
+   "type": "exploded",
+   "at": "Every window",
+   "three": "three"
+  },
+  {
+   "type": "section",
+   "at": "The hole lets",
+   "press": "outer pane"
+  },
+  {
+   "type": "backup",
+   "at": "and the middle"
+  },
+  {
+   "type": "fog",
+   "at": "Bonus",
+   "clear": "fogging"
+  }
+ ],
+ "kit": "window",
+ "ambience": [
+  {
+   "name": "cabin",
+   "db": -27
+  }
+ ],
+ "motionBlur": {
+  "samples": 6,
+  "shutter": 0.5
+ }
+}

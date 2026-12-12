@@ -1,0 +1,805 @@
+{
+ "title": "What If The Sun Switched Off?",
+ "style": "epic",
+ "kit": "whatif",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, resonant adult male narrator with a calm American accent, like a prestige nature documentary or a cinematic movie trailer voice. Intimate and awe-struck, clear and gripping, never rushed.",
+ "direction": "Suspenseful and cinematic. Calm and eerie on 'nothing happens', a long ominous beat before 'darkness', lonely on 'drifts off into deep space', cold and grave on the temperatures, a turn to hope on 'But under the ice', quiet wonder on 'life could hang on. Even without the Sun.'",
+ "tts_seed": 44,
+ "tempo": 1.12,
+ "captionSize": 76,
+ "captionWords": 3,
+ "captionChars": 18,
+ "tail": 2.0,
+ "xf": 0.6,
+ "plates": {
+  "day": {
+   "seed": 3,
+   "prompt": "A bright sunny day on a seaside cliff meadow with wildflowers, deep blue ocean, the sun high in a clear sky with a lens flare, peaceful"
+  },
+  "frozen": {
+   "seed": 25,
+   "prompt": "A city frozen solid in endless night, thick ice and snow covering cars and buildings, icicles, only starlight, deep blue-black"
+  },
+  "ice": {
+   "seed": 14,
+   "prompt": "A completely frozen ocean surface at night stretching to the horizon, cracked pressure ridges of sea ice, starry sky, no light except stars"
+  },
+  "under": {
+   "seed": 20,
+   "prompt": "Underwater beneath a thick ceiling of sea ice, dark blue water, faint glow through the ice, the deep ocean dropping away below"
+  },
+  "vent": {
+   "seed": 6,
+   "prompt": "Deep sea hydrothermal vent, a tall black smoker chimney billowing black mineral smoke, white tube worms with red plumes, shrimp and crabs clustered on the rock, deep ocean darkness lit by a faint glow"
+  }
+ },
+ "scenes": [
+  {
+   "type": "space",
+   "at": "start",
+   "sun": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "r": 14,
+    "power": [
+     [
+      "switched off",
+      1
+     ],
+     [
+      "switched off+0.9",
+      0
+     ]
+    ]
+   },
+   "starsK": [
+    [
+     "switched off",
+     0.25
+    ],
+    [
+     "switched off+1.2",
+     1
+    ]
+   ],
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       0,
+       4,
+       70
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     0.5,
+     {
+      "pos": [
+       0,
+       2,
+       52
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     2.5
+    ]
+   ],
+   "raysK": [
+    [
+     "switched off",
+     0.4
+    ],
+    [
+     "switched off+0.8",
+     0
+    ]
+   ],
+   "sfx": [
+    [
+     "poweroff",
+     "switched off"
+    ]
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "WHAT IF THE SUN",
+       "size": 110
+      },
+      {
+       "text": "SWITCHED OFF?",
+       "size": 130
+      }
+     ],
+     "at": 0.2,
+     "until": "For eight",
+     "y": 330
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "For eight-0.1",
+   "plate": "day",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "rays": {
+    "at": [
+     0.3,
+     0.75,
+     1
+    ],
+    "k": 0.35
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.3
+    ]
+   ],
+   "ui": {
+    "counters": [
+     {
+      "label": "LIGHT STILL ON ITS WAY",
+      "from": 500,
+      "to": 0,
+      "dur": 6.0,
+      "clock": true,
+      "at": "minutes",
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "type": "space",
+   "at": "Even Earth-0.1",
+   "sun": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "r": 14,
+    "power": 0.0
+   },
+   "orbit": {
+    "center": [
+     0,
+     0,
+     0
+    ],
+    "r": 140,
+    "k": 0.5
+   },
+   "orbitMotion": {
+    "center": [
+     0,
+     0,
+     0
+    ],
+    "r": 140,
+    "w": 0.06,
+    "a0": -0.3
+   },
+   "earth": {
+    "spin": 10,
+    "rot0": 0
+   },
+   "wave": {
+    "center": [
+     0,
+     0,
+     0
+    ],
+    "from": 0.2,
+    "speed": 70,
+    "k": 0.6,
+    "col": 16765578
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       60,
+       150,
+       240
+      ],
+      "look": [
+       40,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ]
+   ],
+   "ui": {
+    "pins": [
+     {
+      "text": "EARTH",
+      "at": 0.5,
+      "off": [
+       0,
+       11,
+       0
+      ],
+      "dy": -90
+     },
+     {
+      "text": "EMPTY SPOT",
+      "at": 0.8,
+      "on": "sun",
+      "dx": -60,
+      "dy": -120
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Then-0.1",
+   "plate": "day",
+   "trans": "cut",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -0.2,
+      -2.2
+     ],
+     "look": [
+      0,
+      -1.3,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      -0.3,
+      -3
+     ],
+     "look": [
+      0,
+      -1.4,
+      -40
+     ],
+     "fov": 42
+    }
+   },
+   "stars": {
+    "k": [
+     [
+      "darkness",
+      0
+     ],
+     [
+      "darkness+1.2",
+      1
+     ]
+    ]
+   },
+   "ramps": {
+    "pexp": [
+     [
+      0,
+      1
+     ],
+     [
+      "darkness",
+      1
+     ],
+     [
+      "darkness+0.7",
+      0.05
+     ]
+    ],
+    "night": [
+     [
+      "darkness",
+      0
+     ],
+     [
+      "darkness+0.7",
+      1
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "drain",
+     "darkness"
+    ]
+   ]
+  },
+  {
+   "type": "space",
+   "at": "The Moon goes-0.1",
+   "moon": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "r": 2.7,
+    "black": [
+     [
+      "black",
+      0
+     ],
+     [
+      "black+0.9",
+      1
+     ]
+    ]
+   },
+   "light": [
+    1,
+    0.1,
+    0.4
+   ],
+   "earth": {
+    "hide": true
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       1,
+       0.5,
+       10
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     0.3,
+     {
+      "pos": [
+       -0.5,
+       0.3,
+       8.5
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     4
+    ]
+   ]
+  },
+  {
+   "type": "space",
+   "at": "Earth drifts-0.1",
+   "earth": {
+    "spin": 6,
+    "rot0": 120,
+    "dark": 0.93,
+    "lights": 1,
+    "vel": [
+     -6,
+     0,
+     -4
+    ]
+   },
+   "follow": true,
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       10,
+       4,
+       30
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     0.5,
+     {
+      "pos": [
+       24,
+       8,
+       60
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     4
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "DESTINATION",
+      "value": "DEEP SPACE",
+      "at": "deep space",
+      "until": "end",
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Within a week-0.1",
+   "plate": "frozen",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "stars": {
+    "k": 1
+   },
+   "fx": [
+    {
+     "kind": "snow",
+     "vel": [
+      0.6,
+      -0.8,
+      0
+     ]
+    }
+   ],
+   "ramps": {
+    "frost": [
+     [
+      0,
+      0.1
+     ],
+     [
+      "end",
+      0.5
+     ]
+    ]
+   },
+   "ui": {
+    "counters": [
+     {
+      "label": "AVERAGE SURFACE TEMPERATURE",
+      "from": 15,
+      "to": -18,
+      "dur": 1.6,
+      "suf": "\u00b0C",
+      "at": "minus eighteen-0.4",
+      "until": "Within a year",
+      "y": 300
+     },
+     {
+      "label": "AFTER ONE YEAR",
+      "from": -18,
+      "to": -73,
+      "dur": 1.4,
+      "suf": "\u00b0C",
+      "at": "Within a year",
+      "y": 300,
+      "col": "#9fd8ff"
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "The oceans freeze-0.1",
+   "plate": "ice",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "stars": {
+    "k": 1
+   },
+   "sfx": [
+    [
+     "icecrack",
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "plate",
+   "at": "But under the ice-0.1",
+   "plate": "under",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -0.8333333333333334,
+      -0.5
+     ],
+     "look": [
+      0,
+      -0.6,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      0.8333333333333334,
+      -2.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "bubbles"
+    }
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "DEEP OCEAN",
+      "value": "STILL LIQUID",
+      "at": "liquid",
+      "until": "end",
+      "y": 320,
+      "col": "#7fd0ff"
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "And down there-0.1",
+   "plate": "vent",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ramps": {
+    "shimmer": [
+     [
+      0,
+      1.5
+     ]
+    ]
+   },
+   "fx": [
+    {
+     "kind": "smoke"
+    },
+    {
+     "kind": "motes",
+     "glow": 0.6
+    }
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "EVEN WITHOUT",
+       "size": 100
+      },
+      {
+       "text": "THE SUN",
+       "size": 150
+      }
+     ],
+     "at": "Even without",
+     "until": "end",
+     "y": 360,
+     "hit": "boom"
+    }
+   }
+  }
+ ],
+ "keywords": [
+  "Sun",
+  "eight",
+  "bright",
+  "gravity",
+  "light",
+  "darkness",
+  "black",
+  "space",
+  "week",
+  "minus",
+  "freeze",
+  "liquid",
+  "life"
+ ],
+ "sfx": {
+  "trans": [
+   "Deep cinematic whoosh transition, airy swoosh with low sub tail",
+   1.0
+  ],
+  "impact": [
+   "Huge cinematic trailer impact hit with deep boom and metallic shimmer tail",
+   2.0
+  ],
+  "boom": "Deep cinematic trailer boom hit, one-shot",
+  "riser": "Cinematic tension riser, swelling strings and noise, ends abruptly",
+  "poweroff": [
+   "Giant cosmic power-down, deep descending whine collapsing into silence",
+   2.0
+  ],
+  "tick": [
+   "Ominous slow clock ticking",
+   3.0
+  ],
+  "drain": [
+   "Deep sub-bass drop as all light drains away, ominous",
+   2.0
+  ],
+  "icecrack": [
+   "Huge sheet of sea ice cracking and groaning",
+   2.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "void",
+   "prompt": "Cold empty deep space drone, very low icy hum, continuous",
+   "db": -29
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 2005,
+  "file": "audio/music/score.mp3",
+  "drop": "But under the ice",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 84,
+  "key": "F minor",
+  "prompt": "instrumental, dark cinematic space thriller score, ticking clock pulse, cold synth drones, deep low brass, tense suspense that collapses into emptiness, then a hopeful shimmering ambient choir-like pad, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 2,
+  "shutter": 0.5
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "title": "Why Is Your Smoke Alarm Radioactive?",
+ "style": "nutshell",
+ "kit": "smoke2",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A calm, warm, gently curious adult male narrator with a soft neutral accent, like the narrator of a beloved animated science channel. Clear diction, quiet wonder, a tiny smile in the voice.",
+ "direction": "Narrate like a calm, warm animated-science narrator. Intriguing and hushed on the hook, gentle wonder on the mechanism, a little tense on 'Until smoke drifts in', sharp on 'the alarm screams', reassuring on 'don't worry', then a quiet, satisfying finish on 'listening for silence'.",
+ "tts_seed": 7,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 4242,
+  "file": "audio/music/score.mp3",
+  "drop": "Until smoke",
+  "drop_fill": true,
+  "seconds": 70,
+  "bpm": 90,
+  "key": "D major",
+  "prompt": "instrumental, gentle wondrous animated science documentary underscore, warm analog synth pads, soft glassy plucks, celesta arpeggios, slow heartbeat pulse, curious and optimistic, cinematic, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "tail": 2.0,
+ "scenes": [
+  {
+   "type": "journey",
+   "at": "start"
+  }
+ ],
+ "keywords": [
+  "radioactive",
+  "americium",
+  "reactors",
+  "millionth",
+  "electrons",
+  "current",
+  "smoke",
+  "screams",
+  "paper",
+  "silence"
+ ],
+ "sfx": {
+  "pin": "Soft glassy pluck, bright bell-like ping, gentle, one-shot",
+  "stamp": "Soft cartoon bubble pop, light and cute, one-shot",
+  "whoosh": "Soft airy whoosh transition, smooth, one-shot",
+  "zip": "Small soft electric zap, gentle crackle, one-shot",
+  "vibrate": "Low gentle electric hum, steady, continuous",
+  "buzz": "Loud smoke alarm beep, harsh high-pitched electronic beeping, three beeps",
+  "type": "Geiger counter clicking, irregular radioactive clicks, continuous",
+  "riser": "Soft rising synth swell, building tension, ends abruptly",
+  "boom": "Soft low synth thud, deep and round, one-shot",
+  "endhit": "Warm soft synth chord swell resolving, gentle, one-shot"
+ }
+}

@@ -1,0 +1,19 @@
+Title: Your Computer's Memory Is Leaking 💧 #shorts
+Category: 27
+
+Description:
+RAM has been in the news for its price, but the strange part is what's inside. Each bit in DRAM is a tiny capacitor: charged means one, empty means zero. The charge leaks away, so the memory has to read and rewrite every cell over and over. DDR5 refreshes the whole chip about every 32 milliseconds in normal operation, which is roughly 31 times a second (older DDR4 is typically every 64 ms). Without power the charge fades in seconds to about a minute, and unsaved work goes with it.
+
+The price on screen (about $439 for a 32 GB DDR5 kit) is a price-tracker figure from 3 December 2026 and varies by store and country. The chip interior is a simplified illustration: shapes, colours and spacing are not exact, the refresh is slowed down, and the field-of-view readout is approximate.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#ram #pc #tech #howitworks #shorts
+
+Sources (checked 8 Dec 2026):
+- Micron, DDR5 New Features white paper (refresh every 3.9 microseconds on average): https://www.micron.cn/content/dam/micron/global/public/products/white-paper/ddr5-new-features-white-paper.pdf
+- Wikipedia, DDR5 SDRAM (32 ms refresh): https://en.wikipedia.org/wiki/DDR5_SDRAM
+- Carnegie Mellon, RAIDR: Retention-Aware Intelligent DRAM Refresh: https://www.pdl.cmu.edu/ftp/NVM/raidr-isca12.pdf
+- Cloudflare, Every 7.8 us your computer's memory has a hiccup: https://blog.cloudflare.com/every-7-8us-your-computers-memory-has-a-hiccup
+- Halderman et al., Lest We Remember (how fast DRAM fades without power): https://www.usenix.org/legacy/event/sec08/tech/full_papers/halderman/halderman_html/
+- US Patent 8093641 (capacitor height and aspect ratio): https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8093641
+- Shattered, RAM prices Q4 2026: https://shattered.io/ram-prices-q4-2026-up-13-18-percent-no-relief-before-2027-dec-5/

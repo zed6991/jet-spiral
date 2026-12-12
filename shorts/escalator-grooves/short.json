@@ -1,0 +1,51 @@
+{
+ "title": "Why Escalator Steps Have Grooves and Yellow Lines",
+ "style": "real",
+ "kit": "escalator",
+ "tts": "clone",
+ "voice": "L3000",
+ "voice_ref": "L3000",
+ "voice_fx": "natural",
+ "tts_takes": 3,
+ "tts_seed": 1705,
+ "tts_temperature": 0.8,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seed": 5109,
+  "seconds": 46,
+  "bpm": 106,
+  "key": "D minor",
+  "db": -16,
+  "prompt": "instrumental, sleek modern engineering documentary, pulsing synth bass, crisp light percussion, clean marimba motif, curious then reassuring, cinematic, no vocals"
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "hum": "Low steady mechanical escalator drive hum, subtle, two seconds",
+  "clack": "Crisp metallic comb teeth meshing click, one-shot",
+  "alarm": "Short low warning tone, two pulses, one-shot",
+  "trip": "Sharp heavy industrial spring switch snap and power cut, one-shot"
+ },
+ "scenes": [
+  {"type": "hook", "at": "start"},
+  {"type": "grip", "at": "They aren't-0.1", "tr": "whip"},
+  {"type": "system", "at": "They're a-0.05", "tr": "flash"},
+  {"type": "landing", "at": "Look at-0.1", "tr": "zoom"},
+  {"type": "gap", "at": "Without grooves-0.1", "tr": "whip", "trDir": -1},
+  {"type": "comb", "at": "Instead-0.1", "tr": "zoom"},
+  {"type": "sweep", "at": "sweeping everything-0.1", "tr": "whip"},
+  {"type": "switch", "at": "If anything-0.1", "tr": "zoom"},
+  {"type": "yellow", "at": "And that-0.1", "tr": "whip", "trDir": -1},
+  {"type": "end", "at": "It keeps-0.1"}
+ ]
+}

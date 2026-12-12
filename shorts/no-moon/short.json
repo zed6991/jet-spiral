@@ -1,0 +1,783 @@
+{
+ "title": "What If The Moon Disappeared?",
+ "style": "epic",
+ "kit": "whatif",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, resonant adult male narrator with a calm American accent, like a prestige nature documentary or a cinematic movie trailer voice. Intimate and awe-struck, clear and gripping, never rushed.",
+ "direction": "Quiet wonder and gentle unease. Hushed on 'Just starlight', clear and explanatory on the tides, tender on the coral and the crabs, a sad beat on 'Those signals... gone', ominous on 'the scariest part is slow', grave on 'the seasons could turn brutal', warm and reverent on the last line.",
+ "tts_seed": 44,
+ "tempo": 1.12,
+ "captionSize": 76,
+ "captionWords": 3,
+ "captionChars": 18,
+ "tail": 2.0,
+ "xf": 0.6,
+ "plates": {
+  "coast": {
+   "seed": 3,
+   "prompt": "A rocky coast at night with a small white lighthouse on the cliff, calm sea, clear starry sky with an empty space in the upper sky, the scene softly lit by silver moonlight from above"
+  },
+  "tide": {
+   "seed": 15,
+   "prompt": "A wide harbour at low tide, fishing boats stranded on wet sand, tidal pools, a stone harbour wall with green seaweed marking the high tide line, overcast morning"
+  },
+  "coral": {
+   "seed": 27,
+   "prompt": "Underwater at night on a coral reef during mass coral spawning, millions of tiny pink and orange egg bundles rising like an upside-down snowstorm, deep blue water, soft torchlight"
+  },
+  "crabs": {
+   "seed": 22,
+   "prompt": "Thousands of bright red crabs migrating across a road and a beach at night on a tropical island, silver moonlit sea in the background"
+  },
+  "storm": {
+   "seed": 33,
+   "prompt": "A brutal winter blizzard sweeping across a summer wheat field and a lone farmhouse, the left half frozen white and the right half golden, extreme weather, dramatic sky"
+  }
+ },
+ "scenes": [
+  {
+   "type": "space",
+   "at": "start",
+   "earth": {
+    "spin": 3,
+    "rot0": 160,
+    "pos": [
+     0,
+     0,
+     0
+    ]
+   },
+   "moon": {
+    "pos": [
+     9,
+     4,
+     26
+    ],
+    "r": 2.7,
+    "gone": [
+     [
+      "disappeared",
+      0
+     ],
+     [
+      "disappeared+1.4",
+      1
+     ]
+    ]
+   },
+   "light": [
+    1,
+    0.15,
+    0.5
+   ],
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       14,
+       6,
+       44
+      ],
+      "look": [
+       4,
+       2,
+       12
+      ],
+      "fov": 38
+     }
+    ],
+    [
+     1.0,
+     {
+      "pos": [
+       12,
+       5,
+       38
+      ],
+      "look": [
+       5,
+       2.5,
+       14
+      ],
+      "fov": 38
+     },
+     3
+    ]
+   ],
+   "sfx": [
+    [
+     "vanish",
+     "disappeared"
+    ]
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "WHAT IF THE MOON",
+       "size": 100
+      },
+      {
+       "text": "DISAPPEARED?",
+       "size": 130
+      }
+     ],
+     "at": 0.2,
+     "until": "First",
+     "y": 330
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "First-0.1",
+   "plate": "coast",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "moon": {
+    "at": [
+     0.35,
+     0.62
+    ],
+    "r": 11,
+    "dist": 400,
+    "gone": [
+     [
+      "get darker",
+      0
+     ],
+     [
+      "get darker+1.2",
+      1
+     ]
+    ],
+    "light": [
+     0.3,
+     0.2,
+     1
+    ]
+   },
+   "stars": {
+    "k": [
+     [
+      0,
+      0.5
+     ],
+     [
+      "get darker+1",
+      1
+     ]
+    ]
+   },
+   "ramps": {
+    "pexp": [
+     [
+      0,
+      1
+     ],
+     [
+      "get darker",
+      1
+     ],
+     [
+      "get darker+1.5",
+      0.42
+     ]
+    ]
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "EVERY NIGHT",
+      "value": "MOONLESS",
+      "at": "moonless",
+      "until": "end",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Then the tides-0.1",
+   "plate": "tide",
+   "cam": {
+    "from": {
+     "pos": [
+      -0.8333333333333334,
+      0,
+      -0.5
+     ],
+     "look": [
+      -0.8,
+      0,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0.8333333333333334,
+      0,
+      -2
+     ],
+     "look": [
+      0.8,
+      0,
+      -40
+     ],
+     "fov": 41
+    }
+   }
+  },
+  {
+   "type": "space",
+   "at": "The Moon does-0.1",
+   "earth": {
+    "spin": 2,
+    "rot0": 200,
+    "bulge": [
+     [
+      0,
+      1
+     ],
+     [
+      "shrink",
+      1
+     ],
+     [
+      "a third",
+      0.33
+     ]
+    ],
+    "bulgeStretch": [
+     [
+      0,
+      1.22
+     ],
+     [
+      "shrink",
+      1.22
+     ],
+     [
+      "a third",
+      1.07
+     ]
+    ]
+   },
+   "moon": {
+    "pos": [
+     34,
+     0,
+     -6
+    ],
+    "r": 2.7,
+    "gone": [
+     [
+      "shrink",
+      0
+     ],
+     [
+      "shrink+1",
+      1
+     ]
+    ]
+   },
+   "light": [
+    0.4,
+    0.3,
+    1
+   ],
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       4,
+       32,
+       30
+      ],
+      "look": [
+       8,
+       0,
+       0
+      ],
+      "fov": 44
+     }
+    ]
+   ],
+   "ui": {
+    "counters": [
+     {
+      "label": "TIDE SIZE",
+      "from": 100,
+      "to": 33,
+      "dur": 1.5,
+      "suf": "%",
+      "at": "shrink",
+      "y": 300
+     }
+    ],
+    "pins": [
+     {
+      "text": "TIDES",
+      "at": 0.4,
+      "off": [
+       12,
+       0,
+       0
+      ],
+      "dx": -60,
+      "dy": -220
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "On coral-0.1",
+   "plate": "coral",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -0.8333333333333334,
+      -0.5
+     ],
+     "look": [
+      0,
+      -0.6,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      0.8333333333333334,
+      -2.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "spawn",
+     "k": [
+      [
+       0,
+       0.3
+      ],
+      [
+       "moonlight",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "bubbles",
+     "n": 300
+    }
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "CORAL SPAWNING",
+      "value": "SET BY MOONLIGHT",
+      "at": "timed",
+      "until": "end",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "On Christmas-0.1",
+   "plate": "crabs",
+   "cam": {
+    "from": {
+     "pos": [
+      -0.5,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.5,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ramps": {
+    "pexp": [
+     [
+      "Those signals",
+      1
+     ],
+     [
+      "gone",
+      0.45
+     ]
+    ]
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "CHRISTMAS ISLAND",
+      "value": "MILLIONS OF RED CRABS",
+      "at": "millions",
+      "until": "Those signals",
+      "y": 320
+     }
+    ],
+    "title": {
+     "lines": [
+      {
+       "text": "GONE.",
+       "size": 160
+      }
+     ],
+     "at": "gone",
+     "until": "end",
+     "y": 420,
+     "hit": "boom"
+    }
+   }
+  },
+  {
+   "type": "space",
+   "at": "But the scariest-0.1",
+   "earth": {
+    "spin": 8,
+    "rot0": 90,
+    "axis": [
+     [
+      0,
+      0
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ],
+    "tilt": 23.4,
+    "wobble": [
+     [
+      "Without it#2",
+      0
+     ],
+     [
+      "swing",
+      14
+     ],
+     [
+      "end",
+      18
+     ]
+    ]
+   },
+   "light": [
+    1,
+    0.1,
+    0.7
+   ],
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       0,
+       4,
+       40
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     1.0,
+     {
+      "pos": [
+       0,
+       2,
+       34
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     3
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "EARTH'S TILT",
+      "value": "23.4\u00b0",
+      "at": "steadies",
+      "until": "Without it#2",
+      "y": 300
+     }
+    ],
+    "title": {
+     "lines": [
+      {
+       "text": "UNSTEADY",
+       "size": 130
+      }
+     ],
+     "at": "swing",
+     "until": "end",
+     "y": 330
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "and the seasons-0.1",
+   "plate": "storm",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "snow",
+     "vel": [
+      6,
+      -2,
+      0
+     ]
+    }
+   ],
+   "ramps": {
+    "shake": [
+     [
+      0,
+      0.08
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "blizzard",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "space",
+   "at": "One grey rock-0.1",
+   "earth": {
+    "spin": 3,
+    "rot0": 220,
+    "pos": [
+     -40,
+     -6,
+     -60
+    ]
+   },
+   "moon": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "r": 2.7,
+    "rot": 180
+   },
+   "light": [
+    1,
+    0.2,
+    0.4
+   ],
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       2,
+       1,
+       11
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     0.3,
+     {
+      "pos": [
+       -1.5,
+       0.6,
+       8.5
+      ],
+      "look": [
+       -0.4,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     4
+    ]
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "ONE GREY ROCK",
+       "size": 120
+      }
+     ],
+     "at": "One grey rock",
+     "until": "quietly",
+     "y": 330
+    }
+   }
+  }
+ ],
+ "keywords": [
+  "Moon",
+  "darker",
+  "moonless",
+  "starlight",
+  "tides",
+  "third",
+  "coral",
+  "moonlight",
+  "crabs",
+  "gone",
+  "tilt",
+  "spinning",
+  "brutal",
+  "steady"
+ ],
+ "sfx": {
+  "trans": [
+   "Deep cinematic whoosh transition, airy swoosh with low sub tail",
+   1.0
+  ],
+  "impact": [
+   "Huge cinematic trailer impact hit with deep boom and metallic shimmer tail",
+   2.0
+  ],
+  "boom": "Deep cinematic trailer boom hit, one-shot",
+  "riser": "Cinematic tension riser, swelling strings and noise, ends abruptly",
+  "vanish": [
+   "Ethereal magical disintegration shimmer with a deep reversed swell",
+   2.0
+  ],
+  "blizzard": [
+   "Howling blizzard wind with icy gusts",
+   3.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "night",
+   "prompt": "Quiet night by the sea, gentle waves on rocks, soft crickets, calm breeze, continuous",
+   "db": -28
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 2003,
+  "file": "audio/music/score.mp3",
+  "drop": "But the scariest",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 80,
+  "key": "E minor",
+  "prompt": "instrumental, haunting cinematic ambient score, gentle felt piano, shimmering celesta, warm string pads, slow and emotional, quiet wonder that grows ominous with low cello and deep drums, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 2,
+  "shutter": 0.5
+ }
+}

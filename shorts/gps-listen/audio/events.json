@@ -1,0 +1,370 @@
+{
+ "duration": 30.34,
+ "endHit": 28.54,
+ "drop": 20.83,
+ "events": [
+  {
+   "kind": "stamp",
+   "t": 0.05,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 2.95,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.04,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 4.69,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.15,
+   "gain": -13
+  },
+  {
+   "kind": "slap",
+   "t": 7.21,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 7.79,
+   "dur": 1.3400000000000007,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 7.79,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 9.83,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 11.13,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 11.48,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 12.33,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.03,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 16.43,
+   "gain": -13
+  },
+  {
+   "kind": "slap",
+   "t": 16.63,
+   "gain": -13
+  },
+  {
+   "kind": "slap",
+   "t": 16.83,
+   "gain": -13
+  },
+  {
+   "kind": "slap",
+   "t": 17.03,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 18.81,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 18.99,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 19.17,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 19.35,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.83,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.05,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.27,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.49,
+   "gain": -14
+  },
+  {
+   "kind": "riser",
+   "t": 21.95,
+   "dur": 2.5,
+   "gain": -15
+  },
+  {
+   "kind": "stamp",
+   "t": 24.45,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 24.55,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 25.93,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 28.19,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 28.54
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.9899999999999998,
+  "finaleAt": 28.54
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.77,
+   "text": "Your phone never"
+  },
+  {
+   "s": 0.77,
+   "e": 1.57,
+   "text": "talks to GPS"
+  },
+  {
+   "s": 1.57,
+   "e": 2.62,
+   "text": "satellites."
+  },
+  {
+   "s": 2.805,
+   "e": 3.6500000000000004,
+   "text": "It just listens."
+  },
+  {
+   "s": 4.09,
+   "e": 4.69,
+   "text": "About thirty"
+  },
+  {
+   "s": 4.69,
+   "e": 5.49,
+   "text": "satellites circle"
+  },
+  {
+   "s": 5.49,
+   "e": 6.54,
+   "text": "the Earth,"
+  },
+  {
+   "s": 6.55,
+   "e": 7.21,
+   "text": "each with a"
+  },
+  {
+   "s": 7.21,
+   "e": 8.25,
+   "text": "super exact atomic"
+  },
+  {
+   "s": 8.25,
+   "e": 9.1,
+   "text": "clock."
+  },
+  {
+   "s": 9.23,
+   "e": 9.83,
+   "text": "Every one keeps"
+  },
+  {
+   "s": 9.83,
+   "e": 10.87,
+   "text": "shouting:"
+  },
+  {
+   "s": 10.87,
+   "e": 11.25,
+   "text": "here's the exact"
+  },
+  {
+   "s": 11.25,
+   "e": 12.33,
+   "text": "time, and here's"
+  },
+  {
+   "s": 12.33,
+   "e": 13.282,
+   "text": "where I am."
+  },
+  {
+   "s": 13.282,
+   "e": 13.83,
+   "text": "The signal takes"
+  },
+  {
+   "s": 13.83,
+   "e": 14.53,
+   "text": "a tiny moment"
+  },
+  {
+   "s": 14.53,
+   "e": 15.55,
+   "text": "to reach you."
+  },
+  {
+   "s": 15.55,
+   "e": 16.01,
+   "text": "So your phone"
+  },
+  {
+   "s": 16.01,
+   "e": 16.67,
+   "text": "checks how late"
+  },
+  {
+   "s": 16.67,
+   "e": 18.04,
+   "text": "each message is..."
+  },
+  {
+   "s": 18.13,
+   "e": 18.61,
+   "text": "and works out"
+  },
+  {
+   "s": 18.61,
+   "e": 19.29,
+   "text": "how far away"
+  },
+  {
+   "s": 19.29,
+   "e": 20.74,
+   "text": "each satellite is."
+  },
+  {
+   "s": 20.83,
+   "e": 21.919999999999998,
+   "text": "Four satellites,"
+  },
+  {
+   "s": 21.95,
+   "e": 22.63,
+   "text": "four distances..."
+  },
+  {
+   "s": 22.63,
+   "e": 23.67,
+   "text": "and only one"
+  },
+  {
+   "s": 23.67,
+   "e": 24.45,
+   "text": "spot on Earth"
+  },
+  {
+   "s": 24.45,
+   "e": 25.39,
+   "text": "fits."
+  },
+  {
+   "s": 25.39,
+   "e": 25.73,
+   "text": "That's why your"
+  },
+  {
+   "s": 25.73,
+   "e": 26.43,
+   "text": "phone never talks"
+  },
+  {
+   "s": 26.43,
+   "e": 27.8,
+   "text": "to GPS satellites."
+  },
+  {
+   "s": 28.024,
+   "e": 28.99,
+   "text": "It just listens."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.28
+  ],
+  [
+   5.15,
+   5.550000000000001
+  ],
+  [
+   7.21,
+   7.51
+  ],
+  [
+   3.9899999999999998,
+   4.27
+  ],
+  [
+   9.13,
+   9.41
+  ],
+  [
+   13.182,
+   13.462
+  ],
+  [
+   20.729999999999997,
+   21.009999999999998
+  ],
+  [
+   25.29,
+   25.57
+  ]
+ ]
+}

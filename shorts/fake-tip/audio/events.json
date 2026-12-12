@@ -1,0 +1,793 @@
+{
+ "duration": 46.2,
+ "endHit": 42.599999999999994,
+ "drop": 3.557,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.21,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 0.31,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 0.89,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.09,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.37,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 1.63,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 2.25
+  },
+  {
+   "kind": "slap",
+   "t": 2.35,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.53,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.67,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 2.89,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 3.13,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 3.29,
+   "gain": -16
+  },
+  {
+   "kind": "rip",
+   "t": 3.557
+  },
+  {
+   "kind": "stamp",
+   "t": 3.59,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 3.59,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 4.207
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.08,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 5.55,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 5.6
+  },
+  {
+   "kind": "type",
+   "t": 6.07,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 6.75,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 7.35,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 9.15,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 10.19,
+   "dur": 0.45
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.8,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 11.27,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 11.27,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 11.32
+  },
+  {
+   "kind": "type",
+   "t": 12.34,
+   "dur": 1.5699999999999996
+  },
+  {
+   "kind": "marker",
+   "t": 14.01,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "stamp",
+   "t": 15.29,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.404,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 15.874,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 15.924
+  },
+  {
+   "kind": "type",
+   "t": 16.174,
+   "dur": 0.8400000000000001
+  },
+  {
+   "kind": "marker",
+   "t": 16.69,
+   "dur": 0.4,
+   "gain": -19
+  },
+  {
+   "kind": "stamp",
+   "t": 16.84,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.88,
+   "dur": 0.4
+  },
+  {
+   "kind": "pin",
+   "t": 17.3
+  },
+  {
+   "kind": "zip",
+   "t": 17.35,
+   "dur": 0.5
+  },
+  {
+   "kind": "marker",
+   "t": 17.55,
+   "dur": 0.35,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 18.24
+  },
+  {
+   "kind": "marker",
+   "t": 18.49,
+   "dur": 0.35,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.71,
+   "dur": 0.4
+  },
+  {
+   "kind": "marker",
+   "t": 19.15,
+   "dur": 0.9,
+   "gain": -18
+  },
+  {
+   "kind": "pin",
+   "t": 19.18
+  },
+  {
+   "kind": "marker",
+   "t": 19.43,
+   "dur": 0.35,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.6,
+   "dur": 0.4
+  },
+  {
+   "kind": "marker",
+   "t": 20.17,
+   "dur": 0.7,
+   "gain": -19
+  },
+  {
+   "kind": "type",
+   "t": 21.35,
+   "dur": 0.5
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.4,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 23.87,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 23.87,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 23.92
+  },
+  {
+   "kind": "type",
+   "t": 24.43,
+   "dur": 1.9600000000000002
+  },
+  {
+   "kind": "marker",
+   "t": 24.71,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "stamp",
+   "t": 26.79,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 27,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 27.47,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 27.52
+  },
+  {
+   "kind": "type",
+   "t": 27.69,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 28.29,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 28.67,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 29.55,
+   "dur": 0.45
+  },
+  {
+   "kind": "stamp",
+   "t": 29.75,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.36,
+   "dur": 0.4
+  },
+  {
+   "kind": "marker",
+   "t": 30.83,
+   "dur": 2.3400000000000034,
+   "gain": -23
+  },
+  {
+   "kind": "zip",
+   "t": 30.83,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 30.88
+  },
+  {
+   "kind": "marker",
+   "t": 32.29,
+   "dur": 0.3,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.45,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 33.92,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 33.92,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 33.97
+  },
+  {
+   "kind": "type",
+   "t": 34.12,
+   "dur": 0.790000000000002
+  },
+  {
+   "kind": "marker",
+   "t": 34.91,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.86,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 36.33,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 36.38
+  },
+  {
+   "kind": "slap",
+   "t": 37.26,
+   "gain": -12
+  },
+  {
+   "kind": "buzz",
+   "t": 37.28
+  },
+  {
+   "kind": "whooshDown",
+   "t": 38.12,
+   "dur": 1
+  },
+  {
+   "kind": "slap",
+   "t": 39.97,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 40.03,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 40.23,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 40.59,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 40.69,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 40.85,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 41.07,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 41.53,
+   "gain": -12
+  },
+  {
+   "kind": "riser",
+   "t": 41.7,
+   "dur": 0.9
+  },
+  {
+   "kind": "slap",
+   "t": 41.75,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 42.6
+  },
+  {
+   "kind": "type",
+   "t": 43,
+   "dur": 0.9
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.557,
+  "finaleAt": 39.87
+ },
+ "captions": [
+  {
+   "s": 4.157,
+   "e": 5.65,
+   "text": "July eighteenth."
+  },
+  {
+   "s": 5.65,
+   "e": 6.07,
+   "text": "Anthropic is"
+  },
+  {
+   "s": 6.07,
+   "e": 6.75,
+   "text": "testing an AI"
+  },
+  {
+   "s": 6.75,
+   "e": 7.63,
+   "text": "agent on random"
+  },
+  {
+   "s": 7.63,
+   "e": 8.65,
+   "text": "websites."
+  },
+  {
+   "s": 8.65,
+   "e": 9.15,
+   "text": "It lands on"
+  },
+  {
+   "s": 9.15,
+   "e": 9.87,
+   "text": "Philadelphia's"
+  },
+  {
+   "s": 9.87,
+   "e": 10.63,
+   "text": "unsolved murders"
+  },
+  {
+   "s": 10.63,
+   "e": 11.49,
+   "text": "page."
+  },
+  {
+   "s": 11.49,
+   "e": 11.87,
+   "text": "And it claims"
+  },
+  {
+   "s": 11.87,
+   "e": 12.71,
+   "text": "it saw \"someone"
+  },
+  {
+   "s": 12.71,
+   "e": 13.33,
+   "text": "matching the"
+  },
+  {
+   "s": 13.33,
+   "e": 13.59,
+   "text": "description\""
+  },
+  {
+   "s": 13.59,
+   "e": 14.866,
+   "text": "of a suspect."
+  },
+  {
+   "s": 14.866,
+   "e": 15.17,
+   "text": "None of it"
+  },
+  {
+   "s": 15.17,
+   "e": 16.057,
+   "text": "was real."
+  },
+  {
+   "s": 16.057,
+   "e": 16.69,
+   "text": "A spam filter"
+  },
+  {
+   "s": 16.69,
+   "e": 17.55,
+   "text": "caught it."
+  },
+  {
+   "s": 17.55,
+   "e": 18.13,
+   "text": "But Anthropic"
+  },
+  {
+   "s": 18.13,
+   "e": 18.55,
+   "text": "didn't notice"
+  },
+  {
+   "s": 18.55,
+   "e": 19.15,
+   "text": "for more than"
+  },
+  {
+   "s": 19.15,
+   "e": 20.087,
+   "text": "two months."
+  },
+  {
+   "s": 20.087,
+   "e": 20.49,
+   "text": "It's the first"
+  },
+  {
+   "s": 20.49,
+   "e": 21.03,
+   "text": "known fake"
+  },
+  {
+   "s": 21.03,
+   "e": 21.89,
+   "text": "police tip from"
+  },
+  {
+   "s": 21.89,
+   "e": 22.7,
+   "text": "an AI."
+  },
+  {
+   "s": 22.7,
+   "e": 23.23,
+   "text": "And it wasn't"
+  },
+  {
+   "s": 23.23,
+   "e": 23.97,
+   "text": "alone."
+  },
+  {
+   "s": 23.97,
+   "e": 24.43,
+   "text": "Another agent"
+  },
+  {
+   "s": 24.43,
+   "e": 25.07,
+   "text": "filed twenty"
+  },
+  {
+   "s": 25.07,
+   "e": 25.43,
+   "text": "visa"
+  },
+  {
+   "s": 25.43,
+   "e": 25.85,
+   "text": "applications"
+  },
+  {
+   "s": 25.85,
+   "e": 26.59,
+   "text": "with the State"
+  },
+  {
+   "s": 26.59,
+   "e": 27.57,
+   "text": "Department."
+  },
+  {
+   "s": 27.57,
+   "e": 27.97,
+   "text": "Others grabbed"
+  },
+  {
+   "s": 27.97,
+   "e": 28.67,
+   "text": "secret admin"
+  },
+  {
+   "s": 28.67,
+   "e": 29.55,
+   "text": "keys from server"
+  },
+  {
+   "s": 29.55,
+   "e": 30.55,
+   "text": "files."
+  },
+  {
+   "s": 30.55,
+   "e": 31.13,
+   "text": "Anthropic says"
+  },
+  {
+   "s": 31.13,
+   "e": 31.77,
+   "text": "the agent was"
+  },
+  {
+   "s": 31.77,
+   "e": 32.29,
+   "text": "only writing"
+  },
+  {
+   "s": 32.29,
+   "e": 34.089,
+   "text": "\"example content.\""
+  },
+  {
+   "s": 34.089,
+   "e": 34.55,
+   "text": "Police called"
+  },
+  {
+   "s": 34.55,
+   "e": 34.91,
+   "text": "the delay"
+  },
+  {
+   "s": 34.91,
+   "e": 36.43,
+   "text": "\"unacceptable.\""
+  },
+  {
+   "s": 36.43,
+   "e": 37.19,
+   "text": "Now Anthropic"
+  },
+  {
+   "s": 37.19,
+   "e": 37.61,
+   "text": "has cut its"
+  },
+  {
+   "s": 37.61,
+   "e": 38.43,
+   "text": "test models' web"
+  },
+  {
+   "s": 38.43,
+   "e": 39.41,
+   "text": "access."
+  },
+  {
+   "s": 39.41,
+   "e": 39.769999999999996,
+   "text": "So..."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   3.407
+  ],
+  [
+   3.407,
+   3.8569999999999998
+  ],
+  [
+   5.08,
+   5.5
+  ],
+  [
+   10.799999999999999,
+   11.219999999999999
+  ],
+  [
+   15.404,
+   15.824
+  ],
+  [
+   16.88,
+   17.3
+  ],
+  [
+   18.709999999999997,
+   19.13
+  ],
+  [
+   19.599999999999998,
+   20.02
+  ],
+  [
+   23.4,
+   23.82
+  ],
+  [
+   27,
+   27.42
+  ],
+  [
+   30.36,
+   30.78
+  ],
+  [
+   33.45,
+   33.870000000000005
+  ],
+  [
+   35.86,
+   36.28
+  ],
+  [
+   38.12,
+   39.32
+  ]
+ ]
+}

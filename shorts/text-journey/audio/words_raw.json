@@ -1,0 +1,661 @@
+{
+ "text": " You tap send. And your message just started a trip across the planet. First, your phone turns every letter into ones and zeros... and fires them as radio waves at the nearest cell tower. From there, it becomes light. Pulses racing through glass fibres about as thin as a human hair. Going overseas? It dives. Over one point four million kilometres of cable line the ocean floor... carrying more than ninety-nine percent of the data between continents. Each one? About as thick as a garden hose. And no... sharks don't bite them. Ships' anchors and fishing gear cause most of the breaks. London to New York takes about thirty milliseconds. Then another tower... another radio wave... buzz. The whole trip? Usually under a second. And they still left you on read.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.28,
+   "end": 0.28
+  },
+  {
+   "word": "tap",
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "word": "send.",
+   "start": 0.46,
+   "end": 0.56
+  },
+  {
+   "word": "And",
+   "start": 1.16,
+   "end": 1.16
+  },
+  {
+   "word": "your",
+   "start": 1.16,
+   "end": 1.26
+  },
+  {
+   "word": "message",
+   "start": 1.26,
+   "end": 1.54
+  },
+  {
+   "word": "just",
+   "start": 1.54,
+   "end": 1.86
+  },
+  {
+   "word": "started",
+   "start": 1.86,
+   "end": 2.3
+  },
+  {
+   "word": "a",
+   "start": 2.3,
+   "end": 2.48
+  },
+  {
+   "word": "trip",
+   "start": 2.52,
+   "end": 2.68
+  },
+  {
+   "word": "across",
+   "start": 2.68,
+   "end": 3.12
+  },
+  {
+   "word": "the",
+   "start": 3.12,
+   "end": 3.36
+  },
+  {
+   "word": "planet.",
+   "start": 3.36,
+   "end": 4.06
+  },
+  {
+   "word": "First,",
+   "start": 4.22,
+   "end": 4.42
+  },
+  {
+   "word": "your",
+   "start": 4.48,
+   "end": 4.48
+  },
+  {
+   "word": "phone",
+   "start": 4.48,
+   "end": 4.68
+  },
+  {
+   "word": "turns",
+   "start": 4.68,
+   "end": 4.94
+  },
+  {
+   "word": "every",
+   "start": 4.94,
+   "end": 5.32
+  },
+  {
+   "word": "letter",
+   "start": 5.32,
+   "end": 5.58
+  },
+  {
+   "word": "into",
+   "start": 5.58,
+   "end": 5.88
+  },
+  {
+   "word": "ones",
+   "start": 5.88,
+   "end": 6.18
+  },
+  {
+   "word": "and",
+   "start": 6.18,
+   "end": 6.44
+  },
+  {
+   "word": "zeros...",
+   "start": 6.44,
+   "end": 7.09
+  },
+  {
+   "word": "and",
+   "start": 7.24,
+   "end": 7.38
+  },
+  {
+   "word": "fires",
+   "start": 7.38,
+   "end": 7.62
+  },
+  {
+   "word": "them",
+   "start": 7.62,
+   "end": 7.82
+  },
+  {
+   "word": "as",
+   "start": 7.82,
+   "end": 7.94
+  },
+  {
+   "word": "radio",
+   "start": 7.94,
+   "end": 8.22
+  },
+  {
+   "word": "waves",
+   "start": 8.22,
+   "end": 8.48
+  },
+  {
+   "word": "at",
+   "start": 8.48,
+   "end": 8.66
+  },
+  {
+   "word": "the",
+   "start": 8.66,
+   "end": 8.78
+  },
+  {
+   "word": "nearest",
+   "start": 8.78,
+   "end": 9.0
+  },
+  {
+   "word": "cell",
+   "start": 9.0,
+   "end": 9.26
+  },
+  {
+   "word": "tower.",
+   "start": 9.26,
+   "end": 9.54
+  },
+  {
+   "word": "From",
+   "start": 9.88,
+   "end": 9.98
+  },
+  {
+   "word": "there,",
+   "start": 9.98,
+   "end": 10.3
+  },
+  {
+   "word": "it",
+   "start": 10.54,
+   "end": 10.54
+  },
+  {
+   "word": "becomes",
+   "start": 10.54,
+   "end": 10.8
+  },
+  {
+   "word": "light.",
+   "start": 10.8,
+   "end": 11.08
+  },
+  {
+   "word": "Pulses",
+   "start": 11.44,
+   "end": 11.76
+  },
+  {
+   "word": "racing",
+   "start": 11.76,
+   "end": 12.16
+  },
+  {
+   "word": "through",
+   "start": 12.16,
+   "end": 12.52
+  },
+  {
+   "word": "glass",
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "word": "fibres",
+   "start": 12.8,
+   "end": 13.24
+  },
+  {
+   "word": "about",
+   "start": 13.24,
+   "end": 13.58
+  },
+  {
+   "word": "as",
+   "start": 13.58,
+   "end": 13.78
+  },
+  {
+   "word": "thin",
+   "start": 13.78,
+   "end": 14.06
+  },
+  {
+   "word": "as",
+   "start": 14.06,
+   "end": 14.2
+  },
+  {
+   "word": "a",
+   "start": 14.2,
+   "end": 14.3
+  },
+  {
+   "word": "human",
+   "start": 14.3,
+   "end": 14.52
+  },
+  {
+   "word": "hair.",
+   "start": 14.52,
+   "end": 14.82
+  },
+  {
+   "word": "Going",
+   "start": 15.22,
+   "end": 15.36
+  },
+  {
+   "word": "overseas?",
+   "start": 15.36,
+   "end": 15.9
+  },
+  {
+   "word": "It",
+   "start": 16.34,
+   "end": 16.44
+  },
+  {
+   "word": "dives.",
+   "start": 16.44,
+   "end": 16.72
+  },
+  {
+   "word": "Over",
+   "start": 17.3,
+   "end": 17.38
+  },
+  {
+   "word": "one",
+   "start": 17.38,
+   "end": 17.62
+  },
+  {
+   "word": "point",
+   "start": 17.62,
+   "end": 17.8
+  },
+  {
+   "word": "four",
+   "start": 17.8,
+   "end": 18.08
+  },
+  {
+   "word": "million",
+   "start": 18.08,
+   "end": 18.44
+  },
+  {
+   "word": "kilometres",
+   "start": 18.44,
+   "end": 18.94
+  },
+  {
+   "word": "of",
+   "start": 18.94,
+   "end": 19.24
+  },
+  {
+   "word": "cable",
+   "start": 19.28,
+   "end": 19.5
+  },
+  {
+   "word": "line",
+   "start": 19.5,
+   "end": 19.84
+  },
+  {
+   "word": "the",
+   "start": 19.84,
+   "end": 20.0
+  },
+  {
+   "word": "ocean",
+   "start": 20.0,
+   "end": 20.22
+  },
+  {
+   "word": "floor...",
+   "start": 20.22,
+   "end": 20.54
+  },
+  {
+   "word": "carrying",
+   "start": 21.08,
+   "end": 21.22
+  },
+  {
+   "word": "more",
+   "start": 21.22,
+   "end": 21.5
+  },
+  {
+   "word": "than",
+   "start": 21.5,
+   "end": 21.7
+  },
+  {
+   "word": "ninety-nine",
+   "start": 21.7,
+   "end": 22.26
+  },
+  {
+   "word": "percent",
+   "start": 22.26,
+   "end": 22.54
+  },
+  {
+   "word": "of",
+   "start": 22.58,
+   "end": 22.72
+  },
+  {
+   "word": "the",
+   "start": 22.72,
+   "end": 22.84
+  },
+  {
+   "word": "data",
+   "start": 22.84,
+   "end": 23.04
+  },
+  {
+   "word": "between",
+   "start": 23.04,
+   "end": 23.34
+  },
+  {
+   "word": "continents.",
+   "start": 23.34,
+   "end": 23.64
+  },
+  {
+   "word": "Each",
+   "start": 24.32,
+   "end": 24.32
+  },
+  {
+   "word": "one?",
+   "start": 24.32,
+   "end": 24.66
+  },
+  {
+   "word": "About",
+   "start": 25.02,
+   "end": 25.02
+  },
+  {
+   "word": "as",
+   "start": 25.02,
+   "end": 25.18
+  },
+  {
+   "word": "thick",
+   "start": 25.24,
+   "end": 25.34
+  },
+  {
+   "word": "as",
+   "start": 25.34,
+   "end": 25.48
+  },
+  {
+   "word": "a",
+   "start": 25.48,
+   "end": 25.6
+  },
+  {
+   "word": "garden",
+   "start": 25.6,
+   "end": 25.8
+  },
+  {
+   "word": "hose.",
+   "start": 25.8,
+   "end": 26.15
+  },
+  {
+   "word": "And",
+   "start": 26.5,
+   "end": 26.64
+  },
+  {
+   "word": "no...",
+   "start": 26.64,
+   "end": 27.62
+  },
+  {
+   "word": "sharks",
+   "start": 27.62,
+   "end": 27.64
+  },
+  {
+   "word": "don't",
+   "start": 27.64,
+   "end": 27.94
+  },
+  {
+   "word": "bite",
+   "start": 27.94,
+   "end": 28.08
+  },
+  {
+   "word": "them.",
+   "start": 28.08,
+   "end": 28.18
+  },
+  {
+   "word": "Ships'",
+   "start": 28.64,
+   "end": 29.04
+  },
+  {
+   "word": "anchors",
+   "start": 29.04,
+   "end": 29.04
+  },
+  {
+   "word": "and",
+   "start": 29.04,
+   "end": 29.26
+  },
+  {
+   "word": "fishing",
+   "start": 29.32,
+   "end": 29.46
+  },
+  {
+   "word": "gear",
+   "start": 29.46,
+   "end": 29.7
+  },
+  {
+   "word": "cause",
+   "start": 29.7,
+   "end": 29.94
+  },
+  {
+   "word": "most",
+   "start": 29.94,
+   "end": 30.16
+  },
+  {
+   "word": "of",
+   "start": 30.16,
+   "end": 30.3
+  },
+  {
+   "word": "the",
+   "start": 30.3,
+   "end": 30.38
+  },
+  {
+   "word": "breaks.",
+   "start": 30.38,
+   "end": 30.48
+  },
+  {
+   "word": "London",
+   "start": 31.02,
+   "end": 31.14
+  },
+  {
+   "word": "to",
+   "start": 31.14,
+   "end": 31.36
+  },
+  {
+   "word": "New",
+   "start": 31.36,
+   "end": 31.46
+  },
+  {
+   "word": "York",
+   "start": 31.46,
+   "end": 31.64
+  },
+  {
+   "word": "takes",
+   "start": 31.84,
+   "end": 31.96
+  },
+  {
+   "word": "about",
+   "start": 31.96,
+   "end": 32.2
+  },
+  {
+   "word": "thirty",
+   "start": 32.2,
+   "end": 32.6
+  },
+  {
+   "word": "milliseconds.",
+   "start": 32.6,
+   "end": 33.0
+  },
+  {
+   "word": "Then",
+   "start": 33.54,
+   "end": 33.7
+  },
+  {
+   "word": "another",
+   "start": 33.7,
+   "end": 34.06
+  },
+  {
+   "word": "tower...",
+   "start": 34.06,
+   "end": 34.74
+  },
+  {
+   "word": "another",
+   "start": 34.84,
+   "end": 34.94
+  },
+  {
+   "word": "radio",
+   "start": 34.94,
+   "end": 35.26
+  },
+  {
+   "word": "wave...",
+   "start": 35.26,
+   "end": 35.6
+  },
+  {
+   "word": "buzz.",
+   "start": 35.96,
+   "end": 36.24
+  },
+  {
+   "word": "The",
+   "start": 36.54,
+   "end": 36.58
+  },
+  {
+   "word": "whole",
+   "start": 36.58,
+   "end": 36.7
+  },
+  {
+   "word": "trip?",
+   "start": 36.7,
+   "end": 36.94
+  },
+  {
+   "word": "Usually",
+   "start": 37.46,
+   "end": 37.68
+  },
+  {
+   "word": "under",
+   "start": 37.68,
+   "end": 38.02
+  },
+  {
+   "word": "a",
+   "start": 38.02,
+   "end": 38.2
+  },
+  {
+   "word": "second.",
+   "start": 38.2,
+   "end": 38.3
+  },
+  {
+   "word": "And",
+   "start": 38.96,
+   "end": 39.06
+  },
+  {
+   "word": "they",
+   "start": 39.06,
+   "end": 39.22
+  },
+  {
+   "word": "still",
+   "start": 39.22,
+   "end": 39.46
+  },
+  {
+   "word": "left",
+   "start": 39.46,
+   "end": 39.62
+  },
+  {
+   "word": "you",
+   "start": 39.62,
+   "end": 39.76
+  },
+  {
+   "word": "on",
+   "start": 39.76,
+   "end": 39.86
+  },
+  {
+   "word": "read.",
+   "start": 39.86,
+   "end": 40.06
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

@@ -1,0 +1,48 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/fever-chills
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+45 events, duration 33.8s, end hit 32.00s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+AI sfx pack: 54 files in /Users/zaeed/one-shot-video-local/shorts/fever-chills/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+music: drops [11.84, 22.27]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 19.4 dB
+45 sound events; measured -15.03 LUFS -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/audio/mix.wav
+   mix done in 6s
+== check
+FAIL  word 'a' at 7.23s has a 0.06s timing: the aligner guessed, so cues near it may drift
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+1 failure(s), 0 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/fever-chills 1080 /Users/zaeed/one-shot-video-local/shorts/fever-chills/out/fever-chills.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1014  19s  eta 302s
+frame 120/1014  35s  eta 262s
+frame 180/1014  52s  eta 241s
+frame 240/1014  69s  eta 223s
+frame 300/1014  83s  eta 199s
+frame 360/1014  97s  eta 177s
+frame 420/1014  112s  eta 158s
+frame 480/1014  127s  eta 141s
+frame 540/1014  145s  eta 127s
+frame 600/1014  162s  eta 111s
+frame 660/1014  179s  eta 96s
+frame 720/1014  196s  eta 80s
+frame 780/1014  213s  eta 64s
+frame 840/1014  230s  eta 48s
+frame 900/1014  248s  eta 31s
+frame 960/1014  266s  eta 15s
+done 1080px x 1014 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/fever-chills/out/fever-chills.mp4 in 290s
+   render done in 291s
+all done in 298s

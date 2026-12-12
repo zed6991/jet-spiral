@@ -1,0 +1,13 @@
+Title: Why Milk Is Always at the Back of the Store 🥛 #shorts
+Category: 27
+
+Description:
+Is milk at the back to make you walk past everything else? Only partly. Milk is heavy and must stay cold, and delivery trucks unload at the back straight into refrigerated rooms that sit right behind the dairy coolers. The condensers and refrigeration lines are also easier and cheaper to run along the walls. Once dairy ended up at the back, stores designed the walk around it, so you pass bakery, snacks and displays on the way.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#grocery #supermarket #milk #retail #howitworks #shorts
+
+Sources (checked 1 Nov 2026):
+- NPR Planet Money, "Why is the milk in the back of the store?": https://www.npr.org/transcripts/337034378
+- Mental Floss: https://www.mentalfloss.com/food/grocery-stores/why-grocery-stores-put-dairy-in-the-back
+- Jayson Lusk (economist): https://jaysonlusk.com/blog/2016/9/24/why-is-the-milk-at-the-back-of-the-store

@@ -1,0 +1,11 @@
+Title: Why Soap Bubbles Are Rainbow 🫧 #shorts
+Category: 27
+
+Description:
+Soap has no colour, so where do a bubble's rainbows come from? The bubble's skin is about as thin as a wave of light. Light reflects off the outside of the film and off the inside, and the two reflections overlap: at some thicknesses a colour cancels out, at others it gets stronger (thin-film interference). Gravity drains the soap downward, so the thickness keeps changing and the colours swirl. When the top turns black, the film is far thinner than a wave of light, every colour cancels, and the bubble is about to pop.
+
+Rendered entirely in code (a physically based raymarcher with real thin-film optics, no AI video). AI-generated narration.
+#bubbles #physics #science #light #shorts
+
+Facts (checked 1 Nov 2026):
+- Bubble colours and black film: [Exploratorium](https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html), [WebExhibits: Causes of Color](https://webexhibits.org/causesofcolor/15E.html)

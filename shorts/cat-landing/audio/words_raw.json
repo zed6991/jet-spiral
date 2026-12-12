@@ -1,0 +1,481 @@
+{
+ "text": " Drop a cat upside down, and it lands on its feet. Every time. But that should be impossible. Falling, there's nothing to push against, so you can't just start spinning. So how? First, the head whips around to find the floor. Then the cat bends in the middle. The front half tucks its legs in and twists. The back half stretches out and barely moves. Then they swap. Back legs tuck, back half twists. In a third of a second, its feet are down. Like a tiny furry gymnast. Who just landed on its feet.",
+ "words": [
+  {
+   "word": "Drop",
+   "start": 0.04,
+   "end": 0.16
+  },
+  {
+   "word": "a",
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "word": "cat",
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "word": "upside",
+   "start": 0.46,
+   "end": 0.6
+  },
+  {
+   "word": "down,",
+   "start": 0.6,
+   "end": 0.95
+  },
+  {
+   "word": "and",
+   "start": 1.26,
+   "end": 1.26
+  },
+  {
+   "word": "it",
+   "start": 1.26,
+   "end": 1.34
+  },
+  {
+   "word": "lands",
+   "start": 1.34,
+   "end": 1.5
+  },
+  {
+   "word": "on",
+   "start": 1.5,
+   "end": 1.7
+  },
+  {
+   "word": "its",
+   "start": 1.7,
+   "end": 1.82
+  },
+  {
+   "word": "feet.",
+   "start": 1.82,
+   "end": 2.22
+  },
+  {
+   "word": "Every",
+   "start": 2.52,
+   "end": 2.6
+  },
+  {
+   "word": "time.",
+   "start": 2.6,
+   "end": 3.2
+  },
+  {
+   "word": "But",
+   "start": 3.42,
+   "end": 3.5
+  },
+  {
+   "word": "that",
+   "start": 3.52,
+   "end": 3.64
+  },
+  {
+   "word": "should",
+   "start": 3.64,
+   "end": 3.76
+  },
+  {
+   "word": "be",
+   "start": 3.76,
+   "end": 3.9
+  },
+  {
+   "word": "impossible.",
+   "start": 3.9,
+   "end": 4.2
+  },
+  {
+   "word": "Falling,",
+   "start": 4.9,
+   "end": 5.32
+  },
+  {
+   "word": "there's",
+   "start": 5.32,
+   "end": 5.48
+  },
+  {
+   "word": "nothing",
+   "start": 5.48,
+   "end": 5.72
+  },
+  {
+   "word": "to",
+   "start": 5.72,
+   "end": 5.84
+  },
+  {
+   "word": "push",
+   "start": 5.84,
+   "end": 6.0
+  },
+  {
+   "word": "against,",
+   "start": 6.0,
+   "end": 6.26
+  },
+  {
+   "word": "so",
+   "start": 6.26,
+   "end": 6.54
+  },
+  {
+   "word": "you",
+   "start": 6.54,
+   "end": 6.66
+  },
+  {
+   "word": "can't",
+   "start": 6.66,
+   "end": 6.96
+  },
+  {
+   "word": "just",
+   "start": 6.98,
+   "end": 7.1
+  },
+  {
+   "word": "start",
+   "start": 7.84,
+   "end": 7.94
+  },
+  {
+   "word": "spinning.",
+   "start": 7.94,
+   "end": 8.76
+  },
+  {
+   "word": "So",
+   "start": 9.02,
+   "end": 9.08
+  },
+  {
+   "word": "how?",
+   "start": 9.08,
+   "end": 9.52
+  },
+  {
+   "word": "First,",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "word": "the",
+   "start": 10.32,
+   "end": 10.42
+  },
+  {
+   "word": "head",
+   "start": 10.42,
+   "end": 10.54
+  },
+  {
+   "word": "whips",
+   "start": 10.54,
+   "end": 10.82
+  },
+  {
+   "word": "around",
+   "start": 10.82,
+   "end": 11.02
+  },
+  {
+   "word": "to",
+   "start": 11.02,
+   "end": 11.2
+  },
+  {
+   "word": "find",
+   "start": 11.2,
+   "end": 11.36
+  },
+  {
+   "word": "the",
+   "start": 11.36,
+   "end": 11.48
+  },
+  {
+   "word": "floor.",
+   "start": 11.48,
+   "end": 11.93
+  },
+  {
+   "word": "Then",
+   "start": 12.18,
+   "end": 12.28
+  },
+  {
+   "word": "the",
+   "start": 12.28,
+   "end": 12.4
+  },
+  {
+   "word": "cat",
+   "start": 12.4,
+   "end": 12.58
+  },
+  {
+   "word": "bends",
+   "start": 12.58,
+   "end": 12.8
+  },
+  {
+   "word": "in",
+   "start": 12.8,
+   "end": 13.0
+  },
+  {
+   "word": "the",
+   "start": 13.0,
+   "end": 13.08
+  },
+  {
+   "word": "middle.",
+   "start": 13.08,
+   "end": 13.44
+  },
+  {
+   "word": "The",
+   "start": 13.72,
+   "end": 13.72
+  },
+  {
+   "word": "front",
+   "start": 13.78,
+   "end": 13.88
+  },
+  {
+   "word": "half",
+   "start": 13.88,
+   "end": 14.1
+  },
+  {
+   "word": "tucks",
+   "start": 14.1,
+   "end": 14.42
+  },
+  {
+   "word": "its",
+   "start": 14.42,
+   "end": 14.56
+  },
+  {
+   "word": "legs",
+   "start": 14.62,
+   "end": 14.76
+  },
+  {
+   "word": "in",
+   "start": 14.76,
+   "end": 15.04
+  },
+  {
+   "word": "and",
+   "start": 15.04,
+   "end": 15.14
+  },
+  {
+   "word": "twists.",
+   "start": 15.14,
+   "end": 15.49
+  },
+  {
+   "word": "The",
+   "start": 15.98,
+   "end": 16.08
+  },
+  {
+   "word": "back",
+   "start": 16.08,
+   "end": 16.28
+  },
+  {
+   "word": "half",
+   "start": 16.28,
+   "end": 16.54
+  },
+  {
+   "word": "stretches",
+   "start": 16.54,
+   "end": 16.88
+  },
+  {
+   "word": "out",
+   "start": 16.88,
+   "end": 17.24
+  },
+  {
+   "word": "and",
+   "start": 17.24,
+   "end": 17.42
+  },
+  {
+   "word": "barely",
+   "start": 17.42,
+   "end": 17.68
+  },
+  {
+   "word": "moves.",
+   "start": 17.68,
+   "end": 18.33
+  },
+  {
+   "word": "Then",
+   "start": 18.84,
+   "end": 18.98
+  },
+  {
+   "word": "they",
+   "start": 18.98,
+   "end": 19.12
+  },
+  {
+   "word": "swap.",
+   "start": 19.12,
+   "end": 19.47
+  },
+  {
+   "word": "Back",
+   "start": 20.16,
+   "end": 20.16
+  },
+  {
+   "word": "legs",
+   "start": 20.18,
+   "end": 20.28
+  },
+  {
+   "word": "tuck,",
+   "start": 20.28,
+   "end": 20.72
+  },
+  {
+   "word": "back",
+   "start": 21.1,
+   "end": 21.24
+  },
+  {
+   "word": "half",
+   "start": 21.24,
+   "end": 21.4
+  },
+  {
+   "word": "twists.",
+   "start": 21.4,
+   "end": 21.8
+  },
+  {
+   "word": "In",
+   "start": 22.34,
+   "end": 22.36
+  },
+  {
+   "word": "a",
+   "start": 22.36,
+   "end": 22.42
+  },
+  {
+   "word": "third",
+   "start": 22.42,
+   "end": 22.58
+  },
+  {
+   "word": "of",
+   "start": 22.58,
+   "end": 22.76
+  },
+  {
+   "word": "a",
+   "start": 22.76,
+   "end": 22.84
+  },
+  {
+   "word": "second,",
+   "start": 22.84,
+   "end": 23.32
+  },
+  {
+   "word": "its",
+   "start": 23.6,
+   "end": 23.7
+  },
+  {
+   "word": "feet",
+   "start": 23.9,
+   "end": 24.0
+  },
+  {
+   "word": "are",
+   "start": 24.0,
+   "end": 24.44
+  },
+  {
+   "word": "down.",
+   "start": 24.44,
+   "end": 24.84
+  },
+  {
+   "word": "Like",
+   "start": 25.4,
+   "end": 25.48
+  },
+  {
+   "word": "a",
+   "start": 25.48,
+   "end": 25.6
+  },
+  {
+   "word": "tiny",
+   "start": 25.6,
+   "end": 25.94
+  },
+  {
+   "word": "furry",
+   "start": 25.94,
+   "end": 26.58
+  },
+  {
+   "word": "gymnast.",
+   "start": 26.58,
+   "end": 27.34
+  },
+  {
+   "word": "Who",
+   "start": 27.82,
+   "end": 27.92
+  },
+  {
+   "word": "just",
+   "start": 27.92,
+   "end": 28.16
+  },
+  {
+   "word": "landed",
+   "start": 28.16,
+   "end": 28.52
+  },
+  {
+   "word": "on",
+   "start": 28.52,
+   "end": 28.86
+  },
+  {
+   "word": "its",
+   "start": 28.86,
+   "end": 28.96
+  },
+  {
+   "word": "feet.",
+   "start": 28.96,
+   "end": 29.32
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

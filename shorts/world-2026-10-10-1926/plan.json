@@ -1,0 +1,58 @@
+{
+ "hook_title": "Russian diesel, a Nobel shock, and a huge quake",
+ "stories": [
+  {
+   "headline": "Trump announces deal to buy Russian diesel; Ukraine strikes Russian fuel site",
+   "country": "Russia",
+   "lon": 39.7,
+   "lat": 47.2,
+   "facts": [
+    "Trump says Putin agreed to release 300,000 tonnes of diesel immediately, then 500,000 tonnes in November and another million after that",
+    "Three weeks ago Trump signed legislation authorising fresh sanctions and tariffs on nations importing Russian oil and gas",
+    "Zelensky called the deal a gift to Putin and an investment in a war that must be ended, not prolonged",
+    "Hours after the announcement, a Ukrainian drone strike set a fuel facility in Russia's Rostov region ablaze"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cm1dwgr666wno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "Navi Pillay wins 2026 Nobel Peace Prize; Trump says he never heard of her",
+   "country": "South Africa",
+   "lon": 24.7,
+   "lat": -29.0,
+   "facts": [
+    "South African lawyer Navi Pillay won the 2026 Nobel Peace Prize",
+    "She is a former International Criminal Court judge and UN High Commissioner for Human Rights",
+    "The committee praised her efforts to promote peace and international law",
+    "Trump told a rally he had never heard of the winner"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/ckgj921e14jdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "Magnitude 7.7 earthquake hits Panama",
+   "country": "Panama",
+   "lon": -80.6,
+   "lat": 7.9,
+   "facts": [
+    "A magnitude 7.7 earthquake struck south-central Panama on Friday",
+    "Footage shows collapsed buildings in Penonom\u00e9 and Son\u00e1, and one side of a cathedral in Penonom\u00e9 collapsed",
+    "No casualties had been reported so far",
+    "Tsunami warnings were issued for neighbouring countries"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/c620r39zdp9wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "Hurricane Isaias makes landfall on the US Gulf coast",
+   "country": "United States of America",
+   "lon": -86.0,
+   "lat": 30.5,
+   "facts": [
+    "Isaias is the first Atlantic hurricane of the 2026 season",
+    "It made landfall Friday night on the northern Gulf coast of Florida",
+    "Both Florida and Alabama ordered mandatory evacuations",
+    "Storm surge could cause up to nine feet of flooding in some areas"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/c3vgx4450v2lo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "script": "Here's what's happening in the world right now... in under a minute. One. President Trump says Russia will send America three hundred thousand tonnes of diesel right away. Three weeks ago, he signed new sanctions on Russian oil buyers. Ukraine's leader calls the deal a gift to Putin. Hours later, a Ukrainian drone set a Russian fuel site on fire. Two. South African lawyer Navi Pillay has won the Nobel Peace Prize for defending human rights. Trump said he had never heard of her. Three. A magnitude seven point seven earthquake hit Panama. Buildings fell, and a cathedral wall collapsed. No casualties have been reported so far. Four. Hurricane Isaias, the first of the season, hit Florida's Gulf coast. Florida and Alabama ordered evacuations. So from fuel to floods... the world is feeling the pressure."
+}

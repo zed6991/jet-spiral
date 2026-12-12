@@ -1,0 +1,202 @@
+{
+ "title": "Why Brain Freeze Hurts So Much",
+ "style": "collage",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 92,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "kit": "freeze",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Big and dramatic on 'your head explodes', a sly reveal on 'But your brain didn't freeze', curious on the nerve, alarmed on 'your body panics', urgent on 'swells up, fast', squeezed and tense on 'Pressure. Pain!', comic shouting on 'stop drinking that!', helpful and bright on 'The fix?', then a cheeky finish on 'take another sip.'",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "reveal",
+   "at": "But your brain-0.1"
+  },
+  {
+   "type": "roof",
+   "at": "The cold-0.12",
+   "tr": "slide"
+  },
+  {
+   "type": "panic",
+   "at": "Scientists-0.1"
+  },
+  {
+   "type": "vessel",
+   "at": "So a blood-0.1"
+  },
+  {
+   "type": "pressure",
+   "at": "But your skull-0.1"
+  },
+  {
+   "type": "yell",
+   "at": "It's your brain-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "fix",
+   "at": "The fix-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Then-0.1"
+  }
+ ],
+ "keywords": [
+  "slushie",
+  "explodes",
+  "freeze",
+  "cold",
+  "roof",
+  "nerve",
+  "panics",
+  "blood",
+  "vessel",
+  "swells",
+  "skull",
+  "Pressure",
+  "Pain!",
+  "tongue",
+  "Warm",
+  "sip"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4101,
+  "file": "audio/music/score.mp3",
+  "drop": "So a blood",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 118,
+  "key": "E minor",
+  "prompt": "instrumental, playful indie video game soundtrack, icy glockenspiel and celesta arpeggios, plucky synth bass, crisp punchy drums, frosty sparkle, builds tension then a big bouncy hook, fun and curious, no vocals",
+  "db": -15
+ },
+ "sfx": {
+  "whoosh": "Quick paper swish, a sheet of paper swiped fast through the air, one-shot",
+  "pin": "Bright cheerful bell ding, one-shot",
+  "stamp": "A heavy rubber stamp slammed hard onto paper on a wooden desk, one-shot thud",
+  "boom": "Cartoon bass boom thump with a glassy ice crack, one-shot",
+  "endhit": "Warm playful glockenspiel and pizzicato sting, short ending flourish, one-shot",
+  "slurp": [
+   "Loud slurp through a straw, sucking the last of a slushie drink, comedic",
+   0.9
+  ],
+  "freezeS": [
+   "Ice freezing instantly, crackling crystals spreading, frosty shimmer, one-shot",
+   1.0
+  ],
+  "zap": [
+   "Electric zap crackle, cartoon nerve spark, short",
+   0.6
+  ],
+  "alarm": [
+   "Cartoon alarm siren whoop, video game warning, short",
+   1.2
+  ],
+  "shiver": [
+   "Teeth chattering, cartoon shivering cold brrr sound effect",
+   0.8
+  ],
+  "inflate": [
+   "Balloon inflating quickly, rubbery stretching squeak",
+   0.8
+  ],
+  "heart": [
+   "Single deep heartbeat thump, low bass, one-shot",
+   0.5
+  ],
+  "rush": [
+   "Rushing liquid whoosh through a pipe, fast flowing",
+   1.0
+  ],
+  "squeeze": [
+   "Rubbery squeeze creak, pressure tightening, cartoon",
+   0.8
+  ],
+  "squish": [
+   "Wet squishy press, soft cartoon squelch",
+   0.5
+  ],
+  "melt": [
+   "Warm magical melting sizzle with soft sparkle",
+   1.2
+  ],
+  "pop": [
+   "Short cartoon pop, bubbly and bright, one-shot",
+   0.4
+  ]
+ },
+ "cutouts": {
+  "kid_ouch": {
+   "prompt": "a 10 year old boy wincing in pain with eyes squeezed shut, holding his forehead with one hand and a big red slushie cup with a straw in the other, waist-up",
+   "seed": 11,
+   "w": 832,
+   "h": 1216
+  },
+  "slushie": {
+   "prompt": "a tall clear plastic cup of bright red icy cherry slushie with a domed lid and a red and white striped straw",
+   "seed": 4,
+   "w": 768,
+   "h": 1152
+  },
+  "brain": {
+   "prompt": "a realistic pink human brain anatomical model, side view",
+   "seed": 5
+  },
+  "ice": {
+   "prompt": "three clear ice cubes with frost, piled together",
+   "seed": 6
+  },
+  "skull": {
+   "prompt": "a human skull anatomical model, side profile view facing left",
+   "seed": 7
+  },
+  "scientist": {
+   "prompt": "a scientist in a white lab coat and thick glasses holding a clipboard and pointing up with one finger, waist-up. vintage black and white photograph, 1950s, high contrast, film grain",
+   "seed": 8,
+   "w": 832,
+   "h": 1216
+  },
+  "siren": {
+   "prompt": "a red rotating emergency siren beacon light, glowing",
+   "seed": 9
+  },
+  "beanie": {
+   "prompt": "a red knitted wool beanie hat with a pom pom",
+   "seed": 10
+  },
+  "megaphone": {
+   "prompt": "a vintage cream and red megaphone bullhorn, side view",
+   "seed": 12
+  },
+  "thermo": {
+   "prompt": "a vintage glass mercury thermometer, vertical, with red liquid",
+   "seed": 13,
+   "w": 512,
+   "h": 1280
+  }
+ },
+ "prints": {
+  "sagittal": {
+   "src": "pd/sagittal.png",
+   "crop": [
+    0.3,
+    0.02,
+    0.7,
+    0.6
+   ]
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "duration": 37.96,
+ "endHit": 36.36,
+ "drop": 2.008,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 1.979,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 1.849,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 5.08,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.95,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 13.23,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.1,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 20.19,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.06,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 25.95,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.82,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 31.34,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.21,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 33.734,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.604,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 2.099,
+   "name": "spaceEngineLow",
+   "gain": -22,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 0.65,
+   "name": "impactPunch_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 8.75,
+   "name": "impactPunch_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 13.59,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 18.35,
+   "name": "confirmation",
+   "gain": -18,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 24.25,
+   "name": "forceField",
+   "gain": -22,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 26.91,
+   "name": "lowFrequency_explosion",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 32.21,
+   "name": "impactPunch_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 35.07,
+   "name": "confirmation",
+   "gain": -16
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 36.36
+ },
+ "captions": [
+  {
+   "s": 0.65,
+   "e": 1.35,
+   "text": "Same mirror as"
+  },
+  {
+   "s": 1.35,
+   "e": 2.008,
+   "text": "Hubble..."
+  },
+  {
+   "s": 2.008,
+   "e": 2.63,
+   "text": "so why is"
+  },
+  {
+   "s": 2.63,
+   "e": 3.27,
+   "text": "NASA's new"
+  },
+  {
+   "s": 3.27,
+   "e": 4.23,
+   "text": "telescope such a"
+  },
+  {
+   "s": 4.23,
+   "e": 5.1000000000000005,
+   "text": "big deal?"
+  },
+  {
+   "s": 5.25,
+   "e": 5.81,
+   "text": "Hubble sees the"
+  },
+  {
+   "s": 5.81,
+   "e": 6.53,
+   "text": "sky like you're"
+  },
+  {
+   "s": 6.53,
+   "e": 6.93,
+   "text": "looking through"
+  },
+  {
+   "s": 6.93,
+   "e": 7.97,
+   "text": "a straw."
+  },
+  {
+   "s": 7.97,
+   "e": 8.75,
+   "text": "Roman sees a"
+  },
+  {
+   "s": 8.75,
+   "e": 9.31,
+   "text": "hundred times"
+  },
+  {
+   "s": 9.31,
+   "e": 10.25,
+   "text": "more sky in"
+  },
+  {
+   "s": 10.25,
+   "e": 11.179,
+   "text": "one shot."
+  },
+  {
+   "s": 11.179,
+   "e": 11.59,
+   "text": "It's a window"
+  },
+  {
+   "s": 11.59,
+   "e": 12.23,
+   "text": "instead of a"
+  },
+  {
+   "s": 12.23,
+   "e": 13.18,
+   "text": "straw."
+  },
+  {
+   "s": 13.25,
+   "e": 13.59,
+   "text": "Inside are"
+  },
+  {
+   "s": 13.59,
+   "e": 14.51,
+   "text": "eighteen sensors"
+  },
+  {
+   "s": 14.51,
+   "e": 15.23,
+   "text": "making three"
+  },
+  {
+   "s": 15.23,
+   "e": 16.11,
+   "text": "hundred million"
+  },
+  {
+   "s": 16.11,
+   "e": 16.96,
+   "text": "pixels..."
+  },
+  {
+   "s": 17.07,
+   "e": 17.33,
+   "text": "so it can"
+  },
+  {
+   "s": 17.33,
+   "e": 17.75,
+   "text": "survey the"
+  },
+  {
+   "s": 17.75,
+   "e": 18.35,
+   "text": "universe a"
+  },
+  {
+   "s": 18.35,
+   "e": 19.07,
+   "text": "thousand times"
+  },
+  {
+   "s": 19.07,
+   "e": 19.889,
+   "text": "faster."
+  },
+  {
+   "s": 19.889,
+   "e": 20.53,
+   "text": "It launched a"
+  },
+  {
+   "s": 20.53,
+   "e": 21.192,
+   "text": "month ago,"
+  },
+  {
+   "s": 21.192,
+   "e": 21.55,
+   "text": "and it's parked"
+  },
+  {
+   "s": 21.55,
+   "e": 22.31,
+   "text": "a million miles"
+  },
+  {
+   "s": 22.31,
+   "e": 22.99,
+   "text": "from Earth,"
+  },
+  {
+   "s": 22.99,
+   "e": 23.69,
+   "text": "beaming home one"
+  },
+  {
+   "s": 23.69,
+   "e": 24.25,
+   "text": "point four"
+  },
+  {
+   "s": 24.25,
+   "e": 25.21,
+   "text": "terabytes every"
+  },
+  {
+   "s": 25.21,
+   "e": 25.892,
+   "text": "day."
+  },
+  {
+   "s": 25.892,
+   "e": 26.77,
+   "text": "Its big mission?"
+  },
+  {
+   "s": 26.91,
+   "e": 27.782,
+   "text": "Dark energy..."
+  },
+  {
+   "s": 27.782,
+   "e": 28.55,
+   "text": "the mystery push"
+  },
+  {
+   "s": 28.55,
+   "e": 29.03,
+   "text": "that makes the"
+  },
+  {
+   "s": 29.03,
+   "e": 29.47,
+   "text": "universe expand"
+  },
+  {
+   "s": 29.47,
+   "e": 30.47,
+   "text": "faster and"
+  },
+  {
+   "s": 30.47,
+   "e": 31.259999999999998,
+   "text": "faster."
+  },
+  {
+   "s": 31.317,
+   "e": 31.51,
+   "text": "The first"
+  },
+  {
+   "s": 31.51,
+   "e": 32.03,
+   "text": "pictures arrive"
+  },
+  {
+   "s": 32.03,
+   "e": 32.77,
+   "text": "in early twenty"
+  },
+  {
+   "s": 32.77,
+   "e": 33.77,
+   "text": "twenty-seven."
+  },
+  {
+   "s": 33.854,
+   "e": 34.43,
+   "text": "Same mirror as"
+  },
+  {
+   "s": 34.43,
+   "e": 34.97,
+   "text": "Hubble..."
+  },
+  {
+   "s": 34.97,
+   "e": 35.51,
+   "text": "a whole new"
+  },
+  {
+   "s": 35.51,
+   "e": 36.81,
+   "text": "universe."
+  }
+ ],
+ "moves": [
+  [
+   1.9989999999999999,
+   2.399
+  ],
+  [
+   5.1,
+   5.5
+  ],
+  [
+   13.25,
+   13.65
+  ],
+  [
+   20.21,
+   20.61
+  ],
+  [
+   25.97,
+   26.369999999999997
+  ],
+  [
+   31.360000000000003,
+   31.76
+  ],
+  [
+   33.754,
+   34.153999999999996
+  ]
+ ]
+}

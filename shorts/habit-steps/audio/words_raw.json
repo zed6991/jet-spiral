@@ -1,0 +1,751 @@
+{
+ "text": " You don't need more willpower. You need a better system. Four steps. Save this. Step one: shrink it. Make the habit so small it takes two minutes. Not \"run five K.\" Just \"put on your shoes.\" Starting is the hard part. Step two: stack it. Attach it to something you already do. \"After I pour my coffee, I'll read one page.\" Across ninety-four studies, if-then plans like this had a medium-to-large effect on actually following through. Step three: make it obvious. Put the book on your pillow. The shoes by the door. Let your room remind you, so your memory doesn't have to. Step four: never miss twice. Missing once is fine. In one study, a single missed day didn't hurt habit formation. But miss twice, and you're building a new habit... quitting. Shrink it. Stack it. See it. Never miss twice. So which one are you starting tonight?",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.04,
+   "end": 0.1
+  },
+  {
+   "word": "don't",
+   "start": 0.1,
+   "end": 0.24
+  },
+  {
+   "word": "need",
+   "start": 0.24,
+   "end": 0.46
+  },
+  {
+   "word": "more",
+   "start": 0.46,
+   "end": 0.66
+  },
+  {
+   "word": "willpower.",
+   "start": 0.66,
+   "end": 1.16
+  },
+  {
+   "word": "You",
+   "start": 1.64,
+   "end": 1.64
+  },
+  {
+   "word": "need",
+   "start": 1.64,
+   "end": 1.72
+  },
+  {
+   "word": "a",
+   "start": 1.72,
+   "end": 1.8
+  },
+  {
+   "word": "better",
+   "start": 1.8,
+   "end": 2.02
+  },
+  {
+   "word": "system.",
+   "start": 2.02,
+   "end": 2.22
+  },
+  {
+   "word": "Four",
+   "start": 2.96,
+   "end": 2.98
+  },
+  {
+   "word": "steps.",
+   "start": 2.98,
+   "end": 4.0
+  },
+  {
+   "word": "Save",
+   "start": 4.0,
+   "end": 4.04
+  },
+  {
+   "word": "this.",
+   "start": 4.04,
+   "end": 4.92
+  },
+  {
+   "word": "Step",
+   "start": 4.92,
+   "end": 4.92
+  },
+  {
+   "word": "one:",
+   "start": 4.92,
+   "end": 5.8
+  },
+  {
+   "word": "shrink",
+   "start": 5.8,
+   "end": 5.84
+  },
+  {
+   "word": "it.",
+   "start": 5.84,
+   "end": 6.08
+  },
+  {
+   "word": "Make",
+   "start": 6.66,
+   "end": 6.74
+  },
+  {
+   "word": "the",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "word": "habit",
+   "start": 6.9,
+   "end": 7.14
+  },
+  {
+   "word": "so",
+   "start": 7.14,
+   "end": 7.46
+  },
+  {
+   "word": "small",
+   "start": 7.46,
+   "end": 7.92
+  },
+  {
+   "word": "it",
+   "start": 7.92,
+   "end": 8.22
+  },
+  {
+   "word": "takes",
+   "start": 8.22,
+   "end": 8.42
+  },
+  {
+   "word": "two",
+   "start": 8.42,
+   "end": 8.8
+  },
+  {
+   "word": "minutes.",
+   "start": 8.8,
+   "end": 9.14
+  },
+  {
+   "word": "Not",
+   "start": 9.64,
+   "end": 9.72
+  },
+  {
+   "word": "\"run",
+   "start": 9.72,
+   "end": 9.92
+  },
+  {
+   "word": "five",
+   "start": 9.92,
+   "end": 10.28
+  },
+  {
+   "word": "K.\"",
+   "start": 10.28,
+   "end": 10.74
+  },
+  {
+   "word": "Just",
+   "start": 10.96,
+   "end": 11.06
+  },
+  {
+   "word": "\"put",
+   "start": 11.06,
+   "end": 11.62
+  },
+  {
+   "word": "on",
+   "start": 11.62,
+   "end": 11.8
+  },
+  {
+   "word": "your",
+   "start": 11.8,
+   "end": 11.92
+  },
+  {
+   "word": "shoes.\"",
+   "start": 11.92,
+   "end": 12.46
+  },
+  {
+   "word": "Starting",
+   "start": 12.94,
+   "end": 13.04
+  },
+  {
+   "word": "is",
+   "start": 13.04,
+   "end": 13.54
+  },
+  {
+   "word": "the",
+   "start": 13.54,
+   "end": 13.66
+  },
+  {
+   "word": "hard",
+   "start": 13.66,
+   "end": 13.86
+  },
+  {
+   "word": "part.",
+   "start": 13.86,
+   "end": 14.72
+  },
+  {
+   "word": "Step",
+   "start": 14.72,
+   "end": 14.72
+  },
+  {
+   "word": "two:",
+   "start": 14.72,
+   "end": 15.52
+  },
+  {
+   "word": "stack",
+   "start": 15.62,
+   "end": 15.66
+  },
+  {
+   "word": "it.",
+   "start": 15.66,
+   "end": 15.82
+  },
+  {
+   "word": "Attach",
+   "start": 16.4,
+   "end": 16.56
+  },
+  {
+   "word": "it",
+   "start": 16.56,
+   "end": 16.72
+  },
+  {
+   "word": "to",
+   "start": 16.72,
+   "end": 16.82
+  },
+  {
+   "word": "something",
+   "start": 16.96,
+   "end": 17.08
+  },
+  {
+   "word": "you",
+   "start": 17.08,
+   "end": 17.34
+  },
+  {
+   "word": "already",
+   "start": 17.34,
+   "end": 17.66
+  },
+  {
+   "word": "do.",
+   "start": 17.66,
+   "end": 18.06
+  },
+  {
+   "word": "\"After",
+   "start": 18.48,
+   "end": 18.56
+  },
+  {
+   "word": "I",
+   "start": 18.56,
+   "end": 18.82
+  },
+  {
+   "word": "pour",
+   "start": 18.82,
+   "end": 18.96
+  },
+  {
+   "word": "my",
+   "start": 18.96,
+   "end": 19.12
+  },
+  {
+   "word": "coffee,",
+   "start": 19.12,
+   "end": 19.52
+  },
+  {
+   "word": "I'll",
+   "start": 19.84,
+   "end": 19.96
+  },
+  {
+   "word": "read",
+   "start": 19.96,
+   "end": 20.12
+  },
+  {
+   "word": "one",
+   "start": 20.12,
+   "end": 20.4
+  },
+  {
+   "word": "page.\"",
+   "start": 20.4,
+   "end": 20.94
+  },
+  {
+   "word": "Across",
+   "start": 21.36,
+   "end": 21.46
+  },
+  {
+   "word": "ninety-four",
+   "start": 21.46,
+   "end": 22.18
+  },
+  {
+   "word": "studies,",
+   "start": 22.18,
+   "end": 22.72
+  },
+  {
+   "word": "if-then",
+   "start": 23.08,
+   "end": 23.36
+  },
+  {
+   "word": "plans",
+   "start": 23.36,
+   "end": 23.62
+  },
+  {
+   "word": "like",
+   "start": 23.62,
+   "end": 23.94
+  },
+  {
+   "word": "this",
+   "start": 23.94,
+   "end": 24.12
+  },
+  {
+   "word": "had",
+   "start": 24.12,
+   "end": 24.34
+  },
+  {
+   "word": "a",
+   "start": 24.34,
+   "end": 24.42
+  },
+  {
+   "word": "medium-to-large",
+   "start": 24.42,
+   "end": 25.07
+  },
+  {
+   "word": "effect",
+   "start": 25.14,
+   "end": 25.5
+  },
+  {
+   "word": "on",
+   "start": 25.5,
+   "end": 25.7
+  },
+  {
+   "word": "actually",
+   "start": 25.7,
+   "end": 26.04
+  },
+  {
+   "word": "following",
+   "start": 26.04,
+   "end": 26.5
+  },
+  {
+   "word": "through.",
+   "start": 26.5,
+   "end": 27.4
+  },
+  {
+   "word": "Step",
+   "start": 27.4,
+   "end": 27.4
+  },
+  {
+   "word": "three:",
+   "start": 27.4,
+   "end": 27.74
+  },
+  {
+   "word": "make",
+   "start": 28.16,
+   "end": 28.2
+  },
+  {
+   "word": "it",
+   "start": 28.2,
+   "end": 28.32
+  },
+  {
+   "word": "obvious.",
+   "start": 28.32,
+   "end": 28.62
+  },
+  {
+   "word": "Put",
+   "start": 29.16,
+   "end": 29.2
+  },
+  {
+   "word": "the",
+   "start": 29.2,
+   "end": 29.32
+  },
+  {
+   "word": "book",
+   "start": 29.32,
+   "end": 29.46
+  },
+  {
+   "word": "on",
+   "start": 29.46,
+   "end": 29.62
+  },
+  {
+   "word": "your",
+   "start": 29.62,
+   "end": 29.72
+  },
+  {
+   "word": "pillow.",
+   "start": 29.72,
+   "end": 30.07
+  },
+  {
+   "word": "The",
+   "start": 30.4,
+   "end": 30.46
+  },
+  {
+   "word": "shoes",
+   "start": 30.46,
+   "end": 30.66
+  },
+  {
+   "word": "by",
+   "start": 30.66,
+   "end": 30.98
+  },
+  {
+   "word": "the",
+   "start": 30.98,
+   "end": 31.12
+  },
+  {
+   "word": "door.",
+   "start": 31.12,
+   "end": 31.44
+  },
+  {
+   "word": "Let",
+   "start": 31.74,
+   "end": 31.86
+  },
+  {
+   "word": "your",
+   "start": 31.86,
+   "end": 32.0
+  },
+  {
+   "word": "room",
+   "start": 32.0,
+   "end": 32.24
+  },
+  {
+   "word": "remind",
+   "start": 32.24,
+   "end": 32.54
+  },
+  {
+   "word": "you,",
+   "start": 32.54,
+   "end": 32.92
+  },
+  {
+   "word": "so",
+   "start": 33.1,
+   "end": 33.2
+  },
+  {
+   "word": "your",
+   "start": 33.2,
+   "end": 33.34
+  },
+  {
+   "word": "memory",
+   "start": 33.34,
+   "end": 33.66
+  },
+  {
+   "word": "doesn't",
+   "start": 33.66,
+   "end": 34.06
+  },
+  {
+   "word": "have",
+   "start": 34.06,
+   "end": 34.22
+  },
+  {
+   "word": "to.",
+   "start": 34.22,
+   "end": 34.56
+  },
+  {
+   "word": "Step",
+   "start": 34.9,
+   "end": 34.98
+  },
+  {
+   "word": "four:",
+   "start": 34.98,
+   "end": 35.78
+  },
+  {
+   "word": "never",
+   "start": 35.82,
+   "end": 35.94
+  },
+  {
+   "word": "miss",
+   "start": 35.94,
+   "end": 36.12
+  },
+  {
+   "word": "twice.",
+   "start": 36.12,
+   "end": 36.57
+  },
+  {
+   "word": "Missing",
+   "start": 37.2,
+   "end": 37.22
+  },
+  {
+   "word": "once",
+   "start": 37.22,
+   "end": 37.42
+  },
+  {
+   "word": "is",
+   "start": 37.42,
+   "end": 37.74
+  },
+  {
+   "word": "fine.",
+   "start": 37.74,
+   "end": 38.28
+  },
+  {
+   "word": "In",
+   "start": 38.56,
+   "end": 38.62
+  },
+  {
+   "word": "one",
+   "start": 38.62,
+   "end": 38.84
+  },
+  {
+   "word": "study,",
+   "start": 38.84,
+   "end": 39.39
+  },
+  {
+   "word": "a",
+   "start": 39.6,
+   "end": 39.66
+  },
+  {
+   "word": "single",
+   "start": 39.66,
+   "end": 39.96
+  },
+  {
+   "word": "missed",
+   "start": 39.96,
+   "end": 40.18
+  },
+  {
+   "word": "day",
+   "start": 40.18,
+   "end": 40.48
+  },
+  {
+   "word": "didn't",
+   "start": 40.48,
+   "end": 40.86
+  },
+  {
+   "word": "hurt",
+   "start": 40.86,
+   "end": 41.06
+  },
+  {
+   "word": "habit",
+   "start": 41.06,
+   "end": 41.36
+  },
+  {
+   "word": "formation.",
+   "start": 41.36,
+   "end": 42.11
+  },
+  {
+   "word": "But",
+   "start": 42.38,
+   "end": 42.48
+  },
+  {
+   "word": "miss",
+   "start": 42.48,
+   "end": 42.9
+  },
+  {
+   "word": "twice,",
+   "start": 42.9,
+   "end": 43.34
+  },
+  {
+   "word": "and",
+   "start": 43.74,
+   "end": 43.74
+  },
+  {
+   "word": "you're",
+   "start": 43.74,
+   "end": 43.82
+  },
+  {
+   "word": "building",
+   "start": 43.82,
+   "end": 44.1
+  },
+  {
+   "word": "a",
+   "start": 44.1,
+   "end": 44.24
+  },
+  {
+   "word": "new",
+   "start": 44.24,
+   "end": 44.4
+  },
+  {
+   "word": "habit...",
+   "start": 44.4,
+   "end": 44.8
+  },
+  {
+   "word": "quitting.",
+   "start": 45.08,
+   "end": 45.42
+  },
+  {
+   "word": "Shrink",
+   "start": 45.8,
+   "end": 45.98
+  },
+  {
+   "word": "it.",
+   "start": 45.98,
+   "end": 46.2
+  },
+  {
+   "word": "Stack",
+   "start": 46.5,
+   "end": 46.6
+  },
+  {
+   "word": "it.",
+   "start": 46.6,
+   "end": 46.92
+  },
+  {
+   "word": "See",
+   "start": 47.14,
+   "end": 47.22
+  },
+  {
+   "word": "it.",
+   "start": 47.22,
+   "end": 47.66
+  },
+  {
+   "word": "Never",
+   "start": 47.66,
+   "end": 47.78
+  },
+  {
+   "word": "miss",
+   "start": 47.78,
+   "end": 47.96
+  },
+  {
+   "word": "twice.",
+   "start": 47.96,
+   "end": 48.36
+  },
+  {
+   "word": "So",
+   "start": 48.8,
+   "end": 48.9
+  },
+  {
+   "word": "which",
+   "start": 48.9,
+   "end": 49.06
+  },
+  {
+   "word": "one",
+   "start": 49.06,
+   "end": 49.28
+  },
+  {
+   "word": "are",
+   "start": 49.28,
+   "end": 49.38
+  },
+  {
+   "word": "you",
+   "start": 49.38,
+   "end": 49.5
+  },
+  {
+   "word": "starting",
+   "start": 49.5,
+   "end": 49.74
+  },
+  {
+   "word": "tonight?",
+   "start": 49.74,
+   "end": 50.14
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

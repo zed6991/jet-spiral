@@ -1,0 +1,4 @@
+bank | File:Bangladesh bank building.jpg | Wasiul Bahar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bangladesh_bank_building.jpg
+fed | File:Federal Reserve Bank of New York Building 003.jpg | Kidfly182 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building_003.jpg
+tanker | File:VIew of Oil Tanker in 1972, facing Bow.png | Roger Vreeland | CC0 | https://commons.wikimedia.org/wiki/File:VIew_of_Oil_Tanker_in_1972,_facing_Bow.png
+chips | File:Wayne Casino Poker Chips (5976205327).jpg | savagecats | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Wayne_Casino_Poker_Chips_(5976205327).jpg

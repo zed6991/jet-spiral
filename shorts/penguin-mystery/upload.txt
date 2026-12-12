@@ -1,0 +1,11 @@
+Title: What Killed 500 Penguins? (It Wasn't Bird Flu) 🐧 #shorts
+Category: 27
+
+Description:
+In March 2024, scientists sailed to the Danger Islands off the Antarctic Peninsula expecting bird flu. On one landing ramp they found more than 500 dead Adélie penguins under the snow. Bird flu had just reached Antarctica, but tests found only low levels of the virus. Under the microscope they found bacteria instead: avian cholera. Researchers had last looked for it in the area about 25 years ago, so outbreaks may be happening unnoticed. Published October 2026 in Proceedings of the Royal Society B.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#penguins #antarctica #science #mystery #nature #shorts
+
+Sources (checked 1 Nov 2026):
+- NPR, 29 Oct 2026: https://www.npr.org/2026/10/29/nx-s1-6020451/avian-flu-penguins-pathogen-antarctica-cholera

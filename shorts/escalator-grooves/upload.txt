@@ -1,0 +1,13 @@
+Title: Why Escalator Steps Have Grooves and Yellow Lines 🟡 #shorts
+Category: 27
+
+Description:
+Those deep grooves and bright yellow lines on escalator steps aren't just for grip. As each moving step flattens out at the landing, the grooves interlock with metal comb-plate fingers on the floor so shoelaces and soft shoes can't be pulled into the machinery. If anything jams, a spring-loaded safety switch under the comb plate shuts the escalator down, while the yellow border keeps feet away from the tight side skirt gap.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#escalator #engineering #howitworks #safety #shorts
+
+Sources (checked 5 Dec 2026):
+- KONE, Escalator safety features and skirt/comb protection: https://www.kone.com/en/news-and-insights/stories/escalator-safety-features.aspx
+- Adams Elevator, Understanding Escalator Comb Plates: https://www.adamselevator.com/understanding-escalator-comb-plates/
+- Mental Floss, Why Do Escalator Steps Have Grooves?: https://www.mentalfloss.com/article/503179/why-do-escalator-steps-have-grooves

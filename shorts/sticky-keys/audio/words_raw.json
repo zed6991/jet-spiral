@@ -1,0 +1,551 @@
+{
+ "text": " Press shift five times, and this box pops up. Every gamer hates it. But it was never made for gamers. In the nineteen eighties, computers had a problem. Lots of commands need two keys held at once. Easy with two hands. But what if you only have one finger? Or you type with a stick in your mouth? So a small team in Wisconsin wrote a tiny program called One Finger. Press a key, let go, and the computer acts like it's still held down. And the way to turn it on? Shift, five times. That's Sticky Keys. It's annoying for you. For someone else, it's the way in.",
+ "words": [
+  {
+   "word": "Press",
+   "start": 0.2,
+   "end": 0.2
+  },
+  {
+   "word": "shift",
+   "start": 0.2,
+   "end": 0.5
+  },
+  {
+   "word": "five",
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "word": "times,",
+   "start": 0.9,
+   "end": 1.56
+  },
+  {
+   "word": "and",
+   "start": 1.88,
+   "end": 1.9
+  },
+  {
+   "word": "this",
+   "start": 1.9,
+   "end": 2.06
+  },
+  {
+   "word": "box",
+   "start": 2.06,
+   "end": 2.36
+  },
+  {
+   "word": "pops",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "word": "up.",
+   "start": 2.64,
+   "end": 3.36
+  },
+  {
+   "word": "Every",
+   "start": 3.36,
+   "end": 3.6
+  },
+  {
+   "word": "gamer",
+   "start": 3.6,
+   "end": 3.86
+  },
+  {
+   "word": "hates",
+   "start": 3.86,
+   "end": 4.12
+  },
+  {
+   "word": "it.",
+   "start": 4.12,
+   "end": 4.3
+  },
+  {
+   "word": "But",
+   "start": 4.72,
+   "end": 4.78
+  },
+  {
+   "word": "it",
+   "start": 4.78,
+   "end": 4.88
+  },
+  {
+   "word": "was",
+   "start": 4.88,
+   "end": 4.98
+  },
+  {
+   "word": "never",
+   "start": 4.98,
+   "end": 5.22
+  },
+  {
+   "word": "made",
+   "start": 5.22,
+   "end": 5.42
+  },
+  {
+   "word": "for",
+   "start": 5.42,
+   "end": 5.62
+  },
+  {
+   "word": "gamers.",
+   "start": 5.62,
+   "end": 6.12
+  },
+  {
+   "word": "In",
+   "start": 6.38,
+   "end": 6.48
+  },
+  {
+   "word": "the",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "word": "nineteen",
+   "start": 6.56,
+   "end": 6.88
+  },
+  {
+   "word": "eighties,",
+   "start": 6.88,
+   "end": 7.68
+  },
+  {
+   "word": "computers",
+   "start": 7.92,
+   "end": 7.96
+  },
+  {
+   "word": "had",
+   "start": 7.96,
+   "end": 8.36
+  },
+  {
+   "word": "a",
+   "start": 8.36,
+   "end": 8.5
+  },
+  {
+   "word": "problem.",
+   "start": 8.5,
+   "end": 8.72
+  },
+  {
+   "word": "Lots",
+   "start": 9.24,
+   "end": 9.36
+  },
+  {
+   "word": "of",
+   "start": 9.36,
+   "end": 9.58
+  },
+  {
+   "word": "commands",
+   "start": 9.6,
+   "end": 9.92
+  },
+  {
+   "word": "need",
+   "start": 9.92,
+   "end": 10.22
+  },
+  {
+   "word": "two",
+   "start": 10.22,
+   "end": 10.48
+  },
+  {
+   "word": "keys",
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "word": "held",
+   "start": 10.8,
+   "end": 11.02
+  },
+  {
+   "word": "at",
+   "start": 11.02,
+   "end": 11.18
+  },
+  {
+   "word": "once.",
+   "start": 11.18,
+   "end": 11.28
+  },
+  {
+   "word": "Easy",
+   "start": 11.92,
+   "end": 12.1
+  },
+  {
+   "word": "with",
+   "start": 12.1,
+   "end": 12.4
+  },
+  {
+   "word": "two",
+   "start": 12.4,
+   "end": 12.62
+  },
+  {
+   "word": "hands.",
+   "start": 12.62,
+   "end": 13.2
+  },
+  {
+   "word": "But",
+   "start": 13.54,
+   "end": 13.64
+  },
+  {
+   "word": "what",
+   "start": 13.64,
+   "end": 13.74
+  },
+  {
+   "word": "if",
+   "start": 13.74,
+   "end": 13.84
+  },
+  {
+   "word": "you",
+   "start": 13.84,
+   "end": 13.96
+  },
+  {
+   "word": "only",
+   "start": 13.96,
+   "end": 14.14
+  },
+  {
+   "word": "have",
+   "start": 14.14,
+   "end": 14.4
+  },
+  {
+   "word": "one",
+   "start": 14.4,
+   "end": 14.66
+  },
+  {
+   "word": "finger?",
+   "start": 14.66,
+   "end": 15.06
+  },
+  {
+   "word": "Or",
+   "start": 15.66,
+   "end": 15.82
+  },
+  {
+   "word": "you",
+   "start": 15.82,
+   "end": 16.0
+  },
+  {
+   "word": "type",
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "word": "with",
+   "start": 16.2,
+   "end": 16.38
+  },
+  {
+   "word": "a",
+   "start": 16.38,
+   "end": 16.48
+  },
+  {
+   "word": "stick",
+   "start": 16.48,
+   "end": 16.74
+  },
+  {
+   "word": "in",
+   "start": 16.74,
+   "end": 16.9
+  },
+  {
+   "word": "your",
+   "start": 16.9,
+   "end": 17.0
+  },
+  {
+   "word": "mouth?",
+   "start": 17.0,
+   "end": 17.22
+  },
+  {
+   "word": "So",
+   "start": 17.78,
+   "end": 17.88
+  },
+  {
+   "word": "a",
+   "start": 17.88,
+   "end": 18.04
+  },
+  {
+   "word": "small",
+   "start": 18.04,
+   "end": 18.3
+  },
+  {
+   "word": "team",
+   "start": 18.3,
+   "end": 18.58
+  },
+  {
+   "word": "in",
+   "start": 18.58,
+   "end": 18.76
+  },
+  {
+   "word": "Wisconsin",
+   "start": 18.76,
+   "end": 19.14
+  },
+  {
+   "word": "wrote",
+   "start": 19.14,
+   "end": 19.52
+  },
+  {
+   "word": "a",
+   "start": 19.52,
+   "end": 19.68
+  },
+  {
+   "word": "tiny",
+   "start": 19.72,
+   "end": 19.92
+  },
+  {
+   "word": "program",
+   "start": 19.92,
+   "end": 20.36
+  },
+  {
+   "word": "called",
+   "start": 20.36,
+   "end": 20.78
+  },
+  {
+   "word": "One",
+   "start": 20.78,
+   "end": 21.12
+  },
+  {
+   "word": "Finger.",
+   "start": 21.12,
+   "end": 21.62
+  },
+  {
+   "word": "Press",
+   "start": 21.92,
+   "end": 22.04
+  },
+  {
+   "word": "a",
+   "start": 22.04,
+   "end": 22.18
+  },
+  {
+   "word": "key,",
+   "start": 22.18,
+   "end": 22.54
+  },
+  {
+   "word": "let",
+   "start": 22.74,
+   "end": 22.78
+  },
+  {
+   "word": "go,",
+   "start": 22.78,
+   "end": 22.88
+  },
+  {
+   "word": "and",
+   "start": 23.5,
+   "end": 23.52
+  },
+  {
+   "word": "the",
+   "start": 23.52,
+   "end": 23.62
+  },
+  {
+   "word": "computer",
+   "start": 23.66,
+   "end": 23.92
+  },
+  {
+   "word": "acts",
+   "start": 23.92,
+   "end": 24.24
+  },
+  {
+   "word": "like",
+   "start": 24.24,
+   "end": 24.46
+  },
+  {
+   "word": "it's",
+   "start": 24.46,
+   "end": 24.7
+  },
+  {
+   "word": "still",
+   "start": 24.76,
+   "end": 24.88
+  },
+  {
+   "word": "held",
+   "start": 24.88,
+   "end": 25.14
+  },
+  {
+   "word": "down.",
+   "start": 25.14,
+   "end": 25.44
+  },
+  {
+   "word": "And",
+   "start": 25.86,
+   "end": 25.9
+  },
+  {
+   "word": "the",
+   "start": 25.9,
+   "end": 26.0
+  },
+  {
+   "word": "way",
+   "start": 26.0,
+   "end": 26.12
+  },
+  {
+   "word": "to",
+   "start": 26.12,
+   "end": 26.26
+  },
+  {
+   "word": "turn",
+   "start": 26.26,
+   "end": 26.42
+  },
+  {
+   "word": "it",
+   "start": 26.42,
+   "end": 26.52
+  },
+  {
+   "word": "on?",
+   "start": 26.52,
+   "end": 26.82
+  },
+  {
+   "word": "Shift,",
+   "start": 27.24,
+   "end": 27.4
+  },
+  {
+   "word": "five",
+   "start": 28.06,
+   "end": 28.08
+  },
+  {
+   "word": "times.",
+   "start": 28.08,
+   "end": 28.7
+  },
+  {
+   "word": "That's",
+   "start": 28.98,
+   "end": 29.2
+  },
+  {
+   "word": "Sticky",
+   "start": 29.4,
+   "end": 29.5
+  },
+  {
+   "word": "Keys.",
+   "start": 29.5,
+   "end": 29.96
+  },
+  {
+   "word": "It's",
+   "start": 30.34,
+   "end": 30.44
+  },
+  {
+   "word": "annoying",
+   "start": 30.44,
+   "end": 30.64
+  },
+  {
+   "word": "for",
+   "start": 30.64,
+   "end": 30.92
+  },
+  {
+   "word": "you.",
+   "start": 30.92,
+   "end": 31.18
+  },
+  {
+   "word": "For",
+   "start": 31.44,
+   "end": 31.54
+  },
+  {
+   "word": "someone",
+   "start": 31.62,
+   "end": 31.82
+  },
+  {
+   "word": "else,",
+   "start": 31.82,
+   "end": 32.22
+  },
+  {
+   "word": "it's",
+   "start": 32.56,
+   "end": 32.64
+  },
+  {
+   "word": "the",
+   "start": 32.64,
+   "end": 32.74
+  },
+  {
+   "word": "way",
+   "start": 32.74,
+   "end": 32.92
+  },
+  {
+   "word": "in.",
+   "start": 32.92,
+   "end": 33.24
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

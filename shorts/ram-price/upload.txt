@@ -1,0 +1,15 @@
+Title: Why RAM Costs 5x More Now 💾 #shorts
+Category: 27
+
+Description:
+A 32 GB DDR5 kit was under $100 a year ago; the cheapest one tracked by Tom's Hardware in mid-October 2026 was about $450. AI accelerators use high-bandwidth memory (HBM): stacked DRAM dies that take roughly three times the wafer area per gigabit of ordinary DDR5, and they sell for far more. So memory makers moved wafers to HBM, and Micron ended its Crucial consumer business (announced December 2025). New fabs take years, and suppliers expect tight supply through 2027 or later. Prices vary by store and country.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#ram #pc #ai #tech #hardware #shorts
+
+Sources (checked 6 Nov 2026):
+- IEEE Spectrum, DRAM shortage: https://spectrum.ieee.org/dram-shortage
+- CNBC, AI memory is sold out: https://www.cnbc.com/2026/01/10/micron-ai-memory-shortage-hbm-nvidia-samsung.html
+- Tom's Hardware, memory crisis: https://www.tomshardware.com/pc-components/dram/team-group-ceo-warns-memory-crisis-could-reach-point-where-even-money-cant-buy-goods-will-get-worse-next-year-with-no-downward-trend-in-price-whatsoever
+- Tech Times, HBM takes three times more wafers: https://www.techtimes.com/articles/317789/20260604/ddr5-ram-hits-375-floor-pc-builders-hbm-takes-three-times-more-wafers.htm
+- Tech Insider, DDR5 at $450: https://tech-insider.org/ddr5-ram-price-450-ai-shortage-2026/

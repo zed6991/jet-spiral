@@ -1,0 +1,506 @@
+{
+ "text": " See that white spiral in the middle of a jet engine? It's not decoration. It's a warning. When the engine runs, the big fan spins thousands of times a minute. At that speed, the blades blur into a see-through disc. And ground crews wear ear protection, so they can't hear it spool up. So engineers painted a spiral on the spinner. When it turns, the spiral swirls and flickers. One glance tells you: this engine is alive. Stay back. Some people say it scares birds away. Studies haven't proven that. Its real job is keeping people out of the intake.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.1,
+   "end": 0.16
+  },
+  {
+   "word": "that",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "word": "white",
+   "start": 0.32,
+   "end": 0.52
+  },
+  {
+   "word": "spiral",
+   "start": 0.52,
+   "end": 0.84
+  },
+  {
+   "word": "in",
+   "start": 0.84,
+   "end": 1.18
+  },
+  {
+   "word": "the",
+   "start": 1.18,
+   "end": 1.24
+  },
+  {
+   "word": "middle",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "of",
+   "start": 1.44,
+   "end": 1.58
+  },
+  {
+   "word": "a",
+   "start": 1.58,
+   "end": 1.66
+  },
+  {
+   "word": "jet",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "engine?",
+   "start": 1.84,
+   "end": 2.29
+  },
+  {
+   "word": "It's",
+   "start": 2.66,
+   "end": 2.76
+  },
+  {
+   "word": "not",
+   "start": 2.76,
+   "end": 2.9
+  },
+  {
+   "word": "decoration.",
+   "start": 2.9,
+   "end": 3.25
+  },
+  {
+   "word": "It's",
+   "start": 4.18,
+   "end": 4.3
+  },
+  {
+   "word": "a",
+   "start": 4.3,
+   "end": 4.36
+  },
+  {
+   "word": "warning.",
+   "start": 4.36,
+   "end": 4.66
+  },
+  {
+   "word": "When",
+   "start": 5.32,
+   "end": 5.34
+  },
+  {
+   "word": "the",
+   "start": 5.34,
+   "end": 5.44
+  },
+  {
+   "word": "engine",
+   "start": 5.44,
+   "end": 5.7
+  },
+  {
+   "word": "runs,",
+   "start": 5.7,
+   "end": 6.35
+  },
+  {
+   "word": "the",
+   "start": 6.46,
+   "end": 6.46
+  },
+  {
+   "word": "big",
+   "start": 6.46,
+   "end": 6.62
+  },
+  {
+   "word": "fan",
+   "start": 6.62,
+   "end": 7.0
+  },
+  {
+   "word": "spins",
+   "start": 7.0,
+   "end": 7.54
+  },
+  {
+   "word": "thousands",
+   "start": 7.54,
+   "end": 7.84
+  },
+  {
+   "word": "of",
+   "start": 7.84,
+   "end": 8.36
+  },
+  {
+   "word": "times",
+   "start": 8.36,
+   "end": 8.6
+  },
+  {
+   "word": "a",
+   "start": 8.6,
+   "end": 8.9
+  },
+  {
+   "word": "minute.",
+   "start": 8.9,
+   "end": 9.28
+  },
+  {
+   "word": "At",
+   "start": 9.62,
+   "end": 9.76
+  },
+  {
+   "word": "that",
+   "start": 9.84,
+   "end": 9.94
+  },
+  {
+   "word": "speed,",
+   "start": 9.94,
+   "end": 10.29
+  },
+  {
+   "word": "the",
+   "start": 10.8,
+   "end": 10.88
+  },
+  {
+   "word": "blades",
+   "start": 10.96,
+   "end": 11.12
+  },
+  {
+   "word": "blur",
+   "start": 11.12,
+   "end": 11.54
+  },
+  {
+   "word": "into",
+   "start": 11.54,
+   "end": 11.96
+  },
+  {
+   "word": "a",
+   "start": 11.96,
+   "end": 12.18
+  },
+  {
+   "word": "see-through",
+   "start": 12.18,
+   "end": 12.76
+  },
+  {
+   "word": "disc.",
+   "start": 12.76,
+   "end": 13.22
+  },
+  {
+   "word": "And",
+   "start": 13.68,
+   "end": 13.78
+  },
+  {
+   "word": "ground",
+   "start": 13.78,
+   "end": 14.0
+  },
+  {
+   "word": "crews",
+   "start": 14.0,
+   "end": 14.42
+  },
+  {
+   "word": "wear",
+   "start": 14.42,
+   "end": 14.76
+  },
+  {
+   "word": "ear",
+   "start": 14.92,
+   "end": 15.02
+  },
+  {
+   "word": "protection,",
+   "start": 15.02,
+   "end": 15.84
+  },
+  {
+   "word": "so",
+   "start": 15.84,
+   "end": 15.98
+  },
+  {
+   "word": "they",
+   "start": 15.98,
+   "end": 16.08
+  },
+  {
+   "word": "can't",
+   "start": 16.08,
+   "end": 16.4
+  },
+  {
+   "word": "hear",
+   "start": 16.4,
+   "end": 16.52
+  },
+  {
+   "word": "it",
+   "start": 16.52,
+   "end": 16.7
+  },
+  {
+   "word": "spool",
+   "start": 16.7,
+   "end": 17.06
+  },
+  {
+   "word": "up.",
+   "start": 17.06,
+   "end": 17.4
+  },
+  {
+   "word": "So",
+   "start": 17.76,
+   "end": 17.86
+  },
+  {
+   "word": "engineers",
+   "start": 17.86,
+   "end": 18.16
+  },
+  {
+   "word": "painted",
+   "start": 18.16,
+   "end": 18.7
+  },
+  {
+   "word": "a",
+   "start": 18.7,
+   "end": 18.94
+  },
+  {
+   "word": "spiral",
+   "start": 18.94,
+   "end": 19.24
+  },
+  {
+   "word": "on",
+   "start": 19.24,
+   "end": 19.62
+  },
+  {
+   "word": "the",
+   "start": 19.62,
+   "end": 19.74
+  },
+  {
+   "word": "spinner.",
+   "start": 19.74,
+   "end": 20.18
+  },
+  {
+   "word": "When",
+   "start": 20.44,
+   "end": 20.52
+  },
+  {
+   "word": "it",
+   "start": 20.52,
+   "end": 20.62
+  },
+  {
+   "word": "turns,",
+   "start": 20.62,
+   "end": 21.18
+  },
+  {
+   "word": "the",
+   "start": 21.48,
+   "end": 21.54
+  },
+  {
+   "word": "spiral",
+   "start": 21.54,
+   "end": 21.88
+  },
+  {
+   "word": "swirls",
+   "start": 21.88,
+   "end": 22.68
+  },
+  {
+   "word": "and",
+   "start": 22.74,
+   "end": 22.88
+  },
+  {
+   "word": "flickers.",
+   "start": 22.88,
+   "end": 23.73
+  },
+  {
+   "word": "One",
+   "start": 24.14,
+   "end": 24.16
+  },
+  {
+   "word": "glance",
+   "start": 24.16,
+   "end": 24.38
+  },
+  {
+   "word": "tells",
+   "start": 24.38,
+   "end": 24.82
+  },
+  {
+   "word": "you:",
+   "start": 24.82,
+   "end": 25.24
+  },
+  {
+   "word": "this",
+   "start": 25.62,
+   "end": 25.68
+  },
+  {
+   "word": "engine",
+   "start": 25.68,
+   "end": 26.16
+  },
+  {
+   "word": "is",
+   "start": 26.16,
+   "end": 26.7
+  },
+  {
+   "word": "alive.",
+   "start": 26.7,
+   "end": 27.52
+  },
+  {
+   "word": "Stay",
+   "start": 27.98,
+   "end": 28.08
+  },
+  {
+   "word": "back.",
+   "start": 28.08,
+   "end": 29.14
+  },
+  {
+   "word": "Some",
+   "start": 29.14,
+   "end": 29.14
+  },
+  {
+   "word": "people",
+   "start": 29.14,
+   "end": 29.44
+  },
+  {
+   "word": "say",
+   "start": 29.46,
+   "end": 29.72
+  },
+  {
+   "word": "it",
+   "start": 29.72,
+   "end": 29.84
+  },
+  {
+   "word": "scares",
+   "start": 29.84,
+   "end": 30.1
+  },
+  {
+   "word": "birds",
+   "start": 30.1,
+   "end": 30.5
+  },
+  {
+   "word": "away.",
+   "start": 30.5,
+   "end": 31.15
+  },
+  {
+   "word": "Studies",
+   "start": 31.82,
+   "end": 31.82
+  },
+  {
+   "word": "haven't",
+   "start": 31.82,
+   "end": 32.38
+  },
+  {
+   "word": "proven",
+   "start": 32.38,
+   "end": 32.64
+  },
+  {
+   "word": "that.",
+   "start": 32.64,
+   "end": 33.1
+  },
+  {
+   "word": "Its",
+   "start": 33.46,
+   "end": 33.68
+  },
+  {
+   "word": "real",
+   "start": 33.7,
+   "end": 33.88
+  },
+  {
+   "word": "job",
+   "start": 33.88,
+   "end": 34.34
+  },
+  {
+   "word": "is",
+   "start": 34.34,
+   "end": 34.76
+  },
+  {
+   "word": "keeping",
+   "start": 34.76,
+   "end": 35.08
+  },
+  {
+   "word": "people",
+   "start": 35.08,
+   "end": 35.7
+  },
+  {
+   "word": "out",
+   "start": 35.7,
+   "end": 36.22
+  },
+  {
+   "word": "of",
+   "start": 36.22,
+   "end": 36.46
+  },
+  {
+   "word": "the",
+   "start": 36.46,
+   "end": 36.62
+  },
+  {
+   "word": "intake.",
+   "start": 36.62,
+   "end": 37.18
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

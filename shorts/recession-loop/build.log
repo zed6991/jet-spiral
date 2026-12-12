@@ -1,0 +1,93 @@
+== music
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\music.py C:\Users\User\one-shot-video\shorts\recession-loop score
+  ACE-Step 1.5: 26s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 9024)
+   music done in 26s
+== events
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\events.js C:\Users\User\one-shot-video\shorts\recession-loop
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+40 events, duration 38.2s, end hit 36.40s, drop cue null -> C:\Users\User\one-shot-video\shorts\recession-loop\audio\events.json
+   events done in 22s
+== sfx
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\sfx_ai.py C:\Users\User\one-shot-video\shorts\recession-loop
+  Stable Audio 3: bell: 4s in ComfyUI
+  Stable Audio 3: coin: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: lightsoff: 4s in ComfyUI
+  Stable Audio 3: riser: 4s in ComfyUI
+  Stable Audio 3: stamp: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+AI sfx pack: 22 files in C:\Users\User\one-shot-video\shorts\recession-loop\audio\sfx
+   sfx done in 35s
+== mix
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\mix.py C:\Users\User\one-shot-video\shorts\recession-loop
+music: drops [28.85]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 21.4 dB
+40 sound events; measured -13.53 LUFS -> C:\Users\User\one-shot-video\shorts\recession-loop\audio\mix.wav
+   mix done in 4s
+== check
+WARN  caption 'Here's the' at 0.27s is on screen for only 0.30s
+info  loudness -13.8 LUFS, true peak -1.4 dBFS
+0 failure(s), 1 warning(s)
+   check done in 0s
+== layout
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+WARN  8.5-12.5s  text "+$5" sits under the Shorts title bar (below 1651 px)
+0 failure(s), 1 warning(s)
+   layout done in 14s
+== render
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\render.js C:\Users\User\one-shot-video\shorts\recession-loop 1080 C:\Users\User\one-shot-video\shorts\recession-loop\out\recession-loop.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/2292  66s  eta 2442s
+frame 120/2292  107s  eta 1932s
+frame 180/2292  145s  eta 1703s
+frame 240/2292  183s  eta 1565s
+frame 300/2292  222s  eta 1471s
+frame 360/2292  263s  eta 1412s
+frame 420/2292  301s  eta 1343s
+frame 480/2292  339s  eta 1281s
+frame 540/2292  367s  eta 1192s
+frame 600/2292  394s  eta 1110s
+frame 660/2292  417s  eta 1032s
+frame 720/2292  440s  eta 961s
+frame 780/2292  463s  eta 898s
+frame 840/2292  487s  eta 842s
+frame 900/2292  527s  eta 815s
+frame 960/2292  574s  eta 796s
+frame 1020/2292  619s  eta 772s
+frame 1080/2292  665s  eta 746s
+frame 1140/2292  709s  eta 716s
+frame 1200/2292  755s  eta 687s
+frame 1260/2292  801s  eta 656s
+frame 1320/2292  844s  eta 622s
+frame 1380/2292  891s  eta 589s
+frame 1440/2292  941s  eta 557s
+frame 1500/2292  991s  eta 523s
+frame 1560/2292  1046s  eta 491s
+frame 1620/2292  1102s  eta 457s
+frame 1680/2292  1157s  eta 422s
+frame 1740/2292  1214s  eta 385s
+frame 1800/2292  1270s  eta 347s
+frame 1860/2292  1325s  eta 308s
+frame 1920/2292  1382s  eta 268s
+frame 1980/2292  1437s  eta 226s
+frame 2040/2292  1495s  eta 185s
+frame 2100/2292  1551s  eta 142s
+frame 2160/2292  1600s  eta 98s
+frame 2220/2292  1650s  eta 54s
+frame 2280/2292  1714s  eta 9s
+upscaled master -> C:\Users\User\one-shot-video\shorts\recession-loop\out\recession-loop_1440.mp4
+done 1080px x 2292 frames, 6 workers -> C:\Users\User\one-shot-video\shorts\recession-loop\out\recession-loop.mp4 in 1775s
+   render done in 1785s
+== qc
+info  recession-loop.mp4: 1080x1920, 60 fps, 38.2s, mean brightness 100/255, 0% near-black frames
+0 failure(s), 0 warning(s)
+   qc done in 1s
+all done in 1888s

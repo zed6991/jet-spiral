@@ -1,0 +1,13 @@
+Title: How Does a Zipper Actually Work? 🤐 #shorts
+Category: 27
+
+Description:
+Every zipper tooth has a little hook (a bump) on one face and a matching hollow on the other, and the teeth on the two sides are offset so each one sits between two teeth from the other side. Pushed straight together, the bumps just hit the neighbouring teeth. They can only slide into place when the two rows meet at an angle, and that is the slider's job: its Y-shaped channel guides both rows in at the right angle, so each bump nests into the hollow of the next tooth along. Once meshed, the teeth resist a sideways pull. Pull the slider back and the wedge between the arms of the Y pries the teeth apart again. The modern design comes from Gideon Sundback's "hookless fastener" (1913, patented 1917), and B.F. Goodrich gave it the name "zipper" in 1923.
+
+Rendered entirely in code (a physically based raymarcher with a hand-made cardboard look, no AI video). AI-generated narration. The cardboard model is simplified for clarity.
+#zipper #howitworks #science #engineering #shorts
+
+Sources (checked 9 Nov 2026):
+- HowStuffWorks, "How Zippers Work": https://home.howstuffworks.com/zipper.htm
+- Wikipedia, Zipper: https://en.wikipedia.org/wiki/Zipper
+- Smithsonian Magazine, "The History of the Zipper": https://www.smithsonianmag.com/innovation/the-history-of-the-zipper-180962389/

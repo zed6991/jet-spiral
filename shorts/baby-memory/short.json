@@ -1,0 +1,143 @@
+{
+ "title": "You Did Remember Being a Baby",
+ "style": "clay",
+ "kit": "baby",
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Warm, intriguing storytelling for a scrolling audience. A sly twist on 'remembering everything', curious on the brain scanner, a wow moment on 'it recognised that picture later', mysterious on 'So where did they go?', gentle and spine-tingling on the last two lines.",
+ "tts_seed": 21,
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.6
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "brain",
+   "at": "For years-0.1"
+  },
+  {
+   "type": "scan",
+   "at": "So in-0.1"
+  },
+  {
+   "type": "real",
+   "at": "Babies about-0.1"
+  },
+  {
+   "type": "vault",
+   "at": "So where-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "end",
+   "at": "Your first-0.1"
+  }
+ ],
+ "keywords": [
+  "baby",
+  "remembering",
+  "everything",
+  "hippocampus",
+  "Yale",
+  "scanner",
+  "pictures",
+  "lit",
+  "recognised",
+  "year",
+  "memories",
+  "where",
+  "key",
+  "birthday",
+  "door"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 6203,
+  "file": "audio/music/score.mp3",
+  "drop": "When a baby's",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 110,
+  "key": "F major",
+  "prompt": "instrumental, dreamy wonder video game soundtrack, music box melody, soft celesta and warm pads, gentle plucked strings, light modern drums and soft bass, curious and magical, mysterious bridge, emotional uplifting hook, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft magical whoosh swipe, dreamy video game transition, one-shot",
+  "whooshDown": "Dreamy dive whoosh with descending sparkle, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Soft punchy video game title thump with sparkle, one-shot",
+  "riser": "Short magical shimmer riser, rising sparkle swell, ends abruptly",
+  "endhit": "Gentle music box chime ending with a warm sparkle, one-shot",
+  "musicbox": [
+   "Music box lullaby twinkle, short phrase",
+   1.6
+  ],
+  "giggle": [
+   "Happy baby giggle, short cute laugh",
+   1.0
+  ],
+  "powerdown": [
+   "Electric switch clunk and power down hum",
+   0.8
+  ],
+  "slideIn": [
+   "Hospital bed sliding smoothly into a machine, soft mechanical whir",
+   1.2
+  ],
+  "scannerHum": [
+   "MRI scanner humming and knocking, sci-fi machine",
+   1.5
+  ],
+  "blip": [
+   "Soft digital camera shutter blip, one-shot",
+   0.25
+  ],
+  "power": [
+   "Video game power-up sound, magical sparkle ascending",
+   1.0
+  ],
+  "ding": [
+   "Bright correct answer ding, game show",
+   0.8
+  ],
+  "mystery": [
+   "Mysterious low reverse swell, dark magical",
+   1.5
+  ],
+  "keyFall": [
+   "Small brass key falling and tumbling, metallic jingle echoing into darkness",
+   1.4
+  ],
+  "reveal": [
+   "Magical reveal shimmer, warm glowing chime",
+   1.2
+  ],
+  "knock": [
+   "Two hollow knocks on a heavy wooden door, echoing",
+   0.8
+  ]
+ },
+ "ambience": [
+  {
+   "name": "room",
+   "prompt": "Quiet cosy nursery room tone, faint soft hum, continuous",
+   "db": -34
+  }
+ ]
+}

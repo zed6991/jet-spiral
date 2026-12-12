@@ -1,0 +1,945 @@
+{
+ "duration": 52.26,
+ "endHit": 49.86,
+ "drop": 32.05,
+ "events": [
+  {
+   "kind": "glitch",
+   "t": 1.703,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.21,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.15,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.93,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.93,
+   "gain": -20
+  },
+  {
+   "kind": "glitch",
+   "t": 27.1,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.93,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 38.43,
+   "gain": -20
+  },
+  {
+   "kind": "glitch",
+   "t": 40.35,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 42.29,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 45.69,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 47.59,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 0.25,
+   "dur": 1.3,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 1.653,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 2.99,
+   "name": "tick",
+   "gain": -24,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 3.125,
+   "name": "tick",
+   "gain": -24,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 3.233,
+   "name": "tick",
+   "gain": -24,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 3.318,
+   "name": "tick",
+   "gain": -24,
+   "v": 3
+  },
+  {
+   "kind": "sample",
+   "t": 3.384,
+   "name": "tick",
+   "gain": -24,
+   "v": 4
+  },
+  {
+   "kind": "sample",
+   "t": 3.433,
+   "name": "tick",
+   "gain": -24,
+   "v": 5
+  },
+  {
+   "kind": "sample",
+   "t": 3.468,
+   "name": "tick",
+   "gain": -24,
+   "v": 6
+  },
+  {
+   "kind": "sample",
+   "t": 3.492,
+   "name": "tick",
+   "gain": -24,
+   "v": 7
+  },
+  {
+   "kind": "sample",
+   "t": 3.507,
+   "name": "tick",
+   "gain": -24,
+   "v": 8
+  },
+  {
+   "kind": "sample",
+   "t": 3.513,
+   "name": "tick",
+   "gain": -24,
+   "v": 9
+  },
+  {
+   "kind": "sample",
+   "t": 3.513,
+   "name": "tick",
+   "gain": -24,
+   "v": 10
+  },
+  {
+   "kind": "sample",
+   "t": 3.508,
+   "name": "tick",
+   "gain": -24,
+   "v": 11
+  },
+  {
+   "kind": "sample",
+   "t": 3.498,
+   "name": "tick",
+   "gain": -24,
+   "v": 12
+  },
+  {
+   "kind": "sample",
+   "t": 3.486,
+   "name": "tick",
+   "gain": -24,
+   "v": 13
+  },
+  {
+   "kind": "sample",
+   "t": 7.27,
+   "name": "select",
+   "gain": -19
+  },
+  {
+   "kind": "type",
+   "t": 8.49,
+   "dur": 1.4,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 10.86,
+   "name": "maximize",
+   "gain": -19
+  },
+  {
+   "kind": "sample",
+   "t": 12.87,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 14.112,
+   "name": "pluck",
+   "gain": -20,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 15.47,
+   "name": "pluck",
+   "gain": -20,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 16.887,
+   "name": "pluck",
+   "gain": -20,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 18.55,
+   "name": "maximize",
+   "gain": -19
+  },
+  {
+   "kind": "sample",
+   "t": 18.8,
+   "name": "toggle",
+   "gain": -22,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 18.92,
+   "name": "toggle",
+   "gain": -22,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 19.04,
+   "name": "toggle",
+   "gain": -22,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 19.85,
+   "name": "open",
+   "gain": -18
+  },
+  {
+   "kind": "type",
+   "t": 21.12,
+   "dur": 0.9,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 22.73,
+   "name": "click",
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 25.05,
+   "name": "maximize",
+   "gain": -19
+  },
+  {
+   "kind": "sample",
+   "t": 25.711,
+   "name": "scroll",
+   "gain": -22,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 25.911,
+   "name": "scroll",
+   "gain": -22,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 26.111,
+   "name": "scroll",
+   "gain": -22,
+   "v": 2
+  },
+  {
+   "kind": "stamp",
+   "t": 27.15,
+   "gain": -12
+  },
+  {
+   "kind": "sample",
+   "t": 27.18,
+   "name": "error",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 29.07,
+   "name": "switch",
+   "gain": -19
+  },
+  {
+   "kind": "type",
+   "t": 29.57,
+   "dur": 0.6,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 31.37,
+   "name": "confirmation",
+   "gain": -17
+  },
+  {
+   "kind": "riser",
+   "t": 30.45,
+   "dur": 1.6,
+   "gain": -17
+  },
+  {
+   "kind": "boom",
+   "t": 32.05,
+   "gain": -12
+  },
+  {
+   "kind": "sample",
+   "t": 33.13,
+   "name": "impactMetal_light",
+   "gain": -15,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 33.63,
+   "name": "impactMetal_light",
+   "gain": -15,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 34.19,
+   "name": "impactMetal_light",
+   "gain": -15,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 34.79,
+   "name": "tick",
+   "gain": -26,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 34.92,
+   "name": "tick",
+   "gain": -26,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 35.05,
+   "name": "tick",
+   "gain": -26,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 35.18,
+   "name": "tick",
+   "gain": -26,
+   "v": 3
+  },
+  {
+   "kind": "sample",
+   "t": 35.31,
+   "name": "tick",
+   "gain": -26,
+   "v": 4
+  },
+  {
+   "kind": "sample",
+   "t": 35.44,
+   "name": "tick",
+   "gain": -26,
+   "v": 5
+  },
+  {
+   "kind": "sample",
+   "t": 35.57,
+   "name": "tick",
+   "gain": -26,
+   "v": 6
+  },
+  {
+   "kind": "sample",
+   "t": 35.7,
+   "name": "tick",
+   "gain": -26,
+   "v": 7
+  },
+  {
+   "kind": "sample",
+   "t": 35.83,
+   "name": "tick",
+   "gain": -26,
+   "v": 8
+  },
+  {
+   "kind": "sample",
+   "t": 35.96,
+   "name": "tick",
+   "gain": -26,
+   "v": 9
+  },
+  {
+   "kind": "sample",
+   "t": 36.09,
+   "name": "tick",
+   "gain": -26,
+   "v": 10
+  },
+  {
+   "kind": "sample",
+   "t": 36.22,
+   "name": "tick",
+   "gain": -26,
+   "v": 11
+  },
+  {
+   "kind": "sample",
+   "t": 36.35,
+   "name": "tick",
+   "gain": -26,
+   "v": 12
+  },
+  {
+   "kind": "sample",
+   "t": 36.48,
+   "name": "tick",
+   "gain": -26,
+   "v": 13
+  },
+  {
+   "kind": "sample",
+   "t": 36.61,
+   "name": "tick",
+   "gain": -26,
+   "v": 14
+  },
+  {
+   "kind": "sample",
+   "t": 36.74,
+   "name": "tick",
+   "gain": -26,
+   "v": 15
+  },
+  {
+   "kind": "sample",
+   "t": 36.87,
+   "name": "tick",
+   "gain": -26,
+   "v": 16
+  },
+  {
+   "kind": "sample",
+   "t": 37,
+   "name": "tick",
+   "gain": -26,
+   "v": 17
+  },
+  {
+   "kind": "sample",
+   "t": 40.4,
+   "name": "question",
+   "gain": -15
+  },
+  {
+   "kind": "vibrate",
+   "t": 41.41,
+   "gain": -16,
+   "pulses": 2
+  },
+  {
+   "kind": "sample",
+   "t": 42.41,
+   "name": "maximize",
+   "gain": -18
+  },
+  {
+   "kind": "whooshDown",
+   "t": 44.77,
+   "dur": 0.5,
+   "gain": -20
+  },
+  {
+   "kind": "boom",
+   "t": 45.81,
+   "gain": -16
+  },
+  {
+   "kind": "type",
+   "t": 48.11,
+   "dur": 1.4,
+   "gain": -24
+  },
+  {
+   "kind": "endhit",
+   "t": 49.86
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 1.703,
+  "finaleAt": 49.86
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.69,
+   "text": "You type one"
+  },
+  {
+   "s": 0.69,
+   "e": 1.54,
+   "text": "sentence..."
+  },
+  {
+   "s": 1.703,
+   "e": 2.19,
+   "text": "and an AI"
+  },
+  {
+   "s": 2.19,
+   "e": 3.09,
+   "text": "agent quietly"
+  },
+  {
+   "s": 3.09,
+   "e": 4.33,
+   "text": "takes dozens of"
+  },
+  {
+   "s": 4.33,
+   "e": 5.0600000000000005,
+   "text": "steps."
+  },
+  {
+   "s": 5.33,
+   "e": 5.85,
+   "text": "Here's what's"
+  },
+  {
+   "s": 5.85,
+   "e": 7.2,
+   "text": "really going on."
+  },
+  {
+   "s": 7.27,
+   "e": 7.69,
+   "text": "Say you ask"
+  },
+  {
+   "s": 7.69,
+   "e": 8.24,
+   "text": "it:"
+  },
+  {
+   "s": 8.49,
+   "e": 9.13,
+   "text": "find me the"
+  },
+  {
+   "s": 9.13,
+   "e": 10.07,
+   "text": "cheapest flight to"
+  },
+  {
+   "s": 10.07,
+   "e": 10.86,
+   "text": "Tokyo."
+  },
+  {
+   "s": 10.86,
+   "e": 11.97,
+   "text": "First, it doesn't"
+  },
+  {
+   "s": 11.97,
+   "e": 12.719999999999999,
+   "text": "answer."
+  },
+  {
+   "s": 12.77,
+   "e": 13.25,
+   "text": "It makes a"
+  },
+  {
+   "s": 13.25,
+   "e": 14.112,
+   "text": "plan."
+  },
+  {
+   "s": 14.112,
+   "e": 14.47,
+   "text": "Check the"
+  },
+  {
+   "s": 14.47,
+   "e": 15.42,
+   "text": "airlines."
+  },
+  {
+   "s": 15.47,
+   "e": 15.93,
+   "text": "Compare the"
+  },
+  {
+   "s": 15.93,
+   "e": 16.887,
+   "text": "prices."
+  },
+  {
+   "s": 16.887,
+   "e": 18.04,
+   "text": "Pick the cheapest."
+  },
+  {
+   "s": 18.05,
+   "e": 18.81,
+   "text": "Then it uses"
+  },
+  {
+   "s": 18.81,
+   "e": 19.759999999999998,
+   "text": "tools."
+  },
+  {
+   "s": 19.77,
+   "e": 20.23,
+   "text": "It opens a"
+  },
+  {
+   "s": 20.23,
+   "e": 21.45,
+   "text": "browser, types in"
+  },
+  {
+   "s": 21.45,
+   "e": 22.33,
+   "text": "your dates,"
+  },
+  {
+   "s": 22.33,
+   "e": 23.47,
+   "text": "and hits search..."
+  },
+  {
+   "s": 23.47,
+   "e": 24.11,
+   "text": "just like you"
+  },
+  {
+   "s": 24.11,
+   "e": 25.05,
+   "text": "would."
+  },
+  {
+   "s": 25.05,
+   "e": 25.85,
+   "text": "Next, it reads"
+  },
+  {
+   "s": 25.85,
+   "e": 27.1,
+   "text": "what comes back."
+  },
+  {
+   "s": 27.1,
+   "e": 27.95,
+   "text": "Sold out?"
+  },
+  {
+   "s": 27.95,
+   "e": 28.9,
+   "text": "No problem."
+  },
+  {
+   "s": 29.07,
+   "e": 29.79,
+   "text": "It changes the"
+  },
+  {
+   "s": 29.79,
+   "e": 30.89,
+   "text": "plan, and tries"
+  },
+  {
+   "s": 30.89,
+   "e": 32.05,
+   "text": "the next day."
+  },
+  {
+   "s": 32.05,
+   "e": 33.07,
+   "text": "Then it loops."
+  },
+  {
+   "s": 33.13,
+   "e": 33.63,
+   "text": "Think."
+  },
+  {
+   "s": 33.63,
+   "e": 34.19,
+   "text": "Act."
+  },
+  {
+   "s": 34.19,
+   "e": 34.79,
+   "text": "Check."
+  },
+  {
+   "s": 34.79,
+   "e": 36.03,
+   "text": "Over and over,"
+  },
+  {
+   "s": 36.03,
+   "e": 37.2,
+   "text": "dozens of times,"
+  },
+  {
+   "s": 37.21,
+   "e": 37.69,
+   "text": "in about a"
+  },
+  {
+   "s": 37.69,
+   "e": 38.440000000000005,
+   "text": "minute."
+  },
+  {
+   "s": 38.55,
+   "e": 39.17,
+   "text": "And right before"
+  },
+  {
+   "s": 39.17,
+   "e": 39.83,
+   "text": "it spends your"
+  },
+  {
+   "s": 39.83,
+   "e": 40.35,
+   "text": "money..."
+  },
+  {
+   "s": 40.35,
+   "e": 41.31,
+   "text": "it stops,"
+  },
+  {
+   "s": 41.31,
+   "e": 42.41,
+   "text": "and asks you."
+  },
+  {
+   "s": 42.41,
+   "e": 42.93,
+   "text": "That's an AI"
+  },
+  {
+   "s": 42.93,
+   "e": 43.87,
+   "text": "agent."
+  },
+  {
+   "s": 43.87,
+   "e": 44.81,
+   "text": "Not one giant"
+  },
+  {
+   "s": 44.81,
+   "e": 45.81,
+   "text": "brain..."
+  },
+  {
+   "s": 45.81,
+   "e": 46.43,
+   "text": "just a really"
+  },
+  {
+   "s": 46.43,
+   "e": 47.71,
+   "text": "fast loop."
+  },
+  {
+   "s": 47.71,
+   "e": 48.07,
+   "text": "And it all"
+  },
+  {
+   "s": 48.07,
+   "e": 48.93,
+   "text": "starts..."
+  },
+  {
+   "s": 48.93,
+   "e": 50.31,
+   "text": "with one sentence."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.3
+  ],
+  [
+   1.703,
+   2.003
+  ],
+  [
+   2.99,
+   3.29
+  ],
+  [
+   5.33,
+   5.63
+  ],
+  [
+   7.27,
+   7.569999999999999
+  ],
+  [
+   8.49,
+   8.790000000000001
+  ],
+  [
+   10.86,
+   11.16
+  ],
+  [
+   12.77,
+   13.07
+  ],
+  [
+   14.112,
+   14.412
+  ],
+  [
+   15.47,
+   15.770000000000001
+  ],
+  [
+   16.887,
+   17.187
+  ],
+  [
+   18.05,
+   18.35
+  ],
+  [
+   19.77,
+   20.07
+  ],
+  [
+   21.07,
+   21.37
+  ],
+  [
+   22.33,
+   22.63
+  ],
+  [
+   25.05,
+   25.35
+  ],
+  [
+   27.1,
+   27.400000000000002
+  ],
+  [
+   29.07,
+   29.37
+  ],
+  [
+   32.05,
+   32.349999999999994
+  ],
+  [
+   33.13,
+   33.43
+  ],
+  [
+   33.63,
+   33.93
+  ],
+  [
+   34.19,
+   34.489999999999995
+  ],
+  [
+   34.79,
+   35.089999999999996
+  ],
+  [
+   37.21,
+   37.51
+  ],
+  [
+   38.55,
+   38.849999999999994
+  ],
+  [
+   40.35,
+   40.65
+  ],
+  [
+   42.41,
+   42.709999999999994
+  ],
+  [
+   43.87,
+   44.169999999999995
+  ],
+  [
+   45.81,
+   46.11
+  ],
+  [
+   47.71,
+   48.01
+  ]
+ ]
+}

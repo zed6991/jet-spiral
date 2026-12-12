@@ -1,0 +1,140 @@
+{
+ "title": "Why You Can't Tickle Yourself",
+ "style": "voxel",
+ "kit": "tickle",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Mischievous and fun. Teasing on 'Try it. Nothing.', explaining like a cool teacher on the brain part, deadpan on 'No surprise, no tickle', giggly on 'it freaks out, and you laugh', sneaky on 'scientists found a cheat', triumphant and cheeky on 'Now you can tickle yourself'.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "brain",
+   "at": "Every time-0.1"
+  },
+  {
+   "type": "other",
+   "at": "Someone else's-0.1"
+  },
+  {
+   "type": "freak",
+   "at": "So it freaks-0.1"
+  },
+  {
+   "type": "laugh",
+   "at": "and you laugh-0.1"
+  },
+  {
+   "type": "robot",
+   "at": "But scientists-0.1"
+  },
+  {
+   "type": "delay",
+   "at": "Add a tiny-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Now you can-0.1"
+  }
+ ],
+ "keywords": [
+  "tickle",
+  "Nothing",
+  "brain",
+  "copy",
+  "cerebellum",
+  "predicts",
+  "down",
+  "surprise",
+  "fingers",
+  "freaks",
+  "laugh",
+  "cheat",
+  "robot",
+  "delay",
+  "fifth",
+  "breaks"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 9102,
+  "file": "audio/music/score.mp3",
+  "drop": "But scientists",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 110,
+  "key": "A major",
+  "prompt": "instrumental, mischievous quirky indie game soundtrack, plucky pizzicato, bubbly synths, playful whistle melody, light funky drums, sneaky then joyful and giggly, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Playful cartoon whoosh swipe, transition, one-shot",
+  "whooshDown": "Cartoon zoom-in dive whoosh, descending, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Playful cartoon title slam, bouncy impact, one-shot",
+  "buzz": "Cartoon error buzzer, wrong answer, short",
+  "glitch": "Digital glitch stutter, error crackle, short, one-shot",
+  "tick": "Quick digital tick blip, one-shot",
+  "tickleS": [
+   "Playful cartoon tickle sound, fingers wiggling, fluttery comedic",
+   0.8
+  ],
+  "cricket": [
+   "Awkward silence crickets chirping, comedic",
+   1.2
+  ],
+  "zap": [
+   "Small electric neuron zap, sci-fi spark",
+   0.4
+  ],
+  "fly": [
+   "Sci-fi data packet whooshing through a tube, zippy",
+   1.0
+  ],
+  "ding": [
+   "Bright success ding chime",
+   0.8
+  ],
+  "knob": [
+   "Big dial knob turning down, mechanical clicking ratchet",
+   0.8
+  ],
+  "giggle": [
+   "Kid giggling uncontrollably, playful laughter",
+   1.6
+  ],
+  "alarm": [
+   "Cartoon red alert alarm siren, frantic beeping",
+   1.2
+  ],
+  "laughS": [
+   "Kid bursting into big belly laughter",
+   1.8
+  ],
+  "servo": [
+   "Small robot arm servo motor whirring",
+   0.8
+  ]
+ },
+ "ambience": [
+  {
+   "name": "room",
+   "prompt": "Quiet kid's bedroom ambience, soft room tone, faint birds outside the window",
+   "db": -34
+  }
+ ]
+}

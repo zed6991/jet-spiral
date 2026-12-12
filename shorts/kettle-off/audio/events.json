@@ -1,0 +1,444 @@
+{
+ "duration": 39.56,
+ "endHit": 37.76,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05
+  },
+  {
+   "kind": "hiss",
+   "t": 0.3,
+   "gain": -8
+  },
+  {
+   "kind": "click",
+   "t": 2.93
+  },
+  {
+   "kind": "paper",
+   "t": 3.92
+  },
+  {
+   "kind": "blip",
+   "t": 5.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.57
+  },
+  {
+   "kind": "click",
+   "t": 6.79
+  },
+  {
+   "kind": "hum",
+   "t": 7.79,
+   "gain": -6
+  },
+  {
+   "kind": "riser",
+   "t": 8.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.39
+  },
+  {
+   "kind": "blip",
+   "t": 13.63
+  },
+  {
+   "kind": "blip",
+   "t": 14.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.95
+  },
+  {
+   "kind": "boil",
+   "t": 16.73
+  },
+  {
+   "kind": "hiss",
+   "t": 17.91,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.43
+  },
+  {
+   "kind": "riser",
+   "t": 19.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.73
+  },
+  {
+   "kind": "hiss",
+   "t": 20.77,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 22.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.37
+  },
+  {
+   "kind": "ding",
+   "t": 25.67
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.33
+  },
+  {
+   "kind": "blip",
+   "t": 28.71
+  },
+  {
+   "kind": "blip",
+   "t": 29.65
+  },
+  {
+   "kind": "riser",
+   "t": 30.81
+  },
+  {
+   "kind": "snap",
+   "t": 31.41
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.895
+  },
+  {
+   "kind": "click",
+   "t": 32.3
+  },
+  {
+   "kind": "stamp",
+   "t": 32.08
+  },
+  {
+   "kind": "stamp",
+   "t": 34.05
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.532
+  },
+  {
+   "kind": "ding",
+   "t": 37.17
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.33
+  },
+  {
+   "kind": "endhit",
+   "t": 37.76
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.77,
+  "finaleAt": 37.76
+ },
+ "captions": [
+  {
+   "s": 0.13,
+   "e": 0.59,
+   "text": "Ever wonder"
+  },
+  {
+   "s": 0.59,
+   "e": 1.33,
+   "text": "how a kettle"
+  },
+  {
+   "s": 1.33,
+   "e": 2.45,
+   "text": "knows when to"
+  },
+  {
+   "s": 2.45,
+   "e": 2.93,
+   "text": "turn itself"
+  },
+  {
+   "s": 2.93,
+   "e": 3.87,
+   "text": "off?"
+  },
+  {
+   "s": 3.87,
+   "e": 4.29,
+   "text": "Hidden under"
+  },
+  {
+   "s": 4.29,
+   "e": 5.07,
+   "text": "the floor is"
+  },
+  {
+   "s": 5.07,
+   "e": 5.95,
+   "text": "a flat heating"
+  },
+  {
+   "s": 5.95,
+   "e": 6.69,
+   "text": "coil."
+  },
+  {
+   "s": 6.69,
+   "e": 7.79,
+   "text": "Press the switch, and"
+  },
+  {
+   "s": 7.79,
+   "e": 8.33,
+   "text": "electricity"
+  },
+  {
+   "s": 8.33,
+   "e": 9.29,
+   "text": "makes the coil"
+  },
+  {
+   "s": 9.29,
+   "e": 10.76,
+   "text": "red hot."
+  },
+  {
+   "s": 11.25,
+   "e": 12.21,
+   "text": "The water touching it"
+  },
+  {
+   "s": 12.21,
+   "e": 13.239999999999998,
+   "text": "heats up,"
+  },
+  {
+   "s": 13.63,
+   "e": 14.31,
+   "text": "rises, and"
+  },
+  {
+   "s": 14.31,
+   "e": 14.95,
+   "text": "cooler water"
+  },
+  {
+   "s": 14.95,
+   "e": 15.71,
+   "text": "sinks to take"
+  },
+  {
+   "s": 15.71,
+   "e": 16.73,
+   "text": "its place."
+  },
+  {
+   "s": 16.73,
+   "e": 17.35,
+   "text": "Soon the whole"
+  },
+  {
+   "s": 17.35,
+   "e": 17.91,
+   "text": "kettle is"
+  },
+  {
+   "s": 17.91,
+   "e": 18.54,
+   "text": "bubbling."
+  },
+  {
+   "s": 19.03,
+   "e": 19.77,
+   "text": "Then comes the"
+  },
+  {
+   "s": 19.77,
+   "e": 20.67,
+   "text": "clever part."
+  },
+  {
+   "s": 20.67,
+   "e": 21.49,
+   "text": "Steam rushes"
+  },
+  {
+   "s": 21.49,
+   "e": 22.17,
+   "text": "down a little"
+  },
+  {
+   "s": 22.17,
+   "e": 22.95,
+   "text": "tube to a"
+  },
+  {
+   "s": 22.95,
+   "e": 23.55,
+   "text": "metal disc"
+  },
+  {
+   "s": 23.55,
+   "e": 23.93,
+   "text": "near the"
+  },
+  {
+   "s": 23.93,
+   "e": 24.62,
+   "text": "switch."
+  },
+  {
+   "s": 24.63,
+   "e": 25.09,
+   "text": "The disc is"
+  },
+  {
+   "s": 25.09,
+   "e": 26.01,
+   "text": "made of two"
+  },
+  {
+   "s": 26.01,
+   "e": 26.43,
+   "text": "metals stuck"
+  },
+  {
+   "s": 26.43,
+   "e": 27.51,
+   "text": "together. When it gets"
+  },
+  {
+   "s": 27.51,
+   "e": 28.71,
+   "text": "hot, one side"
+  },
+  {
+   "s": 28.71,
+   "e": 29.35,
+   "text": "grows more"
+  },
+  {
+   "s": 29.35,
+   "e": 30.67,
+   "text": "than the other, so the"
+  },
+  {
+   "s": 30.67,
+   "e": 31.41,
+   "text": "disc suddenly"
+  },
+  {
+   "s": 31.41,
+   "e": 32.33,
+   "text": "snaps."
+  },
+  {
+   "s": 32.33,
+   "e": 32.832,
+   "text": "Click."
+  },
+  {
+   "s": 32.832,
+   "e": 33.39,
+   "text": "The switch"
+  },
+  {
+   "s": 33.39,
+   "e": 34.05,
+   "text": "pops up and"
+  },
+  {
+   "s": 34.05,
+   "e": 34.45,
+   "text": "cuts the"
+  },
+  {
+   "s": 34.45,
+   "e": 35.28,
+   "text": "power."
+  },
+  {
+   "s": 35.53,
+   "e": 35.91,
+   "text": "No brain"
+  },
+  {
+   "s": 35.91,
+   "e": 37.17,
+   "text": "needed, just a"
+  },
+  {
+   "s": 37.17,
+   "e": 38.21,
+   "text": "bendy disc."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.77,
+   4.17
+  ],
+  [
+   6.590000000000001,
+   6.990000000000001
+  ],
+  [
+   11.15,
+   11.55
+  ],
+  [
+   16.63,
+   17.029999999999998
+  ],
+  [
+   18.93,
+   19.33
+  ],
+  [
+   20.57,
+   20.97
+  ],
+  [
+   24.529999999999998,
+   24.929999999999996
+  ],
+  [
+   27.095,
+   27.494999999999997
+  ],
+  [
+   32.28,
+   32.68
+  ],
+  [
+   32.732,
+   33.132
+  ],
+  [
+   35.43,
+   35.83
+  ]
+ ]
+}

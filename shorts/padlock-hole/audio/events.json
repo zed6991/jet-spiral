@@ -1,0 +1,516 @@
+{
+ "duration": 39.96,
+ "endHit": 38.16,
+ "drop": null,
+ "events": [
+  {
+   "kind": "drip",
+   "t": 0.02,
+   "gain": -2
+  },
+  {
+   "kind": "riser",
+   "t": 0.05
+  },
+  {
+   "kind": "rain",
+   "t": 0.1,
+   "gain": -14
+  },
+  {
+   "kind": "blip",
+   "t": 0.71
+  },
+  {
+   "kind": "click",
+   "t": 2.78
+  },
+  {
+   "kind": "stamp",
+   "t": 4.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.43
+  },
+  {
+   "kind": "wind",
+   "t": 5.72
+  },
+  {
+   "kind": "freeze",
+   "t": 6.17,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 8.31
+  },
+  {
+   "kind": "stamp",
+   "t": 5.47
+  },
+  {
+   "kind": "keyin",
+   "t": 9.46
+  },
+  {
+   "kind": "jam",
+   "t": 10.73
+  },
+  {
+   "kind": "stamp",
+   "t": 10.83,
+   "gain": -3
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.004
+  },
+  {
+   "kind": "rain",
+   "t": 11.56,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.612,
+   "gain": -6
+  },
+  {
+   "kind": "seep",
+   "t": 13.47
+  },
+  {
+   "kind": "drip",
+   "t": 14.95,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 15.91
+  },
+  {
+   "kind": "blip",
+   "t": 16.67
+  },
+  {
+   "kind": "blip",
+   "t": 17.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.31
+  },
+  {
+   "kind": "seep",
+   "t": 18.21
+  },
+  {
+   "kind": "blip",
+   "t": 18.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.71
+  },
+  {
+   "kind": "creak",
+   "t": 19.91
+  },
+  {
+   "kind": "freeze",
+   "t": 20.86
+  },
+  {
+   "kind": "stamp",
+   "t": 21.57,
+   "gain": -5
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.43
+  },
+  {
+   "kind": "drill",
+   "t": 22.402
+  },
+  {
+   "kind": "stamp",
+   "t": 23.69
+  },
+  {
+   "kind": "ding",
+   "t": 23.89,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.152
+  },
+  {
+   "kind": "drip",
+   "t": 25.013,
+   "gain": -4
+  },
+  {
+   "kind": "drip",
+   "t": 25.763,
+   "gain": -5
+  },
+  {
+   "kind": "drip",
+   "t": 26.513,
+   "gain": -6
+  },
+  {
+   "kind": "drip",
+   "t": 27.263,
+   "gain": -7
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.213
+  },
+  {
+   "kind": "blip",
+   "t": 29.15
+  },
+  {
+   "kind": "ding",
+   "t": 30.51,
+   "gain": -4
+  },
+  {
+   "kind": "drip",
+   "t": 29.03,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.03
+  },
+  {
+   "kind": "oil",
+   "t": 32.51
+  },
+  {
+   "kind": "stamp",
+   "t": 33.17
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.37
+  },
+  {
+   "kind": "ding",
+   "t": 36.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.97
+  },
+  {
+   "kind": "endhit",
+   "t": 38.16
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.63,
+  "finaleAt": 38.16
+ },
+ "captions": [
+  {
+   "s": 0.43,
+   "e": 0.91,
+   "text": "See that tiny"
+  },
+  {
+   "s": 0.91,
+   "e": 1.75,
+   "text": "hole under a"
+  },
+  {
+   "s": 1.75,
+   "e": 2.7,
+   "text": "padlock?"
+  },
+  {
+   "s": 2.73,
+   "e": 3.11,
+   "text": "Most people"
+  },
+  {
+   "s": 3.11,
+   "e": 3.65,
+   "text": "think it's a"
+  },
+  {
+   "s": 3.65,
+   "e": 4.81,
+   "text": "spare keyhole."
+  },
+  {
+   "s": 4.81,
+   "e": 5.77,
+   "text": "It's not."
+  },
+  {
+   "s": 5.77,
+   "e": 6.11,
+   "text": "Picture a"
+  },
+  {
+   "s": 6.11,
+   "e": 7.19,
+   "text": "freezing morning."
+  },
+  {
+   "s": 7.35,
+   "e": 7.67,
+   "text": "You're at the"
+  },
+  {
+   "s": 7.67,
+   "e": 8.47,
+   "text": "gate, already"
+  },
+  {
+   "s": 8.47,
+   "e": 9.304,
+   "text": "late."
+  },
+  {
+   "s": 9.304,
+   "e": 9.89,
+   "text": "The key slides"
+  },
+  {
+   "s": 9.89,
+   "e": 10.63,
+   "text": "in..."
+  },
+  {
+   "s": 10.63,
+   "e": 10.99,
+   "text": "and won't"
+  },
+  {
+   "s": 10.99,
+   "e": 11.61,
+   "text": "turn."
+  },
+  {
+   "s": 11.61,
+   "e": 12.812,
+   "text": "Here's why."
+  },
+  {
+   "s": 12.812,
+   "e": 13.47,
+   "text": "Rain sneaks"
+  },
+  {
+   "s": 13.47,
+   "e": 14.67,
+   "text": "inside locks"
+  },
+  {
+   "s": 14.67,
+   "e": 15.91,
+   "text": "left outdoors,"
+  },
+  {
+   "s": 15.91,
+   "e": 16.67,
+   "text": "on gates,"
+  },
+  {
+   "s": 16.67,
+   "e": 17.11,
+   "text": "sheds and"
+  },
+  {
+   "s": 17.11,
+   "e": 17.93,
+   "text": "bikes."
+  },
+  {
+   "s": 17.93,
+   "e": 18.55,
+   "text": "It soaks the"
+  },
+  {
+   "s": 18.55,
+   "e": 19.63,
+   "text": "little pins."
+  },
+  {
+   "s": 19.73,
+   "e": 20.43,
+   "text": "Then it rusts"
+  },
+  {
+   "s": 20.43,
+   "e": 21.035,
+   "text": "them, or"
+  },
+  {
+   "s": 21.035,
+   "e": 21.57,
+   "text": "freezes them"
+  },
+  {
+   "s": 21.57,
+   "e": 22.452,
+   "text": "solid."
+  },
+  {
+   "s": 22.452,
+   "e": 23.43,
+   "text": "That tiny hole"
+  },
+  {
+   "s": 23.43,
+   "e": 24.513,
+   "text": "is a drain."
+  },
+  {
+   "s": 24.513,
+   "e": 25.37,
+   "text": "Gravity pulls"
+  },
+  {
+   "s": 25.37,
+   "e": 26.63,
+   "text": "the water out,"
+  },
+  {
+   "s": 26.63,
+   "e": 28,
+   "text": "drip by drip."
+  },
+  {
+   "s": 28.33,
+   "e": 28.91,
+   "text": "So hang your"
+  },
+  {
+   "s": 28.91,
+   "e": 29.65,
+   "text": "lock shackle"
+  },
+  {
+   "s": 29.65,
+   "e": 30.51,
+   "text": "up, hole"
+  },
+  {
+   "s": 30.51,
+   "e": 31.67,
+   "text": "facing down."
+  },
+  {
+   "s": 31.67,
+   "e": 31.93,
+   "text": "Some people"
+  },
+  {
+   "s": 31.93,
+   "e": 32.51,
+   "text": "say it's for"
+  },
+  {
+   "s": 32.51,
+   "e": 33.17,
+   "text": "oil."
+  },
+  {
+   "s": 33.17,
+   "e": 33.75,
+   "text": "Locksmiths"
+  },
+  {
+   "s": 33.75,
+   "e": 34.09,
+   "text": "still argue"
+  },
+  {
+   "s": 34.09,
+   "e": 35.06,
+   "text": "about that."
+  },
+  {
+   "s": 35.17,
+   "e": 35.65,
+   "text": "But its real"
+  },
+  {
+   "s": 35.65,
+   "e": 36.59,
+   "text": "job?"
+  },
+  {
+   "s": 36.59,
+   "e": 36.97,
+   "text": "Letting the"
+  },
+  {
+   "s": 36.97,
+   "e": 38.61,
+   "text": "rain back out."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.63,
+   3.03
+  ],
+  [
+   5.67,
+   6.07
+  ],
+  [
+   9.204,
+   9.604000000000001
+  ],
+  [
+   11.51,
+   11.91
+  ],
+  [
+   17.91,
+   18.31
+  ],
+  [
+   19.63,
+   20.029999999999998
+  ],
+  [
+   22.352,
+   22.752
+  ],
+  [
+   24.413,
+   24.813
+  ],
+  [
+   28.229999999999997,
+   28.629999999999995
+  ],
+  [
+   31.57,
+   31.97
+  ],
+  [
+   35.07,
+   35.47
+  ]
+ ]
+}

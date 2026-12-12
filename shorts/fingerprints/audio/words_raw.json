@@ -1,0 +1,456 @@
+{
+ "text": " Your fingerprints don't help you grip. Everyone assumed they did, until scientists tested it. In 2009, a team in Manchester pressed fingers onto smooth plastic. The ridges made grip worse, because less skin was touching. So what are they for? Feeling. That same year, a team in Paris built a robot fingertip. With ridges, sliding over a surface made it vibrate up to a hundred times more, right at the buzz your touch sensors feel best. Your fingerprints are tiny amplifiers. They turn the world into vibrations you can feel.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "word": "fingerprints",
+   "start": 0.16,
+   "end": 0.58
+  },
+  {
+   "word": "don't",
+   "start": 0.58,
+   "end": 1.14
+  },
+  {
+   "word": "help",
+   "start": 1.14,
+   "end": 1.32
+  },
+  {
+   "word": "you",
+   "start": 1.32,
+   "end": 1.44
+  },
+  {
+   "word": "grip.",
+   "start": 1.44,
+   "end": 2.16
+  },
+  {
+   "word": "Everyone",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "word": "assumed",
+   "start": 2.4,
+   "end": 2.68
+  },
+  {
+   "word": "they",
+   "start": 2.72,
+   "end": 2.98
+  },
+  {
+   "word": "did,",
+   "start": 2.98,
+   "end": 3.42
+  },
+  {
+   "word": "until",
+   "start": 3.6,
+   "end": 3.6
+  },
+  {
+   "word": "scientists",
+   "start": 3.6,
+   "end": 4.1
+  },
+  {
+   "word": "tested",
+   "start": 4.1,
+   "end": 4.44
+  },
+  {
+   "word": "it.",
+   "start": 4.44,
+   "end": 5.38
+  },
+  {
+   "word": "In",
+   "start": 5.38,
+   "end": 5.38
+  },
+  {
+   "word": "2009,",
+   "start": 5.38,
+   "end": 6.4
+  },
+  {
+   "word": "a",
+   "start": 6.62,
+   "end": 6.62
+  },
+  {
+   "word": "team",
+   "start": 6.76,
+   "end": 6.88
+  },
+  {
+   "word": "in",
+   "start": 6.88,
+   "end": 7.02
+  },
+  {
+   "word": "Manchester",
+   "start": 7.02,
+   "end": 7.3
+  },
+  {
+   "word": "pressed",
+   "start": 7.3,
+   "end": 7.94
+  },
+  {
+   "word": "fingers",
+   "start": 7.94,
+   "end": 8.44
+  },
+  {
+   "word": "onto",
+   "start": 8.44,
+   "end": 8.7
+  },
+  {
+   "word": "smooth",
+   "start": 8.7,
+   "end": 9.0
+  },
+  {
+   "word": "plastic.",
+   "start": 9.0,
+   "end": 9.5
+  },
+  {
+   "word": "The",
+   "start": 10.12,
+   "end": 10.22
+  },
+  {
+   "word": "ridges",
+   "start": 10.22,
+   "end": 10.5
+  },
+  {
+   "word": "made",
+   "start": 10.5,
+   "end": 10.7
+  },
+  {
+   "word": "grip",
+   "start": 10.7,
+   "end": 10.9
+  },
+  {
+   "word": "worse,",
+   "start": 10.9,
+   "end": 11.4
+  },
+  {
+   "word": "because",
+   "start": 11.58,
+   "end": 11.68
+  },
+  {
+   "word": "less",
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "word": "skin",
+   "start": 11.88,
+   "end": 12.28
+  },
+  {
+   "word": "was",
+   "start": 12.28,
+   "end": 12.5
+  },
+  {
+   "word": "touching.",
+   "start": 12.5,
+   "end": 12.6
+  },
+  {
+   "word": "So",
+   "start": 13.52,
+   "end": 13.54
+  },
+  {
+   "word": "what",
+   "start": 13.54,
+   "end": 13.68
+  },
+  {
+   "word": "are",
+   "start": 13.68,
+   "end": 13.76
+  },
+  {
+   "word": "they",
+   "start": 13.76,
+   "end": 13.84
+  },
+  {
+   "word": "for?",
+   "start": 13.84,
+   "end": 14.04
+  },
+  {
+   "word": "Feeling.",
+   "start": 14.86,
+   "end": 15.32
+  },
+  {
+   "word": "That",
+   "start": 15.32,
+   "end": 15.36
+  },
+  {
+   "word": "same",
+   "start": 15.36,
+   "end": 15.62
+  },
+  {
+   "word": "year,",
+   "start": 15.62,
+   "end": 15.94
+  },
+  {
+   "word": "a",
+   "start": 16.08,
+   "end": 16.14
+  },
+  {
+   "word": "team",
+   "start": 16.14,
+   "end": 16.36
+  },
+  {
+   "word": "in",
+   "start": 16.36,
+   "end": 16.5
+  },
+  {
+   "word": "Paris",
+   "start": 16.5,
+   "end": 16.78
+  },
+  {
+   "word": "built",
+   "start": 16.78,
+   "end": 17.08
+  },
+  {
+   "word": "a",
+   "start": 17.08,
+   "end": 17.2
+  },
+  {
+   "word": "robot",
+   "start": 17.2,
+   "end": 17.36
+  },
+  {
+   "word": "fingertip.",
+   "start": 17.36,
+   "end": 17.91
+  },
+  {
+   "word": "With",
+   "start": 18.66,
+   "end": 18.76
+  },
+  {
+   "word": "ridges,",
+   "start": 18.76,
+   "end": 19.28
+  },
+  {
+   "word": "sliding",
+   "start": 19.74,
+   "end": 19.78
+  },
+  {
+   "word": "over",
+   "start": 19.78,
+   "end": 20.12
+  },
+  {
+   "word": "a",
+   "start": 20.12,
+   "end": 20.24
+  },
+  {
+   "word": "surface",
+   "start": 20.24,
+   "end": 20.48
+  },
+  {
+   "word": "made",
+   "start": 20.48,
+   "end": 20.92
+  },
+  {
+   "word": "it",
+   "start": 20.92,
+   "end": 21.02
+  },
+  {
+   "word": "vibrate",
+   "start": 21.02,
+   "end": 21.58
+  },
+  {
+   "word": "up",
+   "start": 21.58,
+   "end": 21.66
+  },
+  {
+   "word": "to",
+   "start": 21.66,
+   "end": 21.82
+  },
+  {
+   "word": "a",
+   "start": 21.82,
+   "end": 21.96
+  },
+  {
+   "word": "hundred",
+   "start": 21.96,
+   "end": 22.28
+  },
+  {
+   "word": "times",
+   "start": 22.28,
+   "end": 22.6
+  },
+  {
+   "word": "more,",
+   "start": 22.76,
+   "end": 23.12
+  },
+  {
+   "word": "right",
+   "start": 23.76,
+   "end": 23.76
+  },
+  {
+   "word": "at",
+   "start": 23.76,
+   "end": 23.88
+  },
+  {
+   "word": "the",
+   "start": 23.88,
+   "end": 23.96
+  },
+  {
+   "word": "buzz",
+   "start": 23.96,
+   "end": 24.18
+  },
+  {
+   "word": "your",
+   "start": 24.18,
+   "end": 24.4
+  },
+  {
+   "word": "touch",
+   "start": 24.4,
+   "end": 24.64
+  },
+  {
+   "word": "sensors",
+   "start": 24.64,
+   "end": 24.98
+  },
+  {
+   "word": "feel",
+   "start": 24.98,
+   "end": 25.4
+  },
+  {
+   "word": "best.",
+   "start": 25.4,
+   "end": 25.72
+  },
+  {
+   "word": "Your",
+   "start": 26.24,
+   "end": 26.26
+  },
+  {
+   "word": "fingerprints",
+   "start": 26.26,
+   "end": 26.64
+  },
+  {
+   "word": "are",
+   "start": 26.64,
+   "end": 26.94
+  },
+  {
+   "word": "tiny",
+   "start": 26.94,
+   "end": 27.18
+  },
+  {
+   "word": "amplifiers.",
+   "start": 27.18,
+   "end": 27.93
+  },
+  {
+   "word": "They",
+   "start": 28.68,
+   "end": 28.78
+  },
+  {
+   "word": "turn",
+   "start": 28.78,
+   "end": 28.96
+  },
+  {
+   "word": "the",
+   "start": 28.96,
+   "end": 29.12
+  },
+  {
+   "word": "world",
+   "start": 29.12,
+   "end": 29.3
+  },
+  {
+   "word": "into",
+   "start": 29.3,
+   "end": 29.6
+  },
+  {
+   "word": "vibrations",
+   "start": 29.6,
+   "end": 29.8
+  },
+  {
+   "word": "you",
+   "start": 31.25,
+   "end": 31.25
+  },
+  {
+   "word": "can",
+   "start": 31.25,
+   "end": 31.25
+  },
+  {
+   "word": "feel.",
+   "start": 31.25,
+   "end": 31.25
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

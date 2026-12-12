@@ -1,0 +1,48 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/ship-waves
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+42 events, duration 34.8s, end hit 33.00s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/ship-waves/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/ship-waves
+AI sfx pack: 43 files in /Users/zaeed/one-shot-video-local/shorts/ship-waves/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/ship-waves
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 17.5 dB
+42 sound events; measured -13.31 LUFS -> /Users/zaeed/one-shot-video-local/shorts/ship-waves/audio/mix.wav
+   mix done in 5s
+== check
+info  loudness -13.9 LUFS, true peak -1.6 dBFS
+0 failure(s), 0 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/ship-waves 1080 /Users/zaeed/one-shot-video-local/shorts/ship-waves/out/ship-waves.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1044  89s  eta 1454s
+frame 120/1044  174s  eta 1337s
+frame 180/1044  254s  eta 1220s
+frame 240/1044  329s  eta 1102s
+frame 300/1044  402s  eta 997s
+frame 360/1044  475s  eta 902s
+frame 420/1044  548s  eta 814s
+frame 480/1044  623s  eta 732s
+frame 540/1044  699s  eta 652s
+frame 600/1044  779s  eta 576s
+frame 660/1044  854s  eta 497s
+frame 720/1044  932s  eta 419s
+frame 780/1044  1006s  eta 340s
+frame 840/1044  1082s  eta 263s
+frame 900/1044  1171s  eta 187s
+frame 960/1044  1257s  eta 110s
+frame 1020/1044  1334s  eta 31s
+done 1080px x 1044 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/ship-waves/out/ship-waves.mp4 in 1385s
+   render done in 1386s
+all done in 1393s

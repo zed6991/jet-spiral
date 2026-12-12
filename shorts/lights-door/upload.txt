@@ -1,0 +1,16 @@
+Title: Why Christmas Lights Have a Tiny Door in the Plug 🎄 #shorts
+Category: 27
+
+Description:
+Many Christmas light strings have a small sliding door in the plug. Behind it are tiny glass fuses. Each fuse holds a thin wire that carries the power for the lights. If too much current flows, for example when too many strings are linked together, that wire melts and cuts the power before the cord can overheat. Many sets come with a spare fuse.
+
+If your lights go out: unplug them first, then check the fuse. Use the fuse type printed on the plug, and follow the limit on the label for how many strings you can connect. If a new fuse blows too, stop using the string. Dead lights can also be caused by a loose or broken bulb, and not every set has a fuse door. The plug shown is a generic design, and the five linked strings are an illustration, not a limit.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#christmaslights #christmas #diy #howitworks #shorts
+
+Sources (checked 8 Dec 2026):
+- Bob Vila, How to Fix Christmas Lights (fuses behind a sliding door, replacement fuses, unplug first): https://www.bobvila.com/articles/how-to-fix-christmas-lights.md
+- iFixit, Christmas String Lights Not Working (too many linked strands can blow fuses): https://www.ifixit.com/Wiki/Christmas_String_Lights_Not_Working
+- US Patent 4385282 (fused plug with a slide door): https://patents.google.com/patent/US4385282A/en
+- Wikipedia, Fuse (electrical) (the wire melts when too much current flows): https://en.wikipedia.org/wiki/Fuse_(electrical)

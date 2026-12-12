@@ -1,0 +1,13 @@
+Title: Scientists Found Blood in a Dinosaur? 🦖 #shorts
+Category: 27
+
+Description:
+A study published 2 November 2026 in PNAS (team led by Curtin University) reports chemical traces of blood in the 115-million-year-old bones of Aratasaurus museunacionali, a meat-eating theropod from Ceará, Brazil. Inside the bones' vascular canals the team found tiny ellipsoidal structures and detected heme B (the iron-holding part of haemoglobin) plus an altered form of it. The authors do not claim intact blood or proteins survived, and some palaeontologists are not yet convinced the structures are red blood cells.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#dinosaur #fossil #science #paleontology #shorts
+
+Sources (checked 8 Nov 2026):
+- Live Science, "Traces of ancient blood found in 115-million-year-old dinosaur fossil, new study claims": https://www.livescience.com/animals/dinosaurs/traces-of-ancient-blood-found-in-115-million-year-old-dinosaur-fossil-new-study-claims
+- Smithsonian Magazine, "Scientists say they've found preserved dinosaur blood… but not everyone is convinced": https://smithsonianmag.com/smart-news/scientists-say-theyve-found-preserved-dinosaur-blood-in-a-115-millino-year-old-fossil-but-not-everyone-is-convinced-180989802
+- Sci.News, "115-Million-Year-Old Dinosaur Bones Preserve Chemical Traces of Red Blood Cells": https://www.sci.news/paleontology/cretaceous-dinosaur-red-blood-cells-15169.html

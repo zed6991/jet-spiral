@@ -1,0 +1,17 @@
+You type one sentence... and an AI agent quietly takes dozens of steps. Here's what's really going on.
+
+Say you ask it: find me the cheapest flight to Tokyo.
+
+First, it doesn't answer. It makes a plan. Check the airlines. Compare the prices. Pick the cheapest.
+
+Then it uses tools. It opens a browser, types in your dates, and hits search... just like you would.
+
+Next, it reads what comes back. Sold out? No problem. It changes the plan, and tries the next day.
+
+Then it loops. Think. Act. Check. Over and over, dozens of times, in about a minute.
+
+And right before it spends your money... it stops, and asks you.
+
+That's an AI agent. Not one giant brain... just a really fast loop.
+
+And it all starts... with one sentence.

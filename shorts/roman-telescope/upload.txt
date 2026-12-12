@@ -1,0 +1,12 @@
+Title: Same Mirror as Hubble - So Why Is NASA's Roman Telescope a Big Deal?
+Facts (checked 2026-09-30):
+- Launched Aug 30, 2026, 7:26 a.m. EDT, SpaceX Falcon Heavy, Kennedy Space Center - NASA news release
+  https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/
+- 300-megapixel infrared camera, 18 detectors; surveys "a thousand times faster than Hubble"; ~1 million miles away at L2;
+  1.4 TB of data a day; first images expected early 2027 - same NASA release
+- 2.4 m mirror, same size as Hubble's; field of view 100x larger than Hubble's imaging cameras; dark energy - Wikipedia
+  https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope
+Note: the 3D visuals are stylised, not to scale (distances, sizes and the spacecraft design are simplified).
+- 3D model of the observatory: NASA 3D Resources, Nancy Grace Roman Space Telescope (STL, May 2025)
+  https://science.nasa.gov/3d-resources/nancy-grace-roman-space-telescope/
+  Recoloured per part (gold bus, solar array, barrel); the file lives at engine/web/assets/models/roman.stl.

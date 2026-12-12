@@ -1,0 +1,376 @@
+{
+ "duration": 33.33,
+ "endHit": 31.53,
+ "drop": null,
+ "events": [
+  {
+   "kind": "draw",
+   "t": 0.02
+  },
+  {
+   "kind": "pop",
+   "t": 0.1
+  },
+  {
+   "kind": "buzz",
+   "t": 1.54
+  },
+  {
+   "kind": "stamp",
+   "t": 1.59
+  },
+  {
+   "kind": "stamp",
+   "t": 5.751
+  },
+  {
+   "kind": "pop",
+   "t": 7.17
+  },
+  {
+   "kind": "squeak",
+   "t": 7.45
+  },
+  {
+   "kind": "pop",
+   "t": 10.37
+  },
+  {
+   "kind": "buzz",
+   "t": 11.05
+  },
+  {
+   "kind": "ding",
+   "t": 11.83
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.321
+  },
+  {
+   "kind": "pop",
+   "t": 13.623
+  },
+  {
+   "kind": "stamp",
+   "t": 14.96
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.443
+  },
+  {
+   "kind": "pop",
+   "t": 16.65
+  },
+  {
+   "kind": "robot",
+   "t": 17.25
+  },
+  {
+   "kind": "rumble",
+   "t": 19.565
+  },
+  {
+   "kind": "riser",
+   "t": 21.71
+  },
+  {
+   "kind": "stamp",
+   "t": 22.11
+  },
+  {
+   "kind": "ding",
+   "t": 24.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.24
+  },
+  {
+   "kind": "stamp",
+   "t": 27.28
+  },
+  {
+   "kind": "rumble",
+   "t": 29.65
+  },
+  {
+   "kind": "ding",
+   "t": 30.86
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.17
+  },
+  {
+   "kind": "endhit",
+   "t": 31.53
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.401000000000001,
+  "finaleAt": 31.53
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.31,
+   "text": "Your"
+  },
+  {
+   "s": 0.31,
+   "e": 0.73,
+   "text": "fingerprints"
+  },
+  {
+   "s": 0.73,
+   "e": 1.59,
+   "text": "don't help you"
+  },
+  {
+   "s": 1.59,
+   "e": 2.31,
+   "text": "grip."
+  },
+  {
+   "s": 2.31,
+   "e": 2.55,
+   "text": "Everyone"
+  },
+  {
+   "s": 2.55,
+   "e": 3.13,
+   "text": "assumed they"
+  },
+  {
+   "s": 3.13,
+   "e": 3.75,
+   "text": "did, until"
+  },
+  {
+   "s": 3.75,
+   "e": 4.25,
+   "text": "scientists"
+  },
+  {
+   "s": 4.25,
+   "e": 5.501,
+   "text": "tested it."
+  },
+  {
+   "s": 5.501,
+   "e": 6.737,
+   "text": "In 2009,"
+  },
+  {
+   "s": 6.737,
+   "e": 7.17,
+   "text": "a team in"
+  },
+  {
+   "s": 7.17,
+   "e": 7.45,
+   "text": "Manchester"
+  },
+  {
+   "s": 7.45,
+   "e": 8.09,
+   "text": "pressed"
+  },
+  {
+   "s": 8.09,
+   "e": 8.85,
+   "text": "fingers onto"
+  },
+  {
+   "s": 8.85,
+   "e": 9.15,
+   "text": "smooth"
+  },
+  {
+   "s": 9.15,
+   "e": 10.1,
+   "text": "plastic."
+  },
+  {
+   "s": 10.27,
+   "e": 10.65,
+   "text": "The ridges"
+  },
+  {
+   "s": 10.65,
+   "e": 11.05,
+   "text": "made grip"
+  },
+  {
+   "s": 11.05,
+   "e": 11.83,
+   "text": "worse, because"
+  },
+  {
+   "s": 11.83,
+   "e": 12.65,
+   "text": "less skin was"
+  },
+  {
+   "s": 12.65,
+   "e": 13.2,
+   "text": "touching."
+  },
+  {
+   "s": 13.623,
+   "e": 13.91,
+   "text": "So what are"
+  },
+  {
+   "s": 13.91,
+   "e": 14.639999999999999,
+   "text": "they for?"
+  },
+  {
+   "s": 15.01,
+   "e": 15.42,
+   "text": "Feeling."
+  },
+  {
+   "s": 15.42,
+   "e": 15.77,
+   "text": "That same"
+  },
+  {
+   "s": 15.77,
+   "e": 16.51,
+   "text": "year, a team"
+  },
+  {
+   "s": 16.51,
+   "e": 17.23,
+   "text": "in Paris built"
+  },
+  {
+   "s": 17.23,
+   "e": 17.51,
+   "text": "a robot"
+  },
+  {
+   "s": 17.51,
+   "e": 18.509999999999998,
+   "text": "fingertip."
+  },
+  {
+   "s": 18.81,
+   "e": 19.565,
+   "text": "With ridges,"
+  },
+  {
+   "s": 19.565,
+   "e": 20.39,
+   "text": "sliding over a"
+  },
+  {
+   "s": 20.39,
+   "e": 21.07,
+   "text": "surface made"
+  },
+  {
+   "s": 21.07,
+   "e": 21.81,
+   "text": "it vibrate up"
+  },
+  {
+   "s": 21.81,
+   "e": 22.43,
+   "text": "to a hundred"
+  },
+  {
+   "s": 22.43,
+   "e": 23.655,
+   "text": "times more,"
+  },
+  {
+   "s": 23.655,
+   "e": 24.11,
+   "text": "right at the"
+  },
+  {
+   "s": 24.11,
+   "e": 24.55,
+   "text": "buzz your"
+  },
+  {
+   "s": 24.55,
+   "e": 25.13,
+   "text": "touch sensors"
+  },
+  {
+   "s": 25.13,
+   "e": 26.32,
+   "text": "feel best."
+  },
+  {
+   "s": 26.35,
+   "e": 26.57,
+   "text": "Your"
+  },
+  {
+   "s": 26.57,
+   "e": 26.79,
+   "text": "fingerprints"
+  },
+  {
+   "s": 26.79,
+   "e": 27.33,
+   "text": "are tiny"
+  },
+  {
+   "s": 27.33,
+   "e": 28.529999999999998,
+   "text": "amplifiers."
+  },
+  {
+   "s": 28.83,
+   "e": 29.27,
+   "text": "They turn the"
+  },
+  {
+   "s": 29.27,
+   "e": 29.75,
+   "text": "world into"
+  },
+  {
+   "s": 29.75,
+   "e": 30.66,
+   "text": "vibrations you"
+  },
+  {
+   "s": 30.66,
+   "e": 31.98,
+   "text": "can feel."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   5.401000000000001,
+   5.801000000000001
+  ],
+  [
+   13.523,
+   13.923
+  ],
+  [
+   15.32,
+   15.72
+  ],
+  [
+   26.25,
+   26.65
+  ]
+ ]
+}

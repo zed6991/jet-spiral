@@ -1,0 +1,706 @@
+{
+ "text": " In 1979, a British designer got furious at his vacuum cleaner. It kept losing suction. So he decided to build a better one. Prototype one: failed. Prototype ten: failed. Prototype one hundred... failed. He was going deep into debt. His wife's art helped keep the family afloat. Year after year, he kept going. By his own count, he built five thousand, one hundred and twenty-six vacuums that didn't work. And number five thousand, one hundred and twenty-seven... did. British companies still wouldn't sell it. So he launched it in Japan first, for around two thousand dollars. Then in 1993, he sold it at home. Within eighteen months, it was the best-selling vacuum in Britain. That designer was James Dyson. He said he learned from every single failure. So next time you fail... it's not game over. It's just prototype two.",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.06,
+   "end": 0.14
+  },
+  {
+   "word": "1979,",
+   "start": 0.14,
+   "end": 1.08
+  },
+  {
+   "word": "a",
+   "start": 1.5,
+   "end": 1.5
+  },
+  {
+   "word": "British",
+   "start": 1.5,
+   "end": 1.68
+  },
+  {
+   "word": "designer",
+   "start": 1.68,
+   "end": 2.16
+  },
+  {
+   "word": "got",
+   "start": 2.16,
+   "end": 2.46
+  },
+  {
+   "word": "furious",
+   "start": 2.46,
+   "end": 2.84
+  },
+  {
+   "word": "at",
+   "start": 2.84,
+   "end": 3.24
+  },
+  {
+   "word": "his",
+   "start": 3.24,
+   "end": 3.32
+  },
+  {
+   "word": "vacuum",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "word": "cleaner.",
+   "start": 3.52,
+   "end": 4.14
+  },
+  {
+   "word": "It",
+   "start": 4.42,
+   "end": 4.48
+  },
+  {
+   "word": "kept",
+   "start": 4.48,
+   "end": 4.66
+  },
+  {
+   "word": "losing",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "word": "suction.",
+   "start": 5.04,
+   "end": 5.64
+  },
+  {
+   "word": "So",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "word": "he",
+   "start": 6.56,
+   "end": 6.68
+  },
+  {
+   "word": "decided",
+   "start": 6.68,
+   "end": 6.98
+  },
+  {
+   "word": "to",
+   "start": 7.12,
+   "end": 7.22
+  },
+  {
+   "word": "build",
+   "start": 7.22,
+   "end": 7.38
+  },
+  {
+   "word": "a",
+   "start": 7.38,
+   "end": 7.5
+  },
+  {
+   "word": "better",
+   "start": 7.5,
+   "end": 7.68
+  },
+  {
+   "word": "one.",
+   "start": 7.68,
+   "end": 8.08
+  },
+  {
+   "word": "Prototype",
+   "start": 8.52,
+   "end": 8.52
+  },
+  {
+   "word": "one:",
+   "start": 8.52,
+   "end": 9.36
+  },
+  {
+   "word": "failed.",
+   "start": 9.36,
+   "end": 9.76
+  },
+  {
+   "word": "Prototype",
+   "start": 10.02,
+   "end": 10.2
+  },
+  {
+   "word": "ten:",
+   "start": 10.2,
+   "end": 10.86
+  },
+  {
+   "word": "failed.",
+   "start": 11.12,
+   "end": 12.04
+  },
+  {
+   "word": "Prototype",
+   "start": 12.32,
+   "end": 12.48
+  },
+  {
+   "word": "one",
+   "start": 12.48,
+   "end": 12.84
+  },
+  {
+   "word": "hundred...",
+   "start": 12.84,
+   "end": 13.24
+  },
+  {
+   "word": "failed.",
+   "start": 13.5,
+   "end": 14.18
+  },
+  {
+   "word": "He",
+   "start": 14.48,
+   "end": 14.58
+  },
+  {
+   "word": "was",
+   "start": 14.58,
+   "end": 14.68
+  },
+  {
+   "word": "going",
+   "start": 14.68,
+   "end": 14.92
+  },
+  {
+   "word": "deep",
+   "start": 14.92,
+   "end": 15.26
+  },
+  {
+   "word": "into",
+   "start": 15.26,
+   "end": 15.58
+  },
+  {
+   "word": "debt.",
+   "start": 15.58,
+   "end": 16.12
+  },
+  {
+   "word": "His",
+   "start": 16.54,
+   "end": 16.64
+  },
+  {
+   "word": "wife's",
+   "start": 16.88,
+   "end": 16.98
+  },
+  {
+   "word": "art",
+   "start": 16.98,
+   "end": 17.1
+  },
+  {
+   "word": "helped",
+   "start": 17.1,
+   "end": 17.32
+  },
+  {
+   "word": "keep",
+   "start": 17.32,
+   "end": 17.56
+  },
+  {
+   "word": "the",
+   "start": 17.56,
+   "end": 17.7
+  },
+  {
+   "word": "family",
+   "start": 17.7,
+   "end": 18.04
+  },
+  {
+   "word": "afloat.",
+   "start": 18.04,
+   "end": 18.59
+  },
+  {
+   "word": "Year",
+   "start": 19.06,
+   "end": 19.2
+  },
+  {
+   "word": "after",
+   "start": 19.2,
+   "end": 19.52
+  },
+  {
+   "word": "year,",
+   "start": 19.52,
+   "end": 19.62
+  },
+  {
+   "word": "he",
+   "start": 19.96,
+   "end": 20.06
+  },
+  {
+   "word": "kept",
+   "start": 20.06,
+   "end": 20.24
+  },
+  {
+   "word": "going.",
+   "start": 20.24,
+   "end": 20.66
+  },
+  {
+   "word": "By",
+   "start": 21.02,
+   "end": 21.06
+  },
+  {
+   "word": "his",
+   "start": 21.06,
+   "end": 21.18
+  },
+  {
+   "word": "own",
+   "start": 21.18,
+   "end": 21.3
+  },
+  {
+   "word": "count,",
+   "start": 21.3,
+   "end": 21.6
+  },
+  {
+   "word": "he",
+   "start": 21.76,
+   "end": 21.82
+  },
+  {
+   "word": "built",
+   "start": 21.82,
+   "end": 21.98
+  },
+  {
+   "word": "five",
+   "start": 21.98,
+   "end": 22.32
+  },
+  {
+   "word": "thousand,",
+   "start": 22.32,
+   "end": 23.17
+  },
+  {
+   "word": "one",
+   "start": 23.26,
+   "end": 23.34
+  },
+  {
+   "word": "hundred",
+   "start": 23.34,
+   "end": 23.62
+  },
+  {
+   "word": "and",
+   "start": 23.64,
+   "end": 23.74
+  },
+  {
+   "word": "twenty-six",
+   "start": 23.74,
+   "end": 24.28
+  },
+  {
+   "word": "vacuums",
+   "start": 24.38,
+   "end": 24.8
+  },
+  {
+   "word": "that",
+   "start": 24.8,
+   "end": 24.9
+  },
+  {
+   "word": "didn't",
+   "start": 24.9,
+   "end": 25.28
+  },
+  {
+   "word": "work.",
+   "start": 25.28,
+   "end": 26.23
+  },
+  {
+   "word": "And",
+   "start": 26.26,
+   "end": 26.26
+  },
+  {
+   "word": "number",
+   "start": 26.26,
+   "end": 26.44
+  },
+  {
+   "word": "five",
+   "start": 26.44,
+   "end": 26.88
+  },
+  {
+   "word": "thousand,",
+   "start": 26.88,
+   "end": 27.84
+  },
+  {
+   "word": "one",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "word": "hundred",
+   "start": 27.92,
+   "end": 28.22
+  },
+  {
+   "word": "and",
+   "start": 28.22,
+   "end": 28.38
+  },
+  {
+   "word": "twenty-seven...",
+   "start": 28.38,
+   "end": 29.13
+  },
+  {
+   "word": "did.",
+   "start": 29.38,
+   "end": 30.2
+  },
+  {
+   "word": "British",
+   "start": 30.2,
+   "end": 30.2
+  },
+  {
+   "word": "companies",
+   "start": 30.2,
+   "end": 30.42
+  },
+  {
+   "word": "still",
+   "start": 30.42,
+   "end": 30.96
+  },
+  {
+   "word": "wouldn't",
+   "start": 30.96,
+   "end": 31.44
+  },
+  {
+   "word": "sell",
+   "start": 31.48,
+   "end": 31.68
+  },
+  {
+   "word": "it.",
+   "start": 31.68,
+   "end": 31.88
+  },
+  {
+   "word": "So",
+   "start": 32.22,
+   "end": 32.32
+  },
+  {
+   "word": "he",
+   "start": 32.32,
+   "end": 32.42
+  },
+  {
+   "word": "launched",
+   "start": 32.42,
+   "end": 32.64
+  },
+  {
+   "word": "it",
+   "start": 32.64,
+   "end": 32.86
+  },
+  {
+   "word": "in",
+   "start": 32.86,
+   "end": 32.96
+  },
+  {
+   "word": "Japan",
+   "start": 32.96,
+   "end": 33.14
+  },
+  {
+   "word": "first,",
+   "start": 33.14,
+   "end": 33.59
+  },
+  {
+   "word": "for",
+   "start": 34.14,
+   "end": 34.14
+  },
+  {
+   "word": "around",
+   "start": 34.14,
+   "end": 34.4
+  },
+  {
+   "word": "two",
+   "start": 34.4,
+   "end": 34.74
+  },
+  {
+   "word": "thousand",
+   "start": 34.74,
+   "end": 35.1
+  },
+  {
+   "word": "dollars.",
+   "start": 35.1,
+   "end": 35.62
+  },
+  {
+   "word": "Then",
+   "start": 36.08,
+   "end": 36.22
+  },
+  {
+   "word": "in",
+   "start": 36.22,
+   "end": 36.46
+  },
+  {
+   "word": "1993,",
+   "start": 36.46,
+   "end": 37.94
+  },
+  {
+   "word": "he",
+   "start": 37.94,
+   "end": 37.96
+  },
+  {
+   "word": "sold",
+   "start": 37.96,
+   "end": 38.22
+  },
+  {
+   "word": "it",
+   "start": 38.22,
+   "end": 38.44
+  },
+  {
+   "word": "at",
+   "start": 38.44,
+   "end": 38.56
+  },
+  {
+   "word": "home.",
+   "start": 38.56,
+   "end": 38.94
+  },
+  {
+   "word": "Within",
+   "start": 39.26,
+   "end": 39.36
+  },
+  {
+   "word": "eighteen",
+   "start": 39.36,
+   "end": 39.58
+  },
+  {
+   "word": "months,",
+   "start": 39.58,
+   "end": 40.13
+  },
+  {
+   "word": "it",
+   "start": 40.48,
+   "end": 40.58
+  },
+  {
+   "word": "was",
+   "start": 40.58,
+   "end": 40.68
+  },
+  {
+   "word": "the",
+   "start": 40.68,
+   "end": 40.82
+  },
+  {
+   "word": "best-selling",
+   "start": 40.82,
+   "end": 41.4
+  },
+  {
+   "word": "vacuum",
+   "start": 41.4,
+   "end": 41.68
+  },
+  {
+   "word": "in",
+   "start": 41.68,
+   "end": 41.96
+  },
+  {
+   "word": "Britain.",
+   "start": 41.96,
+   "end": 42.36
+  },
+  {
+   "word": "That",
+   "start": 42.66,
+   "end": 42.78
+  },
+  {
+   "word": "designer",
+   "start": 42.78,
+   "end": 43.14
+  },
+  {
+   "word": "was",
+   "start": 43.14,
+   "end": 43.46
+  },
+  {
+   "word": "James",
+   "start": 43.46,
+   "end": 43.86
+  },
+  {
+   "word": "Dyson.",
+   "start": 43.86,
+   "end": 44.56
+  },
+  {
+   "word": "He",
+   "start": 45.0,
+   "end": 45.1
+  },
+  {
+   "word": "said",
+   "start": 45.1,
+   "end": 45.28
+  },
+  {
+   "word": "he",
+   "start": 45.28,
+   "end": 45.4
+  },
+  {
+   "word": "learned",
+   "start": 45.4,
+   "end": 45.56
+  },
+  {
+   "word": "from",
+   "start": 45.56,
+   "end": 45.78
+  },
+  {
+   "word": "every",
+   "start": 45.78,
+   "end": 46.14
+  },
+  {
+   "word": "single",
+   "start": 46.14,
+   "end": 46.52
+  },
+  {
+   "word": "failure.",
+   "start": 46.52,
+   "end": 47.07
+  },
+  {
+   "word": "So",
+   "start": 47.44,
+   "end": 47.52
+  },
+  {
+   "word": "next",
+   "start": 47.52,
+   "end": 47.74
+  },
+  {
+   "word": "time",
+   "start": 47.74,
+   "end": 48.14
+  },
+  {
+   "word": "you",
+   "start": 48.14,
+   "end": 48.3
+  },
+  {
+   "word": "fail...",
+   "start": 48.3,
+   "end": 48.85
+  },
+  {
+   "word": "it's",
+   "start": 49.28,
+   "end": 49.38
+  },
+  {
+   "word": "not",
+   "start": 49.38,
+   "end": 49.58
+  },
+  {
+   "word": "game",
+   "start": 49.58,
+   "end": 49.88
+  },
+  {
+   "word": "over.",
+   "start": 49.88,
+   "end": 50.44
+  },
+  {
+   "word": "It's",
+   "start": 50.7,
+   "end": 50.88
+  },
+  {
+   "word": "just",
+   "start": 50.98,
+   "end": 51.12
+  },
+  {
+   "word": "prototype",
+   "start": 51.12,
+   "end": 51.58
+  },
+  {
+   "word": "two.",
+   "start": 51.58,
+   "end": 52.13
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

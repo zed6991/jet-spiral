@@ -1,0 +1,17 @@
+Where does money actually come from? Most people think the government prints it. Others think banks just lend out the savings that other people deposit. Both are mostly wrong. Most of the money you use was created by an ordinary bank, out of nothing, the moment someone took out a loan. Here's how.
+
+Think about the money you have. A little might be cash in your wallet. But most of it is just a number in your bank account. That number is called a deposit. And deposits are almost all of the money in the economy. In the UK, the Bank of England says about ninety seven percent of money is bank deposits. Notes and coins are only about three percent.
+
+So where do deposits come from? Here's the textbook story. You put a hundred dollars in the bank. The bank keeps ten, and lends out ninety. That ninety gets deposited somewhere else, which lends out eighty one, and so on. It's called the money multiplier. But in 2014, the Bank of England said that's not how it really works.
+
+The real version is simpler, and stranger. Say you borrow two hundred thousand dollars to buy a house. The bank doesn't open a vault and hand you other people's savings. It types two hundred thousand into your account. At the same moment, it writes down that you owe it two hundred thousand. Two new entries. Your loan, which the bank owns. And your deposit, which is brand new money. Nobody else's balance went down. The money just appeared.
+
+You pay the seller, and that deposit moves to their bank. From there, it keeps circulating, as real money, for years.
+
+It also works in reverse. When you repay a loan, that money disappears. Pay off the whole mortgage, and the two hundred thousand that was created is gone.
+
+So can banks create unlimited money? No. Three things hold them back. First, a bank needs borrowers who will pay it back, because bad loans eat its profits. Second, the rules make banks hold capital, their own money, to absorb losses. And third, the central bank sets interest rates. When rates rise, loans cost more, people borrow less, and less money gets created. And the cash banks must keep in reserve? In the US, that requirement has been zero since March 2020. Central banks do create money too. It's called reserves, and banks mostly use it to pay each other. But the money you actually spend? That almost always starts as somebody's loan.
+
+Here's why it matters to you. When banks lend a lot, new money floods in, and it can push up house prices and inflation. When they stop lending, and people pay down debt, the money supply shrinks, and the economy slows. That's why central banks watch bank lending so closely. It's one of the biggest forces in the economy, and most people have never heard of it.
+
+So next time you check your balance, remember. That number didn't come out of a vault. Somewhere, someone took out a loan, and a bank typed it into existence.

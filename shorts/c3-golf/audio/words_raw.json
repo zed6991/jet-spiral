@@ -1,0 +1,476 @@
+{
+ "text": " Why does a golf ball have dimples? Early golf balls were smooth... until players noticed that old, scuffed balls flew further. Here's why. A smooth ball drags a huge wake of low-pressure air behind it, and that wake pulls the ball back. The dimples stir up a thin layer of turbulent air that clings to the ball for longer... so the air lets go later, the wake shrinks, and so does the drag. The result? A dimpled ball flies about twice as far. Most golf balls have between three hundred and five hundred dimples.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.04,
+   "end": 0.28
+  },
+  {
+   "word": "does",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "a",
+   "start": 0.4,
+   "end": 0.52
+  },
+  {
+   "word": "golf",
+   "start": 0.52,
+   "end": 0.66
+  },
+  {
+   "word": "ball",
+   "start": 0.66,
+   "end": 0.98
+  },
+  {
+   "word": "have",
+   "start": 0.98,
+   "end": 1.18
+  },
+  {
+   "word": "dimples?",
+   "start": 1.18,
+   "end": 1.68
+  },
+  {
+   "word": "Early",
+   "start": 2.02,
+   "end": 2.14
+  },
+  {
+   "word": "golf",
+   "start": 2.14,
+   "end": 2.28
+  },
+  {
+   "word": "balls",
+   "start": 2.28,
+   "end": 2.56
+  },
+  {
+   "word": "were",
+   "start": 2.56,
+   "end": 2.8
+  },
+  {
+   "word": "smooth...",
+   "start": 2.8,
+   "end": 3.24
+  },
+  {
+   "word": "until",
+   "start": 3.6,
+   "end": 3.7
+  },
+  {
+   "word": "players",
+   "start": 3.7,
+   "end": 4.2
+  },
+  {
+   "word": "noticed",
+   "start": 4.2,
+   "end": 4.6
+  },
+  {
+   "word": "that",
+   "start": 4.6,
+   "end": 4.74
+  },
+  {
+   "word": "old,",
+   "start": 4.74,
+   "end": 4.96
+  },
+  {
+   "word": "scuffed",
+   "start": 4.96,
+   "end": 5.38
+  },
+  {
+   "word": "balls",
+   "start": 5.38,
+   "end": 5.64
+  },
+  {
+   "word": "flew",
+   "start": 5.64,
+   "end": 5.94
+  },
+  {
+   "word": "further.",
+   "start": 5.94,
+   "end": 6.38
+  },
+  {
+   "word": "Here's",
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "word": "why.",
+   "start": 6.86,
+   "end": 7.08
+  },
+  {
+   "word": "A",
+   "start": 7.56,
+   "end": 7.66
+  },
+  {
+   "word": "smooth",
+   "start": 7.66,
+   "end": 7.88
+  },
+  {
+   "word": "ball",
+   "start": 7.88,
+   "end": 8.1
+  },
+  {
+   "word": "drags",
+   "start": 8.1,
+   "end": 8.42
+  },
+  {
+   "word": "a",
+   "start": 8.42,
+   "end": 8.56
+  },
+  {
+   "word": "huge",
+   "start": 8.56,
+   "end": 8.74
+  },
+  {
+   "word": "wake",
+   "start": 8.74,
+   "end": 9.04
+  },
+  {
+   "word": "of",
+   "start": 9.04,
+   "end": 9.22
+  },
+  {
+   "word": "low-pressure",
+   "start": 9.34,
+   "end": 9.64
+  },
+  {
+   "word": "air",
+   "start": 9.64,
+   "end": 9.94
+  },
+  {
+   "word": "behind",
+   "start": 9.94,
+   "end": 10.26
+  },
+  {
+   "word": "it,",
+   "start": 10.26,
+   "end": 10.36
+  },
+  {
+   "word": "and",
+   "start": 10.68,
+   "end": 10.78
+  },
+  {
+   "word": "that",
+   "start": 10.78,
+   "end": 10.98
+  },
+  {
+   "word": "wake",
+   "start": 10.98,
+   "end": 11.18
+  },
+  {
+   "word": "pulls",
+   "start": 11.18,
+   "end": 11.46
+  },
+  {
+   "word": "the",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "ball",
+   "start": 11.64,
+   "end": 11.76
+  },
+  {
+   "word": "back.",
+   "start": 11.76,
+   "end": 12.0
+  },
+  {
+   "word": "The",
+   "start": 12.62,
+   "end": 12.72
+  },
+  {
+   "word": "dimples",
+   "start": 12.78,
+   "end": 13.04
+  },
+  {
+   "word": "stir",
+   "start": 13.04,
+   "end": 13.36
+  },
+  {
+   "word": "up",
+   "start": 13.36,
+   "end": 13.5
+  },
+  {
+   "word": "a",
+   "start": 13.5,
+   "end": 13.58
+  },
+  {
+   "word": "thin",
+   "start": 13.58,
+   "end": 13.74
+  },
+  {
+   "word": "layer",
+   "start": 13.78,
+   "end": 14.08
+  },
+  {
+   "word": "of",
+   "start": 14.08,
+   "end": 14.22
+  },
+  {
+   "word": "turbulent",
+   "start": 14.22,
+   "end": 14.42
+  },
+  {
+   "word": "air",
+   "start": 14.42,
+   "end": 14.82
+  },
+  {
+   "word": "that",
+   "start": 14.82,
+   "end": 15.04
+  },
+  {
+   "word": "clings",
+   "start": 15.04,
+   "end": 15.32
+  },
+  {
+   "word": "to",
+   "start": 15.32,
+   "end": 15.48
+  },
+  {
+   "word": "the",
+   "start": 15.48,
+   "end": 15.56
+  },
+  {
+   "word": "ball",
+   "start": 15.56,
+   "end": 15.7
+  },
+  {
+   "word": "for",
+   "start": 15.76,
+   "end": 15.86
+  },
+  {
+   "word": "longer...",
+   "start": 15.86,
+   "end": 16.18
+  },
+  {
+   "word": "so",
+   "start": 16.68,
+   "end": 16.78
+  },
+  {
+   "word": "the",
+   "start": 16.78,
+   "end": 16.88
+  },
+  {
+   "word": "air",
+   "start": 16.88,
+   "end": 17.02
+  },
+  {
+   "word": "lets",
+   "start": 17.02,
+   "end": 17.2
+  },
+  {
+   "word": "go",
+   "start": 17.32,
+   "end": 17.42
+  },
+  {
+   "word": "later,",
+   "start": 17.42,
+   "end": 17.77
+  },
+  {
+   "word": "the",
+   "start": 18.16,
+   "end": 18.26
+  },
+  {
+   "word": "wake",
+   "start": 18.26,
+   "end": 18.38
+  },
+  {
+   "word": "shrinks,",
+   "start": 18.38,
+   "end": 18.68
+  },
+  {
+   "word": "and",
+   "start": 19.1,
+   "end": 19.26
+  },
+  {
+   "word": "so",
+   "start": 19.26,
+   "end": 19.4
+  },
+  {
+   "word": "does",
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "word": "the",
+   "start": 19.52,
+   "end": 19.64
+  },
+  {
+   "word": "drag.",
+   "start": 19.64,
+   "end": 19.9
+  },
+  {
+   "word": "The",
+   "start": 20.3,
+   "end": 20.3
+  },
+  {
+   "word": "result?",
+   "start": 20.3,
+   "end": 20.58
+  },
+  {
+   "word": "A",
+   "start": 20.92,
+   "end": 20.94
+  },
+  {
+   "word": "dimpled",
+   "start": 20.94,
+   "end": 21.2
+  },
+  {
+   "word": "ball",
+   "start": 21.2,
+   "end": 21.38
+  },
+  {
+   "word": "flies",
+   "start": 21.38,
+   "end": 21.74
+  },
+  {
+   "word": "about",
+   "start": 21.74,
+   "end": 22.0
+  },
+  {
+   "word": "twice",
+   "start": 22.0,
+   "end": 22.26
+  },
+  {
+   "word": "as",
+   "start": 22.26,
+   "end": 22.48
+  },
+  {
+   "word": "far.",
+   "start": 22.48,
+   "end": 23.13
+  },
+  {
+   "word": "Most",
+   "start": 23.18,
+   "end": 23.3
+  },
+  {
+   "word": "golf",
+   "start": 23.3,
+   "end": 23.42
+  },
+  {
+   "word": "balls",
+   "start": 23.42,
+   "end": 23.68
+  },
+  {
+   "word": "have",
+   "start": 23.68,
+   "end": 23.9
+  },
+  {
+   "word": "between",
+   "start": 23.9,
+   "end": 24.1
+  },
+  {
+   "word": "three",
+   "start": 24.34,
+   "end": 24.44
+  },
+  {
+   "word": "hundred",
+   "start": 24.44,
+   "end": 24.68
+  },
+  {
+   "word": "and",
+   "start": 24.68,
+   "end": 24.88
+  },
+  {
+   "word": "five",
+   "start": 24.88,
+   "end": 25.3
+  },
+  {
+   "word": "hundred",
+   "start": 25.3,
+   "end": 25.6
+  },
+  {
+   "word": "dimples.",
+   "start": 25.6,
+   "end": 25.7
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

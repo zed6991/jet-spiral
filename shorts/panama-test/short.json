@@ -1,0 +1,797 @@
+{
+ "title": "How a Ship Climbs a Mountain",
+ "voice": "Charon",
+ "tempo": 1.0,
+ "direction": "Narrate this like a calm, confident science documentary: warm, low and clear, measured pace with natural pauses, curious and a little awed. Not rushed.",
+ "music": {
+  "file": "audio/music/pro1.mp3",
+  "drop": "Here's how",
+  "db": -17
+ },
+ "style": "blueprint",
+ "width": 1920,
+ "scenes": [
+  {
+   "type": "title",
+   "at": "In",
+   "kicker": "PROJECT 01  ·  ISTHMUS OF PANAMA",
+   "heading": "THE PANAMA CANAL",
+   "sub": "HOW A SHIP CLIMBS A MOUNTAIN",
+   "stamp": {
+    "text": "OPENED 1914",
+    "at": "fourteen"
+   }
+  },
+  {
+   "type": "bars",
+   "at": "voyage",
+   "title": "NEW YORK TO SAN FRANCISCO, BY SEA",
+   "unit": "MI",
+   "bars": [
+    {
+     "label": "AROUND CAPE HORN",
+     "value": 13000,
+     "at": "voyage+0.3"
+    },
+    {
+     "label": "THROUGH PANAMA",
+     "value": 5000,
+     "at": "Francisco"
+    }
+   ],
+   "note": {
+    "text": "≈ 8,000 MI SAVED",
+    "at": "Panama"
+   }
+  },
+  {
+   "type": "diagram",
+   "at": "problem",
+   "title": "SECTION A–A  ·  ACROSS THE ISTHMUS",
+   "shapes": [
+    {
+     "shape": "water",
+     "x": 100,
+     "w": 460,
+     "bottom": 760,
+     "levels": [
+      110
+     ],
+     "at": "problem"
+    },
+    {
+     "shape": "water",
+     "x": 1360,
+     "w": 460,
+     "bottom": 760,
+     "levels": [
+      110
+     ],
+     "at": "problem"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       100,
+       760
+      ],
+      [
+       560,
+       760
+      ],
+      [
+       680,
+       470
+      ],
+      [
+       740,
+       470
+      ],
+      [
+       760,
+       530
+      ],
+      [
+       1160,
+       530
+      ],
+      [
+       1180,
+       470
+      ],
+      [
+       1240,
+       470
+      ],
+      [
+       1360,
+       760
+      ],
+      [
+       1820,
+       760
+      ]
+     ],
+     "at": "problem",
+     "dur": 1.4
+    },
+    {
+     "shape": "water",
+     "x": 760,
+     "w": 400,
+     "bottom": 530,
+     "levels": [
+      120
+     ],
+     "at": "middle"
+    },
+    {
+     "shape": "text",
+     "text": "ATLANTIC",
+     "x": 330,
+     "y": 840,
+     "size": 50,
+     "align": "center",
+     "at": "problem+0.4"
+    },
+    {
+     "shape": "text",
+     "text": "PACIFIC",
+     "x": 1590,
+     "y": 840,
+     "size": 50,
+     "align": "center",
+     "at": "problem+0.6"
+    },
+    {
+     "shape": "text",
+     "text": "GATUN LAKE",
+     "x": 960,
+     "y": 385,
+     "size": 50,
+     "align": "center",
+     "at": "Panama#2"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       100,
+       650
+      ],
+      [
+       1820,
+       650
+      ]
+     ],
+     "style": "dash",
+     "at": "sea",
+     "dur": 1.0
+    },
+    {
+     "shape": "text",
+     "text": "SEA LEVEL",
+     "x": 1810,
+     "y": 630,
+     "size": 34,
+     "align": "right",
+     "color": "thin",
+     "at": "sea"
+    },
+    {
+     "shape": "dim",
+     "a": [
+      620,
+      650
+     ],
+     "b": [
+      620,
+      410
+     ],
+     "text": "26 M",
+     "at": "twenty-six"
+    },
+    {
+     "shape": "text",
+     "text": "ships can't climb hills...",
+     "x": 960,
+     "y": 260,
+     "size": 76,
+     "font": "note",
+     "color": "accent",
+     "align": "center",
+     "at": "climb"
+    }
+   ]
+  },
+  {
+   "type": "diagram",
+   "at": "Here's",
+   "title": "HOW A LOCK WORKS",
+   "shapes": [
+    {
+     "shape": "water",
+     "id": "low",
+     "x": 80,
+     "w": 480,
+     "bottom": 820,
+     "levels": [
+      180
+     ],
+     "at": "Here's"
+    },
+    {
+     "shape": "water",
+     "id": "ch",
+     "x": 560,
+     "w": 800,
+     "bottom": 820,
+     "levels": [
+      180,
+      420
+     ],
+     "rise": [
+      "pours",
+      "with"
+     ],
+     "at": "Here's"
+    },
+    {
+     "shape": "water",
+     "id": "up",
+     "x": 1360,
+     "w": 480,
+     "bottom": 580,
+     "levels": [
+      180
+     ],
+     "at": "Here's"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1360,
+       820
+      ],
+      [
+       1360,
+       580
+      ],
+      [
+       1840,
+       580
+      ]
+     ],
+     "at": "Here's",
+     "dur": 1.2
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       560,
+       820
+      ],
+      [
+       560,
+       330
+      ]
+     ],
+     "style": "thin",
+     "at": "Here's"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       1360,
+       580
+      ],
+      [
+       1360,
+       330
+      ]
+     ],
+     "style": "thin",
+     "at": "Here's"
+    },
+    {
+     "shape": "arrow",
+     "pts": [
+      [
+       1760,
+       560
+      ],
+      [
+       1760,
+       900
+      ],
+      [
+       960,
+       900
+      ],
+      [
+       960,
+       835
+      ]
+     ],
+     "style": "flow",
+     "at": "Valves",
+     "until": "with"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       1740,
+       580
+      ],
+      [
+       1740,
+       880
+      ],
+      [
+       980,
+       880
+      ],
+      [
+       980,
+       820
+      ]
+     ],
+     "style": "thin",
+     "at": "Valves"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       1780,
+       580
+      ],
+      [
+       1780,
+       920
+      ],
+      [
+       940,
+       920
+      ],
+      [
+       940,
+       820
+      ]
+     ],
+     "style": "thin",
+     "at": "Valves"
+    },
+    {
+     "shape": "ship",
+     "x": 300,
+     "keys": [
+      [
+       "sails",
+       300
+      ],
+      [
+       "chamber+0.3",
+       960
+      ],
+      [
+       "sails#2",
+       960
+      ],
+      [
+       "higher",
+       1620
+      ]
+     ],
+     "ride": [
+      "low",
+      "ch",
+      "up"
+     ],
+     "scale": 0.72,
+     "at": "Here's"
+    },
+    {
+     "shape": "gate",
+     "x": 560,
+     "top": 330,
+     "bottom": 820,
+     "at": "Here's",
+     "close": "close"
+    },
+    {
+     "shape": "gate",
+     "x": 1360,
+     "top": 330,
+     "bottom": 580,
+     "at": "Here's",
+     "open": "open#2"
+    },
+    {
+     "shape": "text",
+     "text": "LOWER LEVEL",
+     "x": 320,
+     "y": 880,
+     "size": 40,
+     "align": "center",
+     "color": "thin",
+     "at": "Here's+0.5"
+    },
+    {
+     "shape": "text",
+     "text": "LOCK CHAMBER",
+     "x": 960,
+     "y": 300,
+     "size": 46,
+     "align": "center",
+     "at": "chamber"
+    },
+    {
+     "shape": "text",
+     "text": "UPPER LEVEL",
+     "x": 1600,
+     "y": 300,
+     "size": 40,
+     "align": "center",
+     "color": "thin",
+     "at": "lake"
+    },
+    {
+     "shape": "text",
+     "text": "culvert: gravity-fed",
+     "x": 1540,
+     "y": 730,
+     "size": 50,
+     "font": "note",
+     "color": "accent",
+     "align": "center",
+     "at": "gravity"
+    },
+    {
+     "shape": "stamp",
+     "text": "NO PUMPS",
+     "x": 1560,
+     "y": 220,
+     "size": 60,
+     "at": "pumps"
+    },
+    {
+     "shape": "dim",
+     "a": [
+      470,
+      640
+     ],
+     "b": [
+      470,
+      400
+     ],
+     "text": "+8.7 M",
+     "at": "open#2"
+    }
+   ]
+  },
+  {
+   "type": "diagram",
+   "at": "Three",
+   "title": "THE WHOLE CROSSING  ·  SIX STEPS",
+   "shapes": [
+    {
+     "shape": "fill",
+     "pts": [
+      [
+       80,
+       760
+      ],
+      [
+       280,
+       760
+      ],
+      [
+       280,
+       680
+      ],
+      [
+       410,
+       680
+      ],
+      [
+       410,
+       600
+      ],
+      [
+       540,
+       600
+      ],
+      [
+       540,
+       520
+      ],
+      [
+       1250,
+       520
+      ],
+      [
+       1250,
+       600
+      ],
+      [
+       1380,
+       600
+      ],
+      [
+       1380,
+       680
+      ],
+      [
+       1510,
+       680
+      ],
+      [
+       1510,
+       760
+      ],
+      [
+       1840,
+       760
+      ],
+      [
+       1840,
+       860
+      ],
+      [
+       80,
+       860
+      ]
+     ],
+     "at": "Three"
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       80,
+       760
+      ],
+      [
+       280,
+       760
+      ],
+      [
+       280,
+       680
+      ],
+      [
+       410,
+       680
+      ],
+      [
+       410,
+       600
+      ],
+      [
+       540,
+       600
+      ],
+      [
+       540,
+       520
+      ],
+      [
+       1250,
+       520
+      ],
+      [
+       1250,
+       600
+      ],
+      [
+       1380,
+       600
+      ],
+      [
+       1380,
+       680
+      ],
+      [
+       1510,
+       680
+      ],
+      [
+       1510,
+       760
+      ],
+      [
+       1840,
+       760
+      ]
+     ],
+     "style": "accent",
+     "at": "Three",
+     "dur": 1.2
+    },
+    {
+     "shape": "line",
+     "pts": [
+      [
+       80,
+       860
+      ],
+      [
+       1840,
+       860
+      ]
+     ],
+     "style": "thin",
+     "at": "Three"
+    },
+    {
+     "shape": "ship",
+     "path": [
+      [
+       170,
+       782
+      ],
+      [
+       345,
+       782
+      ],
+      [
+       345,
+       702
+      ],
+      [
+       475,
+       702
+      ],
+      [
+       475,
+       622
+      ],
+      [
+       605,
+       622
+      ],
+      [
+       605,
+       542
+      ],
+      [
+       1315,
+       542
+      ],
+      [
+       1315,
+       622
+      ],
+      [
+       1445,
+       622
+      ],
+      [
+       1445,
+       702
+      ],
+      [
+       1575,
+       702
+      ],
+      [
+       1575,
+       782
+      ],
+      [
+       1750,
+       782
+      ]
+     ],
+     "travel": [
+      "Three",
+      "to the other"
+     ],
+     "scale": 0.3,
+     "at": "Three"
+    },
+    {
+     "shape": "text",
+     "text": "GATUN LOCKS",
+     "x": 410,
+     "y": 470,
+     "size": 44,
+     "align": "center",
+     "at": "steps"
+    },
+    {
+     "shape": "text",
+     "text": "GATUN LAKE  ·  +26 M",
+     "x": 895,
+     "y": 470,
+     "size": 48,
+     "align": "center",
+     "at": "Gatun"
+    },
+    {
+     "shape": "text",
+     "text": "PEDRO MIGUEL + MIRAFLORES",
+     "x": 1400,
+     "y": 470,
+     "size": 40,
+     "align": "center",
+     "at": "down"
+    },
+    {
+     "shape": "text",
+     "text": "ATLANTIC",
+     "x": 180,
+     "y": 930,
+     "size": 44,
+     "align": "center",
+     "color": "thin",
+     "at": "Three"
+    },
+    {
+     "shape": "text",
+     "text": "PACIFIC",
+     "x": 1740,
+     "y": 930,
+     "size": 44,
+     "align": "center",
+     "color": "thin",
+     "at": "ocean"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "at": "Each",
+   "title": "WATER USED",
+   "value": 200000000,
+   "suffix": " L",
+   "count": [
+    "two",
+    "million+0.3"
+   ],
+   "label": "FRESH WATER, EVERY SINGLE CROSSING",
+   "note": {
+    "text": "≈ 80 Olympic swimming pools",
+    "at": "liters"
+   }
+  },
+  {
+   "type": "timeline",
+   "at": "And in",
+   "title": "A CENTURY OF CROSSINGS",
+   "from": 1900,
+   "to": 2030,
+   "marks": [
+    {
+     "year": 1914,
+     "label": "CANAL OPENS",
+     "at": "And in"
+    },
+    {
+     "year": 2010,
+     "label": "1,000,000TH SHIP",
+     "at": "millionth"
+    },
+    {
+     "year": 2026,
+     "label": "STILL RUNNING",
+     "at": "still"
+    }
+   ],
+   "note": {
+    "text": "lifted by nothing but water",
+    "at": "nothing"
+   }
+  }
+ ]
+}

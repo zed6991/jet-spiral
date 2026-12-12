@@ -1,0 +1,393 @@
+{
+ "duration": 33.1,
+ "endHit": 31.3,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05
+  },
+  {
+   "kind": "pour",
+   "t": 0.2,
+   "gain": -6
+  },
+  {
+   "kind": "ice",
+   "t": 4.386
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.67,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 6.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.37
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.79
+  },
+  {
+   "kind": "pop",
+   "t": 10.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.63
+  },
+  {
+   "kind": "suck",
+   "t": 12.99
+  },
+  {
+   "kind": "stamp",
+   "t": 13.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.07
+  },
+  {
+   "kind": "pour",
+   "t": 14.51,
+   "gain": -8
+  },
+  {
+   "kind": "blip",
+   "t": 16.55
+  },
+  {
+   "kind": "blip",
+   "t": 16.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.21
+  },
+  {
+   "kind": "stamp",
+   "t": 19.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.37
+  },
+  {
+   "kind": "shimmer",
+   "t": 20.35
+  },
+  {
+   "kind": "blip",
+   "t": 22.55
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.95
+  },
+  {
+   "kind": "ding",
+   "t": 25.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.31
+  },
+  {
+   "kind": "twist",
+   "t": 26.66
+  },
+  {
+   "kind": "stamp",
+   "t": 28.254
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.26
+  },
+  {
+   "kind": "ding",
+   "t": 29.117
+  },
+  {
+   "kind": "stamp",
+   "t": 28.817
+  },
+  {
+   "kind": "ice",
+   "t": 30.162
+  },
+  {
+   "kind": "stamp",
+   "t": 29.912
+  },
+  {
+   "kind": "endhit",
+   "t": 31.3
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.57,
+  "finaleAt": 31.3
+ },
+ "captions": [
+  {
+   "s": 0.47,
+   "e": 0.97,
+   "text": "How can the"
+  },
+  {
+   "s": 0.97,
+   "e": 1.87,
+   "text": "same flask"
+  },
+  {
+   "s": 1.87,
+   "e": 2.61,
+   "text": "keep coffee"
+  },
+  {
+   "s": 2.61,
+   "e": 4.136,
+   "text": "hot all day,"
+  },
+  {
+   "s": 4.136,
+   "e": 4.93,
+   "text": "and ice cold"
+  },
+  {
+   "s": 4.93,
+   "e": 5.67,
+   "text": "too?"
+  },
+  {
+   "s": 5.67,
+   "e": 6.25,
+   "text": "The trick is"
+  },
+  {
+   "s": 6.25,
+   "e": 6.99,
+   "text": "hiding in the"
+  },
+  {
+   "s": 6.99,
+   "e": 7.93,
+   "text": "walls."
+  },
+  {
+   "s": 7.93,
+   "e": 8.55,
+   "text": "A thermos is"
+  },
+  {
+   "s": 8.55,
+   "e": 9.15,
+   "text": "really two"
+  },
+  {
+   "s": 9.15,
+   "e": 10.124,
+   "text": "bottles, one"
+  },
+  {
+   "s": 10.124,
+   "e": 10.65,
+   "text": "inside the"
+  },
+  {
+   "s": 10.65,
+   "e": 11.28,
+   "text": "other."
+  },
+  {
+   "s": 11.37,
+   "e": 11.97,
+   "text": "Between them,"
+  },
+  {
+   "s": 11.97,
+   "e": 12.69,
+   "text": "almost all the"
+  },
+  {
+   "s": 12.69,
+   "e": 13.29,
+   "text": "air has been"
+  },
+  {
+   "s": 13.29,
+   "e": 14.51,
+   "text": "sucked out."
+  },
+  {
+   "s": 14.51,
+   "e": 15.21,
+   "text": "Heat loves to"
+  },
+  {
+   "s": 15.21,
+   "e": 15.73,
+   "text": "travel through"
+  },
+  {
+   "s": 15.73,
+   "e": 16.55,
+   "text": "stuff, like"
+  },
+  {
+   "s": 16.55,
+   "e": 17.62,
+   "text": "air or metal."
+  },
+  {
+   "s": 17.67,
+   "e": 18.13,
+   "text": "But in a"
+  },
+  {
+   "s": 18.13,
+   "e": 18.97,
+   "text": "vacuum,"
+  },
+  {
+   "s": 18.97,
+   "e": 19.49,
+   "text": "there's nothing to"
+  },
+  {
+   "s": 19.49,
+   "e": 20.25,
+   "text": "carry it."
+  },
+  {
+   "s": 20.25,
+   "e": 21.03,
+   "text": "The inner walls are"
+  },
+  {
+   "s": 21.03,
+   "e": 21.99,
+   "text": "shiny too,"
+  },
+  {
+   "s": 21.99,
+   "e": 22.55,
+   "text": "so heat rays"
+  },
+  {
+   "s": 22.55,
+   "e": 23.05,
+   "text": "bounce back"
+  },
+  {
+   "s": 23.05,
+   "e": 23.599999999999998,
+   "text": "in."
+  },
+  {
+   "s": 23.61,
+   "e": 24.09,
+   "text": "And the only"
+  },
+  {
+   "s": 24.09,
+   "e": 24.73,
+   "text": "bridge between"
+  },
+  {
+   "s": 24.73,
+   "e": 25.49,
+   "text": "the bottles is"
+  },
+  {
+   "s": 25.49,
+   "e": 26.559,
+   "text": "a thin neck."
+  },
+  {
+   "s": 26.559,
+   "e": 27.67,
+   "text": "So heat can't"
+  },
+  {
+   "s": 27.67,
+   "e": 28.254,
+   "text": "get in,"
+  },
+  {
+   "s": 28.254,
+   "e": 29.067,
+   "text": "or out."
+  },
+  {
+   "s": 29.067,
+   "e": 30.162,
+   "text": "Hot stays hot."
+  },
+  {
+   "s": 30.162,
+   "e": 30.69,
+   "text": "Cold stays"
+  },
+  {
+   "s": 30.69,
+   "e": 31.75,
+   "text": "cold."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   5.57,
+   5.970000000000001
+  ],
+  [
+   7.83,
+   8.23
+  ],
+  [
+   11.27,
+   11.67
+  ],
+  [
+   14.41,
+   14.81
+  ],
+  [
+   17.57,
+   17.97
+  ],
+  [
+   20.15,
+   20.549999999999997
+  ],
+  [
+   23.509999999999998,
+   23.909999999999997
+  ],
+  [
+   26.459999999999997,
+   26.859999999999996
+  ],
+  [
+   29.017,
+   29.416999999999998
+  ],
+  [
+   30.112,
+   30.511999999999997
+  ]
+ ]
+}

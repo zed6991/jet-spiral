@@ -1,0 +1,370 @@
+{
+ "duration": 27.3,
+ "endHit": 25.5,
+ "drop": 7.07,
+ "events": [
+  {
+   "kind": "pin",
+   "t": 0.05,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1.13,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 2.65,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 4.25,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 5.41,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 6.11,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.53,
+   "gain": -14
+  },
+  {
+   "kind": "rip",
+   "t": 7.37,
+   "gain": -9
+  },
+  {
+   "kind": "slap",
+   "t": 7.62,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 8.65,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.05,
+   "gain": -10
+  },
+  {
+   "kind": "type",
+   "t": 10.05,
+   "dur": 0.9000000000000004,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.97,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.05,
+   "gain": -12
+  },
+  {
+   "kind": "buzz",
+   "t": 13.05,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 13.25,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.95,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 14.63,
+   "gain": -11
+  },
+  {
+   "kind": "riser",
+   "t": 15.13,
+   "dur": 0.5,
+   "gain": -14
+  },
+  {
+   "kind": "whooshDown",
+   "t": 15.33,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 16.33,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.13,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 17.55,
+   "gain": -12
+  },
+  {
+   "kind": "buzz",
+   "t": 18.89,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.19,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.25,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 20.05,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.495,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 21.57,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.95,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 23.23,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 24.65,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.03,
+   "gain": -14
+  },
+  {
+   "kind": "endhit",
+   "t": 25.5
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.53,
+  "finaleAt": 25.5
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.73,
+   "text": "Your onion makes"
+  },
+  {
+   "s": 0.73,
+   "e": 1.47,
+   "text": "you cry on"
+  },
+  {
+   "s": 1.47,
+   "e": 2.3000000000000003,
+   "text": "purpose."
+  },
+  {
+   "s": 2.471,
+   "e": 3.35,
+   "text": "It's a trap."
+  },
+  {
+   "s": 3.63,
+   "e": 4.55,
+   "text": "Inside each tiny"
+  },
+  {
+   "s": 4.55,
+   "e": 5.79,
+   "text": "cell, two chemicals"
+  },
+  {
+   "s": 5.79,
+   "e": 6.98,
+   "text": "are kept apart."
+  },
+  {
+   "s": 7.07,
+   "e": 7.51,
+   "text": "When your knife"
+  },
+  {
+   "s": 7.51,
+   "e": 8.65,
+   "text": "breaks the cells,"
+  },
+  {
+   "s": 8.65,
+   "e": 9.54,
+   "text": "they mix..."
+  },
+  {
+   "s": 9.57,
+   "e": 10.17,
+   "text": "and make a"
+  },
+  {
+   "s": 10.17,
+   "e": 10.84,
+   "text": "gas."
+  },
+  {
+   "s": 11.05,
+   "e": 11.69,
+   "text": "The gas floats"
+  },
+  {
+   "s": 11.69,
+   "e": 12.41,
+   "text": "up into your"
+  },
+  {
+   "s": 12.41,
+   "e": 13.57,
+   "text": "eyes and stings"
+  },
+  {
+   "s": 13.57,
+   "e": 14.219999999999999,
+   "text": "them."
+  },
+  {
+   "s": 14.23,
+   "e": 15.03,
+   "text": "Your eyes panic"
+  },
+  {
+   "s": 15.03,
+   "e": 15.79,
+   "text": "and flood with"
+  },
+  {
+   "s": 15.79,
+   "e": 16.51,
+   "text": "tears to wash"
+  },
+  {
+   "s": 16.51,
+   "e": 17.35,
+   "text": "it away."
+  },
+  {
+   "s": 17.35,
+   "e": 17.81,
+   "text": "It's how onions"
+  },
+  {
+   "s": 17.81,
+   "e": 18.89,
+   "text": "stop animals from"
+  },
+  {
+   "s": 18.89,
+   "e": 19.86,
+   "text": "eating them."
+  },
+  {
+   "s": 20.05,
+   "e": 20.495,
+   "text": "Tip:"
+  },
+  {
+   "s": 20.495,
+   "e": 21.47,
+   "text": "chill it first,"
+  },
+  {
+   "s": 21.47,
+   "e": 22.05,
+   "text": "and less gas"
+  },
+  {
+   "s": 22.05,
+   "e": 23.02,
+   "text": "escapes."
+  },
+  {
+   "s": 23.13,
+   "e": 23.69,
+   "text": "Because your onion"
+  },
+  {
+   "s": 23.69,
+   "e": 24.65,
+   "text": "makes you cry"
+  },
+  {
+   "s": 24.65,
+   "e": 25.95,
+   "text": "on purpose."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.42
+  ],
+  [
+   3.53,
+   3.9499999999999997
+  ],
+  [
+   6.970000000000001,
+   7.390000000000001
+  ],
+  [
+   10.950000000000001,
+   11.370000000000001
+  ],
+  [
+   14.13,
+   14.55
+  ],
+  [
+   17.25,
+   17.67
+  ],
+  [
+   19.95,
+   20.37
+  ],
+  [
+   23.029999999999998,
+   23.45
+  ]
+ ]
+}

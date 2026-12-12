@@ -1,0 +1,527 @@
+{
+ "duration": 39.66,
+ "endHit": 37.86,
+ "drop": 22.71,
+ "events": [
+  {
+   "kind": "farm",
+   "t": 0,
+   "gain": -16
+  },
+  {
+   "kind": "hicS",
+   "t": 0.67,
+   "gain": -8
+  },
+  {
+   "kind": "hicS",
+   "t": 1.43,
+   "gain": -8
+  },
+  {
+   "kind": "hicS",
+   "t": 3.07,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 1.23,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 2.97,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.383
+  },
+  {
+   "kind": "hicS",
+   "t": 3.633,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 4.483,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 5.333,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 6.183,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 7.033,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 7.883,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 8.733,
+   "gain": -10
+  },
+  {
+   "kind": "hicS",
+   "t": 9.583,
+   "gain": -10
+  },
+  {
+   "kind": "flip",
+   "t": 4.83,
+   "gain": -12,
+   "dur": 2
+  },
+  {
+   "kind": "poof",
+   "t": 5.963,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 6.89,
+   "gain": -12
+  },
+  {
+   "kind": "riser",
+   "t": 8.056,
+   "gain": -14,
+   "dur": 1.2
+  },
+  {
+   "kind": "ding",
+   "t": 9.11,
+   "gain": -8
+  },
+  {
+   "kind": "whooshDown",
+   "t": 10.35
+  },
+  {
+   "kind": "stamp",
+   "t": 10.6,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 13.77
+  },
+  {
+   "kind": "twang",
+   "t": 15.27,
+   "gain": -8
+  },
+  {
+   "kind": "gulpS",
+   "t": 16.63,
+   "gain": -6
+  },
+  {
+   "kind": "pin",
+   "t": 17.85
+  },
+  {
+   "kind": "slamS",
+   "t": 18.37,
+   "gain": -6
+  },
+  {
+   "kind": "hicS",
+   "t": 20.05,
+   "gain": -4
+  },
+  {
+   "kind": "boom",
+   "t": 20.07,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.32
+  },
+  {
+   "kind": "stamp",
+   "t": 20.57,
+   "gain": -14
+  },
+  {
+   "kind": "bubbles",
+   "t": 22.71,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 23.59
+  },
+  {
+   "kind": "pin",
+   "t": 26.89
+  },
+  {
+   "kind": "gulpS",
+   "t": 27.57,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 29.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.06
+  },
+  {
+   "kind": "echoS",
+   "t": 31.93,
+   "gain": -8
+  },
+  {
+   "kind": "riser",
+   "t": 32.95,
+   "gain": -14,
+   "dur": 1
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.822
+  },
+  {
+   "kind": "hicS",
+   "t": 35.172,
+   "gain": -9
+  },
+  {
+   "kind": "hicS",
+   "t": 36.09,
+   "gain": -9
+  },
+  {
+   "kind": "hicS",
+   "t": 36.79,
+   "gain": -9
+  },
+  {
+   "kind": "hicS",
+   "t": 37.49,
+   "gain": -9
+  },
+  {
+   "kind": "hicS",
+   "t": 38.59,
+   "gain": -9
+  },
+  {
+   "kind": "stamp",
+   "t": 35.99,
+   "gain": -10
+  },
+  {
+   "kind": "endhit",
+   "t": 37.86
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   10.55
+  ],
+  [
+   20.57,
+   35.072
+  ]
+ ],
+ "board": {
+  "start": 3.533,
+  "finaleAt": 37.86
+ },
+ "captions": [
+  {
+   "s": 0.29,
+   "e": 0.67,
+   "text": "One man"
+  },
+  {
+   "s": 0.67,
+   "e": 1.23,
+   "text": "hiccupped for"
+  },
+  {
+   "s": 1.23,
+   "e": 1.89,
+   "text": "sixty-eight"
+  },
+  {
+   "s": 1.89,
+   "e": 2.97,
+   "text": "years."
+  },
+  {
+   "s": 2.97,
+   "e": 3.633,
+   "text": "Straight."
+  },
+  {
+   "s": 3.633,
+   "e": 3.93,
+   "text": "Charles"
+  },
+  {
+   "s": 3.93,
+   "e": 4.07,
+   "text": "Osborne"
+  },
+  {
+   "s": 4.07,
+   "e": 4.83,
+   "text": "started in"
+  },
+  {
+   "s": 4.83,
+   "e": 6.348,
+   "text": "1922, and"
+  },
+  {
+   "s": 6.348,
+   "e": 6.73,
+   "text": "didn't stop"
+  },
+  {
+   "s": 6.73,
+   "e": 8.256,
+   "text": "until 1990."
+  },
+  {
+   "s": 8.256,
+   "e": 8.75,
+   "text": "About four"
+  },
+  {
+   "s": 8.75,
+   "e": 9.11,
+   "text": "hundred"
+  },
+  {
+   "s": 9.11,
+   "e": 10.36,
+   "text": "million hics."
+  },
+  {
+   "s": 10.55,
+   "e": 11.03,
+   "text": "So what is"
+  },
+  {
+   "s": 11.03,
+   "e": 11.77,
+   "text": "a hiccup?"
+  },
+  {
+   "s": 11.77,
+   "e": 12.55,
+   "text": "The muscle"
+  },
+  {
+   "s": 12.55,
+   "e": 12.91,
+   "text": "under your"
+  },
+  {
+   "s": 12.91,
+   "e": 13.77,
+   "text": "lungs, your"
+  },
+  {
+   "s": 13.77,
+   "e": 14.719999999999999,
+   "text": "diaphragm,"
+  },
+  {
+   "s": 15.17,
+   "e": 15.27,
+   "text": "suddenly"
+  },
+  {
+   "s": 15.27,
+   "e": 16.53,
+   "text": "twitches."
+  },
+  {
+   "s": 16.53,
+   "e": 17.63,
+   "text": "You gulp air,"
+  },
+  {
+   "s": 17.63,
+   "e": 18.07,
+   "text": "and your voice"
+  },
+  {
+   "s": 18.07,
+   "e": 18.81,
+   "text": "box slams"
+  },
+  {
+   "s": 18.81,
+   "e": 19.91,
+   "text": "shut."
+  },
+  {
+   "s": 20.05,
+   "e": 20.57,
+   "text": "Hic!"
+  },
+  {
+   "s": 20.57,
+   "e": 21.07,
+   "text": "But why would"
+  },
+  {
+   "s": 21.07,
+   "e": 21.75,
+   "text": "your body do"
+  },
+  {
+   "s": 21.75,
+   "e": 22.7,
+   "text": "that?"
+  },
+  {
+   "s": 22.71,
+   "e": 23.01,
+   "text": "Scientists"
+  },
+  {
+   "s": 23.01,
+   "e": 23.59,
+   "text": "think it's a"
+  },
+  {
+   "s": 23.59,
+   "e": 25.17,
+   "text": "leftover, from"
+  },
+  {
+   "s": 25.17,
+   "e": 25.53,
+   "text": "ancestors that"
+  },
+  {
+   "s": 25.53,
+   "e": 25.71,
+   "text": "breathed"
+  },
+  {
+   "s": 25.71,
+   "e": 26.61,
+   "text": "water."
+  },
+  {
+   "s": 26.89,
+   "e": 27.37,
+   "text": "Tadpoles use"
+  },
+  {
+   "s": 27.37,
+   "e": 28.15,
+   "text": "the same move"
+  },
+  {
+   "s": 28.15,
+   "e": 28.91,
+   "text": "to push water"
+  },
+  {
+   "s": 28.91,
+   "e": 29.35,
+   "text": "over their"
+  },
+  {
+   "s": 29.35,
+   "e": 30.259999999999998,
+   "text": "gills."
+  },
+  {
+   "s": 30.31,
+   "e": 30.83,
+   "text": "So every"
+  },
+  {
+   "s": 30.83,
+   "e": 31.69,
+   "text": "hiccup is a"
+  },
+  {
+   "s": 31.69,
+   "e": 33.25,
+   "text": "tiny echo,"
+  },
+  {
+   "s": 33.25,
+   "e": 33.57,
+   "text": "from millions"
+  },
+  {
+   "s": 33.57,
+   "e": 35.072,
+   "text": "of years ago."
+  },
+  {
+   "s": 35.072,
+   "e": 35.73,
+   "text": "Charles just"
+  },
+  {
+   "s": 35.73,
+   "e": 36.29,
+   "text": "heard it for"
+  },
+  {
+   "s": 36.29,
+   "e": 37.01,
+   "text": "sixty-eight"
+  },
+  {
+   "s": 37.01,
+   "e": 38.31,
+   "text": "years."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.533,
+   3.933
+  ],
+  [
+   10.450000000000001,
+   10.850000000000001
+  ],
+  [
+   20.47,
+   20.869999999999997
+  ],
+  [
+   30.209999999999997,
+   30.609999999999996
+  ],
+  [
+   34.972,
+   35.372
+  ]
+ ]
+}

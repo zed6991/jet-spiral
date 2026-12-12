@@ -1,0 +1,479 @@
+{
+ "duration": 38.2,
+ "endHit": 36.4,
+ "drop": null,
+ "events": [
+  {
+   "kind": "coin",
+   "t": 0.1
+  },
+  {
+   "kind": "riser",
+   "t": 0.3
+  },
+  {
+   "kind": "ding",
+   "t": 1.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.392
+  },
+  {
+   "kind": "stamp",
+   "t": 4.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.192
+  },
+  {
+   "kind": "coin",
+   "t": 5.701
+  },
+  {
+   "kind": "bell",
+   "t": 6.601
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.371
+  },
+  {
+   "kind": "coin",
+   "t": 6.93
+  },
+  {
+   "kind": "ding",
+   "t": 7.83
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.23
+  },
+  {
+   "kind": "coin",
+   "t": 9.03
+  },
+  {
+   "kind": "bell",
+   "t": 9.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.33
+  },
+  {
+   "kind": "coin",
+   "t": 11.03
+  },
+  {
+   "kind": "ding",
+   "t": 11.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.51
+  },
+  {
+   "kind": "coin",
+   "t": 12.95
+  },
+  {
+   "kind": "ding",
+   "t": 13.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.21
+  },
+  {
+   "kind": "riser",
+   "t": 15.17
+  },
+  {
+   "kind": "lightsoff",
+   "t": 16.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.03
+  },
+  {
+   "kind": "lightsoff",
+   "t": 20.17
+  },
+  {
+   "kind": "stamp",
+   "t": 20.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.95
+  },
+  {
+   "kind": "lightsoff",
+   "t": 22.11
+  },
+  {
+   "kind": "lightsoff",
+   "t": 24.53
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.23
+  },
+  {
+   "kind": "ding",
+   "t": 26.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.17
+  },
+  {
+   "kind": "lightsoff",
+   "t": 30.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.224
+  },
+  {
+   "kind": "stamp",
+   "t": 33.03
+  },
+  {
+   "kind": "stamp",
+   "t": 31.71
+  },
+  {
+   "kind": "stamp",
+   "t": 34.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.09
+  },
+  {
+   "kind": "endhit",
+   "t": 36.4
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.392,
+  "finaleAt": 36.4
+ },
+ "captions": [
+  {
+   "s": 0.27,
+   "e": 0.57,
+   "text": "Here's the"
+  },
+  {
+   "s": 0.57,
+   "e": 1.37,
+   "text": "weirdest rule"
+  },
+  {
+   "s": 1.37,
+   "e": 2.492,
+   "text": "in the economy."
+  },
+  {
+   "s": 2.492,
+   "e": 3.15,
+   "text": "Your spending"
+  },
+  {
+   "s": 3.15,
+   "e": 3.99,
+   "text": "is someone"
+  },
+  {
+   "s": 3.99,
+   "e": 4.43,
+   "text": "else's"
+  },
+  {
+   "s": 4.43,
+   "e": 4.98,
+   "text": "paycheck."
+  },
+  {
+   "s": 5.671,
+   "e": 6.05,
+   "text": "You buy a"
+  },
+  {
+   "s": 6.05,
+   "e": 6.666,
+   "text": "coffee."
+  },
+  {
+   "s": 6.666,
+   "e": 7.43,
+   "text": "The café pays"
+  },
+  {
+   "s": 7.43,
+   "e": 8.52,
+   "text": "its barista."
+  },
+  {
+   "s": 8.63,
+   "e": 9.13,
+   "text": "The barista"
+  },
+  {
+   "s": 9.13,
+   "e": 9.71,
+   "text": "buys new"
+  },
+  {
+   "s": 9.71,
+   "e": 10.479999999999999,
+   "text": "shoes."
+  },
+  {
+   "s": 10.51,
+   "e": 11.13,
+   "text": "The shoe shop"
+  },
+  {
+   "s": 11.13,
+   "e": 11.71,
+   "text": "pays its"
+  },
+  {
+   "s": 11.71,
+   "e": 12.44,
+   "text": "staff."
+  },
+  {
+   "s": 12.51,
+   "e": 13.15,
+   "text": "And round and"
+  },
+  {
+   "s": 13.15,
+   "e": 13.47,
+   "text": "round the"
+  },
+  {
+   "s": 13.47,
+   "e": 14.139999999999999,
+   "text": "money goes."
+  },
+  {
+   "s": 14.33,
+   "e": 14.81,
+   "text": "Now imagine"
+  },
+  {
+   "s": 14.81,
+   "e": 15.57,
+   "text": "everyone gets"
+  },
+  {
+   "s": 15.57,
+   "e": 16.35,
+   "text": "scared, and"
+  },
+  {
+   "s": 16.35,
+   "e": 16.99,
+   "text": "stops spending"
+  },
+  {
+   "s": 16.99,
+   "e": 18.06,
+   "text": "to be safe."
+  },
+  {
+   "s": 18.17,
+   "e": 19.01,
+   "text": "The café earns"
+  },
+  {
+   "s": 19.01,
+   "e": 20.07,
+   "text": "less, so it"
+  },
+  {
+   "s": 20.07,
+   "e": 20.39,
+   "text": "cuts the"
+  },
+  {
+   "s": 20.39,
+   "e": 20.89,
+   "text": "barista's"
+  },
+  {
+   "s": 20.89,
+   "e": 21.53,
+   "text": "hours."
+  },
+  {
+   "s": 21.53,
+   "e": 22.01,
+   "text": "So the barista"
+  },
+  {
+   "s": 22.01,
+   "e": 22.67,
+   "text": "stops buying"
+  },
+  {
+   "s": 22.67,
+   "e": 23.62,
+   "text": "shoes."
+  },
+  {
+   "s": 23.62,
+   "e": 24.43,
+   "text": "The shoe shop"
+  },
+  {
+   "s": 24.43,
+   "e": 25.09,
+   "text": "goes quiet"
+  },
+  {
+   "s": 25.09,
+   "e": 25.524,
+   "text": "too."
+  },
+  {
+   "s": 25.524,
+   "e": 26.09,
+   "text": "Saving is"
+  },
+  {
+   "s": 26.09,
+   "e": 26.95,
+   "text": "smart for one"
+  },
+  {
+   "s": 26.95,
+   "e": 27.5,
+   "text": "person."
+  },
+  {
+   "s": 27.624,
+   "e": 28.39,
+   "text": "But when everybody"
+  },
+  {
+   "s": 28.39,
+   "e": 29.657,
+   "text": "saves at once,"
+  },
+  {
+   "s": 29.657,
+   "e": 30.61,
+   "text": "the whole loop"
+  },
+  {
+   "s": 30.61,
+   "e": 31.34,
+   "text": "slows down."
+  },
+  {
+   "s": 32.01,
+   "e": 32.37,
+   "text": "Economists"
+  },
+  {
+   "s": 32.37,
+   "e": 33.03,
+   "text": "call it the"
+  },
+  {
+   "s": 33.03,
+   "e": 33.63,
+   "text": "paradox of"
+  },
+  {
+   "s": 33.63,
+   "e": 34.39,
+   "text": "thrift."
+  },
+  {
+   "s": 34.39,
+   "e": 34.79,
+   "text": "It's how a"
+  },
+  {
+   "s": 34.79,
+   "e": 35.13,
+   "text": "recession"
+  },
+  {
+   "s": 35.13,
+   "e": 36.85,
+   "text": "feeds itself."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.392,
+   2.792
+  ],
+  [
+   5.571000000000001,
+   5.971000000000001
+  ],
+  [
+   6.430000000000001,
+   6.830000000000001
+  ],
+  [
+   8.530000000000001,
+   8.930000000000001
+  ],
+  [
+   10.430000000000001,
+   10.830000000000002
+  ],
+  [
+   12.41,
+   12.81
+  ],
+  [
+   14.23,
+   14.63
+  ],
+  [
+   18.15,
+   18.549999999999997
+  ],
+  [
+   21.43,
+   21.83
+  ],
+  [
+   25.424,
+   25.823999999999998
+  ],
+  [
+   31.909999999999997,
+   32.309999999999995
+  ],
+  [
+   34.29,
+   34.69
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+Title: How Noise-Cancelling Headphones Erase Sound 🎧 #shorts
+Category: 27
+
+Description:
+Sound is a pressure wave in the air. Microphones on noise-cancelling headphones listen to the noise around you, a chip makes the opposite (flipped) wave, and the speaker plays it into your ear. Where the noise pushes, the new sound pulls, so the two cancel out. It works best on steady, low hums like a plane engine. Sudden or higher sounds such as voices are harder to catch in time, so the cushions block those the old way, by sealing around your ears.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. Generic headphones; the wave drawings are illustrative.
+#noisecancelling #headphones #howitworks #science #shorts
+
+Sources (checked 30 Nov 2026):
+- Sonos, How Do Noise-Canceling Headphones Work?: https://www.sonos.com/en-us/blog/how-does-noise-canceling-work
+- Lenovo, How do noise cancelling headphones work: https://lenovo.com/ae/en/faqs/pc-life-faqs/how-do-noise-cancelling-headphones-work
+- Splice, How do noise-cancelling headphones work?: https://splice.com/blog/?p=8024

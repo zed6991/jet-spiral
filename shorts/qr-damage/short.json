@@ -1,0 +1,83 @@
+{
+ "title": "Why a Broken QR Code Still Works",
+ "style": "pixel",
+ "kit": "qr",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling with game-show energy, fast and snappy for a scrolling audience. Sly and surprising on the first line, playful and quick through the middle, building hype on the key moment, then a sly finish on the last line.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "music": {
+  "engine": "ace",
+  "seed": 3885,
+  "file": "audio/music/score.mp3",
+  "drop": "But here's the trick",
+  "drop_fill": true,
+  "seconds": 50,
+  "bpm": 140,
+  "key": "G major",
+  "prompt": "instrumental, upbeat 8-bit chiptune, retro computer puzzle game soundtrack, catchy square wave melody, bubbly arpeggios, triangle bass, crisp noise drums, clever and curious, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "sfx": {
+  "pin": "Retro 8-bit coin pickup sound, bright two-note blip, one-shot",
+  "buzz": "Retro 8-bit error buzzer, harsh low square wave wrong answer, one-shot",
+  "boom": "Retro 8-bit explosion, crunchy white noise burst, one-shot",
+  "stamp": "Retro 8-bit error buzz, harsh low square wave, one-shot",
+  "riser": "Retro 8-bit power-up, fast rising square wave arpeggio, ends abruptly",
+  "type": "Retro 8-bit computer data processing bleeps, fast random blips, continuous",
+  "whoosh": "Retro 8-bit swoosh, quick noise sweep, one-shot",
+  "whooshDown": "Retro 8-bit falling pitch slide, descending square wave, one-shot",
+  "zip": "Retro 8-bit gulp, quick descending blip swallow sound, one-shot",
+  "endhit": "Retro 8-bit success chime, bright rising arpeggio, one-shot",
+  "marker": "Electric tattoo machine buzzing continuously, rapid 8-bit style needle vibration, steady",
+  "rip": "Retro 8-bit tearing crunch, harsh noise burst, one-shot",
+  "slap": "Retro 8-bit thud, short low blip, one-shot",
+  "glitch": "Retro 8-bit glitch stutter, broken square wave, one-shot"
+ },
+ "keywords": [
+  "wreck",
+  "third",
+  "works",
+  "one",
+  "zero",
+  "corners",
+  "trick",
+  "backup",
+  "math",
+  "rebuilds"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "squares",
+   "at": "A QR code is-0.1"
+  },
+  {
+   "type": "bits",
+   "at": "Every square-0.1"
+  },
+  {
+   "type": "corners",
+   "at": "The three-0.1"
+  },
+  {
+   "type": "trick",
+   "at": "But here's-0.1"
+  },
+  {
+   "type": "rebuild",
+   "at": "So when-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That's why-0.1"
+  }
+ ]
+}

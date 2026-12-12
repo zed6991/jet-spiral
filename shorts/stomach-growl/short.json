@@ -1,0 +1,133 @@
+{
+ "title": "Your Stomach Growl Isn't Hunger",
+ "style": "clay",
+ "kit": "stomach",
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. A surprising reveal on 'It's a cleaning crew', energetic on the wave rolling down, mock-serious on 'migrating motor complex', comic and loud on 'Rumble.', cheeky punchline on 'taking out the trash'.",
+ "tts_seed": 21,
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.6
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "sweep",
+   "at": "About two-0.1"
+  },
+  {
+   "type": "name",
+   "at": "Doctors call-0.1"
+  },
+  {
+   "type": "loud",
+   "at": "With food-0.1"
+  },
+  {
+   "type": "again",
+   "at": "If you-0.1"
+  },
+  {
+   "type": "end",
+   "at": "So the growl-0.1"
+  }
+ ],
+ "keywords": [
+  "growl",
+  "food",
+  "cleaning",
+  "crew",
+  "two",
+  "sweep",
+  "wave",
+  "squeezing",
+  "crumbs",
+  "bacteria",
+  "migrating",
+  "motor",
+  "complex",
+  "muffled",
+  "empty",
+  "gas",
+  "liquid",
+  "Rumble",
+  "back",
+  "hunger",
+  "trash"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 8411,
+  "file": "audio/music/score.mp3",
+  "drop": "A wave of",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 118,
+  "key": "G minor",
+  "prompt": "instrumental, funky quirky video game soundtrack, slap bass, wah guitar, bouncy brass stabs, punchy breakbeat drums, cheeky and goofy, energetic hook, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Quick cartoon whoosh swipe, video game menu transition, one-shot",
+  "whooshDown": "Squishy cartoon dive whoosh with descending pitch, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click, one-shot",
+  "stamp": "Punchy video game title slam thud, one-shot",
+  "buzz": "Cartoon wrong answer buzzer, short",
+  "endhit": "Funky video game level complete sting with a brass hit, one-shot",
+  "growlS": [
+   "Loud comedic stomach growl rumble, long gurgling",
+   1.4
+  ],
+  "tick": [
+   "Clock tick tock, two ticks",
+   0.6
+  ],
+  "broom": [
+   "Broom sweeping briskly, cartoon",
+   0.8
+  ],
+  "squelch": [
+   "Wet squishy squelch, cartoon squeeze",
+   0.6
+  ],
+  "gurgle": [
+   "Liquid gurgling through pipes, bubbly",
+   1.2
+  ],
+  "muffledS": [
+   "Muffled soft thump through a pillow, dull",
+   0.6
+  ],
+  "bubbles": [
+   "Gas bubbles bubbling and popping in liquid",
+   1.0
+  ],
+  "alarm": [
+   "Short cartoon alarm clock ring",
+   0.7
+  ],
+  "bagS": [
+   "Plastic trash bag rustling, being tied",
+   0.8
+  ],
+  "binS": [
+   "Trash bag dropped into a metal bin, clang thud",
+   0.7
+  ]
+ }
+}

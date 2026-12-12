@@ -1,0 +1,87 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "title": "Why Do Eyes Glow Red in Flash Photos?",
+ "style": "real",
+ "kit": "eye",
+ "voice_design": "A calm, warm, intelligent adult male narrator, like a premium nature documentary voice. Clear, intimate, slightly amazed, never shouty.",
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "tts_seed": 251,
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  40.5
+ ],
+ "tempo": 1.0,
+ "tail": 1.8,
+ "music": {
+  "engine": "ace",
+  "seed": 8503,
+  "file": "audio/music/score.mp3",
+  "seconds": 45,
+  "bpm": 90,
+  "key": "B minor",
+  "prompt": "instrumental, spooky then curious modern documentary, low pulsing synth, soft ticking percussion, eerie piano notes, resolving warm, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "endhit": "Warm cinematic final boom with soft shimmer tail, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "whooshDown": "Soft descending airy whoosh, one-shot",
+  "tick": "Soft subtle mechanical tick, one-shot",
+  "flash": "Camera flash pop with capacitor whine, one-shot",
+  "shutter": "Crisp camera shutter click, one-shot",
+  "heartbeat": "Single soft heartbeat thump, one-shot",
+  "meow": "Short soft cat meow, one-shot",
+  "creepy": "Short eerie low drone sting, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "blood",
+   "at": "It's not a demon-0.1"
+  },
+  {
+   "type": "dark",
+   "at": "In a dark room-0.1"
+  },
+  {
+   "type": "flash",
+   "at": "Then the flash-0.1"
+  },
+  {
+   "type": "inside",
+   "at": "The light shoots-0.1"
+  },
+  {
+   "type": "vessels",
+   "at": "And the back-0.1"
+  },
+  {
+   "type": "back",
+   "at": "The light bounces-0.1"
+  },
+  {
+   "type": "twice",
+   "at": "That's why some-0.1"
+  },
+  {
+   "type": "cat",
+   "at": "And cats-0.1"
+  }
+ ]
+}

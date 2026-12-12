@@ -1,0 +1,35 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/ship-waves
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s1402.wav: 35.84s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1402)
+  seed 1402: score 92.8 (words 94.3%, long pauses 1, 35.8s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1403.wav: 39.28s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1403)
+  seed 1403: score 92.8 (words 95.8%, long pauses 2, 39.3s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1404.wav: 36.72s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1404)
+  seed 1404: score 94.8 (words 94.8%, long pauses 0, 36.7s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1405.wav: 37.44s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1405)
+  seed 1405: score 92.8 (words 94.3%, long pauses 1, 37.4s)
+best take: seed 1404 (score 95.0) -> Narrator.wav
+   voice done in 98s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/ship-waves
+36.72s -> 33.14s -> 33.13s (12 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/ship-waves
+Align:   0%|          | 0/33.13 [00:00<?, ?sec/s]Align:  64%|██████▎   | 21.08/33.13 [00:00<00:00, 25.36sec/s]Align: 100%|█████████▉| 33.12/33.13 [00:00<00:00, 37.35sec/s]Align: 100%|██████████| 33.13/33.13 [00:00<00:00, 34.26sec/s]
+Adjustment:   0%|          | 0/33.12 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 33.12/33.12 [00:00<00:00, 29945.11sec/s]
+105 words, narration ends 32.75s (9 zero-length words snapped to pauses)
+   align done in 3s
+all done in 101s

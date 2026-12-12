@@ -1,0 +1,380 @@
+{
+ "duration": 34.21,
+ "endHit": 32.41,
+ "drop": null,
+ "events": [
+  {
+   "kind": "wind",
+   "t": 0.05,
+   "gain": -6
+  },
+  {
+   "kind": "chime",
+   "t": 3.33
+  },
+  {
+   "kind": "riser",
+   "t": 0.67
+  },
+  {
+   "kind": "scan",
+   "t": 5.65
+  },
+  {
+   "kind": "ding",
+   "t": 6.05
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.03
+  },
+  {
+   "kind": "blip",
+   "t": 8.636
+  },
+  {
+   "kind": "ding",
+   "t": 9.77
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.63
+  },
+  {
+   "kind": "blip",
+   "t": 10.992
+  },
+  {
+   "kind": "blip",
+   "t": 11.57
+  },
+  {
+   "kind": "blip",
+   "t": 12.17
+  },
+  {
+   "kind": "riser",
+   "t": 12.75
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.473
+  },
+  {
+   "kind": "blip",
+   "t": 16.65
+  },
+  {
+   "kind": "whooshUp",
+   "t": 18.81
+  },
+  {
+   "kind": "blip",
+   "t": 19.35
+  },
+  {
+   "kind": "frost",
+   "t": 20.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.73
+  },
+  {
+   "kind": "thrum",
+   "t": 23.07
+  },
+  {
+   "kind": "ding",
+   "t": 25.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.33
+  },
+  {
+   "kind": "chime",
+   "t": 26.41
+  },
+  {
+   "kind": "drops",
+   "t": 27.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.89
+  },
+  {
+   "kind": "chime",
+   "t": 28.51
+  },
+  {
+   "kind": "stamp",
+   "t": 30.29
+  },
+  {
+   "kind": "wind",
+   "t": 31.81,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 27.89
+  },
+  {
+   "kind": "endhit",
+   "t": 32.41
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.23,
+  "finaleAt": 32.41
+ },
+ "captions": [
+  {
+   "s": 0.25,
+   "e": 0.61,
+   "text": "Ever notice"
+  },
+  {
+   "s": 0.61,
+   "e": 1.31,
+   "text": "the coldest"
+  },
+  {
+   "s": 1.31,
+   "e": 2.29,
+   "text": "winter mornings come"
+  },
+  {
+   "s": 2.29,
+   "e": 3.33,
+   "text": "after clear,"
+  },
+  {
+   "s": 3.33,
+   "e": 4.26,
+   "text": "starry nights?"
+  },
+  {
+   "s": 4.33,
+   "e": 5.184,
+   "text": "Here's why."
+  },
+  {
+   "s": 5.184,
+   "e": 6.05,
+   "text": "Everything around you"
+  },
+  {
+   "s": 6.05,
+   "e": 6.93,
+   "text": "glows."
+  },
+  {
+   "s": 6.93,
+   "e": 7.37,
+   "text": "Not with light"
+  },
+  {
+   "s": 7.37,
+   "e": 8.423,
+   "text": "you can see."
+  },
+  {
+   "s": 8.423,
+   "e": 8.85,
+   "text": "With invisible"
+  },
+  {
+   "s": 8.85,
+   "e": 9.77,
+   "text": "heat, called"
+  },
+  {
+   "s": 9.77,
+   "e": 10.773,
+   "text": "infrared."
+  },
+  {
+   "s": 10.773,
+   "e": 11.47,
+   "text": "The ground,"
+  },
+  {
+   "s": 11.47,
+   "e": 12.95,
+   "text": "the roads, your house."
+  },
+  {
+   "s": 12.95,
+   "e": 13.33,
+   "text": "All of it"
+  },
+  {
+   "s": 13.33,
+   "e": 13.71,
+   "text": "is glowing"
+  },
+  {
+   "s": 13.71,
+   "e": 14.61,
+   "text": "heat up into"
+  },
+  {
+   "s": 14.61,
+   "e": 15.55,
+   "text": "the sky."
+  },
+  {
+   "s": 15.55,
+   "e": 15.91,
+   "text": "On a clear"
+  },
+  {
+   "s": 15.91,
+   "e": 16.91,
+   "text": "night, nothing"
+  },
+  {
+   "s": 16.91,
+   "e": 17.74,
+   "text": "stops it."
+  },
+  {
+   "s": 17.85,
+   "e": 18.17,
+   "text": "That heat"
+  },
+  {
+   "s": 18.17,
+   "e": 18.91,
+   "text": "flies straight"
+  },
+  {
+   "s": 18.91,
+   "e": 20.03,
+   "text": "out to space,"
+  },
+  {
+   "s": 20.03,
+   "e": 20.43,
+   "text": "and the ground"
+  },
+  {
+   "s": 20.43,
+   "e": 21.63,
+   "text": "keeps cooling."
+  },
+  {
+   "s": 21.63,
+   "e": 22.73,
+   "text": "But on a cloudy night,"
+  },
+  {
+   "s": 22.912,
+   "e": 23.79,
+   "text": "the clouds catch that"
+  },
+  {
+   "s": 23.79,
+   "e": 24.75,
+   "text": "heat, and glow"
+  },
+  {
+   "s": 24.75,
+   "e": 25.29,
+   "text": "some of it"
+  },
+  {
+   "s": 25.29,
+   "e": 26.19,
+   "text": "back down."
+  },
+  {
+   "s": 26.19,
+   "e": 26.61,
+   "text": "Like a blanket"
+  },
+  {
+   "s": 26.61,
+   "e": 27.31,
+   "text": "made of water"
+  },
+  {
+   "s": 27.31,
+   "e": 28.14,
+   "text": "drops."
+  },
+  {
+   "s": 28.19,
+   "e": 28.51,
+   "text": "So when the"
+  },
+  {
+   "s": 28.51,
+   "e": 29.21,
+   "text": "stars are out"
+  },
+  {
+   "s": 29.21,
+   "e": 30.05,
+   "text": "in winter,"
+  },
+  {
+   "s": 30.05,
+   "e": 30.98,
+   "text": "grab a jacket."
+  },
+  {
+   "s": 31.03,
+   "e": 31.81,
+   "text": "The sky is"
+  },
+  {
+   "s": 31.81,
+   "e": 32.86,
+   "text": "wide open."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.23,
+   4.630000000000001
+  ],
+  [
+   6.83,
+   7.23
+  ],
+  [
+   10.673,
+   11.073
+  ],
+  [
+   15.450000000000001,
+   15.850000000000001
+  ],
+  [
+   21.529999999999998,
+   21.929999999999996
+  ],
+  [
+   26.09,
+   26.49
+  ],
+  [
+   28.09,
+   28.49
+  ]
+ ]
+}

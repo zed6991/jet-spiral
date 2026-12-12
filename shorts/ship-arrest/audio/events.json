@@ -1,0 +1,429 @@
+{
+ "duration": 33.45,
+ "endHit": 31.65,
+ "drop": null,
+ "events": [
+  {
+   "kind": "horn",
+   "t": 0.2
+  },
+  {
+   "kind": "stamp",
+   "t": 0.64
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.249
+  },
+  {
+   "kind": "gavel",
+   "t": 3.54
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.099
+  },
+  {
+   "kind": "coins",
+   "t": 5.42
+  },
+  {
+   "kind": "ding",
+   "t": 7.2
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.462
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.12
+  },
+  {
+   "kind": "blip",
+   "t": 8.76
+  },
+  {
+   "kind": "coins",
+   "t": 9.96
+  },
+  {
+   "kind": "riser",
+   "t": 11.23
+  },
+  {
+   "kind": "stamp",
+   "t": 11.83
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.97
+  },
+  {
+   "kind": "paper",
+   "t": 13.1
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.35
+  },
+  {
+   "kind": "blip",
+   "t": 14.48
+  },
+  {
+   "kind": "tug",
+   "t": 15.1
+  },
+  {
+   "kind": "thud",
+   "t": 15.99
+  },
+  {
+   "kind": "blip",
+   "t": 16.76
+  },
+  {
+   "kind": "ding",
+   "t": 17.38
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.57
+  },
+  {
+   "kind": "horn",
+   "t": 18.23
+  },
+  {
+   "kind": "tug",
+   "t": 18.48
+  },
+  {
+   "kind": "tug",
+   "t": 19.38
+  },
+  {
+   "kind": "stamp",
+   "t": 19.82
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.03
+  },
+  {
+   "kind": "coins",
+   "t": 22.87
+  },
+  {
+   "kind": "coins",
+   "t": 23.47
+  },
+  {
+   "kind": "ding",
+   "t": 24.06
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.759
+  },
+  {
+   "kind": "gavel",
+   "t": 27.28
+  },
+  {
+   "kind": "gavel",
+   "t": 27.58
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.609
+  },
+  {
+   "kind": "paper",
+   "t": 30.76
+  },
+  {
+   "kind": "ding",
+   "t": 30.91
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.03
+  },
+  {
+   "kind": "endhit",
+   "t": 31.65
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.199,
+  "finaleAt": 31.65
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.59,
+   "text": "How do you"
+  },
+  {
+   "s": 0.59,
+   "e": 1.31,
+   "text": "arrest a whole"
+  },
+  {
+   "s": 1.31,
+   "e": 2.299,
+   "text": "cruise ship?"
+  },
+  {
+   "s": 2.299,
+   "e": 2.85,
+   "text": "A court in"
+  },
+  {
+   "s": 2.85,
+   "e": 3.49,
+   "text": "Singapore did"
+  },
+  {
+   "s": 3.49,
+   "e": 4.662,
+   "text": "exactly that."
+  },
+  {
+   "s": 4.662,
+   "e": 5.15,
+   "text": "The ship's"
+  },
+  {
+   "s": 5.15,
+   "e": 5.87,
+   "text": "owner owed"
+  },
+  {
+   "s": 5.87,
+   "e": 6.84,
+   "text": "people money,"
+  },
+  {
+   "s": 7.01,
+   "e": 7.47,
+   "text": "reportedly for"
+  },
+  {
+   "s": 7.47,
+   "e": 8.17,
+   "text": "fuel."
+  },
+  {
+   "s": 8.17,
+   "e": 8.71,
+   "text": "And here's the"
+  },
+  {
+   "s": 8.71,
+   "e": 9.44,
+   "text": "weird part."
+  },
+  {
+   "s": 9.527,
+   "e": 9.91,
+   "text": "When a ship"
+  },
+  {
+   "s": 9.91,
+   "e": 10.47,
+   "text": "owes you"
+  },
+  {
+   "s": 10.47,
+   "e": 11.33,
+   "text": "money, you can"
+  },
+  {
+   "s": 11.33,
+   "e": 11.91,
+   "text": "sue the ship"
+  },
+  {
+   "s": 11.91,
+   "e": 12.77,
+   "text": "itself."
+  },
+  {
+   "s": 12.77,
+   "e": 13.57,
+   "text": "A judge signs"
+  },
+  {
+   "s": 13.57,
+   "e": 14.43,
+   "text": "a warrant."
+  },
+  {
+   "s": 14.43,
+   "e": 15.05,
+   "text": "An officer"
+  },
+  {
+   "s": 15.05,
+   "e": 15.57,
+   "text": "climbs aboard"
+  },
+  {
+   "s": 15.57,
+   "e": 16.575,
+   "text": "and serves it,"
+  },
+  {
+   "s": 16.575,
+   "e": 17.01,
+   "text": "and a guard"
+  },
+  {
+   "s": 17.01,
+   "e": 18.23,
+   "text": "stays on deck."
+  },
+  {
+   "s": 18.23,
+   "e": 18.75,
+   "text": "Now the ship"
+  },
+  {
+   "s": 18.75,
+   "e": 19.77,
+   "text": "can't leave."
+  },
+  {
+   "s": 19.77,
+   "e": 20.83,
+   "text": "Not one meter."
+  },
+  {
+   "s": 20.83,
+   "e": 21.27,
+   "text": "To set it"
+  },
+  {
+   "s": 21.27,
+   "e": 22.13,
+   "text": "free, the"
+  },
+  {
+   "s": 22.13,
+   "e": 22.77,
+   "text": "owner has to"
+  },
+  {
+   "s": 22.77,
+   "e": 23.27,
+   "text": "put up enough"
+  },
+  {
+   "s": 23.27,
+   "e": 24.01,
+   "text": "money to cover"
+  },
+  {
+   "s": 24.01,
+   "e": 24.809,
+   "text": "the debt."
+  },
+  {
+   "s": 24.809,
+   "e": 25.25,
+   "text": "If nobody"
+  },
+  {
+   "s": 25.25,
+   "e": 26.291,
+   "text": "pays, the"
+  },
+  {
+   "s": 26.291,
+   "e": 26.89,
+   "text": "court can sell"
+  },
+  {
+   "s": 26.89,
+   "e": 27.39,
+   "text": "the ship at"
+  },
+  {
+   "s": 27.39,
+   "e": 28.04,
+   "text": "auction."
+  },
+  {
+   "s": 28.23,
+   "e": 28.65,
+   "text": "A giant"
+  },
+  {
+   "s": 28.65,
+   "e": 29.05,
+   "text": "floating"
+  },
+  {
+   "s": 29.05,
+   "e": 30.27,
+   "text": "hotel, stopped"
+  },
+  {
+   "s": 30.27,
+   "e": 30.85,
+   "text": "by a piece"
+  },
+  {
+   "s": 30.85,
+   "e": 32.1,
+   "text": "of paper."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.199,
+   2.5989999999999998
+  ],
+  [
+   4.562,
+   4.962000000000001
+  ],
+  [
+   8.07,
+   8.47
+  ],
+  [
+   12.67,
+   13.07
+  ],
+  [
+   18.13,
+   18.529999999999998
+  ],
+  [
+   20.729999999999997,
+   21.129999999999995
+  ],
+  [
+   24.709,
+   25.108999999999998
+  ],
+  [
+   28.13,
+   28.529999999999998
+  ]
+ ]
+}

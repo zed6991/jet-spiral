@@ -1,0 +1,98 @@
+{
+ "title": "Why Your Phone Dies in the Cold",
+ "style": "voxel",
+ "kit": "cold",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling with game-show energy, fast and snappy for a scrolling audience. Puzzled on 'Then the cold hits... and it's dead', a sly reveal on 'But the power never left', curious and bright on 'lithium ions swim', slowing right down and thick on 'like honey', frustrated on 'stuck in traffic', alarmed on 'your phone panics', warm and relieved on 'Warm it up in your pocket', triumphant on 'your thirty percent comes back', then a sly finish on 'Just frozen in traffic.'",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "battery",
+   "at": "Inside-0.1"
+  },
+  {
+   "type": "cold",
+   "at": "But cold-0.1"
+  },
+  {
+   "type": "jam",
+   "at": "Now they're-0.1"
+  },
+  {
+   "type": "panic",
+   "at": "so your phone-0.1"
+  },
+  {
+   "type": "pocket",
+   "at": "Warm it-0.1"
+  },
+  {
+   "type": "melt",
+   "at": "The honey-0.1"
+  },
+  {
+   "type": "back",
+   "at": "And your thirty-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Just frozen-0.1"
+  }
+ ],
+ "keywords": [
+  "cold",
+  "dead",
+  "power",
+  "lithium",
+  "ions",
+  "swim",
+  "honey",
+  "traffic",
+  "panics",
+  "pocket",
+  "melts",
+  "back",
+  "frozen"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 3107,
+  "file": "audio/music/score.mp3",
+  "drop": "Warm it up",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 128,
+  "key": "D major",
+  "prompt": "instrumental, cozy indie video game soundtrack, bright plucky synth lead, marimba and glockenspiel arpeggios, sleigh bell shimmer, punchy modern drums, bouncy bass, playful and curious winter adventure, builds to a triumphant hook, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Quick cartoon whoosh swipe, video game menu transition, clean airy, one-shot",
+  "whooshDown": "Cartoon dive whoosh with descending pitch, video game zoom in, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly plastic click with sparkle, one-shot",
+  "glitch": "Digital screen glitch, crackling electric static stutter, short, one-shot",
+  "stamp": "Video game power down sound, descending synth tone with a soft thud, one-shot",
+  "riser": "Short magical shimmer riser, rising sparkle swell, video game, ends abruptly",
+  "buzz": "Cartoon alarm, frantic low battery warning beeps, video game, short",
+  "vibrate": "Phone vibrating on a hard surface, buzzing rattle, short",
+  "zip": "Phone sliding into a denim jeans pocket, soft fabric swish, one-shot",
+  "boom": "Video game victory item get jingle with confetti pop, bright and triumphant, one-shot",
+  "endhit": "Cozy video game level complete chime, warm bell sparkle, one-shot"
+ }
+}

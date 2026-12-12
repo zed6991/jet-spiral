@@ -1,0 +1,79 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "title": "Why Is Freezer Ice Cloudy?",
+ "style": "real",
+ "kit": "ice",
+ "voice_design": "A calm, warm, intelligent adult male narrator, like a premium nature documentary voice. Clear, intimate, slightly amazed, never shouty.",
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "tts_seed": 97,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "music": {
+  "engine": "ace",
+  "seed": 7511,
+  "file": "audio/music/score.mp3",
+  "seconds": 45,
+  "bpm": 84,
+  "key": "E minor",
+  "prompt": "instrumental, crystalline ambient documentary, soft glassy synth plucks, gentle felt piano, slow warm pads, airy and curious, premium nature film, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "endhit": "Warm cinematic final boom with soft shimmer tail, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "whooshDown": "Soft descending airy whoosh, one-shot",
+  "buzz": "Short low digital error buzz, one-shot",
+  "glitch": "Short digital glitch stutter, electronic, one-shot",
+  "crack": "Crisp ice cube cracking in a glass, one-shot",
+  "clink": "Single ice cube clinking against a crystal glass, one-shot",
+  "freeze": "Soft crackling frost spreading, crystalline, one-shot",
+  "bubble": "Soft underwater bubbles rising and popping, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "same",
+   "at": "It's the same-0.1"
+  },
+  {
+   "type": "air",
+   "at": "The secret-0.1"
+  },
+  {
+   "type": "pure",
+   "at": "When water freezes-0.1"
+  },
+  {
+   "type": "freezer",
+   "at": "In your freezer-0.1"
+  },
+  {
+   "type": "trapped",
+   "at": "Then the middle-0.1"
+  },
+  {
+   "type": "clear",
+   "at": "Clear ice freezes-0.1"
+  },
+  {
+   "type": "outro",
+   "at": "same water#2-0.1"
+  }
+ ]
+}

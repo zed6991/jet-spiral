@@ -1,0 +1,13 @@
+Title: Why Shift 5 Times Opens Sticky Keys ⌨️ #shorts
+Category: 27
+
+Description:
+Sticky Keys began around 1985-86 as "1-Finger", a DOS program from the Trace Center at the University of Wisconsin, led by Gregg Vanderheiden and coded by Charles Lee, for people who can't hold two keys at once, including people who type with a mouth stick. It was already switched on by pressing Shift five times. A writer in Tennessee, Jeff Prosise, independently built a similar tool called STAYDOWN. Apple put it in the Mac by 1987, and it became part of Windows 95. The dialog shown here is a simplified recreation.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#stickykeys #windows #pc #gaming #accessibility #shorts
+
+Sources (checked 6 Nov 2026):
+- Assistiv Labs, the history of Sticky Keys: https://dev.to/assistivlabs/the-history-of-sticky-keys-3c1d
+- Trace Center, University of Maryland: https://trace.umd.edu/?p=79
+- Disabled World, Sticky Keys: https://www.disabled-world.com/assistivedevices/computer/sticky-keys.php

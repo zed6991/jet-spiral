@@ -1,0 +1,495 @@
+{
+ "duration": 40.56,
+ "endHit": 38.76,
+ "drop": null,
+ "events": [
+  {
+   "kind": "water",
+   "t": 0.05,
+   "gain": -6
+  },
+  {
+   "kind": "riser",
+   "t": 0.2
+  },
+  {
+   "kind": "stamp",
+   "t": 1.11
+  },
+  {
+   "kind": "valve",
+   "t": 2.655
+  },
+  {
+   "kind": "ding",
+   "t": 3.79
+  },
+  {
+   "kind": "stamp",
+   "t": 5.33
+  },
+  {
+   "kind": "blip",
+   "t": 6.21
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.155
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.95
+  },
+  {
+   "kind": "water",
+   "t": 8.25
+  },
+  {
+   "kind": "blip",
+   "t": 10.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.95
+  },
+  {
+   "kind": "blip",
+   "t": 12.81
+  },
+  {
+   "kind": "blip",
+   "t": 13.53
+  },
+  {
+   "kind": "stamp",
+   "t": 15.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.57
+  },
+  {
+   "kind": "valve",
+   "t": 16.23
+  },
+  {
+   "kind": "click",
+   "t": 16.91
+  },
+  {
+   "kind": "riser",
+   "t": 17.61
+  },
+  {
+   "kind": "ding",
+   "t": 19.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.69
+  },
+  {
+   "kind": "water",
+   "t": 20.25,
+   "gain": -12
+  },
+  {
+   "kind": "blip",
+   "t": 21.07
+  },
+  {
+   "kind": "blip",
+   "t": 22.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.05
+  },
+  {
+   "kind": "coin",
+   "t": 23.382
+  },
+  {
+   "kind": "ding",
+   "t": 23.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.982
+  },
+  {
+   "kind": "bell",
+   "t": 24.87
+  },
+  {
+   "kind": "click",
+   "t": 27.19
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.47
+  },
+  {
+   "kind": "stamp",
+   "t": 28.56
+  },
+  {
+   "kind": "stamp",
+   "t": 28.24
+  },
+  {
+   "kind": "valve",
+   "t": 30.36
+  },
+  {
+   "kind": "stamp",
+   "t": 31.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.75
+  },
+  {
+   "kind": "click",
+   "t": 34.91
+  },
+  {
+   "kind": "valve",
+   "t": 36.511
+  },
+  {
+   "kind": "water",
+   "t": 38.246,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 38.546
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.87
+  },
+  {
+   "kind": "endhit",
+   "t": 38.76
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.355,
+  "finaleAt": 38.76
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.71,
+   "text": "When prices"
+  },
+  {
+   "s": 0.71,
+   "e": 2.455,
+   "text": "rise too fast,"
+  },
+  {
+   "s": 2.455,
+   "e": 3.07,
+   "text": "central banks"
+  },
+  {
+   "s": 3.07,
+   "e": 3.79,
+   "text": "do something"
+  },
+  {
+   "s": 3.79,
+   "e": 4.77,
+   "text": "odd."
+  },
+  {
+   "s": 4.77,
+   "e": 5.33,
+   "text": "They make"
+  },
+  {
+   "s": 5.33,
+   "e": 6.21,
+   "text": "borrowing more"
+  },
+  {
+   "s": 6.21,
+   "e": 7.25,
+   "text": "expensive."
+  },
+  {
+   "s": 7.25,
+   "e": 7.57,
+   "text": "Why would that"
+  },
+  {
+   "s": 7.57,
+   "e": 8.25,
+   "text": "help?"
+  },
+  {
+   "s": 8.25,
+   "e": 8.79,
+   "text": "Think of money"
+  },
+  {
+   "s": 8.79,
+   "e": 9.13,
+   "text": "flowing"
+  },
+  {
+   "s": 9.13,
+   "e": 9.57,
+   "text": "through the"
+  },
+  {
+   "s": 9.57,
+   "e": 10.73,
+   "text": "economy, like"
+  },
+  {
+   "s": 10.73,
+   "e": 11.25,
+   "text": "water in a"
+  },
+  {
+   "s": 11.25,
+   "e": 11.87,
+   "text": "pipe."
+  },
+  {
+   "s": 11.87,
+   "e": 12.59,
+   "text": "Big things,"
+  },
+  {
+   "s": 12.59,
+   "e": 13.11,
+   "text": "like houses"
+  },
+  {
+   "s": 13.11,
+   "e": 14.21,
+   "text": "and cars,"
+  },
+  {
+   "s": 14.21,
+   "e": 14.67,
+   "text": "are mostly"
+  },
+  {
+   "s": 14.67,
+   "e": 15.23,
+   "text": "bought with"
+  },
+  {
+   "s": 15.23,
+   "e": 15.78,
+   "text": "loans."
+  },
+  {
+   "s": 15.99,
+   "e": 16.91,
+   "text": "When the interest rate"
+  },
+  {
+   "s": 16.91,
+   "e": 17.91,
+   "text": "goes up,"
+  },
+  {
+   "s": 17.91,
+   "e": 18.35,
+   "text": "every loan"
+  },
+  {
+   "s": 18.35,
+   "e": 19.15,
+   "text": "costs more"
+  },
+  {
+   "s": 19.15,
+   "e": 20.24,
+   "text": "each month."
+  },
+  {
+   "s": 20.35,
+   "e": 21.07,
+   "text": "So people"
+  },
+  {
+   "s": 21.07,
+   "e": 22.25,
+   "text": "borrow less,"
+  },
+  {
+   "s": 22.25,
+   "e": 22.59,
+   "text": "and spend"
+  },
+  {
+   "s": 22.59,
+   "e": 23.282,
+   "text": "less."
+  },
+  {
+   "s": 23.282,
+   "e": 23.89,
+   "text": "Saving pays"
+  },
+  {
+   "s": 23.89,
+   "e": 24.77,
+   "text": "better too."
+  },
+  {
+   "s": 24.77,
+   "e": 25.29,
+   "text": "With fewer"
+  },
+  {
+   "s": 25.29,
+   "e": 26.33,
+   "text": "shoppers,"
+  },
+  {
+   "s": 26.33,
+   "e": 26.93,
+   "text": "stores can't"
+  },
+  {
+   "s": 26.93,
+   "e": 27.39,
+   "text": "keep raising"
+  },
+  {
+   "s": 27.39,
+   "e": 28.34,
+   "text": "prices."
+  },
+  {
+   "s": 28.49,
+   "e": 28.85,
+   "text": "Inflation"
+  },
+  {
+   "s": 28.85,
+   "e": 30.05,
+   "text": "cools down."
+  },
+  {
+   "s": 30.05,
+   "e": 30.57,
+   "text": "But squeeze"
+  },
+  {
+   "s": 30.57,
+   "e": 31.482,
+   "text": "too hard,"
+  },
+  {
+   "s": 31.482,
+   "e": 31.99,
+   "text": "and businesses"
+  },
+  {
+   "s": 31.99,
+   "e": 33.17,
+   "text": "cut jobs."
+  },
+  {
+   "s": 33.17,
+   "e": 33.89,
+   "text": "So the central"
+  },
+  {
+   "s": 33.89,
+   "e": 34.59,
+   "text": "bank works"
+  },
+  {
+   "s": 34.59,
+   "e": 35.85,
+   "text": "like a thermostat."
+  },
+  {
+   "s": 35.85,
+   "e": 36.611,
+   "text": "Too hot?"
+  },
+  {
+   "s": 36.611,
+   "e": 37.41,
+   "text": "Rates up."
+  },
+  {
+   "s": 37.41,
+   "e": 38.246,
+   "text": "Too cold?"
+  },
+  {
+   "s": 38.246,
+   "e": 39.21,
+   "text": "Rates down."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.355,
+   2.755
+  ],
+  [
+   7.15,
+   7.550000000000001
+  ],
+  [
+   8.15,
+   8.55
+  ],
+  [
+   11.77,
+   12.17
+  ],
+  [
+   15.89,
+   16.29
+  ],
+  [
+   20.25,
+   20.65
+  ],
+  [
+   23.182,
+   23.581999999999997
+  ],
+  [
+   24.669999999999998,
+   25.069999999999997
+  ],
+  [
+   28.439999999999998,
+   28.839999999999996
+  ],
+  [
+   29.95,
+   30.349999999999998
+  ],
+  [
+   33.07,
+   33.47
+  ]
+ ]
+}

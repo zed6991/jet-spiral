@@ -1,0 +1,826 @@
+{
+ "title": "The Expedition That Should Have Killed Everyone",
+ "style": "archive",
+ "kit": "shackleton",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, mature British male documentary narrator with gravitas and quiet intensity, like a classic BBC historical documentary. Measured, clear, cinematic.",
+ "direction": "Narrate a gripping historical documentary. Measured and vivid, with tension building through the ice and the boat journey, a breath before 'All safe! All well!' read with joy, then a quiet, powerful finish.",
+ "tts_seed": 17,
+ "tempo": 1.04,
+ "music": {
+  "engine": "ace",
+  "seed": 1915,
+  "file": "audio/music/score.mp3",
+  "drop": "Then Shackleton went back",
+  "drop_fill": true,
+  "seconds": 240,
+  "bpm": 72,
+  "key": "D minor",
+  "prompt": "instrumental, epic historical documentary score, solo cello and strings, low brass, timpani, cold wind atmosphere, tension and endurance, slow build to a triumphant heroic orchestral climax, then a warm reflective ending, cinematic, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "tail": 3.0,
+ "scenes": [
+  {
+   "type": "photo",
+   "at": "start",
+   "img": "img/night.jpg",
+   "kb": [
+    0.5,
+    0.45,
+    1.0,
+    0.5,
+    0.4,
+    1.18
+   ],
+   "grade": "bw",
+   "text": [
+    {
+     "kind": "date",
+     "text": "WEDDELL SEA, 1915",
+     "at": "In",
+     "out": "crushed",
+     "y": 1250
+    }
+   ],
+   "sfx": [
+    [
+     "type",
+     "start",
+     -20,
+     6
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "crushed",
+   "img": "img/heeled.jpg",
+   "kb": [
+    0.55,
+    0.55,
+    1.15,
+    0.6,
+    0.6,
+    1.35
+   ],
+   "cut": true,
+   "sfx": [
+    [
+     "boom",
+     "crushed",
+     -9
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Twenty-eight",
+   "img": "img/party.jpg",
+   "kb": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.45,
+    1.25
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "text": "28",
+     "sub": "MEN",
+     "at": "Twenty-eight",
+     "out": "No radio",
+     "y": 1120
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "at": "No radio",
+   "id": "lost",
+   "sfx": [
+    [
+     "type",
+     "No radio",
+     -22,
+     6
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "What happened",
+   "img": "img/ridge.jpg",
+   "kb": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.45,
+    1.2
+   ],
+   "grade": "tint",
+   "text": [
+    {
+     "kind": "title",
+     "text": "ENDURANCE",
+     "sub": "1914 – 1917",
+     "at": "masterclass",
+     "y": 1250,
+     "size": 130
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     "greatest",
+     -16,
+     2.5
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "The plan",
+   "img": "img/portrait.jpg",
+   "kb": [
+    0.5,
+    0.42,
+    1.0,
+    0.5,
+    0.38,
+    1.1
+   ],
+   "grade": "sepia",
+   "text": [
+    {
+     "kind": "label",
+     "text": "Ernest Shackleton",
+     "sub": "photographed by Frank Hurley, 1916",
+     "at": "Ernest",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "at": "cross Antarctica",
+   "id": "plan",
+   "sfx": [
+    [
+     "zip",
+     "cross Antarctica",
+     -14
+    ],
+    [
+     "whoosh",
+     "December",
+     -16
+    ],
+    [
+     "type",
+     "freeze",
+     -22,
+     6
+    ],
+    [
+     "rip",
+     "stuck fast",
+     -11
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "For ten months",
+   "img": "img/sail.jpg",
+   "kb": [
+    0.5,
+    0.55,
+    1.0,
+    0.5,
+    0.45,
+    1.15
+   ],
+   "grade": "tint",
+   "text": [
+    {
+     "kind": "date",
+     "text": "TEN MONTHS IN THE ICE",
+     "at": "For ten months",
+     "out": "Their photographer",
+     "y": 1250
+    }
+   ],
+   "sfx": [
+    [
+     "type",
+     "For ten months",
+     -22,
+     6
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "They trained",
+   "img": "img/trapped.jpg",
+   "kb": [
+    0.35,
+    0.5,
+    1.15,
+    0.4,
+    0.45,
+    1.3
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "text": "Frank Hurley",
+     "sub": "every photo in this film is his",
+     "at": "Frank Hurley",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Then the ice",
+   "img": "img/heeled.jpg",
+   "kb": [
+    0.5,
+    0.6,
+    1.3,
+    0.55,
+    0.62,
+    1.55
+   ],
+   "sfx": [
+    [
+     "boom",
+     "squeeze",
+     -9
+    ],
+    [
+     "boom",
+     "timbers",
+     -11
+    ]
+   ],
+   "text": [
+    {
+     "kind": "date",
+     "text": "LATE OCTOBER 1915: ABANDON SHIP",
+     "at": "gave the order",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "A month later",
+   "img": "img/sinking.jpg",
+   "kb": [
+    0.5,
+    0.45,
+    1.0,
+    0.5,
+    0.5,
+    1.12
+   ],
+   "grade": "bw",
+   "sfx": [
+    [
+     "rip",
+     "slipped",
+     -12
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Now they were",
+   "img": "img/camp.jpg",
+   "kb": [
+    0.5,
+    0.5,
+    1.25,
+    0.55,
+    0.45,
+    1.45
+   ],
+   "sfx": [
+    [
+     "type",
+     "Now they were",
+     -22,
+     6
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "at": "Shackleton's job",
+   "lines": [
+    {
+     "text": "THE MISSION",
+     "at": "Shackleton's job",
+     "size": 46
+    },
+    {
+     "text": "Cross Antarctica.",
+     "at": "changed",
+     "strike": "anymore",
+     "size": 62
+    },
+    {
+     "text": "Keep every man alive.",
+     "at": "keeping every",
+     "red": true,
+     "size": 62
+    },
+    {
+     "text": "Keep them from giving up.",
+     "at": "from giving",
+     "red": true,
+     "size": 55
+    }
+   ],
+   "sfx": [
+    [
+     "marker",
+     "changed",
+     -16,
+     1.2
+    ],
+    [
+     "zip",
+     "anymore",
+     -13
+    ],
+    [
+     "marker",
+     "keeping every",
+     -16,
+     1.2
+    ],
+    [
+     "marker",
+     "from giving",
+     -17,
+     1.0
+    ]
+   ],
+   "y0": 720
+  },
+  {
+   "type": "card",
+   "at": "He made sure",
+   "lines": [
+    {
+     "text": "SHACKLETON'S RULES",
+     "at": "He made sure",
+     "size": 46
+    },
+    {
+     "text": "1. Best sleeping bags",
+     "at": "warmest",
+     "size": 57,
+     "gap": 70
+    },
+    {
+     "text": "   go to the men.",
+     "at": "went to",
+     "size": 57
+    },
+    {
+     "text": "2. Strict routines.",
+     "at": "routines",
+     "size": 57
+    },
+    {
+     "text": "3. Complainers sleep",
+     "at": "complainers",
+     "size": 57,
+     "gap": 70
+    },
+    {
+     "text": "   in his own tent.",
+     "at": "own tent",
+     "size": 57
+    }
+   ],
+   "y0": 600,
+   "sfx": [
+    [
+     "marker",
+     "warmest",
+     -16,
+     1.3
+    ],
+    [
+     "marker",
+     "routines",
+     -16,
+     0.8
+    ],
+    [
+     "marker",
+     "complainers",
+     -16,
+     1.6
+    ]
+   ]
+  },
+  {
+   "type": "map",
+   "at": "In April",
+   "id": "drift",
+   "sfx": [
+    [
+     "rip",
+     "broke apart",
+     -11
+    ],
+    [
+     "type",
+     "launched",
+     -22,
+     6
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "It was the first",
+   "img": "img/party.jpg",
+   "kb": [
+    0.5,
+    0.55,
+    1.25,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "text": "497",
+     "sub": "DAYS WITHOUT SOLID GROUND",
+     "at": "four hundred",
+     "y": 1120,
+     "size": 240
+    }
+   ],
+   "sfx": [
+    [
+     "pin",
+     "ninety-seven",
+     -12
+    ]
+   ]
+  },
+  {
+   "type": "map",
+   "at": "But nobody",
+   "id": "nobody"
+  },
+  {
+   "type": "photo",
+   "at": "He and five",
+   "img": "img/launch.jpg",
+   "kb": [
+    0.45,
+    0.5,
+    1.25,
+    0.55,
+    0.5,
+    1.4
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "text": "The James Caird",
+     "sub": "less than 7 metres long",
+     "at": "James Caird",
+     "y": 1250
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "roughest",
+     -14
+    ],
+    [
+     "type",
+     "roughest",
+     -20,
+     6
+    ]
+   ]
+  },
+  {
+   "type": "map",
+   "at": "About",
+   "id": "caird",
+   "sfx": [
+    [
+     "pin",
+     "handful",
+     -14
+    ],
+    [
+     "pin",
+     "glimpses",
+     -14
+    ],
+    [
+     "pin",
+     "of the sun",
+     -14
+    ]
+   ]
+  },
+  {
+   "type": "map",
+   "at": "After about",
+   "id": "sg",
+   "sfx": [
+    [
+     "rip",
+     "hit the island",
+     -12
+    ],
+    [
+     "type",
+     "crossed",
+     -20,
+     6
+    ],
+    [
+     "buzz",
+     "whistle",
+     -10
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "at": "Then Shackleton went back",
+   "lines": [
+    {
+     "text": "RESCUE ATTEMPTS",
+     "at": "Then Shackleton went back",
+     "size": 46
+    },
+    {
+     "text": "1. Blocked by ice.",
+     "at": "Ice blocked",
+     "size": 57
+    },
+    {
+     "text": "2. Blocked by ice.",
+     "at": "first three",
+     "size": 57
+    },
+    {
+     "text": "3. Blocked by ice.",
+     "at": "rescue attempts",
+     "size": 57
+    },
+    {
+     "text": "4. The Yelcho.",
+     "at": "fourth",
+     "red": true,
+     "size": 62
+    }
+   ],
+   "y0": 620,
+   "sfx": [
+    [
+     "marker",
+     "Ice blocked",
+     -16,
+     2.2
+    ],
+    [
+     "marker",
+     "fourth",
+     -15,
+     0.7
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "aboard",
+   "img": "img/yelcho.jpg",
+   "kb": [
+    0.5,
+    0.5,
+    1.2,
+    0.5,
+    0.45,
+    1.35
+   ],
+   "grade": "tint",
+   "text": [
+    {
+     "kind": "date",
+     "text": "30 AUGUST 1916",
+     "at": "thirtieth",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "He called out",
+   "img": "img/allsafe.jpg",
+   "kb": [
+    0.5,
+    0.55,
+    1.15,
+    0.5,
+    0.5,
+    1.3
+   ],
+   "text": [
+    {
+     "kind": "quote",
+     "text": "“All safe! All well!”",
+     "at": "All safe",
+     "y": 1250,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     "Are you",
+     -14,
+     1.8
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "at": "Every one",
+   "img": "img/party.jpg",
+   "kb": [
+    0.5,
+    0.45,
+    1.05,
+    0.5,
+    0.5,
+    1.2
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "text": "28 / 28",
+     "sub": "EVERY MAN SURVIVED",
+     "at": "twenty-eight#2",
+     "y": 1120,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    [
+     "pin",
+     "survived",
+     -11
+    ]
+   ]
+  },
+  {
+   "type": "map",
+   "at": "Shackleton never",
+   "id": "failed",
+   "sfx": [
+    [
+     "zip",
+     "crossed Antarctica",
+     -12
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "at": "But when",
+   "lines": [
+    {
+     "text": "THE MISSION",
+     "at": "But when",
+     "size": 46
+    },
+    {
+     "text": "Cross the continent.",
+     "at": "cross the continent",
+     "strike": "to bring",
+     "size": 59
+    },
+    {
+     "text": "Bring everyone home.",
+     "at": "bring everyone",
+     "red": true,
+     "size": 64
+    }
+   ],
+   "y0": 760,
+   "sfx": [
+    [
+     "marker",
+     "cross the continent",
+     -16,
+     1.0
+    ],
+    [
+     "zip",
+     "to",
+     -12
+    ],
+    [
+     "marker",
+     "bring everyone",
+     -15,
+     1.0
+    ]
+   ]
+  },
+  {
+   "type": "wreck",
+   "at": "In twenty"
+  },
+  {
+   "type": "photo",
+   "at": "So when",
+   "img": "img/night.jpg",
+   "kb": [
+    0.5,
+    0.4,
+    1.18,
+    0.5,
+    0.45,
+    1.0
+   ],
+   "grade": "bw",
+   "dim": 0.5,
+   "text": [
+    {
+     "kind": "label",
+     "text": "When your plan sinks,",
+     "at": "So when",
+     "y": 1150,
+     "size": 66
+    },
+    {
+     "kind": "label",
+     "text": "don't sink with it.",
+     "at": "don't sink",
+     "y": 1240,
+     "size": 66
+    },
+    {
+     "kind": "label",
+     "text": "Change the mission.",
+     "at": "Change",
+     "y": 1360,
+     "size": 66
+    },
+    {
+     "kind": "label",
+     "text": "Bring your people home.",
+     "at": "bring your",
+     "y": 1450,
+     "size": 66
+    },
+    {
+     "kind": "credit",
+     "text": "Photographs: Frank Hurley, 1914–1917 (public domain)",
+     "at": "end",
+     "y": 1540
+    }
+   ]
+  }
+ ],
+ "keywords": [],
+ "sfx": {
+  "type": "Cold Antarctic wind blowing over ice, desolate and lonely, continuous",
+  "marker": "Vintage mechanical typewriter typing, clacking keys, continuous",
+  "pin": "A single typewriter bell ding, one-shot",
+  "boom": "A wooden ship hull creaking and groaning under huge pressure, ice cracking, one-shot",
+  "rip": "A sharp loud ice crack, one-shot",
+  "zip": "A pen scratching a quick line across paper, one-shot",
+  "whoosh": "A soft cold wind gust whoosh, one-shot",
+  "riser": "An orchestral strings tension swell rising, ends abruptly",
+  "buzz": "A distant steam whistle blowing across a bay, one-shot",
+  "endhit": "A deep warm orchestral final chord with a long reverb tail, one-shot"
+ },
+ "captionY": 1690
+}

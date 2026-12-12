@@ -1,0 +1,362 @@
+{
+ "duration": 28.59,
+ "endHit": 26.79,
+ "drop": 13.67,
+ "events": [
+  {
+   "kind": "whoosh",
+   "t": 0.05,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 0.75,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 0.87,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 2.91,
+   "gain": -9
+  },
+  {
+   "kind": "vibrate",
+   "t": 2.91,
+   "dur": 1.2,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 4.99,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 5.89,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 6.95,
+   "gain": -13
+  },
+  {
+   "kind": "vibrate",
+   "t": 7.53,
+   "dur": 1.3400000000000007,
+   "gain": -17
+  },
+  {
+   "kind": "zip",
+   "t": 7.53,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.926,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.81,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 12.15,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.77,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.07,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 15.21,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 17.37,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.47,
+   "gain": -22
+  },
+  {
+   "kind": "slap",
+   "t": 19.09,
+   "gain": -11
+  },
+  {
+   "kind": "buzz",
+   "t": 20.19,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.41,
+   "gain": -22
+  },
+  {
+   "kind": "pin",
+   "t": 21.49,
+   "gain": -11
+  },
+  {
+   "kind": "slap",
+   "t": 21.89,
+   "gain": -11
+  },
+  {
+   "kind": "zip",
+   "t": 22.33,
+   "gain": -9
+  },
+  {
+   "kind": "stamp",
+   "t": 22.43,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.11,
+   "gain": -22
+  },
+  {
+   "kind": "zip",
+   "t": 26.19,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.16,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 23.86,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 23.99,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.01,
+   "gain": -22
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 26.79
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.87,
+   "text": "Your phone screen"
+  },
+  {
+   "s": 0.87,
+   "e": 1.65,
+   "text": "can't feel your"
+  },
+  {
+   "s": 1.65,
+   "e": 2.65,
+   "text": "finger."
+  },
+  {
+   "s": 2.65,
+   "e": 3.13,
+   "text": "It feels your"
+  },
+  {
+   "s": 3.13,
+   "e": 4.126,
+   "text": "electricity."
+  },
+  {
+   "s": 4.126,
+   "e": 4.91,
+   "text": "Under the glass is"
+  },
+  {
+   "s": 4.91,
+   "e": 5.89,
+   "text": "a grid of see-through"
+  },
+  {
+   "s": 5.89,
+   "e": 7.53,
+   "text": "wires, holding a tiny"
+  },
+  {
+   "s": 7.53,
+   "e": 8.97,
+   "text": "electric charge."
+  },
+  {
+   "s": 8.97,
+   "e": 9.81,
+   "text": "Your body is mostly"
+  },
+  {
+   "s": 9.81,
+   "e": 11.75,
+   "text": "salty water,"
+  },
+  {
+   "s": 11.75,
+   "e": 12.65,
+   "text": "so electricity flows"
+  },
+  {
+   "s": 12.65,
+   "e": 13.67,
+   "text": "through you."
+  },
+  {
+   "s": 13.67,
+   "e": 14.27,
+   "text": "When your finger gets"
+  },
+  {
+   "s": 14.27,
+   "e": 15.49,
+   "text": "close, it pulls a"
+  },
+  {
+   "s": 15.49,
+   "e": 16.62,
+   "text": "little charge away,"
+  },
+  {
+   "s": 16.62,
+   "e": 17.37,
+   "text": "and the phone knows"
+  },
+  {
+   "s": 17.37,
+   "e": 18.61,
+   "text": "exactly where."
+  },
+  {
+   "s": 18.61,
+   "e": 19.41,
+   "text": "A wool glove blocks"
+  },
+  {
+   "s": 19.41,
+   "e": 20.37,
+   "text": "it, so nothing"
+  },
+  {
+   "s": 20.37,
+   "e": 21.31,
+   "text": "happens."
+  },
+  {
+   "s": 21.31,
+   "e": 22.189999999999998,
+   "text": "But a sausage?"
+  },
+  {
+   "s": 22.33,
+   "e": 22.98,
+   "text": "That works."
+  },
+  {
+   "s": 23.21,
+   "e": 23.71,
+   "text": "Because your phone"
+  },
+  {
+   "s": 23.71,
+   "e": 24.89,
+   "text": "screen can't feel your"
+  },
+  {
+   "s": 24.89,
+   "e": 25.696,
+   "text": "finger."
+  },
+  {
+   "s": 25.696,
+   "e": 26.29,
+   "text": "It feels your"
+  },
+  {
+   "s": 26.29,
+   "e": 27.24,
+   "text": "electricity."
+  }
+ ],
+ "moves": [
+  [
+   0.8,
+   1.1
+  ],
+  [
+   0.87,
+   1.17
+  ],
+  [
+   5.89,
+   6.1899999999999995
+  ],
+  [
+   6.95,
+   7.25
+  ],
+  [
+   4.026000000000001,
+   4.426000000000001
+  ],
+  [
+   8.870000000000001,
+   9.270000000000001
+  ],
+  [
+   13.57,
+   13.97
+  ],
+  [
+   18.509999999999998,
+   18.909999999999997
+  ],
+  [
+   21.209999999999997,
+   21.609999999999996
+  ],
+  [
+   23.99,
+   24.29
+  ],
+  [
+   25.85,
+   26.150000000000002
+  ],
+  [
+   23.11,
+   23.509999999999998
+  ]
+ ]
+}

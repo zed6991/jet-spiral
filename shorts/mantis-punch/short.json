@@ -1,0 +1,152 @@
+{
+ "title": "The Shrimp Whose Punch Makes Water Explode",
+ "style": "voxel",
+ "kit": "mantis",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Hyped fight-announcer energy. Whispered tension on 'locks back like a loaded spring. Click.', explosive on 'Release', awed on 'a bubble of nothing', huge on 'as hot as the surface of the sun', punchy beats on 'Once with the fist. Once with the bubble', rapid fire on the cracks, then a cool, confident finish.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "intro",
+   "at": "It's a mantis-0.1"
+  },
+  {
+   "type": "spring",
+   "at": "Its arm-0.1"
+  },
+  {
+   "type": "speed",
+   "at": "The club-0.1"
+  },
+  {
+   "type": "bubble",
+   "at": "It moves-0.1"
+  },
+  {
+   "type": "collapse",
+   "at": "That bubble-0.1"
+  },
+  {
+   "type": "twice",
+   "at": "So every-0.1"
+  },
+  {
+   "type": "crack",
+   "at": "Snail-0.15"
+  },
+  {
+   "type": "end",
+   "at": "One shrimp-0.1"
+  }
+ ],
+ "keywords": [
+  "explodes",
+  "mantis",
+  "spring",
+  "Click",
+  "Release",
+  "eighty",
+  "blink",
+  "rips",
+  "bubble",
+  "nothing",
+  "flash",
+  "sun",
+  "twice",
+  "fist",
+  "crack",
+  "glass",
+  "punch"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 8015,
+  "file": "audio/music/score.mp3",
+  "drop": "Release",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 140,
+  "key": "D minor",
+  "prompt": "instrumental, hard-hitting underwater fight video game soundtrack, aggressive taiko drums, distorted synth bass, bubbling arpeggios, boxing arena energy, tension build then massive drop, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Underwater whoosh swish, bubbly water movement, one-shot",
+  "pin": "Bright video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Heavy fight game title slam, one-shot",
+  "boom": "Deep underwater explosion boom, muffled shockwave thump, one-shot",
+  "riser": "Intense fight tension riser, rising whoosh, ends abruptly",
+  "tick": "Fast digital counter ticking up, one-shot",
+  "under": [
+   "Underwater muffled ambience swell",
+   2.0
+  ],
+  "punch": [
+   "Massive cartoon punch impact, hard boxing hit with bass crunch",
+   0.6
+  ],
+  "bubbles": [
+   "Burst of bubbles rushing upward underwater",
+   1.2
+  ],
+  "creak": [
+   "Tense spring tightening, mechanical creak under load",
+   1.0
+  ],
+  "latch": [
+   "Sharp metallic latch click, loud spring lock snap",
+   0.4
+  ],
+  "blinkS": [
+   "Quick cartoon eye blink sound, tiny comedic blink",
+   0.3
+  ],
+  "rip": [
+   "Water tearing apart, violent sloshing rip",
+   0.8
+  ],
+  "vacuum": [
+   "Hollow vacuum suction whoomp, air being sucked in",
+   1.0
+  ],
+  "implode": [
+   "Implosion pop with bright crack and sizzle, bubble collapsing violently",
+   0.8
+  ],
+  "sizzle": [
+   "Intense heat sizzle, hot metal hissing in water",
+   1.2
+  ],
+  "crackS": [
+   "Shell cracking loudly, crunchy break with fragments",
+   0.6
+  ],
+  "glassS": [
+   "Thick aquarium glass cracking and splintering, loud glass crack",
+   1.2
+  ]
+ },
+ "ambience": [
+  {
+   "name": "underwater",
+   "prompt": "Underwater ocean reef ambience, muffled deep water, gentle bubbles and distant whale-like hum, continuous",
+   "db": -28
+  }
+ ]
+}

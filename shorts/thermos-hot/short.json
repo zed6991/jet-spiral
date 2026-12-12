@@ -1,0 +1,93 @@
+{
+ "style": "real",
+ "voice": "Puck",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "title": "How a Thermos Keeps Coffee Hot for Hours",
+ "kit": "thermos",
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seconds": 46,
+  "db": -16,
+  "seed": 5151,
+  "bpm": 92,
+  "key": "F major",
+  "prompt": "instrumental, cozy warm science documentary, soft felt piano, gentle pizzicato strings, light hand percussion, curious then reassuring, cinematic, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "pop": "Small cork pop, one-shot",
+  "pour": "Hot coffee pouring into a steel cup, short",
+  "ice": "Ice cubes clinking in a metal flask, one-shot",
+  "suck": "Air being sucked out, short hollow vacuum whoosh, one-shot",
+  "twist": "Screw cap twisting shut on a steel flask, one-shot",
+  "shimmer": "Soft bright reflective shimmer, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "walls",
+   "at": "The trick-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "two",
+   "at": "A thermos is-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "vac",
+   "at": "Between them-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "travel",
+   "at": "Heat loves-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "nothing",
+   "at": "But in a-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "shiny",
+   "at": "The inner walls-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "neck",
+   "at": "And the only-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "sealed",
+   "at": "heat can't-0.35",
+   "tr": "zoom"
+  },
+  {
+   "type": "hot",
+   "at": "Hot stays-0.05",
+   "tr": "flash"
+  },
+  {
+   "type": "cold",
+   "at": "Cold stays-0.05",
+   "tr": "flash"
+  }
+ ]
+}

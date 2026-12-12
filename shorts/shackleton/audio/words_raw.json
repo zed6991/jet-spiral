@@ -1,0 +1,2601 @@
+{
+ "text": " In nineteen-fifteen, a ship called Endurance was crushed by Antarctic ice. Twenty-eight men were left stranded on a frozen sea. No radio. No rescue coming. Nobody on Earth knew where they were. What happened next is one of the greatest survival stories ever told... and a masterclass in what to do when everything falls apart. The plan was bold. Ernest Shackleton wanted to be the first to cross Antarctica on foot, from coast to coast. In December nineteen-fourteen, Endurance sailed from South Georgia, a remote island of whalers, into the Weddell Sea. Within weeks, the sea began to freeze around them. By January nineteen-fifteen, the ship was stuck fast, short of the coast. For ten months, the ice carried them slowly north. The men played football on the floes. They trained the dogs. Their photographer, Frank Hurley, kept taking pictures. Every photo in this film is his. Then the ice began to squeeze. The timbers groaned. In late October, Shackleton gave the order: abandon ship. A month later, Endurance slipped beneath the ice. Now they were camping on a drifting sheet of ice, in one of the coldest oceans on the planet. And Shackleton's job changed. It wasn't exploration anymore. It was keeping every man alive... and keeping them from giving up. He made sure the warmest sleeping bags went to his men. He kept strict routines. He even kept the worst complainers in his own tent, so their fear couldn't spread. In April nineteen-sixteen, the ice finally broke apart. They launched three small lifeboats and rowed for a week through freezing seas, until they reached Elephant Island. It was the first solid ground they had stood on in four hundred and ninety-seven days. But nobody would ever look for them there. So Shackleton made a decision that sounds insane. He and five men would take one lifeboat, the James Caird, less than seven metres long, across some of the roughest seas on Earth. About thirteen hundred kilometres, back to South Georgia. Their navigator, Frank Worsley, had to find a tiny island with a sextant... and only a handful of glimpses of the sun. After about two weeks, they hit the island. On the wrong side. So three of them crossed its unmapped mountains, with screws in their boots for grip, walking for thirty-six hours straight... until they heard the whistle of a whaling station. Then Shackleton went back for the others. Ice blocked his first three rescue attempts. On the fourth, aboard a Chilean tug called the Yelcho, he reached Elephant Island on the thirtieth of August, nineteen-sixteen. He called out, \"Are you all well?\" And they shouted back, \"All safe! All well!\" Every one of the twenty-eight men survived. Shackleton never crossed Antarctica. By his own goal, the expedition failed. But when the plan died, he changed the mission. From \"cross the continent\"... to \"bring everyone home.\" In twenty twenty-two, explorers found Endurance, three thousand metres under the Weddell Sea. Upright. Almost intact. Her name still clear on the stern. So when your plan sinks... don't sink with it. Change the mission. And bring your people home.",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "word": "nineteen-fifteen,",
+   "start": 0.18,
+   "end": 1.74
+  },
+  {
+   "word": "a",
+   "start": 1.76,
+   "end": 1.76
+  },
+  {
+   "word": "ship",
+   "start": 1.76,
+   "end": 1.96
+  },
+  {
+   "word": "called",
+   "start": 1.96,
+   "end": 2.18
+  },
+  {
+   "word": "Endurance",
+   "start": 2.18,
+   "end": 2.58
+  },
+  {
+   "word": "was",
+   "start": 2.58,
+   "end": 2.94
+  },
+  {
+   "word": "crushed",
+   "start": 2.94,
+   "end": 3.24
+  },
+  {
+   "word": "by",
+   "start": 3.24,
+   "end": 3.6
+  },
+  {
+   "word": "Antarctic",
+   "start": 3.6,
+   "end": 3.84
+  },
+  {
+   "word": "ice.",
+   "start": 3.84,
+   "end": 4.59
+  },
+  {
+   "word": "Twenty-eight",
+   "start": 5.14,
+   "end": 5.62
+  },
+  {
+   "word": "men",
+   "start": 5.62,
+   "end": 5.84
+  },
+  {
+   "word": "were",
+   "start": 5.84,
+   "end": 6.02
+  },
+  {
+   "word": "left",
+   "start": 6.02,
+   "end": 6.16
+  },
+  {
+   "word": "stranded",
+   "start": 6.16,
+   "end": 6.52
+  },
+  {
+   "word": "on",
+   "start": 6.52,
+   "end": 6.84
+  },
+  {
+   "word": "a",
+   "start": 6.84,
+   "end": 6.9
+  },
+  {
+   "word": "frozen",
+   "start": 6.9,
+   "end": 7.1
+  },
+  {
+   "word": "sea.",
+   "start": 7.1,
+   "end": 7.65
+  },
+  {
+   "word": "No",
+   "start": 8.1,
+   "end": 8.14
+  },
+  {
+   "word": "radio.",
+   "start": 8.14,
+   "end": 9.0
+  },
+  {
+   "word": "No",
+   "start": 9.0,
+   "end": 9.12
+  },
+  {
+   "word": "rescue",
+   "start": 9.12,
+   "end": 9.46
+  },
+  {
+   "word": "coming.",
+   "start": 9.46,
+   "end": 10.28
+  },
+  {
+   "word": "Nobody",
+   "start": 10.28,
+   "end": 10.5
+  },
+  {
+   "word": "on",
+   "start": 10.5,
+   "end": 10.82
+  },
+  {
+   "word": "Earth",
+   "start": 10.82,
+   "end": 11.1
+  },
+  {
+   "word": "knew",
+   "start": 11.1,
+   "end": 11.42
+  },
+  {
+   "word": "where",
+   "start": 11.42,
+   "end": 11.7
+  },
+  {
+   "word": "they",
+   "start": 11.7,
+   "end": 11.82
+  },
+  {
+   "word": "were.",
+   "start": 11.82,
+   "end": 12.52
+  },
+  {
+   "word": "What",
+   "start": 12.56,
+   "end": 12.58
+  },
+  {
+   "word": "happened",
+   "start": 12.58,
+   "end": 12.76
+  },
+  {
+   "word": "next",
+   "start": 12.76,
+   "end": 13.14
+  },
+  {
+   "word": "is",
+   "start": 13.14,
+   "end": 13.38
+  },
+  {
+   "word": "one",
+   "start": 13.38,
+   "end": 13.54
+  },
+  {
+   "word": "of",
+   "start": 13.54,
+   "end": 13.66
+  },
+  {
+   "word": "the",
+   "start": 13.66,
+   "end": 13.74
+  },
+  {
+   "word": "greatest",
+   "start": 13.74,
+   "end": 14.06
+  },
+  {
+   "word": "survival",
+   "start": 14.06,
+   "end": 14.44
+  },
+  {
+   "word": "stories",
+   "start": 14.44,
+   "end": 15.02
+  },
+  {
+   "word": "ever",
+   "start": 15.02,
+   "end": 15.34
+  },
+  {
+   "word": "told...",
+   "start": 15.34,
+   "end": 15.8
+  },
+  {
+   "word": "and",
+   "start": 16.04,
+   "end": 16.18
+  },
+  {
+   "word": "a",
+   "start": 16.18,
+   "end": 16.28
+  },
+  {
+   "word": "masterclass",
+   "start": 16.28,
+   "end": 16.82
+  },
+  {
+   "word": "in",
+   "start": 16.82,
+   "end": 17.06
+  },
+  {
+   "word": "what",
+   "start": 17.06,
+   "end": 17.2
+  },
+  {
+   "word": "to",
+   "start": 17.2,
+   "end": 17.36
+  },
+  {
+   "word": "do",
+   "start": 17.42,
+   "end": 17.52
+  },
+  {
+   "word": "when",
+   "start": 17.52,
+   "end": 17.74
+  },
+  {
+   "word": "everything",
+   "start": 17.74,
+   "end": 17.98
+  },
+  {
+   "word": "falls",
+   "start": 17.98,
+   "end": 18.38
+  },
+  {
+   "word": "apart.",
+   "start": 18.38,
+   "end": 18.84
+  },
+  {
+   "word": "The",
+   "start": 19.38,
+   "end": 19.48
+  },
+  {
+   "word": "plan",
+   "start": 19.48,
+   "end": 19.66
+  },
+  {
+   "word": "was",
+   "start": 19.66,
+   "end": 19.9
+  },
+  {
+   "word": "bold.",
+   "start": 19.9,
+   "end": 20.5
+  },
+  {
+   "word": "Ernest",
+   "start": 20.88,
+   "end": 20.88
+  },
+  {
+   "word": "Shackleton",
+   "start": 20.88,
+   "end": 21.38
+  },
+  {
+   "word": "wanted",
+   "start": 21.42,
+   "end": 21.72
+  },
+  {
+   "word": "to",
+   "start": 21.72,
+   "end": 21.94
+  },
+  {
+   "word": "be",
+   "start": 21.94,
+   "end": 22.06
+  },
+  {
+   "word": "the",
+   "start": 22.06,
+   "end": 22.16
+  },
+  {
+   "word": "first",
+   "start": 22.16,
+   "end": 22.4
+  },
+  {
+   "word": "to",
+   "start": 22.4,
+   "end": 22.58
+  },
+  {
+   "word": "cross",
+   "start": 22.58,
+   "end": 22.78
+  },
+  {
+   "word": "Antarctica",
+   "start": 22.78,
+   "end": 23.18
+  },
+  {
+   "word": "on",
+   "start": 23.18,
+   "end": 23.64
+  },
+  {
+   "word": "foot,",
+   "start": 23.64,
+   "end": 24.0
+  },
+  {
+   "word": "from",
+   "start": 24.4,
+   "end": 24.46
+  },
+  {
+   "word": "coast",
+   "start": 24.46,
+   "end": 24.66
+  },
+  {
+   "word": "to",
+   "start": 24.66,
+   "end": 24.86
+  },
+  {
+   "word": "coast.",
+   "start": 24.86,
+   "end": 24.96
+  },
+  {
+   "word": "In",
+   "start": 26.34,
+   "end": 26.34
+  },
+  {
+   "word": "December",
+   "start": 26.34,
+   "end": 26.5
+  },
+  {
+   "word": "nineteen-fourteen,",
+   "start": 26.5,
+   "end": 26.9
+  },
+  {
+   "word": "Endurance",
+   "start": 28.54,
+   "end": 28.68
+  },
+  {
+   "word": "sailed",
+   "start": 28.68,
+   "end": 29.0
+  },
+  {
+   "word": "from",
+   "start": 29.0,
+   "end": 29.28
+  },
+  {
+   "word": "South",
+   "start": 29.28,
+   "end": 29.48
+  },
+  {
+   "word": "Georgia,",
+   "start": 29.48,
+   "end": 30.16
+  },
+  {
+   "word": "a",
+   "start": 30.4,
+   "end": 30.42
+  },
+  {
+   "word": "remote",
+   "start": 30.42,
+   "end": 30.58
+  },
+  {
+   "word": "island",
+   "start": 30.58,
+   "end": 31.06
+  },
+  {
+   "word": "of",
+   "start": 31.06,
+   "end": 31.34
+  },
+  {
+   "word": "whalers,",
+   "start": 31.34,
+   "end": 31.44
+  },
+  {
+   "word": "into",
+   "start": 32.24,
+   "end": 32.36
+  },
+  {
+   "word": "the",
+   "start": 32.36,
+   "end": 32.56
+  },
+  {
+   "word": "Weddell",
+   "start": 32.56,
+   "end": 32.84
+  },
+  {
+   "word": "Sea.",
+   "start": 32.84,
+   "end": 33.94
+  },
+  {
+   "word": "Within",
+   "start": 33.94,
+   "end": 33.94
+  },
+  {
+   "word": "weeks,",
+   "start": 33.94,
+   "end": 34.52
+  },
+  {
+   "word": "the",
+   "start": 34.78,
+   "end": 34.82
+  },
+  {
+   "word": "sea",
+   "start": 34.82,
+   "end": 35.02
+  },
+  {
+   "word": "began",
+   "start": 35.02,
+   "end": 35.34
+  },
+  {
+   "word": "to",
+   "start": 35.34,
+   "end": 35.52
+  },
+  {
+   "word": "freeze",
+   "start": 35.52,
+   "end": 35.78
+  },
+  {
+   "word": "around",
+   "start": 35.78,
+   "end": 36.14
+  },
+  {
+   "word": "them.",
+   "start": 36.14,
+   "end": 36.79
+  },
+  {
+   "word": "By",
+   "start": 36.8,
+   "end": 36.84
+  },
+  {
+   "word": "January",
+   "start": 36.84,
+   "end": 37.14
+  },
+  {
+   "word": "nineteen-fifteen,",
+   "start": 37.14,
+   "end": 37.89
+  },
+  {
+   "word": "the",
+   "start": 38.78,
+   "end": 38.88
+  },
+  {
+   "word": "ship",
+   "start": 38.88,
+   "end": 39.04
+  },
+  {
+   "word": "was",
+   "start": 39.04,
+   "end": 39.22
+  },
+  {
+   "word": "stuck",
+   "start": 39.22,
+   "end": 39.44
+  },
+  {
+   "word": "fast,",
+   "start": 39.44,
+   "end": 39.89
+  },
+  {
+   "word": "short",
+   "start": 40.32,
+   "end": 40.48
+  },
+  {
+   "word": "of",
+   "start": 40.48,
+   "end": 40.68
+  },
+  {
+   "word": "the",
+   "start": 40.68,
+   "end": 40.76
+  },
+  {
+   "word": "coast.",
+   "start": 40.76,
+   "end": 41.18
+  },
+  {
+   "word": "For",
+   "start": 41.52,
+   "end": 41.56
+  },
+  {
+   "word": "ten",
+   "start": 41.56,
+   "end": 41.78
+  },
+  {
+   "word": "months,",
+   "start": 41.78,
+   "end": 42.28
+  },
+  {
+   "word": "the",
+   "start": 42.54,
+   "end": 42.64
+  },
+  {
+   "word": "ice",
+   "start": 42.64,
+   "end": 42.82
+  },
+  {
+   "word": "carried",
+   "start": 42.82,
+   "end": 43.14
+  },
+  {
+   "word": "them",
+   "start": 43.14,
+   "end": 43.38
+  },
+  {
+   "word": "slowly",
+   "start": 43.38,
+   "end": 43.64
+  },
+  {
+   "word": "north.",
+   "start": 43.64,
+   "end": 44.1
+  },
+  {
+   "word": "The",
+   "start": 44.62,
+   "end": 44.68
+  },
+  {
+   "word": "men",
+   "start": 44.68,
+   "end": 44.8
+  },
+  {
+   "word": "played",
+   "start": 44.8,
+   "end": 45.14
+  },
+  {
+   "word": "football",
+   "start": 45.14,
+   "end": 45.42
+  },
+  {
+   "word": "on",
+   "start": 45.42,
+   "end": 45.78
+  },
+  {
+   "word": "the",
+   "start": 45.78,
+   "end": 45.86
+  },
+  {
+   "word": "floes.",
+   "start": 45.86,
+   "end": 46.56
+  },
+  {
+   "word": "They",
+   "start": 46.7,
+   "end": 46.74
+  },
+  {
+   "word": "trained",
+   "start": 46.74,
+   "end": 46.92
+  },
+  {
+   "word": "the",
+   "start": 46.92,
+   "end": 47.18
+  },
+  {
+   "word": "dogs.",
+   "start": 47.18,
+   "end": 47.83
+  },
+  {
+   "word": "Their",
+   "start": 48.02,
+   "end": 48.02
+  },
+  {
+   "word": "photographer,",
+   "start": 48.02,
+   "end": 48.8
+  },
+  {
+   "word": "Frank",
+   "start": 49.2,
+   "end": 49.3
+  },
+  {
+   "word": "Hurley,",
+   "start": 49.3,
+   "end": 49.7
+  },
+  {
+   "word": "kept",
+   "start": 50.1,
+   "end": 50.12
+  },
+  {
+   "word": "taking",
+   "start": 50.12,
+   "end": 50.44
+  },
+  {
+   "word": "pictures.",
+   "start": 50.44,
+   "end": 51.24
+  },
+  {
+   "word": "Every",
+   "start": 51.44,
+   "end": 51.52
+  },
+  {
+   "word": "photo",
+   "start": 51.52,
+   "end": 51.86
+  },
+  {
+   "word": "in",
+   "start": 51.86,
+   "end": 52.06
+  },
+  {
+   "word": "this",
+   "start": 52.06,
+   "end": 52.18
+  },
+  {
+   "word": "film",
+   "start": 52.18,
+   "end": 52.42
+  },
+  {
+   "word": "is",
+   "start": 52.42,
+   "end": 52.6
+  },
+  {
+   "word": "his.",
+   "start": 52.6,
+   "end": 53.1
+  },
+  {
+   "word": "Then",
+   "start": 53.5,
+   "end": 53.56
+  },
+  {
+   "word": "the",
+   "start": 53.56,
+   "end": 53.72
+  },
+  {
+   "word": "ice",
+   "start": 53.72,
+   "end": 53.98
+  },
+  {
+   "word": "began",
+   "start": 53.98,
+   "end": 54.24
+  },
+  {
+   "word": "to",
+   "start": 54.24,
+   "end": 54.52
+  },
+  {
+   "word": "squeeze.",
+   "start": 54.52,
+   "end": 54.96
+  },
+  {
+   "word": "The",
+   "start": 55.44,
+   "end": 55.54
+  },
+  {
+   "word": "timbers",
+   "start": 55.6,
+   "end": 55.88
+  },
+  {
+   "word": "groaned.",
+   "start": 55.88,
+   "end": 56.58
+  },
+  {
+   "word": "In",
+   "start": 57.06,
+   "end": 57.06
+  },
+  {
+   "word": "late",
+   "start": 57.06,
+   "end": 57.22
+  },
+  {
+   "word": "October,",
+   "start": 57.22,
+   "end": 57.62
+  },
+  {
+   "word": "Shackleton",
+   "start": 58.28,
+   "end": 58.52
+  },
+  {
+   "word": "gave",
+   "start": 58.52,
+   "end": 58.86
+  },
+  {
+   "word": "the",
+   "start": 58.86,
+   "end": 59.08
+  },
+  {
+   "word": "order:",
+   "start": 59.08,
+   "end": 59.82
+  },
+  {
+   "word": "abandon",
+   "start": 59.82,
+   "end": 60.08
+  },
+  {
+   "word": "ship.",
+   "start": 60.08,
+   "end": 60.64
+  },
+  {
+   "word": "A",
+   "start": 61.1,
+   "end": 61.2
+  },
+  {
+   "word": "month",
+   "start": 61.2,
+   "end": 61.34
+  },
+  {
+   "word": "later,",
+   "start": 61.34,
+   "end": 61.69
+  },
+  {
+   "word": "Endurance",
+   "start": 62.32,
+   "end": 62.4
+  },
+  {
+   "word": "slipped",
+   "start": 62.4,
+   "end": 62.8
+  },
+  {
+   "word": "beneath",
+   "start": 62.8,
+   "end": 63.16
+  },
+  {
+   "word": "the",
+   "start": 63.24,
+   "end": 63.34
+  },
+  {
+   "word": "ice.",
+   "start": 63.34,
+   "end": 63.74
+  },
+  {
+   "word": "Now",
+   "start": 64.08,
+   "end": 64.2
+  },
+  {
+   "word": "they",
+   "start": 64.2,
+   "end": 64.4
+  },
+  {
+   "word": "were",
+   "start": 64.4,
+   "end": 64.54
+  },
+  {
+   "word": "camping",
+   "start": 64.54,
+   "end": 64.76
+  },
+  {
+   "word": "on",
+   "start": 64.96,
+   "end": 65.06
+  },
+  {
+   "word": "a",
+   "start": 65.06,
+   "end": 65.14
+  },
+  {
+   "word": "drifting",
+   "start": 65.14,
+   "end": 65.32
+  },
+  {
+   "word": "sheet",
+   "start": 65.32,
+   "end": 65.78
+  },
+  {
+   "word": "of",
+   "start": 65.78,
+   "end": 65.9
+  },
+  {
+   "word": "ice,",
+   "start": 65.9,
+   "end": 66.35
+  },
+  {
+   "word": "in",
+   "start": 66.58,
+   "end": 66.62
+  },
+  {
+   "word": "one",
+   "start": 66.62,
+   "end": 66.76
+  },
+  {
+   "word": "of",
+   "start": 66.76,
+   "end": 66.88
+  },
+  {
+   "word": "the",
+   "start": 66.88,
+   "end": 66.96
+  },
+  {
+   "word": "coldest",
+   "start": 67.0,
+   "end": 67.38
+  },
+  {
+   "word": "oceans",
+   "start": 67.38,
+   "end": 67.6
+  },
+  {
+   "word": "on",
+   "start": 67.6,
+   "end": 68.02
+  },
+  {
+   "word": "the",
+   "start": 68.02,
+   "end": 68.1
+  },
+  {
+   "word": "planet.",
+   "start": 68.1,
+   "end": 68.45
+  },
+  {
+   "word": "And",
+   "start": 68.98,
+   "end": 69.08
+  },
+  {
+   "word": "Shackleton's",
+   "start": 69.08,
+   "end": 69.74
+  },
+  {
+   "word": "job",
+   "start": 69.74,
+   "end": 69.9
+  },
+  {
+   "word": "changed.",
+   "start": 69.9,
+   "end": 70.38
+  },
+  {
+   "word": "It",
+   "start": 71.1,
+   "end": 71.1
+  },
+  {
+   "word": "wasn't",
+   "start": 71.1,
+   "end": 71.42
+  },
+  {
+   "word": "exploration",
+   "start": 71.42,
+   "end": 71.82
+  },
+  {
+   "word": "anymore.",
+   "start": 71.82,
+   "end": 72.48
+  },
+  {
+   "word": "It",
+   "start": 73.08,
+   "end": 73.08
+  },
+  {
+   "word": "was",
+   "start": 73.08,
+   "end": 73.18
+  },
+  {
+   "word": "keeping",
+   "start": 73.18,
+   "end": 73.4
+  },
+  {
+   "word": "every",
+   "start": 73.4,
+   "end": 73.78
+  },
+  {
+   "word": "man",
+   "start": 73.78,
+   "end": 74.22
+  },
+  {
+   "word": "alive...",
+   "start": 74.22,
+   "end": 74.66
+  },
+  {
+   "word": "and",
+   "start": 75.02,
+   "end": 75.06
+  },
+  {
+   "word": "keeping",
+   "start": 75.06,
+   "end": 75.28
+  },
+  {
+   "word": "them",
+   "start": 75.28,
+   "end": 75.56
+  },
+  {
+   "word": "from",
+   "start": 75.56,
+   "end": 75.76
+  },
+  {
+   "word": "giving",
+   "start": 75.78,
+   "end": 75.98
+  },
+  {
+   "word": "up.",
+   "start": 75.98,
+   "end": 76.28
+  },
+  {
+   "word": "He",
+   "start": 76.8,
+   "end": 76.9
+  },
+  {
+   "word": "made",
+   "start": 76.9,
+   "end": 77.06
+  },
+  {
+   "word": "sure",
+   "start": 77.06,
+   "end": 77.3
+  },
+  {
+   "word": "the",
+   "start": 77.3,
+   "end": 77.52
+  },
+  {
+   "word": "warmest",
+   "start": 77.52,
+   "end": 77.9
+  },
+  {
+   "word": "sleeping",
+   "start": 77.9,
+   "end": 78.16
+  },
+  {
+   "word": "bags",
+   "start": 78.16,
+   "end": 78.52
+  },
+  {
+   "word": "went",
+   "start": 78.52,
+   "end": 78.84
+  },
+  {
+   "word": "to",
+   "start": 78.84,
+   "end": 79.04
+  },
+  {
+   "word": "his",
+   "start": 79.04,
+   "end": 79.18
+  },
+  {
+   "word": "men.",
+   "start": 79.18,
+   "end": 79.5
+  },
+  {
+   "word": "He",
+   "start": 79.76,
+   "end": 80.04
+  },
+  {
+   "word": "kept",
+   "start": 80.1,
+   "end": 80.2
+  },
+  {
+   "word": "strict",
+   "start": 80.2,
+   "end": 80.5
+  },
+  {
+   "word": "routines.",
+   "start": 80.5,
+   "end": 81.25
+  },
+  {
+   "word": "He",
+   "start": 81.68,
+   "end": 81.78
+  },
+  {
+   "word": "even",
+   "start": 81.78,
+   "end": 82.06
+  },
+  {
+   "word": "kept",
+   "start": 82.06,
+   "end": 82.32
+  },
+  {
+   "word": "the",
+   "start": 82.32,
+   "end": 82.5
+  },
+  {
+   "word": "worst",
+   "start": 82.5,
+   "end": 82.74
+  },
+  {
+   "word": "complainers",
+   "start": 82.74,
+   "end": 83.42
+  },
+  {
+   "word": "in",
+   "start": 83.42,
+   "end": 83.52
+  },
+  {
+   "word": "his",
+   "start": 83.52,
+   "end": 83.64
+  },
+  {
+   "word": "own",
+   "start": 83.64,
+   "end": 83.76
+  },
+  {
+   "word": "tent,",
+   "start": 83.76,
+   "end": 84.18
+  },
+  {
+   "word": "so",
+   "start": 84.48,
+   "end": 84.58
+  },
+  {
+   "word": "their",
+   "start": 84.58,
+   "end": 84.7
+  },
+  {
+   "word": "fear",
+   "start": 84.7,
+   "end": 84.94
+  },
+  {
+   "word": "couldn't",
+   "start": 84.94,
+   "end": 85.38
+  },
+  {
+   "word": "spread.",
+   "start": 85.38,
+   "end": 85.98
+  },
+  {
+   "word": "In",
+   "start": 86.32,
+   "end": 86.38
+  },
+  {
+   "word": "April",
+   "start": 86.38,
+   "end": 86.52
+  },
+  {
+   "word": "nineteen-sixteen,",
+   "start": 86.52,
+   "end": 86.87
+  },
+  {
+   "word": "the",
+   "start": 88.06,
+   "end": 88.16
+  },
+  {
+   "word": "ice",
+   "start": 88.16,
+   "end": 88.34
+  },
+  {
+   "word": "finally",
+   "start": 88.34,
+   "end": 88.72
+  },
+  {
+   "word": "broke",
+   "start": 88.72,
+   "end": 89.08
+  },
+  {
+   "word": "apart.",
+   "start": 89.08,
+   "end": 89.54
+  },
+  {
+   "word": "They",
+   "start": 89.88,
+   "end": 89.94
+  },
+  {
+   "word": "launched",
+   "start": 89.94,
+   "end": 90.14
+  },
+  {
+   "word": "three",
+   "start": 90.14,
+   "end": 90.58
+  },
+  {
+   "word": "small",
+   "start": 90.58,
+   "end": 90.94
+  },
+  {
+   "word": "lifeboats",
+   "start": 90.94,
+   "end": 91.54
+  },
+  {
+   "word": "and",
+   "start": 91.54,
+   "end": 92.06
+  },
+  {
+   "word": "rowed",
+   "start": 92.06,
+   "end": 92.5
+  },
+  {
+   "word": "for",
+   "start": 92.54,
+   "end": 92.64
+  },
+  {
+   "word": "a",
+   "start": 92.64,
+   "end": 92.74
+  },
+  {
+   "word": "week",
+   "start": 92.74,
+   "end": 92.9
+  },
+  {
+   "word": "through",
+   "start": 92.9,
+   "end": 93.2
+  },
+  {
+   "word": "freezing",
+   "start": 93.2,
+   "end": 93.48
+  },
+  {
+   "word": "seas,",
+   "start": 93.48,
+   "end": 94.18
+  },
+  {
+   "word": "until",
+   "start": 94.46,
+   "end": 94.52
+  },
+  {
+   "word": "they",
+   "start": 94.6,
+   "end": 94.84
+  },
+  {
+   "word": "reached",
+   "start": 94.84,
+   "end": 95.06
+  },
+  {
+   "word": "Elephant",
+   "start": 95.06,
+   "end": 95.48
+  },
+  {
+   "word": "Island.",
+   "start": 95.48,
+   "end": 96.08
+  },
+  {
+   "word": "It",
+   "start": 96.78,
+   "end": 96.78
+  },
+  {
+   "word": "was",
+   "start": 96.78,
+   "end": 96.9
+  },
+  {
+   "word": "the",
+   "start": 96.9,
+   "end": 97.04
+  },
+  {
+   "word": "first",
+   "start": 97.04,
+   "end": 97.3
+  },
+  {
+   "word": "solid",
+   "start": 97.3,
+   "end": 97.6
+  },
+  {
+   "word": "ground",
+   "start": 97.6,
+   "end": 97.94
+  },
+  {
+   "word": "they",
+   "start": 97.94,
+   "end": 98.18
+  },
+  {
+   "word": "had",
+   "start": 98.18,
+   "end": 98.34
+  },
+  {
+   "word": "stood",
+   "start": 98.34,
+   "end": 98.56
+  },
+  {
+   "word": "on",
+   "start": 98.56,
+   "end": 98.78
+  },
+  {
+   "word": "in",
+   "start": 98.78,
+   "end": 98.9
+  },
+  {
+   "word": "four",
+   "start": 98.9,
+   "end": 99.14
+  },
+  {
+   "word": "hundred",
+   "start": 99.14,
+   "end": 99.46
+  },
+  {
+   "word": "and",
+   "start": 99.46,
+   "end": 99.64
+  },
+  {
+   "word": "ninety-seven",
+   "start": 99.64,
+   "end": 100.24
+  },
+  {
+   "word": "days.",
+   "start": 100.24,
+   "end": 100.72
+  },
+  {
+   "word": "But",
+   "start": 101.12,
+   "end": 101.22
+  },
+  {
+   "word": "nobody",
+   "start": 101.22,
+   "end": 101.5
+  },
+  {
+   "word": "would",
+   "start": 101.5,
+   "end": 101.82
+  },
+  {
+   "word": "ever",
+   "start": 101.82,
+   "end": 102.06
+  },
+  {
+   "word": "look",
+   "start": 102.06,
+   "end": 102.34
+  },
+  {
+   "word": "for",
+   "start": 102.34,
+   "end": 102.52
+  },
+  {
+   "word": "them",
+   "start": 102.52,
+   "end": 102.66
+  },
+  {
+   "word": "there.",
+   "start": 102.66,
+   "end": 102.98
+  },
+  {
+   "word": "So",
+   "start": 103.46,
+   "end": 103.56
+  },
+  {
+   "word": "Shackleton",
+   "start": 103.56,
+   "end": 103.94
+  },
+  {
+   "word": "made",
+   "start": 103.94,
+   "end": 104.28
+  },
+  {
+   "word": "a",
+   "start": 104.28,
+   "end": 104.36
+  },
+  {
+   "word": "decision",
+   "start": 104.36,
+   "end": 104.68
+  },
+  {
+   "word": "that",
+   "start": 104.68,
+   "end": 104.96
+  },
+  {
+   "word": "sounds",
+   "start": 104.96,
+   "end": 105.24
+  },
+  {
+   "word": "insane.",
+   "start": 105.24,
+   "end": 105.92
+  },
+  {
+   "word": "He",
+   "start": 106.46,
+   "end": 106.48
+  },
+  {
+   "word": "and",
+   "start": 106.48,
+   "end": 106.64
+  },
+  {
+   "word": "five",
+   "start": 106.64,
+   "end": 106.88
+  },
+  {
+   "word": "men",
+   "start": 106.88,
+   "end": 107.18
+  },
+  {
+   "word": "would",
+   "start": 107.18,
+   "end": 107.34
+  },
+  {
+   "word": "take",
+   "start": 107.34,
+   "end": 107.54
+  },
+  {
+   "word": "one",
+   "start": 107.54,
+   "end": 107.78
+  },
+  {
+   "word": "lifeboat,",
+   "start": 107.78,
+   "end": 108.38
+  },
+  {
+   "word": "the",
+   "start": 108.74,
+   "end": 108.76
+  },
+  {
+   "word": "James",
+   "start": 108.76,
+   "end": 108.98
+  },
+  {
+   "word": "Caird,",
+   "start": 108.98,
+   "end": 109.53
+  },
+  {
+   "word": "less",
+   "start": 109.86,
+   "end": 109.94
+  },
+  {
+   "word": "than",
+   "start": 109.94,
+   "end": 110.12
+  },
+  {
+   "word": "seven",
+   "start": 110.12,
+   "end": 110.42
+  },
+  {
+   "word": "metres",
+   "start": 110.42,
+   "end": 110.76
+  },
+  {
+   "word": "long,",
+   "start": 110.76,
+   "end": 111.32
+  },
+  {
+   "word": "across",
+   "start": 111.5,
+   "end": 111.62
+  },
+  {
+   "word": "some",
+   "start": 111.66,
+   "end": 112.0
+  },
+  {
+   "word": "of",
+   "start": 112.0,
+   "end": 112.08
+  },
+  {
+   "word": "the",
+   "start": 112.08,
+   "end": 112.18
+  },
+  {
+   "word": "roughest",
+   "start": 112.18,
+   "end": 112.5
+  },
+  {
+   "word": "seas",
+   "start": 112.5,
+   "end": 112.74
+  },
+  {
+   "word": "on",
+   "start": 112.74,
+   "end": 112.96
+  },
+  {
+   "word": "Earth.",
+   "start": 112.96,
+   "end": 113.26
+  },
+  {
+   "word": "About",
+   "start": 113.82,
+   "end": 113.96
+  },
+  {
+   "word": "thirteen",
+   "start": 113.96,
+   "end": 114.34
+  },
+  {
+   "word": "hundred",
+   "start": 114.34,
+   "end": 114.76
+  },
+  {
+   "word": "kilometres,",
+   "start": 114.76,
+   "end": 115.54
+  },
+  {
+   "word": "back",
+   "start": 115.78,
+   "end": 115.88
+  },
+  {
+   "word": "to",
+   "start": 115.88,
+   "end": 116.06
+  },
+  {
+   "word": "South",
+   "start": 116.06,
+   "end": 116.22
+  },
+  {
+   "word": "Georgia.",
+   "start": 116.22,
+   "end": 116.67
+  },
+  {
+   "word": "Their",
+   "start": 117.28,
+   "end": 117.34
+  },
+  {
+   "word": "navigator,",
+   "start": 117.34,
+   "end": 117.88
+  },
+  {
+   "word": "Frank",
+   "start": 118.38,
+   "end": 118.46
+  },
+  {
+   "word": "Worsley,",
+   "start": 118.46,
+   "end": 119.02
+  },
+  {
+   "word": "had",
+   "start": 119.28,
+   "end": 119.34
+  },
+  {
+   "word": "to",
+   "start": 119.34,
+   "end": 119.46
+  },
+  {
+   "word": "find",
+   "start": 119.58,
+   "end": 119.68
+  },
+  {
+   "word": "a",
+   "start": 119.68,
+   "end": 119.8
+  },
+  {
+   "word": "tiny",
+   "start": 119.8,
+   "end": 120.02
+  },
+  {
+   "word": "island",
+   "start": 120.02,
+   "end": 120.48
+  },
+  {
+   "word": "with",
+   "start": 120.48,
+   "end": 120.68
+  },
+  {
+   "word": "a",
+   "start": 120.68,
+   "end": 120.76
+  },
+  {
+   "word": "sextant...",
+   "start": 120.76,
+   "end": 121.0
+  },
+  {
+   "word": "and",
+   "start": 121.7,
+   "end": 121.8
+  },
+  {
+   "word": "only",
+   "start": 121.8,
+   "end": 122.02
+  },
+  {
+   "word": "a",
+   "start": 122.02,
+   "end": 122.18
+  },
+  {
+   "word": "handful",
+   "start": 122.18,
+   "end": 122.44
+  },
+  {
+   "word": "of",
+   "start": 122.44,
+   "end": 122.68
+  },
+  {
+   "word": "glimpses",
+   "start": 122.68,
+   "end": 123.1
+  },
+  {
+   "word": "of",
+   "start": 123.1,
+   "end": 123.2
+  },
+  {
+   "word": "the",
+   "start": 123.2,
+   "end": 123.32
+  },
+  {
+   "word": "sun.",
+   "start": 123.32,
+   "end": 123.7
+  },
+  {
+   "word": "After",
+   "start": 124.18,
+   "end": 124.34
+  },
+  {
+   "word": "about",
+   "start": 124.36,
+   "end": 124.58
+  },
+  {
+   "word": "two",
+   "start": 124.58,
+   "end": 124.86
+  },
+  {
+   "word": "weeks,",
+   "start": 124.86,
+   "end": 125.16
+  },
+  {
+   "word": "they",
+   "start": 125.58,
+   "end": 125.68
+  },
+  {
+   "word": "hit",
+   "start": 125.68,
+   "end": 125.86
+  },
+  {
+   "word": "the",
+   "start": 125.86,
+   "end": 126.02
+  },
+  {
+   "word": "island.",
+   "start": 126.02,
+   "end": 126.42
+  },
+  {
+   "word": "On",
+   "start": 126.78,
+   "end": 126.88
+  },
+  {
+   "word": "the",
+   "start": 126.88,
+   "end": 126.98
+  },
+  {
+   "word": "wrong",
+   "start": 126.98,
+   "end": 127.12
+  },
+  {
+   "word": "side.",
+   "start": 127.12,
+   "end": 127.47
+  },
+  {
+   "word": "So",
+   "start": 128.04,
+   "end": 128.14
+  },
+  {
+   "word": "three",
+   "start": 128.14,
+   "end": 128.38
+  },
+  {
+   "word": "of",
+   "start": 128.38,
+   "end": 128.56
+  },
+  {
+   "word": "them",
+   "start": 128.56,
+   "end": 128.68
+  },
+  {
+   "word": "crossed",
+   "start": 128.68,
+   "end": 128.94
+  },
+  {
+   "word": "its",
+   "start": 128.94,
+   "end": 129.2
+  },
+  {
+   "word": "unmapped",
+   "start": 129.2,
+   "end": 129.62
+  },
+  {
+   "word": "mountains,",
+   "start": 129.62,
+   "end": 130.22
+  },
+  {
+   "word": "with",
+   "start": 130.46,
+   "end": 130.56
+  },
+  {
+   "word": "screws",
+   "start": 130.56,
+   "end": 130.82
+  },
+  {
+   "word": "in",
+   "start": 130.82,
+   "end": 131.1
+  },
+  {
+   "word": "their",
+   "start": 131.1,
+   "end": 131.2
+  },
+  {
+   "word": "boots",
+   "start": 131.2,
+   "end": 131.4
+  },
+  {
+   "word": "for",
+   "start": 131.4,
+   "end": 131.64
+  },
+  {
+   "word": "grip,",
+   "start": 131.64,
+   "end": 131.94
+  },
+  {
+   "word": "walking",
+   "start": 132.26,
+   "end": 132.5
+  },
+  {
+   "word": "for",
+   "start": 132.52,
+   "end": 132.72
+  },
+  {
+   "word": "thirty-six",
+   "start": 132.72,
+   "end": 133.32
+  },
+  {
+   "word": "hours",
+   "start": 133.32,
+   "end": 133.52
+  },
+  {
+   "word": "straight...",
+   "start": 133.52,
+   "end": 134.0
+  },
+  {
+   "word": "until",
+   "start": 134.28,
+   "end": 134.38
+  },
+  {
+   "word": "they",
+   "start": 134.38,
+   "end": 134.68
+  },
+  {
+   "word": "heard",
+   "start": 134.68,
+   "end": 134.88
+  },
+  {
+   "word": "the",
+   "start": 134.88,
+   "end": 135.04
+  },
+  {
+   "word": "whistle",
+   "start": 135.04,
+   "end": 135.26
+  },
+  {
+   "word": "of",
+   "start": 135.26,
+   "end": 135.48
+  },
+  {
+   "word": "a",
+   "start": 135.48,
+   "end": 135.56
+  },
+  {
+   "word": "whaling",
+   "start": 135.56,
+   "end": 135.84
+  },
+  {
+   "word": "station.",
+   "start": 135.9,
+   "end": 136.45
+  },
+  {
+   "word": "Then",
+   "start": 137.02,
+   "end": 137.06
+  },
+  {
+   "word": "Shackleton",
+   "start": 137.06,
+   "end": 137.48
+  },
+  {
+   "word": "went",
+   "start": 137.48,
+   "end": 137.76
+  },
+  {
+   "word": "back",
+   "start": 137.76,
+   "end": 138.0
+  },
+  {
+   "word": "for",
+   "start": 138.0,
+   "end": 138.22
+  },
+  {
+   "word": "the",
+   "start": 138.22,
+   "end": 138.34
+  },
+  {
+   "word": "others.",
+   "start": 138.34,
+   "end": 138.94
+  },
+  {
+   "word": "Ice",
+   "start": 139.14,
+   "end": 139.2
+  },
+  {
+   "word": "blocked",
+   "start": 139.2,
+   "end": 139.44
+  },
+  {
+   "word": "his",
+   "start": 139.44,
+   "end": 139.72
+  },
+  {
+   "word": "first",
+   "start": 139.72,
+   "end": 139.96
+  },
+  {
+   "word": "three",
+   "start": 139.96,
+   "end": 140.28
+  },
+  {
+   "word": "rescue",
+   "start": 140.28,
+   "end": 140.64
+  },
+  {
+   "word": "attempts.",
+   "start": 140.64,
+   "end": 141.04
+  },
+  {
+   "word": "On",
+   "start": 141.54,
+   "end": 141.54
+  },
+  {
+   "word": "the",
+   "start": 141.54,
+   "end": 141.64
+  },
+  {
+   "word": "fourth,",
+   "start": 141.64,
+   "end": 141.89
+  },
+  {
+   "word": "aboard",
+   "start": 142.38,
+   "end": 142.5
+  },
+  {
+   "word": "a",
+   "start": 142.5,
+   "end": 142.68
+  },
+  {
+   "word": "Chilean",
+   "start": 142.68,
+   "end": 142.94
+  },
+  {
+   "word": "tug",
+   "start": 142.94,
+   "end": 143.34
+  },
+  {
+   "word": "called",
+   "start": 143.34,
+   "end": 143.66
+  },
+  {
+   "word": "the",
+   "start": 143.66,
+   "end": 143.84
+  },
+  {
+   "word": "Yelcho,",
+   "start": 143.84,
+   "end": 144.36
+  },
+  {
+   "word": "he",
+   "start": 144.78,
+   "end": 144.82
+  },
+  {
+   "word": "reached",
+   "start": 144.82,
+   "end": 145.08
+  },
+  {
+   "word": "Elephant",
+   "start": 145.08,
+   "end": 145.34
+  },
+  {
+   "word": "Island",
+   "start": 145.34,
+   "end": 145.8
+  },
+  {
+   "word": "on",
+   "start": 145.8,
+   "end": 146.1
+  },
+  {
+   "word": "the",
+   "start": 146.1,
+   "end": 146.18
+  },
+  {
+   "word": "thirtieth",
+   "start": 146.18,
+   "end": 146.56
+  },
+  {
+   "word": "of",
+   "start": 146.56,
+   "end": 146.7
+  },
+  {
+   "word": "August,",
+   "start": 146.7,
+   "end": 147.18
+  },
+  {
+   "word": "nineteen-sixteen.",
+   "start": 147.22,
+   "end": 148.12
+  },
+  {
+   "word": "He",
+   "start": 148.54,
+   "end": 148.66
+  },
+  {
+   "word": "called",
+   "start": 148.72,
+   "end": 148.82
+  },
+  {
+   "word": "out,",
+   "start": 148.82,
+   "end": 149.12
+  },
+  {
+   "word": "\"Are",
+   "start": 149.44,
+   "end": 149.54
+  },
+  {
+   "word": "you",
+   "start": 149.54,
+   "end": 149.74
+  },
+  {
+   "word": "all",
+   "start": 149.74,
+   "end": 149.92
+  },
+  {
+   "word": "well?\"",
+   "start": 149.92,
+   "end": 150.44
+  },
+  {
+   "word": "And",
+   "start": 150.66,
+   "end": 150.74
+  },
+  {
+   "word": "they",
+   "start": 150.74,
+   "end": 150.84
+  },
+  {
+   "word": "shouted",
+   "start": 150.84,
+   "end": 151.06
+  },
+  {
+   "word": "back,",
+   "start": 151.06,
+   "end": 151.52
+  },
+  {
+   "word": "\"All",
+   "start": 151.88,
+   "end": 151.96
+  },
+  {
+   "word": "safe!",
+   "start": 151.96,
+   "end": 152.38
+  },
+  {
+   "word": "All",
+   "start": 152.7,
+   "end": 152.82
+  },
+  {
+   "word": "well!\"",
+   "start": 152.82,
+   "end": 153.22
+  },
+  {
+   "word": "Every",
+   "start": 153.78,
+   "end": 153.78
+  },
+  {
+   "word": "one",
+   "start": 153.78,
+   "end": 154.02
+  },
+  {
+   "word": "of",
+   "start": 154.02,
+   "end": 154.12
+  },
+  {
+   "word": "the",
+   "start": 154.12,
+   "end": 154.2
+  },
+  {
+   "word": "twenty-eight",
+   "start": 154.2,
+   "end": 154.74
+  },
+  {
+   "word": "men",
+   "start": 154.74,
+   "end": 154.88
+  },
+  {
+   "word": "survived.",
+   "start": 154.88,
+   "end": 155.23
+  },
+  {
+   "word": "Shackleton",
+   "start": 157.4,
+   "end": 157.58
+  },
+  {
+   "word": "never",
+   "start": 157.64,
+   "end": 157.74
+  },
+  {
+   "word": "crossed",
+   "start": 157.74,
+   "end": 157.74
+  },
+  {
+   "word": "Antarctica.",
+   "start": 157.74,
+   "end": 157.84
+  },
+  {
+   "word": "By",
+   "start": 158.28,
+   "end": 158.28
+  },
+  {
+   "word": "his",
+   "start": 158.28,
+   "end": 158.48
+  },
+  {
+   "word": "own",
+   "start": 158.48,
+   "end": 158.64
+  },
+  {
+   "word": "goal,",
+   "start": 158.64,
+   "end": 159.12
+  },
+  {
+   "word": "the",
+   "start": 159.14,
+   "end": 159.14
+  },
+  {
+   "word": "expedition",
+   "start": 159.2,
+   "end": 159.36
+  },
+  {
+   "word": "failed.",
+   "start": 159.36,
+   "end": 159.76
+  },
+  {
+   "word": "But",
+   "start": 160.6,
+   "end": 160.7
+  },
+  {
+   "word": "when",
+   "start": 160.7,
+   "end": 160.86
+  },
+  {
+   "word": "the",
+   "start": 160.86,
+   "end": 161.0
+  },
+  {
+   "word": "plan",
+   "start": 161.0,
+   "end": 161.18
+  },
+  {
+   "word": "died,",
+   "start": 161.18,
+   "end": 161.72
+  },
+  {
+   "word": "he",
+   "start": 162.0,
+   "end": 162.08
+  },
+  {
+   "word": "changed",
+   "start": 162.08,
+   "end": 162.28
+  },
+  {
+   "word": "the",
+   "start": 162.28,
+   "end": 162.58
+  },
+  {
+   "word": "mission.",
+   "start": 162.58,
+   "end": 162.96
+  },
+  {
+   "word": "From",
+   "start": 163.32,
+   "end": 163.42
+  },
+  {
+   "word": "\"cross",
+   "start": 163.42,
+   "end": 163.58
+  },
+  {
+   "word": "the",
+   "start": 163.58,
+   "end": 163.9
+  },
+  {
+   "word": "continent\"...",
+   "start": 163.9,
+   "end": 164.44
+  },
+  {
+   "word": "to",
+   "start": 164.7,
+   "end": 164.8
+  },
+  {
+   "word": "\"bring",
+   "start": 164.8,
+   "end": 165.02
+  },
+  {
+   "word": "everyone",
+   "start": 165.02,
+   "end": 165.54
+  },
+  {
+   "word": "home.\"",
+   "start": 165.54,
+   "end": 166.0
+  },
+  {
+   "word": "In",
+   "start": 166.5,
+   "end": 166.6
+  },
+  {
+   "word": "twenty",
+   "start": 166.6,
+   "end": 166.76
+  },
+  {
+   "word": "twenty-two,",
+   "start": 166.76,
+   "end": 167.31
+  },
+  {
+   "word": "explorers",
+   "start": 167.84,
+   "end": 168.32
+  },
+  {
+   "word": "found",
+   "start": 168.32,
+   "end": 168.56
+  },
+  {
+   "word": "Endurance,",
+   "start": 168.56,
+   "end": 169.22
+  },
+  {
+   "word": "three",
+   "start": 169.64,
+   "end": 169.64
+  },
+  {
+   "word": "thousand",
+   "start": 169.64,
+   "end": 170.04
+  },
+  {
+   "word": "metres",
+   "start": 170.04,
+   "end": 170.32
+  },
+  {
+   "word": "under",
+   "start": 170.32,
+   "end": 170.7
+  },
+  {
+   "word": "the",
+   "start": 170.7,
+   "end": 170.9
+  },
+  {
+   "word": "Weddell",
+   "start": 170.9,
+   "end": 171.16
+  },
+  {
+   "word": "Sea.",
+   "start": 171.16,
+   "end": 171.58
+  },
+  {
+   "word": "Upright.",
+   "start": 171.88,
+   "end": 172.83
+  },
+  {
+   "word": "Almost",
+   "start": 172.84,
+   "end": 172.84
+  },
+  {
+   "word": "intact.",
+   "start": 172.84,
+   "end": 173.8
+  },
+  {
+   "word": "Her",
+   "start": 173.82,
+   "end": 173.84
+  },
+  {
+   "word": "name",
+   "start": 173.84,
+   "end": 174.02
+  },
+  {
+   "word": "still",
+   "start": 174.24,
+   "end": 174.34
+  },
+  {
+   "word": "clear",
+   "start": 174.34,
+   "end": 174.68
+  },
+  {
+   "word": "on",
+   "start": 174.68,
+   "end": 174.92
+  },
+  {
+   "word": "the",
+   "start": 174.92,
+   "end": 175.02
+  },
+  {
+   "word": "stern.",
+   "start": 175.02,
+   "end": 175.47
+  },
+  {
+   "word": "So",
+   "start": 175.78,
+   "end": 175.88
+  },
+  {
+   "word": "when",
+   "start": 175.88,
+   "end": 176.02
+  },
+  {
+   "word": "your",
+   "start": 176.02,
+   "end": 176.14
+  },
+  {
+   "word": "plan",
+   "start": 176.14,
+   "end": 176.34
+  },
+  {
+   "word": "sinks...",
+   "start": 176.34,
+   "end": 176.69
+  },
+  {
+   "word": "don't",
+   "start": 177.18,
+   "end": 177.36
+  },
+  {
+   "word": "sink",
+   "start": 177.36,
+   "end": 177.5
+  },
+  {
+   "word": "with",
+   "start": 177.58,
+   "end": 177.7
+  },
+  {
+   "word": "it.",
+   "start": 177.7,
+   "end": 177.88
+  },
+  {
+   "word": "Change",
+   "start": 178.24,
+   "end": 178.34
+  },
+  {
+   "word": "the",
+   "start": 178.34,
+   "end": 178.6
+  },
+  {
+   "word": "mission.",
+   "start": 178.6,
+   "end": 178.98
+  },
+  {
+   "word": "And",
+   "start": 179.34,
+   "end": 179.4
+  },
+  {
+   "word": "bring",
+   "start": 179.4,
+   "end": 179.56
+  },
+  {
+   "word": "your",
+   "start": 179.56,
+   "end": 179.74
+  },
+  {
+   "word": "people",
+   "start": 179.74,
+   "end": 180.02
+  },
+  {
+   "word": "home.",
+   "start": 180.02,
+   "end": 180.47
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

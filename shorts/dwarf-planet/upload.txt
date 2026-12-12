@@ -1,0 +1,15 @@
+Title: What Makes Something a Dwarf Planet? 🪐 #shorts
+Category: 27
+
+Description:
+In late October 2026, astronomers using the Vera C. Rubin Observatory announced 2026 ED138, an icy object about 46 AU from the Sun (beyond Pluto), estimated at 600 to 1,500 km across. If it is big enough to be round, it could become the sixth recognised dwarf planet, after Ceres, Pluto, Haumea, Makemake and Eris. For now it is a candidate.
+
+The rules (IAU, 2006): a planet orbits the Sun, is massive enough for its own gravity to pull it into a round shape, and has cleared the neighbourhood around its orbit. A dwarf planet meets the first two but not the third: it shares its orbital zone with lots of other objects. Pluto, in the crowded Kuiper belt, was reclassified as a dwarf planet in 2006.
+
+Rendered entirely in code (a physically based raymarcher with a hand-made cardboard look, no AI video). AI-generated narration. Sizes and distances in the model are not to scale.
+#space #dwarfplanet #pluto #astronomy #shorts
+
+Sources (checked 9 Nov 2026):
+- IFLScience, Rubin Observatory may have just found the solar system's 6th dwarf planet (28 Oct 2026): https://www.iflscience.com/rubin-observatory-may-have-just-found-the-solar-systems-6th-dwarf-planet-hiding-just-beyond-pluto-85048
+- Science Times, Vera Rubin Observatory discovers 2026 ED138: https://www.sciencetimes.com/articles/62817/20261029/vera-rubin-observatory-discovers-2026-ed138-potential-dwarf-planet-candidate-beyond-pluto.htm
+- Wikipedia, IAU definition of planet: https://en.wikipedia.org/wiki/IAU_definition_of_planet

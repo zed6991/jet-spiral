@@ -1,0 +1,523 @@
+{
+ "duration": 44.2,
+ "endHit": 42.4,
+ "drop": null,
+ "events": [
+  {
+   "kind": "blip",
+   "t": 3.21
+  },
+  {
+   "kind": "riser",
+   "t": 4.25
+  },
+  {
+   "kind": "stamp",
+   "t": 5.75
+  },
+  {
+   "kind": "ding",
+   "t": 7.93
+  },
+  {
+   "kind": "stamp",
+   "t": 10.05
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.49
+  },
+  {
+   "kind": "blip",
+   "t": 12.87
+  },
+  {
+   "kind": "riser",
+   "t": 14.246
+  },
+  {
+   "kind": "ding",
+   "t": 15.31
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.31
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.01
+  },
+  {
+   "kind": "ding",
+   "t": 18.43
+  },
+  {
+   "kind": "blip",
+   "t": 20.67
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.37
+  },
+  {
+   "kind": "stamp",
+   "t": 22.45
+  },
+  {
+   "kind": "blip",
+   "t": 23.47
+  },
+  {
+   "kind": "ding",
+   "t": 24.37,
+   "gain": -8
+  },
+  {
+   "kind": "ding",
+   "t": 24.51,
+   "gain": -8
+  },
+  {
+   "kind": "ding",
+   "t": 24.65,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.89
+  },
+  {
+   "kind": "blip",
+   "t": 27.79,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 27.88,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 27.97,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.06,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.15,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.24,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.33,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.42,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.51,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.6,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.69,
+   "gain": -18
+  },
+  {
+   "kind": "blip",
+   "t": 28.78,
+   "gain": -18
+  },
+  {
+   "kind": "stamp",
+   "t": 30.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.29
+  },
+  {
+   "kind": "whooshDown",
+   "t": 32.17
+  },
+  {
+   "kind": "stamp",
+   "t": 33.41
+  },
+  {
+   "kind": "buzz",
+   "t": 34.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.87
+  },
+  {
+   "kind": "blip",
+   "t": 36.27
+  },
+  {
+   "kind": "ding",
+   "t": 37.17
+  },
+  {
+   "kind": "whoosh",
+   "t": 36.01
+  },
+  {
+   "kind": "ding",
+   "t": 40.15
+  },
+  {
+   "kind": "stamp",
+   "t": 41.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 38.41
+  },
+  {
+   "kind": "endhit",
+   "t": 42.4
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 7.590000000000001,
+  "finaleAt": 42.4
+ },
+ "captions": [
+  {
+   "s": 0.13,
+   "e": 1.395,
+   "text": "A year ago,"
+  },
+  {
+   "s": 1.395,
+   "e": 1.97,
+   "text": "this computer"
+  },
+  {
+   "s": 1.97,
+   "e": 2.67,
+   "text": "memory cost"
+  },
+  {
+   "s": 2.67,
+   "e": 3.21,
+   "text": "under a"
+  },
+  {
+   "s": 3.21,
+   "e": 3.57,
+   "text": "hundred"
+  },
+  {
+   "s": 3.57,
+   "e": 4.66,
+   "text": "dollars."
+  },
+  {
+   "s": 4.75,
+   "e": 5.49,
+   "text": "Now, it costs"
+  },
+  {
+   "s": 5.49,
+   "e": 6.09,
+   "text": "about four"
+  },
+  {
+   "s": 6.09,
+   "e": 6.83,
+   "text": "hundred and"
+  },
+  {
+   "s": 6.83,
+   "e": 7.5600000000000005,
+   "text": "fifty."
+  },
+  {
+   "s": 7.69,
+   "e": 7.93,
+   "text": "So what"
+  },
+  {
+   "s": 7.93,
+   "e": 8.62,
+   "text": "happened?"
+  },
+  {
+   "s": 9.01,
+   "e": 10.05,
+   "text": "The answer is"
+  },
+  {
+   "s": 10.05,
+   "e": 11.51,
+   "text": "AI."
+  },
+  {
+   "s": 11.51,
+   "e": 12.39,
+   "text": "Every AI chip"
+  },
+  {
+   "s": 12.39,
+   "e": 12.87,
+   "text": "needs a"
+  },
+  {
+   "s": 12.87,
+   "e": 13.55,
+   "text": "special kind"
+  },
+  {
+   "s": 13.55,
+   "e": 14.446,
+   "text": "of memory,"
+  },
+  {
+   "s": 14.446,
+   "e": 14.95,
+   "text": "stacked up"
+  },
+  {
+   "s": 14.95,
+   "e": 15.53,
+   "text": "like a tiny"
+  },
+  {
+   "s": 15.53,
+   "e": 16.4,
+   "text": "tower."
+  },
+  {
+   "s": 16.57,
+   "e": 17.25,
+   "text": "And that tower"
+  },
+  {
+   "s": 17.25,
+   "e": 17.95,
+   "text": "is made from"
+  },
+  {
+   "s": 17.95,
+   "e": 18.43,
+   "text": "the same"
+  },
+  {
+   "s": 18.43,
+   "e": 19.75,
+   "text": "silicon discs"
+  },
+  {
+   "s": 19.75,
+   "e": 20.35,
+   "text": "as the memory"
+  },
+  {
+   "s": 20.35,
+   "e": 20.91,
+   "text": "in your"
+  },
+  {
+   "s": 20.91,
+   "e": 21.919999999999998,
+   "text": "computer."
+  },
+  {
+   "s": 22.09,
+   "e": 22.45,
+   "text": "Here's the"
+  },
+  {
+   "s": 22.45,
+   "e": 23.18,
+   "text": "catch."
+  },
+  {
+   "s": 23.37,
+   "e": 24.05,
+   "text": "The tower uses"
+  },
+  {
+   "s": 24.05,
+   "e": 24.73,
+   "text": "about three"
+  },
+  {
+   "s": 24.73,
+   "e": 25.49,
+   "text": "times more"
+  },
+  {
+   "s": 25.49,
+   "e": 26.38,
+   "text": "disc."
+  },
+  {
+   "s": 26.49,
+   "e": 27.03,
+   "text": "And AI"
+  },
+  {
+   "s": 27.03,
+   "e": 27.79,
+   "text": "companies pay"
+  },
+  {
+   "s": 27.79,
+   "e": 28.79,
+   "text": "far more for"
+  },
+  {
+   "s": 28.79,
+   "e": 29.38,
+   "text": "it."
+  },
+  {
+   "s": 29.61,
+   "e": 30.01,
+   "text": "So the"
+  },
+  {
+   "s": 30.01,
+   "e": 30.39,
+   "text": "factories"
+  },
+  {
+   "s": 30.39,
+   "e": 31.09,
+   "text": "followed the"
+  },
+  {
+   "s": 31.09,
+   "e": 32.07,
+   "text": "money."
+  },
+  {
+   "s": 32.07,
+   "e": 32.81,
+   "text": "One big maker"
+  },
+  {
+   "s": 32.81,
+   "e": 33.69,
+   "text": "even quit"
+  },
+  {
+   "s": 33.69,
+   "e": 34.47,
+   "text": "selling to"
+  },
+  {
+   "s": 34.47,
+   "e": 34.91,
+   "text": "regular"
+  },
+  {
+   "s": 34.91,
+   "e": 36.02,
+   "text": "buyers."
+  },
+  {
+   "s": 36.21,
+   "e": 36.81,
+   "text": "New factories"
+  },
+  {
+   "s": 36.81,
+   "e": 37.87,
+   "text": "take years to"
+  },
+  {
+   "s": 37.87,
+   "e": 38.61,
+   "text": "build."
+  },
+  {
+   "s": 38.61,
+   "e": 39.59,
+   "text": "So for now,"
+  },
+  {
+   "s": 39.59,
+   "e": 40.15,
+   "text": "your computer"
+  },
+  {
+   "s": 40.15,
+   "e": 41.05,
+   "text": "waits in line"
+  },
+  {
+   "s": 41.05,
+   "e": 41.89,
+   "text": "behind a"
+  },
+  {
+   "s": 41.89,
+   "e": 42.85,
+   "text": "chatbot."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   7.590000000000001,
+   7.990000000000001
+  ],
+  [
+   11.41,
+   11.81
+  ],
+  [
+   16.47,
+   16.869999999999997
+  ],
+  [
+   21.99,
+   22.389999999999997
+  ],
+  [
+   26.389999999999997,
+   26.789999999999996
+  ],
+  [
+   31.97,
+   32.37
+  ],
+  [
+   36.11,
+   36.51
+  ],
+  [
+   38.51,
+   38.91
+  ]
+ ]
+}

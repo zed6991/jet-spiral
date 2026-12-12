@@ -1,0 +1,337 @@
+{
+ "duration": 31.66,
+ "endHit": 29.86,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 3.17
+  },
+  {
+   "kind": "ding",
+   "t": 3.72
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.33
+  },
+  {
+   "kind": "blip",
+   "t": 9.17
+  },
+  {
+   "kind": "blip",
+   "t": 11.15
+  },
+  {
+   "kind": "ding",
+   "t": 12.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.87
+  },
+  {
+   "kind": "buzz",
+   "t": 15.45
+  },
+  {
+   "kind": "ding",
+   "t": 17.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.834
+  },
+  {
+   "kind": "whooshDown",
+   "t": 19.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.58
+  },
+  {
+   "kind": "stamp",
+   "t": 24.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.599
+  },
+  {
+   "kind": "riser",
+   "t": 28.67
+  },
+  {
+   "kind": "pop",
+   "t": 29.27
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.922
+  },
+  {
+   "kind": "endhit",
+   "t": 29.86
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.430000000000001,
+  "finaleAt": 29.86
+ },
+ "captions": [
+  {
+   "s": 0.31,
+   "e": 1.43,
+   "text": "Soap has no"
+  },
+  {
+   "s": 1.43,
+   "e": 2.152,
+   "text": "colour."
+  },
+  {
+   "s": 2.152,
+   "e": 2.75,
+   "text": "So why is"
+  },
+  {
+   "s": 2.75,
+   "e": 3.67,
+   "text": "every bubble a"
+  },
+  {
+   "s": 3.67,
+   "e": 4.53,
+   "text": "rainbow?"
+  },
+  {
+   "s": 4.53,
+   "e": 4.77,
+   "text": "Because the"
+  },
+  {
+   "s": 4.77,
+   "e": 5.45,
+   "text": "bubble's skin"
+  },
+  {
+   "s": 5.45,
+   "e": 6.03,
+   "text": "is about as"
+  },
+  {
+   "s": 6.03,
+   "e": 6.81,
+   "text": "thin as a"
+  },
+  {
+   "s": 6.81,
+   "e": 8.07,
+   "text": "wave of light."
+  },
+  {
+   "s": 8.07,
+   "e": 8.73,
+   "text": "Light bounces"
+  },
+  {
+   "s": 8.73,
+   "e": 9.17,
+   "text": "off the"
+  },
+  {
+   "s": 9.17,
+   "e": 9.89,
+   "text": "outside of"
+  },
+  {
+   "s": 9.89,
+   "e": 10.774,
+   "text": "that skin,"
+  },
+  {
+   "s": 10.774,
+   "e": 11.15,
+   "text": "and off the"
+  },
+  {
+   "s": 11.15,
+   "e": 12.2,
+   "text": "inside too."
+  },
+  {
+   "s": 12.29,
+   "e": 12.49,
+   "text": "The two"
+  },
+  {
+   "s": 12.49,
+   "e": 12.89,
+   "text": "reflections"
+  },
+  {
+   "s": 12.89,
+   "e": 13.6,
+   "text": "overlap."
+  },
+  {
+   "s": 14.034,
+   "e": 14.27,
+   "text": "At some"
+  },
+  {
+   "s": 14.27,
+   "e": 15.23,
+   "text": "thicknesses, a"
+  },
+  {
+   "s": 15.23,
+   "e": 15.95,
+   "text": "colour cancels"
+  },
+  {
+   "s": 15.95,
+   "e": 16.98,
+   "text": "itself out."
+  },
+  {
+   "s": 17.01,
+   "e": 17.79,
+   "text": "At others,"
+  },
+  {
+   "s": 17.79,
+   "e": 17.95,
+   "text": "it gets"
+  },
+  {
+   "s": 17.95,
+   "e": 18.65,
+   "text": "stronger."
+  },
+  {
+   "s": 18.78,
+   "e": 19.41,
+   "text": "Gravity keeps"
+  },
+  {
+   "s": 19.41,
+   "e": 19.89,
+   "text": "pulling the"
+  },
+  {
+   "s": 19.89,
+   "e": 20.63,
+   "text": "soap down,"
+  },
+  {
+   "s": 20.63,
+   "e": 20.99,
+   "text": "so the"
+  },
+  {
+   "s": 20.99,
+   "e": 21.09,
+   "text": "thickness"
+  },
+  {
+   "s": 21.09,
+   "e": 21.37,
+   "text": "keeps"
+  },
+  {
+   "s": 21.37,
+   "e": 22.53,
+   "text": "changing, and"
+  },
+  {
+   "s": 22.53,
+   "e": 22.99,
+   "text": "the colours"
+  },
+  {
+   "s": 22.99,
+   "e": 23.799,
+   "text": "swirl."
+  },
+  {
+   "s": 23.799,
+   "e": 24.19,
+   "text": "When the top"
+  },
+  {
+   "s": 24.19,
+   "e": 25.337,
+   "text": "turns black,"
+  },
+  {
+   "s": 25.337,
+   "e": 25.81,
+   "text": "the skin is"
+  },
+  {
+   "s": 25.81,
+   "e": 26.61,
+   "text": "too thin to"
+  },
+  {
+   "s": 26.61,
+   "e": 26.99,
+   "text": "make any"
+  },
+  {
+   "s": 26.99,
+   "e": 28.122,
+   "text": "colour at all."
+  },
+  {
+   "s": 28.122,
+   "e": 28.39,
+   "text": "Which means"
+  },
+  {
+   "s": 28.39,
+   "e": 29.27,
+   "text": "it's about to"
+  },
+  {
+   "s": 29.27,
+   "e": 30.31,
+   "text": "pop."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.430000000000001,
+   4.830000000000001
+  ],
+  [
+   7.970000000000001,
+   8.370000000000001
+  ],
+  [
+   13.934000000000001,
+   14.334000000000001
+  ],
+  [
+   18.68,
+   19.08
+  ],
+  [
+   23.698999999999998,
+   24.098999999999997
+  ],
+  [
+   28.022,
+   28.421999999999997
+  ]
+ ]
+}

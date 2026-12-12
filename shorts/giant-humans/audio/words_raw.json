@@ -1,0 +1,536 @@
+{
+ "text": " What if every human was suddenly twice as tall? You'd be over three meters tall. Sounds awesome, right? Here's the problem. Double the height means eight times the weight. But your bones only get four times stronger. So with every step, they carry twice the stress. Trip over, and your head falls from twice as high, with eight times the weight behind it. Your heart has to push blood twice as high to reach your brain. And you'd need about five times more food. The tallest man ever was two point seven meters, and he needed leg braces to walk. Bigger isn't stronger. It's just heavier.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "word": "if",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "word": "every",
+   "start": 0.32,
+   "end": 0.76
+  },
+  {
+   "word": "human",
+   "start": 0.76,
+   "end": 1.22
+  },
+  {
+   "word": "was",
+   "start": 1.22,
+   "end": 1.5
+  },
+  {
+   "word": "suddenly",
+   "start": 1.5,
+   "end": 2.02
+  },
+  {
+   "word": "twice",
+   "start": 2.28,
+   "end": 2.38
+  },
+  {
+   "word": "as",
+   "start": 2.38,
+   "end": 2.74
+  },
+  {
+   "word": "tall?",
+   "start": 2.74,
+   "end": 3.62
+  },
+  {
+   "word": "You'd",
+   "start": 3.62,
+   "end": 3.72
+  },
+  {
+   "word": "be",
+   "start": 3.72,
+   "end": 3.82
+  },
+  {
+   "word": "over",
+   "start": 3.82,
+   "end": 4.1
+  },
+  {
+   "word": "three",
+   "start": 4.1,
+   "end": 4.58
+  },
+  {
+   "word": "meters",
+   "start": 4.58,
+   "end": 4.94
+  },
+  {
+   "word": "tall.",
+   "start": 4.94,
+   "end": 5.56
+  },
+  {
+   "word": "Sounds",
+   "start": 5.94,
+   "end": 6.1
+  },
+  {
+   "word": "awesome,",
+   "start": 6.1,
+   "end": 6.5
+  },
+  {
+   "word": "right?",
+   "start": 6.9,
+   "end": 7.12
+  },
+  {
+   "word": "Here's",
+   "start": 7.52,
+   "end": 7.68
+  },
+  {
+   "word": "the",
+   "start": 7.68,
+   "end": 7.78
+  },
+  {
+   "word": "problem.",
+   "start": 7.78,
+   "end": 8.18
+  },
+  {
+   "word": "Double",
+   "start": 8.78,
+   "end": 8.78
+  },
+  {
+   "word": "the",
+   "start": 8.78,
+   "end": 8.98
+  },
+  {
+   "word": "height",
+   "start": 8.98,
+   "end": 9.22
+  },
+  {
+   "word": "means",
+   "start": 9.22,
+   "end": 9.52
+  },
+  {
+   "word": "eight",
+   "start": 9.52,
+   "end": 10.0
+  },
+  {
+   "word": "times",
+   "start": 10.0,
+   "end": 10.5
+  },
+  {
+   "word": "the",
+   "start": 10.5,
+   "end": 10.78
+  },
+  {
+   "word": "weight.",
+   "start": 10.78,
+   "end": 11.08
+  },
+  {
+   "word": "But",
+   "start": 11.48,
+   "end": 11.54
+  },
+  {
+   "word": "your",
+   "start": 11.58,
+   "end": 11.68
+  },
+  {
+   "word": "bones",
+   "start": 11.68,
+   "end": 12.0
+  },
+  {
+   "word": "only",
+   "start": 12.0,
+   "end": 12.44
+  },
+  {
+   "word": "get",
+   "start": 12.44,
+   "end": 12.6
+  },
+  {
+   "word": "four",
+   "start": 12.6,
+   "end": 12.9
+  },
+  {
+   "word": "times",
+   "start": 12.9,
+   "end": 13.38
+  },
+  {
+   "word": "stronger.",
+   "start": 13.38,
+   "end": 14.18
+  },
+  {
+   "word": "So",
+   "start": 14.42,
+   "end": 14.44
+  },
+  {
+   "word": "with",
+   "start": 14.44,
+   "end": 14.58
+  },
+  {
+   "word": "every",
+   "start": 14.58,
+   "end": 14.72
+  },
+  {
+   "word": "step,",
+   "start": 14.72,
+   "end": 15.2
+  },
+  {
+   "word": "they",
+   "start": 15.6,
+   "end": 15.6
+  },
+  {
+   "word": "carry",
+   "start": 15.6,
+   "end": 15.84
+  },
+  {
+   "word": "twice",
+   "start": 15.84,
+   "end": 16.2
+  },
+  {
+   "word": "the",
+   "start": 16.2,
+   "end": 16.54
+  },
+  {
+   "word": "stress.",
+   "start": 16.54,
+   "end": 17.14
+  },
+  {
+   "word": "Trip",
+   "start": 17.58,
+   "end": 17.58
+  },
+  {
+   "word": "over,",
+   "start": 17.58,
+   "end": 18.12
+  },
+  {
+   "word": "and",
+   "start": 18.38,
+   "end": 18.42
+  },
+  {
+   "word": "your",
+   "start": 18.42,
+   "end": 18.56
+  },
+  {
+   "word": "head",
+   "start": 18.56,
+   "end": 18.78
+  },
+  {
+   "word": "falls",
+   "start": 18.78,
+   "end": 19.12
+  },
+  {
+   "word": "from",
+   "start": 19.12,
+   "end": 19.52
+  },
+  {
+   "word": "twice",
+   "start": 19.52,
+   "end": 19.8
+  },
+  {
+   "word": "as",
+   "start": 19.8,
+   "end": 20.1
+  },
+  {
+   "word": "high,",
+   "start": 20.1,
+   "end": 20.48
+  },
+  {
+   "word": "with",
+   "start": 20.84,
+   "end": 20.94
+  },
+  {
+   "word": "eight",
+   "start": 20.94,
+   "end": 21.18
+  },
+  {
+   "word": "times",
+   "start": 21.18,
+   "end": 21.66
+  },
+  {
+   "word": "the",
+   "start": 21.66,
+   "end": 21.94
+  },
+  {
+   "word": "weight",
+   "start": 21.94,
+   "end": 22.16
+  },
+  {
+   "word": "behind",
+   "start": 22.16,
+   "end": 22.42
+  },
+  {
+   "word": "it.",
+   "start": 22.42,
+   "end": 22.74
+  },
+  {
+   "word": "Your",
+   "start": 23.2,
+   "end": 23.3
+  },
+  {
+   "word": "heart",
+   "start": 23.3,
+   "end": 23.64
+  },
+  {
+   "word": "has",
+   "start": 23.64,
+   "end": 24.06
+  },
+  {
+   "word": "to",
+   "start": 24.06,
+   "end": 24.2
+  },
+  {
+   "word": "push",
+   "start": 24.36,
+   "end": 24.46
+  },
+  {
+   "word": "blood",
+   "start": 24.46,
+   "end": 24.76
+  },
+  {
+   "word": "twice",
+   "start": 24.76,
+   "end": 25.08
+  },
+  {
+   "word": "as",
+   "start": 25.1,
+   "end": 25.46
+  },
+  {
+   "word": "high",
+   "start": 25.46,
+   "end": 25.74
+  },
+  {
+   "word": "to",
+   "start": 25.74,
+   "end": 26.04
+  },
+  {
+   "word": "reach",
+   "start": 26.16,
+   "end": 26.26
+  },
+  {
+   "word": "your",
+   "start": 26.26,
+   "end": 26.54
+  },
+  {
+   "word": "brain.",
+   "start": 26.54,
+   "end": 27.29
+  },
+  {
+   "word": "And",
+   "start": 27.38,
+   "end": 27.4
+  },
+  {
+   "word": "you'd",
+   "start": 27.4,
+   "end": 27.58
+  },
+  {
+   "word": "need",
+   "start": 27.58,
+   "end": 27.7
+  },
+  {
+   "word": "about",
+   "start": 27.7,
+   "end": 27.92
+  },
+  {
+   "word": "five",
+   "start": 27.92,
+   "end": 28.3
+  },
+  {
+   "word": "times",
+   "start": 28.3,
+   "end": 28.66
+  },
+  {
+   "word": "more",
+   "start": 28.66,
+   "end": 28.96
+  },
+  {
+   "word": "food.",
+   "start": 28.96,
+   "end": 29.44
+  },
+  {
+   "word": "The",
+   "start": 29.84,
+   "end": 29.84
+  },
+  {
+   "word": "tallest",
+   "start": 29.96,
+   "end": 30.06
+  },
+  {
+   "word": "man",
+   "start": 30.06,
+   "end": 30.52
+  },
+  {
+   "word": "ever",
+   "start": 30.52,
+   "end": 30.92
+  },
+  {
+   "word": "was",
+   "start": 30.92,
+   "end": 31.18
+  },
+  {
+   "word": "two",
+   "start": 31.18,
+   "end": 31.42
+  },
+  {
+   "word": "point",
+   "start": 31.42,
+   "end": 31.72
+  },
+  {
+   "word": "seven",
+   "start": 31.72,
+   "end": 32.1
+  },
+  {
+   "word": "meters,",
+   "start": 32.1,
+   "end": 32.64
+  },
+  {
+   "word": "and",
+   "start": 32.96,
+   "end": 33.02
+  },
+  {
+   "word": "he",
+   "start": 33.02,
+   "end": 33.14
+  },
+  {
+   "word": "needed",
+   "start": 33.14,
+   "end": 33.42
+  },
+  {
+   "word": "leg",
+   "start": 33.42,
+   "end": 33.7
+  },
+  {
+   "word": "braces",
+   "start": 33.7,
+   "end": 34.04
+  },
+  {
+   "word": "to",
+   "start": 34.14,
+   "end": 34.36
+  },
+  {
+   "word": "walk.",
+   "start": 34.36,
+   "end": 35.06
+  },
+  {
+   "word": "Bigger",
+   "start": 35.32,
+   "end": 35.54
+  },
+  {
+   "word": "isn't",
+   "start": 35.54,
+   "end": 35.96
+  },
+  {
+   "word": "stronger.",
+   "start": 35.96,
+   "end": 36.46
+  },
+  {
+   "word": "It's",
+   "start": 36.88,
+   "end": 37.04
+  },
+  {
+   "word": "just",
+   "start": 37.1,
+   "end": 37.2
+  },
+  {
+   "word": "heavier.",
+   "start": 37.2,
+   "end": 37.6
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

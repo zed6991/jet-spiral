@@ -1,0 +1,11 @@
+Title: Tap to Pay Never Sends Your Card Number #shorts
+
+Description:
+When you pay with your phone (Apple Pay, Google Pay), your real card number isn't sent to the shop. The phone and the reader talk over NFC, a short-range radio that works over a few centimetres. Your phone sends a stand-in number (a token) plus a one-time security code, so a copied code is useless. Your bank checks it and approves it in about a second.
+
+Every frame is drawn by code.
+#applepay #tech #howitworks #security #shorts
+
+Facts (checked 17 Oct 2026):
+- Apple Pay uses a Device Account Number instead of your card number, plus a one-time dynamic security code for each payment; cashiers don't see your card number ([Apple](https://www.apple.com/newsroom/2014/09/09Apple-Announces-Apple-Pay/))
+- Physical contactless cards work differently; this video is about paying with a phone.

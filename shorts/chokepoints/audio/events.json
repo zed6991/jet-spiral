@@ -1,0 +1,3074 @@
+{
+ "duration": 618.11,
+ "endHit": 612.61,
+ "drop": null,
+ "events": [
+  {
+   "kind": "pin",
+   "t": 5.59,
+   "gain": -20
+  },
+  {
+   "kind": "boom",
+   "t": 9.27,
+   "gain": -21
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.17,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 12.27,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 14.95,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 18.95,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.69,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.45,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.15,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 32.53,
+   "gain": -21
+  },
+  {
+   "kind": "type",
+   "t": 37.044,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 37.044,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 44.03,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 44.31,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 44.59,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 44.87,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 45.15,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 45.43,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 45.71,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 45.99,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 46.27,
+   "gain": -26
+  },
+  {
+   "kind": "boom",
+   "t": 49.47,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 52.07,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 52.29,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 56.77,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 67.75,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 69.438,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 76.49,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 81.71,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 81.93,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.08,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.23,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.38,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.53,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.68,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.83,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 82.98,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 83.13,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 83.28,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 83.43,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 83.58,
+   "gain": -26
+  },
+  {
+   "kind": "boom",
+   "t": 84.31,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 84.66,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 85.01,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 85.36,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 88.41,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 90.15,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 91.41,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "zip",
+   "t": 96.41,
+   "dur": 0.5,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 102.03,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 106.55,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 120.57,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 122.79,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 127.01,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 127.01,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 127.29,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 130.43,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 133.081,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 133.081,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 136.924,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 145.31,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "pin",
+   "t": 146.57,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 146.92,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 147.27,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 147.62,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 147.97,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 148.32,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 148.67,
+   "gain": -26
+  },
+  {
+   "kind": "pin",
+   "t": 149.02,
+   "gain": -26
+  },
+  {
+   "kind": "whoosh",
+   "t": 151.11,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 160.57,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 163.226,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 169.55,
+   "gain": -21
+  },
+  {
+   "kind": "boom",
+   "t": 172.09,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 173.49,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 175.11,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 176.89,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 176.89,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 177.91,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 179.23,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 181.61,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 181.61,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 183.01,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 184.39,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 187.34,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 193.45,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "type",
+   "t": 194.27,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "boom",
+   "t": 196.608,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 196.608,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 199.65,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 201.427,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 205.09,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 212.261,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 218.29,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 222.19,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 225.93,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 226.28,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 226.53,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 229.19,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 229.19,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 231.65,
+   "gain": -21
+  },
+  {
+   "kind": "type",
+   "t": 233.891,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 233.891,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 237.65,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 239.49,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 239.49,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 250.21,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 252.21,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "zip",
+   "t": 258.35,
+   "dur": 0.5,
+   "gain": -24
+  },
+  {
+   "kind": "pin",
+   "t": 262.055,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 264.97,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 271.29,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 274.61,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 277.53,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "type",
+   "t": 281.97,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 286.13,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 295.161,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 297.01,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 297.01,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 303.719,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 305.319,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 312.01,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 314.51,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 315.63,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 318.57,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 321.23,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 327.97,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 327.97,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 328.69,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 332.28,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 334.044,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 340.29,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 348.91,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 348.91,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 354.349,
+   "gain": -22
+  },
+  {
+   "kind": "type",
+   "t": 354.349,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "boom",
+   "t": 360.31,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 360.31,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 371.75,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 375.07,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 377.749,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 378.43,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 381.476,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 383.29,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 387.13,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 390.99,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 398.89,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 402.31,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 408.274,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 410.37,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 412.17,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 412.47,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 414.55,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 420.81,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 420.81,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 431.23,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "zip",
+   "t": 433.47,
+   "dur": 0.5,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 436.43,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 444.713,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 444.713,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 444.713,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 454.91,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 454.91,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 457.27,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 459.057,
+   "gain": -27
+  },
+  {
+   "kind": "pin",
+   "t": 460.83,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 461.23,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 472.03,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "type",
+   "t": 479.43,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 481.43,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 486.343,
+   "gain": -26
+  },
+  {
+   "kind": "marker",
+   "t": 488.33,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "marker",
+   "t": 489.79,
+   "dur": 0.6,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 491.145,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 491.345,
+   "gain": -21
+  },
+  {
+   "kind": "type",
+   "t": 495.51,
+   "dur": 0.35,
+   "gain": -28
+  },
+  {
+   "kind": "whoosh",
+   "t": 495.51,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 501.71,
+   "dur": 0.6,
+   "gain": -29
+  },
+  {
+   "kind": "whoosh",
+   "t": 506.77,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 507.09,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 510.498,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 514.93,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 517.87,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 517.87,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 521.65,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 523.45,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 527.41,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 527.93,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 530.19,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 530.29,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 533.586,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 533.79,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 540.73,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 544.79,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 547.03,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 552.19,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 552.19,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 558.14,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 558.14,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 566.41,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 566.41,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 573.87,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 574.17,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 575.35,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 578.89,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 581.18,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 583.43,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 585.37,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 587.07,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 589.37,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 589.67,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 589.97,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 590.27,
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 590.57,
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 593.73,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 598.35,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 601.41,
+   "gain": -26
+  },
+  {
+   "kind": "whoosh",
+   "t": 603.09,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 612.51,
+   "gain": -19
+  }
+ ],
+ "musicAt": [
+  0,
+  52.07,
+  91.41,
+  362.45,
+  424.03,
+  519.81,
+  568.81
+ ],
+ "board": {
+  "start": 0,
+  "finaleAt": 612.61
+ },
+ "captions": [
+  {
+   "s": 0.17,
+   "e": 1.51,
+   "text": "On the morning of the twenty-third of"
+  },
+  {
+   "s": 1.51,
+   "e": 3.47,
+   "text": "March, twenty twenty-one, a"
+  },
+  {
+   "s": 3.47,
+   "e": 5.59,
+   "text": "four-hundred-metre container ship called the"
+  },
+  {
+   "s": 5.59,
+   "e": 7.99,
+   "text": "Ever Given was pushed sideways by a"
+  },
+  {
+   "s": 7.99,
+   "e": 9.049999999999999,
+   "text": "sandstorm..."
+  },
+  {
+   "s": 9.17,
+   "e": 12.17,
+   "text": "and wedged itself across the Suez Canal."
+  },
+  {
+   "s": 12.17,
+   "e": 14.61,
+   "text": "For six days, nothing moved."
+  },
+  {
+   "s": 14.71,
+   "e": 16.51,
+   "text": "More than four hundred ships piled up"
+  },
+  {
+   "s": 16.51,
+   "e": 17.798,
+   "text": "at either end."
+  },
+  {
+   "s": 17.798,
+   "e": 19.97,
+   "text": "Every hour, around four hundred million"
+  },
+  {
+   "s": 19.97,
+   "e": 22.45,
+   "text": "dollars of goods sat still."
+  },
+  {
+   "s": 22.47,
+   "e": 25.07,
+   "text": "It took dredgers, fourteen tugboats and a"
+  },
+  {
+   "s": 25.07,
+   "e": 27.25,
+   "text": "full-moon tide to pull it free."
+  },
+  {
+   "s": 29.45,
+   "e": 30.57,
+   "text": "One ship."
+  },
+  {
+   "s": 30.67,
+   "e": 32.15,
+   "text": "One narrow channel."
+  },
+  {
+   "s": 32.15,
+   "e": 33.91,
+   "text": "And a traffic jam felt around the"
+  },
+  {
+   "s": 33.91,
+   "e": 34.85,
+   "text": "planet."
+  },
+  {
+   "s": 37.044,
+   "e": 38.61,
+   "text": "Five years later, the world is living"
+  },
+  {
+   "s": 38.61,
+   "e": 40.550000000000004,
+   "text": "through something far bigger."
+  },
+  {
+   "s": 40.57,
+   "e": 42.62,
+   "text": "Because the Ever Given wasn't a fluke."
+  },
+  {
+   "s": 42.62,
+   "e": 44.33,
+   "text": "It was a warning about the handful"
+  },
+  {
+   "s": 44.33,
+   "e": 46.47,
+   "text": "of narrow gaps that the entire global"
+  },
+  {
+   "s": 46.47,
+   "e": 48.330000000000005,
+   "text": "economy squeezes through..."
+  },
+  {
+   "s": 48.37,
+   "e": 50.010000000000005,
+   "text": "every single day."
+  },
+  {
+   "s": 52.07,
+   "e": 53.63,
+   "text": "More than eighty percent of everything the"
+  },
+  {
+   "s": 53.63,
+   "e": 56.77,
+   "text": "world trades, by volume, travels by sea."
+  },
+  {
+   "s": 56.77,
+   "e": 59.19,
+   "text": "Your phone, your coffee, the fuel in"
+  },
+  {
+   "s": 59.19,
+   "e": 60.23,
+   "text": "your bus..."
+  },
+  {
+   "s": 60.23,
+   "e": 61.73,
+   "text": "almost all of it spent weeks on"
+  },
+  {
+   "s": 61.73,
+   "e": 64.919,
+   "text": "a ship."
+  },
+  {
+   "s": 64.919,
+   "e": 66.53,
+   "text": "But the ocean isn't as open as"
+  },
+  {
+   "s": 66.53,
+   "e": 67.49000000000001,
+   "text": "it looks."
+  },
+  {
+   "s": 67.75,
+   "e": 69.43,
+   "text": "Continents get in the way."
+  },
+  {
+   "s": 69.438,
+   "e": 71.15,
+   "text": "So ships funnel into the same few"
+  },
+  {
+   "s": 71.15,
+   "e": 72.21000000000001,
+   "text": "shortcuts..."
+  },
+  {
+   "s": 72.49,
+   "e": 74.725,
+   "text": "narrow straits between landmasses, and"
+  },
+  {
+   "s": 74.725,
+   "e": 76.37,
+   "text": "canals we dug ourselves."
+  },
+  {
+   "s": 76.49,
+   "e": 78.93,
+   "text": "These are chokepoints."
+  },
+  {
+   "s": 78.93,
+   "e": 80.79,
+   "text": "Squeeze one, and the whole system feels"
+  },
+  {
+   "s": 80.79,
+   "e": 81.65,
+   "text": "it."
+  },
+  {
+   "s": 81.71,
+   "e": 82.89,
+   "text": "There are about a dozen that really"
+  },
+  {
+   "s": 82.89,
+   "e": 83.91,
+   "text": "matter."
+  },
+  {
+   "s": 83.91,
+   "e": 85.37,
+   "text": "But four of them hold the world"
+  },
+  {
+   "s": 85.37,
+   "e": 86.97,
+   "text": "economy by the throat."
+  },
+  {
+   "s": 87.11,
+   "e": 88.29,
+   "text": "Let's go through them..."
+  },
+  {
+   "s": 88.41,
+   "e": 90.19,
+   "text": "starting with the most dangerous one."
+  },
+  {
+   "s": 91.41,
+   "e": 93.83,
+   "text": "The Strait of Hormuz."
+  },
+  {
+   "s": 93.83,
+   "e": 95.51,
+   "text": "A gap of water between Iran and"
+  },
+  {
+   "s": 95.51,
+   "e": 98.11,
+   "text": "Oman, just thirty-three kilometres across at"
+  },
+  {
+   "s": 98.11,
+   "e": 99.35000000000001,
+   "text": "its narrowest."
+  },
+  {
+   "s": 99.45,
+   "e": 102.03,
+   "text": "The actual shipping lanes are far tighter..."
+  },
+  {
+   "s": 102.03,
+   "e": 103.57,
+   "text": "two channels, each about three kilometres"
+  },
+  {
+   "s": 103.57,
+   "e": 104.81,
+   "text": "wide."
+  },
+  {
+   "s": 104.81,
+   "e": 106.55,
+   "text": "One in, one out."
+  },
+  {
+   "s": 106.55,
+   "e": 108.47,
+   "text": "Behind it sits the Persian Gulf..."
+  },
+  {
+   "s": 108.47,
+   "e": 109.83,
+   "text": "and some of the biggest oil fields"
+  },
+  {
+   "s": 109.83,
+   "e": 111.09,
+   "text": "on Earth."
+  },
+  {
+   "s": 111.17,
+   "e": 115.086,
+   "text": "Saudi Arabia, Iraq, Kuwait, Qatar, the"
+  },
+  {
+   "s": 115.086,
+   "e": 116.89,
+   "text": "United Arab Emirates."
+  },
+  {
+   "s": 116.89,
+   "e": 118.77,
+   "text": "Almost all of their exports have exactly"
+  },
+  {
+   "s": 118.77,
+   "e": 120.57,
+   "text": "one way out."
+  },
+  {
+   "s": 120.57,
+   "e": 122.52,
+   "text": "In the first half of twenty twenty-five,"
+  },
+  {
+   "s": 122.65,
+   "e": 124.81,
+   "text": "about twenty point nine million barrels of"
+  },
+  {
+   "s": 124.81,
+   "e": 126.87,
+   "text": "oil passed through here every day."
+  },
+  {
+   "s": 127.01,
+   "e": 128.55,
+   "text": "That's roughly a fifth of all the"
+  },
+  {
+   "s": 128.55,
+   "e": 130.25,
+   "text": "oil the world burns..."
+  },
+  {
+   "s": 130.33,
+   "e": 131.71,
+   "text": "and a quarter of all the oil"
+  },
+  {
+   "s": 131.71,
+   "e": 133.081,
+   "text": "moved by sea."
+  },
+  {
+   "s": 133.081,
+   "e": 135.21,
+   "text": "Nearly nine in ten of those barrels"
+  },
+  {
+   "s": 135.21,
+   "e": 136.73,
+   "text": "were heading to Asia."
+  },
+  {
+   "s": 136.924,
+   "e": 138.99,
+   "text": "For decades, experts called a closure of"
+  },
+  {
+   "s": 138.99,
+   "e": 141.749,
+   "text": "Hormuz the nightmare scenario."
+  },
+  {
+   "s": 141.749,
+   "e": 143.66,
+   "text": "It had come close before."
+  },
+  {
+   "s": 143.69,
+   "e": 145.31,
+   "text": "During the Iran-Iraq war in the"
+  },
+  {
+   "s": 145.31,
+   "e": 147.51,
+   "text": "nineteen-eighties, both sides attacked"
+  },
+  {
+   "s": 147.51,
+   "e": 149.24,
+   "text": "tankers in the Gulf."
+  },
+  {
+   "s": 149.24,
+   "e": 151.19,
+   "text": "Hundreds of ships were hit, and the"
+  },
+  {
+   "s": 151.19,
+   "e": 153.87,
+   "text": "US Navy ended up escorting Kuwaiti tankers"
+  },
+  {
+   "s": 153.87,
+   "e": 156.33,
+   "text": "through the strait under the American flag."
+  },
+  {
+   "s": 156.33,
+   "e": 159.5,
+   "text": "But even then, the oil kept flowing."
+  },
+  {
+   "s": 159.73,
+   "e": 161.901,
+   "text": "Then, on the twenty-eighth of February,"
+  },
+  {
+   "s": 161.901,
+   "e": 164.97,
+   "text": "twenty twenty-six, the nightmare came true."
+  },
+  {
+   "s": 165.05,
+   "e": 167.55,
+   "text": "After American and Israeli strikes on Iran,"
+  },
+  {
+   "s": 167.55,
+   "e": 169.85,
+   "text": "Iran's Revolutionary Guard declared that no"
+  },
+  {
+   "s": 169.85,
+   "e": 172.09,
+   "text": "ship would be allowed to pass."
+  },
+  {
+   "s": 172.09,
+   "e": 173.49,
+   "text": "Drones hit tankers."
+  },
+  {
+   "s": 173.49,
+   "e": 175.11,
+   "text": "Mines went into the water."
+  },
+  {
+   "s": 175.11,
+   "e": 176.89,
+   "text": "Insurers pulled out."
+  },
+  {
+   "s": 176.89,
+   "e": 178.25,
+   "text": "Traffic that normally runs at around a"
+  },
+  {
+   "s": 178.25,
+   "e": 180.57,
+   "text": "hundred ships a day collapsed to a"
+  },
+  {
+   "s": 180.57,
+   "e": 181.61,
+   "text": "trickle."
+  },
+  {
+   "s": 181.61,
+   "e": 184.39,
+   "text": "By June, an estimated thousand ships and"
+  },
+  {
+   "s": 184.39,
+   "e": 186.19,
+   "text": "twenty thousand sailors were stuck inside"
+  },
+  {
+   "s": 186.19,
+   "e": 187.34,
+   "text": "the Gulf."
+  },
+  {
+   "s": 187.34,
+   "e": 189.19,
+   "text": "The International Energy Agency called it"
+  },
+  {
+   "s": 189.19,
+   "e": 191.37,
+   "text": "the largest supply disruption in the history"
+  },
+  {
+   "s": 191.37,
+   "e": 193.42999999999998,
+   "text": "of the global oil market."
+  },
+  {
+   "s": 193.45,
+   "e": 195.01,
+   "text": "Oil jumped to around one hundred and"
+  },
+  {
+   "s": 195.01,
+   "e": 196.608,
+   "text": "eighteen dollars a barrel."
+  },
+  {
+   "s": 196.608,
+   "e": 198.25,
+   "text": "The Philippines declared a national energy"
+  },
+  {
+   "s": 198.25,
+   "e": 199.54999999999998,
+   "text": "emergency."
+  },
+  {
+   "s": 199.65,
+   "e": 201.427,
+   "text": "Slovenia rationed fuel."
+  },
+  {
+   "s": 201.427,
+   "e": 203.41,
+   "text": "In Bangladesh, shops were ordered to close"
+  },
+  {
+   "s": 203.41,
+   "e": 205.09,
+   "text": "early to save power."
+  },
+  {
+   "s": 205.09,
+   "e": 207.05,
+   "text": "And Qatar, which ships a huge share"
+  },
+  {
+   "s": 207.05,
+   "e": 208.75,
+   "text": "of the world's liquefied gas through the"
+  },
+  {
+   "s": 208.75,
+   "e": 210.99,
+   "text": "same strait, declared force majeure within"
+  },
+  {
+   "s": 210.99,
+   "e": 212.261,
+   "text": "days."
+  },
+  {
+   "s": 212.261,
+   "e": 213.77,
+   "text": "There are escape routes..."
+  },
+  {
+   "s": 213.77,
+   "e": 215.221,
+   "text": "but they're small."
+  },
+  {
+   "s": 215.221,
+   "e": 217.25,
+   "text": "Saudi Arabia's East-West pipeline carries"
+  },
+  {
+   "s": 217.25,
+   "e": 218.69,
+   "text": "oil across the desert to the Red"
+  },
+  {
+   "s": 218.69,
+   "e": 219.57,
+   "text": "Sea."
+  },
+  {
+   "s": 219.57,
+   "e": 220.85,
+   "text": "In March it was pushed to its"
+  },
+  {
+   "s": 220.85,
+   "e": 222.13,
+   "text": "full capacity..."
+  },
+  {
+   "s": 222.19,
+   "e": 223.97,
+   "text": "seven million barrels a day."
+  },
+  {
+   "s": 223.97,
+   "e": 225.42999999999998,
+   "text": "That's a lot."
+  },
+  {
+   "s": 225.43,
+   "e": 227.13,
+   "text": "It's also only about a third of"
+  },
+  {
+   "s": 227.13,
+   "e": 229.19,
+   "text": "what normally flows through the strait."
+  },
+  {
+   "s": 229.19,
+   "e": 231.65,
+   "text": "A deal in June briefly reopened Hormuz."
+  },
+  {
+   "s": 231.65,
+   "e": 233.76999999999998,
+   "text": "It collapsed within weeks."
+  },
+  {
+   "s": 233.891,
+   "e": 235.77,
+   "text": "As of late September twenty twenty-six, as"
+  },
+  {
+   "s": 235.77,
+   "e": 237.65,
+   "text": "this video was made, the strait is"
+  },
+  {
+   "s": 237.65,
+   "e": 239.29,
+   "text": "still largely shut."
+  },
+  {
+   "s": 241.25,
+   "e": 242.58999999999997,
+   "text": "And here's the catch."
+  },
+  {
+   "s": 242.73,
+   "e": 244.37,
+   "text": "That Saudi pipeline ends on the Red"
+  },
+  {
+   "s": 244.37,
+   "e": 245.17,
+   "text": "Sea..."
+  },
+  {
+   "s": 245.27,
+   "e": 246.99,
+   "text": "and the Red Sea has a chokepoint"
+  },
+  {
+   "s": 246.99,
+   "e": 248.23,
+   "text": "of its own."
+  },
+  {
+   "s": 248.29,
+   "e": 249.71,
+   "text": "Ships leave the Red Sea for Europe"
+  },
+  {
+   "s": 249.71,
+   "e": 252.10999999999999,
+   "text": "through the Suez Canal in the north."
+  },
+  {
+   "s": 252.21,
+   "e": 253.11,
+   "text": "But to get in from the Indian"
+  },
+  {
+   "s": 253.11,
+   "e": 255.17,
+   "text": "Ocean, they have to pass the southern"
+  },
+  {
+   "s": 255.17,
+   "e": 256.09,
+   "text": "end..."
+  },
+  {
+   "s": 256.191,
+   "e": 258.35,
+   "text": "a strait called Bab el-Mandeb, about"
+  },
+  {
+   "s": 258.35,
+   "e": 260.49,
+   "text": "twenty-nine kilometres wide, between Yemen"
+  },
+  {
+   "s": 260.49,
+   "e": 262.05,
+   "text": "and Djibouti."
+  },
+  {
+   "s": 262.055,
+   "e": 264.72999999999996,
+   "text": "Its name means the Gate of Grief."
+  },
+  {
+   "s": 264.97,
+   "e": 267.23,
+   "text": "Together, Suez and Bab el-Mandeb are the"
+  },
+  {
+   "s": 267.23,
+   "e": 269.77,
+   "text": "fastest route between Asia and Europe."
+  },
+  {
+   "s": 269.83,
+   "e": 271.59,
+   "text": "Before the trouble started, roughly twelve"
+  },
+  {
+   "s": 271.59,
+   "e": 273.29,
+   "text": "percent of global trade came through the"
+  },
+  {
+   "s": 273.29,
+   "e": 274.53,
+   "text": "Suez Canal."
+  },
+  {
+   "s": 274.61,
+   "e": 275.79,
+   "text": "And this isn't the first time the"
+  },
+  {
+   "s": 275.79,
+   "e": 277.37,
+   "text": "canal has gone dark."
+  },
+  {
+   "s": 277.43,
+   "e": 279.99,
+   "text": "In June nineteen sixty-seven, war between"
+  },
+  {
+   "s": 279.99,
+   "e": 281.75,
+   "text": "Egypt and Israel closed the Suez Canal"
+  },
+  {
+   "s": 281.75,
+   "e": 284.59,
+   "text": "with fifteen cargo ships still inside."
+  },
+  {
+   "s": 284.65,
+   "e": 285.77,
+   "text": "They were trapped in the Great Bitter"
+  },
+  {
+   "s": 285.77,
+   "e": 287.45,
+   "text": "Lake for eight years."
+  },
+  {
+   "s": 287.49,
+   "e": 289.23,
+   "text": "Their crews swapped supplies, played"
+  },
+  {
+   "s": 289.23,
+   "e": 291.27,
+   "text": "football, even staged their own Olympic"
+  },
+  {
+   "s": 291.27,
+   "e": 292.29,
+   "text": "Games..."
+  },
+  {
+   "s": 292.29,
+   "e": 295.161,
+   "text": "while desert sand slowly buried their decks."
+  },
+  {
+   "s": 295.161,
+   "e": 297.01,
+   "text": "People called them the Yellow Fleet."
+  },
+  {
+   "s": 297.01,
+   "e": 299.87,
+   "text": "Then, in November twenty twenty-three,"
+  },
+  {
+   "s": 299.87,
+   "e": 301.77,
+   "text": "Houthi rebels in Yemen began attacking ships"
+  },
+  {
+   "s": 301.77,
+   "e": 303.53,
+   "text": "with drones and missiles."
+  },
+  {
+   "s": 303.719,
+   "e": 305.319,
+   "text": "They hijacked a car carrier."
+  },
+  {
+   "s": 305.319,
+   "e": 307.114,
+   "text": "They sank cargo ships."
+  },
+  {
+   "s": 307.114,
+   "e": 308.77,
+   "text": "And the world's biggest shipping lines made"
+  },
+  {
+   "s": 308.77,
+   "e": 310.33,
+   "text": "a decision that would have sounded crazy"
+  },
+  {
+   "s": 310.33,
+   "e": 312.01,
+   "text": "a few months earlier..."
+  },
+  {
+   "s": 312.01,
+   "e": 313.61,
+   "text": "they went around Africa."
+  },
+  {
+   "s": 313.77,
+   "e": 314.95,
+   "text": "The detour around the Cape of Good"
+  },
+  {
+   "s": 314.95,
+   "e": 316.97,
+   "text": "Hope adds about three thousand six hundred"
+  },
+  {
+   "s": 316.97,
+   "e": 318.17,
+   "text": "nautical miles..."
+  },
+  {
+   "s": 318.17,
+   "e": 319.25,
+   "text": "and up to two weeks to a"
+  },
+  {
+   "s": 319.25,
+   "e": 321.11,
+   "text": "voyage from Asia to Europe."
+  },
+  {
+   "s": 321.23,
+   "e": 322.17,
+   "text": "More fuel."
+  },
+  {
+   "s": 322.17,
+   "e": 323.41,
+   "text": "More crew wages."
+  },
+  {
+   "s": 323.41,
+   "e": 324.79,
+   "text": "More ships needed to carry the same"
+  },
+  {
+   "s": 324.79,
+   "e": 325.72999999999996,
+   "text": "goods."
+  },
+  {
+   "s": 327.97,
+   "e": 330.07,
+   "text": "Egypt lost around seven billion dollars in"
+  },
+  {
+   "s": 330.07,
+   "e": 332.28,
+   "text": "canal fees in twenty twenty-four alone."
+  },
+  {
+   "s": 332.28,
+   "e": 334.43,
+   "text": "In October twenty twenty-three, five hundred"
+  },
+  {
+   "s": 334.43,
+   "e": 335.75,
+   "text": "and eighty-three container ships passed"
+  },
+  {
+   "s": 335.75,
+   "e": 336.83,
+   "text": "through Suez."
+  },
+  {
+   "s": 337.11,
+   "e": 338.87,
+   "text": "Two years later, in November twenty"
+  },
+  {
+   "s": 338.87,
+   "e": 340.07,
+   "text": "twenty-five..."
+  },
+  {
+   "s": 340.07,
+   "e": 341.99,
+   "text": "it was one hundred and twenty."
+  },
+  {
+   "s": 343.93,
+   "e": 345.61,
+   "text": "The attacks paused after the ceasefire in"
+  },
+  {
+   "s": 345.61,
+   "e": 347.59,
+   "text": "Gaza, and shipping lines began planning"
+  },
+  {
+   "s": 347.59,
+   "e": 348.91,
+   "text": "their return."
+  },
+  {
+   "s": 348.91,
+   "e": 350.69,
+   "text": "Then this July, as the Iran war"
+  },
+  {
+   "s": 350.69,
+   "e": 352.97,
+   "text": "flared up again, the Houthis announced a"
+  },
+  {
+   "s": 352.97,
+   "e": 354.25,
+   "text": "new blockade."
+  },
+  {
+   "s": 354.349,
+   "e": 356.03,
+   "text": "In August, an attack in the strait"
+  },
+  {
+   "s": 356.03,
+   "e": 357.63,
+   "text": "killed at least six people."
+  },
+  {
+   "s": 357.83,
+   "e": 359.23,
+   "text": "The Gate of Grief is living up"
+  },
+  {
+   "s": 359.23,
+   "e": 360.34999999999997,
+   "text": "to its name."
+  },
+  {
+   "s": 362.45,
+   "e": 363.72999999999996,
+   "text": "Now travel east."
+  },
+  {
+   "s": 363.85,
+   "e": 365.47,
+   "text": "Between Malaysia and the Indonesian island"
+  },
+  {
+   "s": 365.47,
+   "e": 368.11,
+   "text": "of Sumatra lies the Strait of Malacca..."
+  },
+  {
+   "s": 368.15,
+   "e": 370.37,
+   "text": "the busiest shipping lane on the planet."
+  },
+  {
+   "s": 370.37,
+   "e": 372.31,
+   "text": "In twenty twenty-five, more than one hundred"
+  },
+  {
+   "s": 372.31,
+   "e": 374.97,
+   "text": "and two thousand ships passed through it."
+  },
+  {
+   "s": 374.97,
+   "e": 376.69,
+   "text": "That's almost three hundred every single"
+  },
+  {
+   "s": 376.69,
+   "e": 377.749,
+   "text": "day."
+  },
+  {
+   "s": 377.749,
+   "e": 379.67,
+   "text": "It carried around twenty-three million"
+  },
+  {
+   "s": 379.67,
+   "e": 381.476,
+   "text": "barrels of oil a day..."
+  },
+  {
+   "s": 381.476,
+   "e": 383.21,
+   "text": "even more than Hormuz..."
+  },
+  {
+   "s": 383.29,
+   "e": 386.34999999999997,
+   "text": "feeding China, Japan and South Korea."
+  },
+  {
+   "s": 387.13,
+   "e": 389.35,
+   "text": "At its southern end, near Singapore, the"
+  },
+  {
+   "s": 389.35,
+   "e": 391.67,
+   "text": "main channel narrows to under three"
+  },
+  {
+   "s": 391.67,
+   "e": 393.13,
+   "text": "kilometres."
+  },
+  {
+   "s": 393.23,
+   "e": 395.29,
+   "text": "Picture the world's biggest tankers queuing"
+  },
+  {
+   "s": 395.29,
+   "e": 396.65,
+   "text": "through a gap you could walk across"
+  },
+  {
+   "s": 396.65,
+   "e": 398.46999999999997,
+   "text": "in forty minutes."
+  },
+  {
+   "s": 398.89,
+   "e": 400.41,
+   "text": "Chinese leaders even have a name for"
+  },
+  {
+   "s": 400.41,
+   "e": 401.46999999999997,
+   "text": "this weakness."
+  },
+  {
+   "s": 401.65,
+   "e": 404.054,
+   "text": "They call it the Malacca Dilemma..."
+  },
+  {
+   "s": 404.054,
+   "e": 406.37,
+   "text": "the fear that whoever controls this strait"
+  },
+  {
+   "s": 406.37,
+   "e": 408.274,
+   "text": "could cut off China's oil."
+  },
+  {
+   "s": 408.274,
+   "e": 409.89,
+   "text": "It's one reason China has spent billions"
+  },
+  {
+   "s": 409.89,
+   "e": 412.27,
+   "text": "on pipelines through Myanmar and ports"
+  },
+  {
+   "s": 412.27,
+   "e": 414.09,
+   "text": "around the Indian Ocean."
+  },
+  {
+   "s": 414.55,
+   "e": 416.51,
+   "text": "Malacca has never been closed."
+  },
+  {
+   "s": 416.51,
+   "e": 418.41,
+   "text": "But with Hormuz shut, it has suddenly"
+  },
+  {
+   "s": 418.41,
+   "e": 420.49,
+   "text": "become the most closely watched stretch of"
+  },
+  {
+   "s": 420.49,
+   "e": 421.75,
+   "text": "water in Asia."
+  },
+  {
+   "s": 424.03,
+   "e": 425.61,
+   "text": "The last of the big four is"
+  },
+  {
+   "s": 425.61,
+   "e": 426.89,
+   "text": "completely different."
+  },
+  {
+   "s": 426.93,
+   "e": 428.39,
+   "text": "It isn't threatened by missiles."
+  },
+  {
+   "s": 428.39,
+   "e": 430.17,
+   "text": "It's threatened by the weather."
+  },
+  {
+   "s": 431.23,
+   "e": 434.11,
+   "text": "The Panama Canal cuts eighty kilometres"
+  },
+  {
+   "s": 434.11,
+   "e": 436.57,
+   "text": "through the middle of the Americas, saving"
+  },
+  {
+   "s": 436.57,
+   "e": 438.61,
+   "text": "ships a voyage of thousands of miles"
+  },
+  {
+   "s": 438.61,
+   "e": 440.39,
+   "text": "around South America."
+  },
+  {
+   "s": 442.45,
+   "e": 444.713,
+   "text": "It was brutally hard to build."
+  },
+  {
+   "s": 444.713,
+   "e": 445.81,
+   "text": "France tried first, in the"
+  },
+  {
+   "s": 445.81,
+   "e": 447.67,
+   "text": "eighteen-eighties, and gave up after an"
+  },
+  {
+   "s": 447.67,
+   "e": 450.71,
+   "text": "estimated twenty thousand workers died,"
+  },
+  {
+   "s": 450.71,
+   "e": 453.17,
+   "text": "mostly from yellow fever and malaria."
+  },
+  {
+   "s": 453.17,
+   "e": 454.91,
+   "text": "The United States took over, and finally"
+  },
+  {
+   "s": 454.91,
+   "e": 456.84999999999997,
+   "text": "opened the canal in nineteen fourteen."
+  },
+  {
+   "s": 457.27,
+   "e": 459.057,
+   "text": "But Panama isn't flat."
+  },
+  {
+   "s": 459.057,
+   "e": 461.27,
+   "text": "Ships are lifted twenty-six metres by giant"
+  },
+  {
+   "s": 461.27,
+   "e": 463.49,
+   "text": "locks, up into an artificial lake in"
+  },
+  {
+   "s": 463.49,
+   "e": 464.57,
+   "text": "the jungle..."
+  },
+  {
+   "s": 464.57,
+   "e": 466.07,
+   "text": "and then lowered back down on the"
+  },
+  {
+   "s": 466.07,
+   "e": 467.25,
+   "text": "other side."
+  },
+  {
+   "s": 467.25,
+   "e": 469.17,
+   "text": "Those locks run on gravity and fresh"
+  },
+  {
+   "s": 469.17,
+   "e": 470.25,
+   "text": "water."
+  },
+  {
+   "s": 470.25,
+   "e": 472.35,
+   "text": "Every ship that passes lets around two"
+  },
+  {
+   "s": 472.35,
+   "e": 474.73,
+   "text": "hundred million litres of lake water flow"
+  },
+  {
+   "s": 474.73,
+   "e": 476.15,
+   "text": "out to the sea."
+  },
+  {
+   "s": 476.15,
+   "e": 477.79,
+   "text": "So when the rain stops, the canal"
+  },
+  {
+   "s": 477.79,
+   "e": 479.43,
+   "text": "starts to choke."
+  },
+  {
+   "s": 479.43,
+   "e": 481.43,
+   "text": "In twenty twenty-three, El Niño brought the"
+  },
+  {
+   "s": 481.43,
+   "e": 483.84999999999997,
+   "text": "worst drought in seventy years."
+  },
+  {
+   "s": 483.858,
+   "e": 486.25,
+   "text": "That October was the driest on record."
+  },
+  {
+   "s": 486.343,
+   "e": 488.11,
+   "text": "The canal cut its daily crossings from"
+  },
+  {
+   "s": 488.11,
+   "e": 489.51,
+   "text": "around thirty-six..."
+  },
+  {
+   "s": 489.51,
+   "e": 490.94,
+   "text": "to just twenty-two."
+  },
+  {
+   "s": 491.145,
+   "e": 493.21,
+   "text": "Ships waited for weeks, or paid millions"
+  },
+  {
+   "s": 493.21,
+   "e": 495.51,
+   "text": "at auction to jump the queue."
+  },
+  {
+   "s": 495.51,
+   "e": 498.24,
+   "text": "This year, the rain has disappointed again."
+  },
+  {
+   "s": 498.27,
+   "e": 500.43,
+   "text": "Between May and August, rainfall across the"
+  },
+  {
+   "s": 500.43,
+   "e": 502.57,
+   "text": "canal's watershed was about a third below"
+  },
+  {
+   "s": 502.57,
+   "e": 503.75,
+   "text": "average."
+  },
+  {
+   "s": 503.83,
+   "e": 505.13,
+   "text": "The canal says it doesn't expect"
+  },
+  {
+   "s": 505.13,
+   "e": 507.09,
+   "text": "restrictions this year, and it's planning a"
+  },
+  {
+   "s": 507.09,
+   "e": 509.19,
+   "text": "new reservoir at Rio Indio to secure"
+  },
+  {
+   "s": 509.19,
+   "e": 510.405,
+   "text": "its water."
+  },
+  {
+   "s": 510.405,
+   "e": 512.15,
+   "text": "But that reservoir would flood the land"
+  },
+  {
+   "s": 512.15,
+   "e": 514.75,
+   "text": "of more than three thousand families."
+  },
+  {
+   "s": 514.93,
+   "e": 516.57,
+   "text": "Even a canal built by people can"
+  },
+  {
+   "s": 516.57,
+   "e": 517.75,
+   "text": "run dry."
+  },
+  {
+   "s": 519.81,
+   "e": 521.57,
+   "text": "And those are just the big four."
+  },
+  {
+   "s": 521.65,
+   "e": 523.31,
+   "text": "Grain from the Black Sea squeezes through"
+  },
+  {
+   "s": 523.31,
+   "e": 525.51,
+   "text": "the Bosporus in Istanbul, less than a"
+  },
+  {
+   "s": 525.51,
+   "e": 527.41,
+   "text": "kilometre wide in places."
+  },
+  {
+   "s": 527.41,
+   "e": 528.93,
+   "text": "The Strait of Gibraltar guards the"
+  },
+  {
+   "s": 528.93,
+   "e": 530.19,
+   "text": "Mediterranean."
+  },
+  {
+   "s": 530.19,
+   "e": 531.33,
+   "text": "The Dover Strait is one of the"
+  },
+  {
+   "s": 531.33,
+   "e": 533.586,
+   "text": "busiest waterways in the world."
+  },
+  {
+   "s": 533.586,
+   "e": 535.41,
+   "text": "And the Taiwan Strait carries a huge"
+  },
+  {
+   "s": 535.41,
+   "e": 537.47,
+   "text": "share of the world's container ships..."
+  },
+  {
+   "s": 537.57,
+   "e": 539.23,
+   "text": "right past one of the tensest borders"
+  },
+  {
+   "s": 539.23,
+   "e": 540.73,
+   "text": "on the planet."
+  },
+  {
+   "s": 540.73,
+   "e": 542.25,
+   "text": "So why should you care?"
+  },
+  {
+   "s": 542.25,
+   "e": 544.79,
+   "text": "Because chokepoints don't stay in the news."
+  },
+  {
+   "s": 544.79,
+   "e": 546.87,
+   "text": "They end up in your shopping basket."
+  },
+  {
+   "s": 547.03,
+   "e": 548.97,
+   "text": "When ships sail around Africa, the extra"
+  },
+  {
+   "s": 548.97,
+   "e": 551.03,
+   "text": "fuel and time get built into freight"
+  },
+  {
+   "s": 551.03,
+   "e": 552.09,
+   "text": "prices."
+  },
+  {
+   "s": 552.19,
+   "e": 553.77,
+   "text": "When insurers call a strait a war"
+  },
+  {
+   "s": 553.77,
+   "e": 556.61,
+   "text": "zone, premiums spike, and that cost gets"
+  },
+  {
+   "s": 556.61,
+   "e": 558.13,
+   "text": "passed down the line."
+  },
+  {
+   "s": 558.14,
+   "e": 560.85,
+   "text": "And when oil jumps, everything that's grown,"
+  },
+  {
+   "s": 560.85,
+   "e": 563.17,
+   "text": "made or moved gets more expensive..."
+  },
+  {
+   "s": 563.17,
+   "e": 565.31,
+   "text": "from plane tickets, to fertiliser, to the"
+  },
+  {
+   "s": 565.31,
+   "e": 566.51,
+   "text": "food it grows."
+  },
+  {
+   "s": 568.81,
+   "e": 570.75,
+   "text": "Countries are scrambling to build around the"
+  },
+  {
+   "s": 570.75,
+   "e": 571.75,
+   "text": "choke."
+  },
+  {
+   "s": 571.75,
+   "e": 573.87,
+   "text": "More pipelines that skip the straits."
+  },
+  {
+   "s": 573.87,
+   "e": 575.35,
+   "text": "Ports on new coasts."
+  },
+  {
+   "s": 575.35,
+   "e": 576.75,
+   "text": "Even shipping over the top of the"
+  },
+  {
+   "s": 576.75,
+   "e": 578.65,
+   "text": "world, as Arctic ice melts and opens"
+  },
+  {
+   "s": 578.65,
+   "e": 580.23,
+   "text": "the Northern Sea Route for part of"
+  },
+  {
+   "s": 580.23,
+   "e": 581.18,
+   "text": "the year."
+  },
+  {
+   "s": 581.18,
+   "e": 583.19,
+   "text": "But geography is stubborn."
+  },
+  {
+   "s": 583.19,
+   "e": 585.37,
+   "text": "There is no second Strait of Hormuz."
+  },
+  {
+   "s": 585.37,
+   "e": 587.0500000000001,
+   "text": "No spare Suez."
+  },
+  {
+   "s": 587.07,
+   "e": 589.09,
+   "text": "For now, the world economy still runs"
+  },
+  {
+   "s": 589.09,
+   "e": 591.09,
+   "text": "through a few narrow gaps..."
+  },
+  {
+   "s": 591.09,
+   "e": 592.35,
+   "text": "some of them only a few kilometres"
+  },
+  {
+   "s": 592.35,
+   "e": 593.5,
+   "text": "wide."
+  },
+  {
+   "s": 593.73,
+   "e": 595.39,
+   "text": "Five years ago, one ship stuck in"
+  },
+  {
+   "s": 595.39,
+   "e": 597.05,
+   "text": "the sand showed us how fragile that"
+  },
+  {
+   "s": 597.05,
+   "e": 598.3100000000001,
+   "text": "system is."
+  },
+  {
+   "s": 598.35,
+   "e": 600.31,
+   "text": "In twenty twenty-six, we're finding out what"
+  },
+  {
+   "s": 600.31,
+   "e": 601.89,
+   "text": "happens when the gaps are closed on"
+  },
+  {
+   "s": 601.89,
+   "e": 602.71,
+   "text": "purpose."
+  },
+  {
+   "s": 603.09,
+   "e": 604.33,
+   "text": "So the next time something you ordered"
+  },
+  {
+   "s": 604.33,
+   "e": 606.07,
+   "text": "is late, or the price at the"
+  },
+  {
+   "s": 606.07,
+   "e": 607.07,
+   "text": "pump jumps..."
+  },
+  {
+   "s": 607.19,
+   "e": 608.5600000000001,
+   "text": "take a look at a map."
+  },
+  {
+   "s": 608.59,
+   "e": 610.53,
+   "text": "Somewhere out there, there's probably a very"
+  },
+  {
+   "s": 610.53,
+   "e": 613.11,
+   "text": "narrow piece of water to blame."
+  }
+ ],
+ "moves": [
+  [
+   12.17,
+   14.370000000000001
+  ],
+  [
+   29.45,
+   30.849999999999998
+  ],
+  [
+   32.15,
+   35.35
+  ],
+  [
+   37.044,
+   39.544
+  ],
+  [
+   52.07,
+   54.07
+  ],
+  [
+   67.75,
+   70.15
+  ],
+  [
+   69.438,
+   71.638
+  ],
+  [
+   81.71,
+   83.91
+  ],
+  [
+   88.41,
+   90.41
+  ],
+  [
+   91.41,
+   93.81
+  ],
+  [
+   106.55,
+   108.95
+  ],
+  [
+   120.57,
+   122.57
+  ],
+  [
+   127.01,
+   128.81
+  ],
+  [
+   133.081,
+   135.68099999999998
+  ],
+  [
+   136.924,
+   139.324
+  ],
+  [
+   163.226,
+   165.226
+  ],
+  [
+   176.89,
+   178.69
+  ],
+  [
+   181.61,
+   183.81
+  ],
+  [
+   196.608,
+   199.208
+  ],
+  [
+   212.261,
+   214.661
+  ],
+  [
+   229.19,
+   231.39
+  ],
+  [
+   233.891,
+   235.891
+  ],
+  [
+   239.48999999999998,
+   242.48999999999998
+  ],
+  [
+   252.21,
+   254.61
+  ],
+  [
+   264.97,
+   267.77000000000004
+  ],
+  [
+   274.61,
+   277.41
+  ],
+  [
+   297.01,
+   299.40999999999997
+  ],
+  [
+   312.01,
+   315.01
+  ],
+  [
+   327.97,
+   330.37
+  ],
+  [
+   348.91,
+   351.11
+  ],
+  [
+   360.31,
+   363.71
+  ],
+  [
+   383.29,
+   385.49
+  ],
+  [
+   387.13,
+   389.73
+  ],
+  [
+   398.89,
+   401.49
+  ],
+  [
+   408.274,
+   410.674
+  ],
+  [
+   414.55,
+   416.95
+  ],
+  [
+   420.81,
+   424.21
+  ],
+  [
+   431.23,
+   434.23
+  ],
+  [
+   436.43,
+   438.83
+  ],
+  [
+   444.713,
+   447.113
+  ],
+  [
+   457.27,
+   459.27
+  ],
+  [
+   491.145,
+   492.945
+  ],
+  [
+   495.51,
+   497.51
+  ],
+  [
+   506.77,
+   508.96999999999997
+  ],
+  [
+   514.93,
+   517.13
+  ],
+  [
+   517.87,
+   520.87
+  ],
+  [
+   521.65,
+   524.05
+  ],
+  [
+   527.41,
+   529.41
+  ],
+  [
+   530.19,
+   532.19
+  ],
+  [
+   533.586,
+   535.986
+  ],
+  [
+   540.73,
+   543.53
+  ],
+  [
+   552.19,
+   555.19
+  ],
+  [
+   558.14,
+   561.14
+  ],
+  [
+   566.4100000000001,
+   569.4100000000001
+  ],
+  [
+   575.35,
+   578.35
+  ],
+  [
+   581.18,
+   583.78
+  ],
+  [
+   587.07,
+   589.87
+  ],
+  [
+   593.73,
+   596.53
+  ],
+  [
+   598.35,
+   600.95
+  ],
+  [
+   603.09,
+   606.2900000000001
+  ]
+ ]
+}

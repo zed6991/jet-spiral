@@ -1,0 +1,112 @@
+{
+ "title": "How Cats Always Land on Their Feet",
+ "style": "voxel",
+ "kit": "cat",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Curious and playful. Puzzled on 'that should be impossible', step by step like a slow-motion replay on 'First... Then...', snappy on 'Then they swap', amazed on 'a third of a second', warm and funny on 'a tiny furry gymnast'.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "impossible",
+   "at": "But that-0.1"
+  },
+  {
+   "type": "slowmo",
+   "at": "So how-0.1"
+  },
+  {
+   "type": "land",
+   "at": "In a third-0.1"
+  },
+  {
+   "type": "gym",
+   "at": "Like a-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Who just-0.1"
+  }
+ ],
+ "keywords": [
+  "cat",
+  "feet",
+  "impossible",
+  "spinning",
+  "head",
+  "bends",
+  "middle",
+  "tucks",
+  "twists",
+  "stretches",
+  "swap",
+  "third",
+  "gymnast",
+  "landed"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 7310,
+  "file": "audio/music/score.mp3",
+  "drop": "Then they swap",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 118,
+  "key": "G major",
+  "prompt": "instrumental, playful pizzicato and marimba cartoon soundtrack, bouncy upright bass, light jazzy drums, whimsical clarinet, cheeky and curious, slow-motion sparkle moments, bright satisfying hook, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft cartoon whoosh swipe, playful transition, one-shot",
+  "whooshDown": "Cartoon falling whistle whoosh, quick descending, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Playful cartoon title hit, bouncy impact, one-shot",
+  "buzz": "Cartoon wrong answer buzzer, short",
+  "meow": [
+   "Cute cat meow, short curious kitten meow",
+   0.8
+  ],
+  "land": [
+   "Cat landing softly on a carpet with a soft thump, paws patter",
+   0.5
+  ],
+  "rewind": [
+   "VHS tape rewind, fast rewinding whirr with a click",
+   1.0
+  ],
+  "slowS": [
+   "Slow motion deep whoosh, time slowing down effect, low drawn out",
+   1.6
+  ],
+  "swoosh": [
+   "Quick soft fabric swish, cat twisting in the air",
+   0.5
+  ],
+  "cheer": [
+   "Small crowd cheering and applauding, gymnastics arena",
+   1.8
+  ]
+ },
+ "ambience": [
+  {
+   "name": "room",
+   "prompt": "Quiet cozy living room ambience, soft clock ticking, faint birdsong outside the window",
+   "db": -32
+  }
+ ]
+}

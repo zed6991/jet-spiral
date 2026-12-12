@@ -1,0 +1,98 @@
+{
+ "title": "Why Your Tape Measure Has a Loose Tip",
+ "style": "real",
+ "kit": "tape",
+ "tts": "clone",
+ "voice": "L3000",
+ "voice_ref": "L3000",
+ "voice_fx": "natural",
+ "tts_takes": 3,
+ "tts_seed": 3316,
+ "tts_temperature": 0.8,
+ "tempo": 1.0,
+ "tail": 1.8,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seed": 5127,
+  "seconds": 46,
+  "bpm": 104,
+  "key": "G major",
+  "db": -16,
+  "prompt": "instrumental, warm curious workshop documentary, plucky muted guitar, soft marimba, round synth bass, light wooden percussion and finger snaps, playful then satisfying, cinematic, no vocals"
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "rattle": "Small loose metal tab rattling quickly, close up, dry, one-shot",
+  "clack": "Single small metal click, steel tab sliding and stopping, crisp, one-shot",
+  "pull": "Steel tape measure blade being pulled out of its case, metallic zip, one-shot",
+  "thunk": "Small metal tip knocking against a wooden wall, one-shot",
+  "glue": "Thick glue squelch squirt, one-shot",
+  "nail": "Small metal hook catching on a steel nail, short clink, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "broken",
+   "at": "It looks-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "slide",
+   "at": "The tip is-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "board",
+   "at": "Here's why-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "out",
+   "at": "The tip slides out-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "wall",
+   "at": "Next, push-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "in",
+   "at": "The tip slides in-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "both",
+   "at": "Both answers-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "glue",
+   "at": "Glue it-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "nail",
+   "at": "And that-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "end",
+   "at": "So don't-0.1"
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "duration": 34.2,
+ "endHit": 32.4,
+ "drop": 17.31,
+ "events": [
+  {
+   "kind": "splash",
+   "t": 0.1,
+   "gain": -8
+  },
+  {
+   "kind": "drip",
+   "t": 1,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 0.87,
+   "gain": -16
+  },
+  {
+   "kind": "power",
+   "t": 2.27,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.185
+  },
+  {
+   "kind": "xray",
+   "t": 3.335,
+   "gain": -10
+  },
+  {
+   "kind": "snip",
+   "t": 4.17,
+   "gain": -6
+  },
+  {
+   "kind": "pin",
+   "t": 5.05
+  },
+  {
+   "kind": "stamp",
+   "t": 8.053,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 8.73
+  },
+  {
+   "kind": "tick",
+   "t": 9.25,
+   "gain": -12
+  },
+  {
+   "kind": "zap",
+   "t": 10.854,
+   "gain": -10
+  },
+  {
+   "kind": "squish",
+   "t": 11.25,
+   "gain": -8
+  },
+  {
+   "kind": "squish",
+   "t": 14.11,
+   "gain": -10
+  },
+  {
+   "kind": "ridges",
+   "t": 15.53,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.06
+  },
+  {
+   "kind": "tyreS",
+   "t": 17.31,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 17.31,
+   "gain": -14
+  },
+  {
+   "kind": "waterRun",
+   "t": 19.99,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 21.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.234
+  },
+  {
+   "kind": "clink",
+   "t": 24.184,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 24.334,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 24.604,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 24.954,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 25.024,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 25.574,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 25.444,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 26.194,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 25.864,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 26.814,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 26.284,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 27.434,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 26.704,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 28.054,
+   "gain": -16
+  },
+  {
+   "kind": "clink",
+   "t": 27.124,
+   "gain": -14
+  },
+  {
+   "kind": "clink",
+   "t": 28.674,
+   "gain": -16
+  },
+  {
+   "kind": "ding",
+   "t": 26.65,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.3
+  },
+  {
+   "kind": "splash",
+   "t": 27.55,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 31.1,
+   "gain": -10
+  },
+  {
+   "kind": "power",
+   "t": 31.15,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 32.4
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 3.335,
+  "finaleAt": 32.4
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.51,
+   "text": "Wrinkly"
+  },
+  {
+   "s": 0.51,
+   "e": 1.17,
+   "text": "fingers aren't"
+  },
+  {
+   "s": 1.17,
+   "e": 2.15,
+   "text": "water damage."
+  },
+  {
+   "s": 2.15,
+   "e": 2.27,
+   "text": "They're a"
+  },
+  {
+   "s": 2.27,
+   "e": 2.87,
+   "text": "superpower."
+  },
+  {
+   "s": 3.435,
+   "e": 3.87,
+   "text": "Cut the nerve"
+  },
+  {
+   "s": 3.87,
+   "e": 4.75,
+   "text": "to a finger,"
+  },
+  {
+   "s": 4.75,
+   "e": 5.25,
+   "text": "and it won't"
+  },
+  {
+   "s": 5.25,
+   "e": 5.71,
+   "text": "wrinkle at"
+  },
+  {
+   "s": 5.71,
+   "e": 6.31,
+   "text": "all."
+  },
+  {
+   "s": 6.31,
+   "e": 6.53,
+   "text": "Which means"
+  },
+  {
+   "s": 6.53,
+   "e": 7.19,
+   "text": "your brain is"
+  },
+  {
+   "s": 7.19,
+   "e": 7.803,
+   "text": "doing it,"
+  },
+  {
+   "s": 7.803,
+   "e": 8.86,
+   "text": "on purpose."
+  },
+  {
+   "s": 8.93,
+   "e": 9.25,
+   "text": "After about"
+  },
+  {
+   "s": 9.25,
+   "e": 9.95,
+   "text": "five minutes"
+  },
+  {
+   "s": 9.95,
+   "e": 10.854,
+   "text": "in water,"
+  },
+  {
+   "s": 10.854,
+   "e": 11.25,
+   "text": "your nerves"
+  },
+  {
+   "s": 11.25,
+   "e": 11.93,
+   "text": "squeeze the"
+  },
+  {
+   "s": 11.93,
+   "e": 12.51,
+   "text": "blood vessels"
+  },
+  {
+   "s": 12.51,
+   "e": 12.87,
+   "text": "in your"
+  },
+  {
+   "s": 12.87,
+   "e": 13.68,
+   "text": "fingertips."
+  },
+  {
+   "s": 13.926,
+   "e": 14.11,
+   "text": "The tip"
+  },
+  {
+   "s": 14.11,
+   "e": 15.09,
+   "text": "shrinks, and"
+  },
+  {
+   "s": 15.09,
+   "e": 15.97,
+   "text": "the skin folds"
+  },
+  {
+   "s": 15.97,
+   "e": 17.31,
+   "text": "into grooves."
+  },
+  {
+   "s": 17.31,
+   "e": 17.81,
+   "text": "Like tyre"
+  },
+  {
+   "s": 17.81,
+   "e": 18.827,
+   "text": "treads."
+  },
+  {
+   "s": 18.827,
+   "e": 19.31,
+   "text": "Scientists"
+  },
+  {
+   "s": 19.31,
+   "e": 19.87,
+   "text": "think the"
+  },
+  {
+   "s": 19.87,
+   "e": 20.19,
+   "text": "grooves"
+  },
+  {
+   "s": 20.19,
+   "e": 20.77,
+   "text": "channel water"
+  },
+  {
+   "s": 20.77,
+   "e": 21.77,
+   "text": "away, so you"
+  },
+  {
+   "s": 21.77,
+   "e": 22.51,
+   "text": "can grip wet"
+  },
+  {
+   "s": 22.51,
+   "e": 23.484,
+   "text": "things."
+  },
+  {
+   "s": 23.484,
+   "e": 24.51,
+   "text": "In one test,"
+  },
+  {
+   "s": 24.51,
+   "e": 24.81,
+   "text": "people with"
+  },
+  {
+   "s": 24.81,
+   "e": 25.23,
+   "text": "wrinkly"
+  },
+  {
+   "s": 25.23,
+   "e": 25.87,
+   "text": "fingers moved"
+  },
+  {
+   "s": 25.87,
+   "e": 26.65,
+   "text": "wet marbles"
+  },
+  {
+   "s": 26.65,
+   "e": 27.54,
+   "text": "faster."
+  },
+  {
+   "s": 27.55,
+   "e": 28.03,
+   "text": "So next time"
+  },
+  {
+   "s": 28.03,
+   "e": 28.41,
+   "text": "your fingers"
+  },
+  {
+   "s": 28.41,
+   "e": 29.41,
+   "text": "go pruney,"
+  },
+  {
+   "s": 29.41,
+   "e": 29.72,
+   "text": "that's not"
+  },
+  {
+   "s": 29.72,
+   "e": 30.39,
+   "text": "damage."
+  },
+  {
+   "s": 30.39,
+   "e": 31.1,
+   "text": "That's your"
+  },
+  {
+   "s": 31.1,
+   "e": 32.85,
+   "text": "rain tyres."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.335,
+   3.735
+  ],
+  [
+   8.83,
+   9.23
+  ],
+  [
+   17.209999999999997,
+   17.609999999999996
+  ],
+  [
+   23.384,
+   23.784
+  ],
+  [
+   27.45,
+   27.849999999999998
+  ]
+ ]
+}

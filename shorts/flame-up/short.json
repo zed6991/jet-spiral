@@ -1,0 +1,68 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "title": "Why Fire Always Points Up",
+ "style": "real",
+ "kit": "flame",
+ "voice_design": "A calm, warm, intelligent adult male narrator, like a premium nature documentary voice. Clear, intimate, slightly amazed, never shouty.",
+ "direction": "Intriguing hook about space, clear and visual explanation, calm confident payoff on 'burns blue'.",
+ "tts_seed": 72,
+ "tempo": 1.05,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "question",
+   "at": "So why-0.1"
+  },
+  {
+   "type": "hotgas",
+   "at": "A flame makes-0.1"
+  },
+  {
+   "type": "pulls",
+   "at": "That pulls-0.1"
+  },
+  {
+   "type": "space",
+   "at": "In space-0.1"
+  },
+  {
+   "type": "soot",
+   "at": "And the yellow-0.1"
+  },
+  {
+   "type": "blue",
+   "at": "Less soot-0.1"
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 7202,
+  "file": "audio/music/score.mp3",
+  "seconds": 45,
+  "bpm": 80,
+  "key": "A minor",
+  "prompt": "instrumental, warm cinematic ambient, low soft cello drone, crackling warmth, slow felt piano, intimate candlelit mood, nature documentary, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy whoosh with a faint flame flutter, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "endhit": "Warm cinematic final boom with soft shimmer tail, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot"
+ }
+}

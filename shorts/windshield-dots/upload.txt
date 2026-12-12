@@ -1,0 +1,15 @@
+Title: Why Your Windshield Has Black Dots 🚗 #shorts
+Category: 27
+
+Description:
+The black border on a windshield is a ceramic enamel called frit, baked onto the glass. It shields the strong polyurethane glue that holds the windshield in place, because sunlight breaks that glue down over time. But windshields are bent to shape in a furnace, and the black area heats up faster than the clear glass. That sharp change in temperature can distort the view along the edge. Rows of shrinking dots spread the change out, which reduces the distortion, though it doesn't always remove all of it.
+
+The car, glass and colours shown are a generic illustration, and the heat and distortion are exaggerated so you can see them.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#cars #windshield #howitworks #engineering #shorts
+
+Sources (checked 8 Dec 2026):
+- US Patent 9623634 (frit, UV protection of the adhesive, burn line, dot fadeout and its limits): https://patents.google.com/patent/US9623634
+- Hackaday, Tech in Plain Sight: Windshield Frit: https://hackaday.com/2024/01/18/tech-in-plain-sight-windshield-frit
+- Motor1, Why Cars Have Tiny Black Dots Around the Windshield: https://www.motor1.com/features/803150/why-car-windshields-have-black-dots/

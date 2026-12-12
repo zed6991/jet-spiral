@@ -1,0 +1,558 @@
+{
+ "duration": 54.73,
+ "endHit": 52.53,
+ "drop": 29.53,
+ "events": [
+  {
+   "kind": "stamp",
+   "t": 2.61,
+   "gain": -14
+  },
+  {
+   "kind": "whooshDown",
+   "t": 4.95,
+   "gain": -11
+  },
+  {
+   "kind": "riser",
+   "t": 6.83,
+   "dur": 1.0200000000000002,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 7.8,
+   "gain": -10
+  },
+  {
+   "kind": "boom",
+   "t": 9.46,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 9.76,
+   "gain": -12
+  },
+  {
+   "kind": "boom",
+   "t": 11.22,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 11.52,
+   "gain": -12
+  },
+  {
+   "kind": "boom",
+   "t": 13.6,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 13.9,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 15.07,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 17.79,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 18.19,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 19.21,
+   "dur": 1.9,
+   "gain": -15
+  },
+  {
+   "kind": "type",
+   "t": 21.051,
+   "dur": 3.9990000000000023,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 25.05,
+   "gain": -9
+  },
+  {
+   "kind": "riser",
+   "t": 27.53,
+   "dur": 2,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 29.51,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 29.73,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 30.57,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 31.11,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 31.63,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.71,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 34.55,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 36.61,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 39.31,
+   "dur": 1.6600000000000037,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 40.97,
+   "gain": -9
+  },
+  {
+   "kind": "pin",
+   "t": 43.61,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 45.93,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 46.43,
+   "gain": -12
+  },
+  {
+   "kind": "boom",
+   "t": 48.45,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 49.73,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 51.02,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 51.37,
+   "gain": -9
+  },
+  {
+   "kind": "endhit",
+   "t": 52.53
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 8.239,
+  "finaleAt": 52.53
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 1.55,
+   "text": "In 1979,"
+  },
+  {
+   "s": 1.55,
+   "e": 1.83,
+   "text": "a British"
+  },
+  {
+   "s": 1.83,
+   "e": 2.61,
+   "text": "designer got"
+  },
+  {
+   "s": 2.61,
+   "e": 3.47,
+   "text": "furious at his"
+  },
+  {
+   "s": 3.47,
+   "e": 4.583,
+   "text": "vacuum cleaner."
+  },
+  {
+   "s": 4.583,
+   "e": 5.19,
+   "text": "It kept losing"
+  },
+  {
+   "s": 5.19,
+   "e": 6.24,
+   "text": "suction."
+  },
+  {
+   "s": 6.63,
+   "e": 7.27,
+   "text": "So he decided"
+  },
+  {
+   "s": 7.27,
+   "e": 7.65,
+   "text": "to build a"
+  },
+  {
+   "s": 7.65,
+   "e": 8.439,
+   "text": "better one."
+  },
+  {
+   "s": 8.439,
+   "e": 9.51,
+   "text": "Prototype one:"
+  },
+  {
+   "s": 9.51,
+   "e": 10.17,
+   "text": "failed."
+  },
+  {
+   "s": 10.17,
+   "e": 11.27,
+   "text": "Prototype ten:"
+  },
+  {
+   "s": 11.27,
+   "e": 12.47,
+   "text": "failed."
+  },
+  {
+   "s": 12.47,
+   "e": 12.99,
+   "text": "Prototype one"
+  },
+  {
+   "s": 12.99,
+   "e": 13.65,
+   "text": "hundred..."
+  },
+  {
+   "s": 13.65,
+   "e": 14.63,
+   "text": "failed."
+  },
+  {
+   "s": 14.63,
+   "e": 15.07,
+   "text": "He was going"
+  },
+  {
+   "s": 15.07,
+   "e": 16.69,
+   "text": "deep into debt."
+  },
+  {
+   "s": 16.69,
+   "e": 17.25,
+   "text": "His wife's art"
+  },
+  {
+   "s": 17.25,
+   "e": 17.85,
+   "text": "helped keep the"
+  },
+  {
+   "s": 17.85,
+   "e": 19.189999999999998,
+   "text": "family afloat."
+  },
+  {
+   "s": 19.21,
+   "e": 20.11,
+   "text": "Year after year,"
+  },
+  {
+   "s": 20.11,
+   "e": 21.151,
+   "text": "he kept going."
+  },
+  {
+   "s": 21.151,
+   "e": 21.45,
+   "text": "By his own"
+  },
+  {
+   "s": 21.45,
+   "e": 22.13,
+   "text": "count, he built"
+  },
+  {
+   "s": 22.13,
+   "e": 23.41,
+   "text": "five thousand,"
+  },
+  {
+   "s": 23.41,
+   "e": 23.89,
+   "text": "one hundred and"
+  },
+  {
+   "s": 23.89,
+   "e": 24.53,
+   "text": "twenty-six"
+  },
+  {
+   "s": 24.53,
+   "e": 25.05,
+   "text": "vacuums that"
+  },
+  {
+   "s": 25.05,
+   "e": 26.229,
+   "text": "didn't work."
+  },
+  {
+   "s": 26.323,
+   "e": 27.03,
+   "text": "And number five"
+  },
+  {
+   "s": 27.03,
+   "e": 28.07,
+   "text": "thousand, one"
+  },
+  {
+   "s": 28.07,
+   "e": 28.53,
+   "text": "hundred and"
+  },
+  {
+   "s": 28.53,
+   "e": 29.53,
+   "text": "twenty-seven..."
+  },
+  {
+   "s": 29.53,
+   "e": 30.168,
+   "text": "did."
+  },
+  {
+   "s": 30.168,
+   "e": 30.369,
+   "text": "British"
+  },
+  {
+   "s": 30.369,
+   "e": 31.11,
+   "text": "companies still"
+  },
+  {
+   "s": 31.11,
+   "e": 31.83,
+   "text": "wouldn't sell"
+  },
+  {
+   "s": 31.83,
+   "e": 32.37,
+   "text": "it."
+  },
+  {
+   "s": 32.37,
+   "e": 32.79,
+   "text": "So he launched"
+  },
+  {
+   "s": 32.79,
+   "e": 33.29,
+   "text": "it in Japan"
+  },
+  {
+   "s": 33.29,
+   "e": 34.395,
+   "text": "first, for"
+  },
+  {
+   "s": 34.395,
+   "e": 34.89,
+   "text": "around two"
+  },
+  {
+   "s": 34.89,
+   "e": 35.25,
+   "text": "thousand"
+  },
+  {
+   "s": 35.25,
+   "e": 36.220000000000006,
+   "text": "dollars."
+  },
+  {
+   "s": 36.23,
+   "e": 38.069,
+   "text": "Then in 1993,"
+  },
+  {
+   "s": 38.069,
+   "e": 38.59,
+   "text": "he sold it"
+  },
+  {
+   "s": 38.59,
+   "e": 39.41,
+   "text": "at home."
+  },
+  {
+   "s": 39.41,
+   "e": 39.73,
+   "text": "Within eighteen"
+  },
+  {
+   "s": 39.73,
+   "e": 40.83,
+   "text": "months, it was"
+  },
+  {
+   "s": 40.83,
+   "e": 41.55,
+   "text": "the best-selling"
+  },
+  {
+   "s": 41.55,
+   "e": 42.11,
+   "text": "vacuum in"
+  },
+  {
+   "s": 42.11,
+   "e": 42.81,
+   "text": "Britain."
+  },
+  {
+   "s": 42.81,
+   "e": 43.29,
+   "text": "That designer"
+  },
+  {
+   "s": 43.29,
+   "e": 45.15,
+   "text": "was James Dyson."
+  },
+  {
+   "s": 45.15,
+   "e": 45.55,
+   "text": "He said he"
+  },
+  {
+   "s": 45.55,
+   "e": 45.93,
+   "text": "learned from"
+  },
+  {
+   "s": 45.93,
+   "e": 46.67,
+   "text": "every single"
+  },
+  {
+   "s": 46.67,
+   "e": 47.59,
+   "text": "failure."
+  },
+  {
+   "s": 47.59,
+   "e": 48.29,
+   "text": "So next time"
+  },
+  {
+   "s": 48.29,
+   "e": 49.43,
+   "text": "you fail..."
+  },
+  {
+   "s": 49.43,
+   "e": 50.03,
+   "text": "it's not game"
+  },
+  {
+   "s": 50.03,
+   "e": 50.85,
+   "text": "over."
+  },
+  {
+   "s": 50.85,
+   "e": 51.27,
+   "text": "It's just"
+  },
+  {
+   "s": 51.27,
+   "e": 52.980000000000004,
+   "text": "prototype two."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.3
+  ],
+  [
+   8.239,
+   8.539000000000001
+  ],
+  [
+   21.051,
+   21.351
+  ],
+  [
+   26.223,
+   26.523
+  ],
+  [
+   30.067999999999998,
+   30.368
+  ],
+  [
+   39.309999999999995,
+   39.60999999999999
+  ],
+  [
+   42.71,
+   43.01
+  ],
+  [
+   47.49,
+   47.79
+  ]
+ ]
+}

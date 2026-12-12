@@ -1,0 +1,74 @@
+{
+ "title": "c3-golf",
+ "style": "cinema3d",
+ "voice": "Fenrir",
+ "tempo": 1.0,
+ "direction": "Narrate like a viral 3D-animation fact channel on YouTube Shorts: deep, intriguing, confident and fast, as if revealing a secret. Punchy emphasis on key words, crisp and clear. Only short beats at the ellipses.",
+ "kit": "golf",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -16,
+  "drop": "Early golf",
+  "prompt": "Instrumental only, no vocals. About 30 seconds. Suspenseful cinematic underscore for a viral 3D animation fact short: low pulsing synth bass, ticking percussion, airy mysterious pads, a subtle riser and a deep hit around 3 seconds, then steady intrigue, 100 BPM, polished and modern. Variation: airy, sleek and aerodynamic with whooshing textures."
+ },
+ "scenes": [
+  {
+   "type": "hero",
+   "at": "start"
+  },
+  {
+   "type": "history",
+   "at": "Early golf",
+   "scuffed": "scuffed",
+   "further": "flew further"
+  },
+  {
+   "type": "smooth",
+   "at": "Here's why",
+   "wake": "huge wake"
+  },
+  {
+   "type": "layer",
+   "at": "The dimples",
+   "turb": "turbulent"
+  },
+  {
+   "type": "dimpled",
+   "at": "so the air",
+   "drag": "the drag"
+  },
+  {
+   "type": "flight",
+   "at": "The result",
+   "twice": "twice"
+  },
+  {
+   "type": "count",
+   "at": "Most golf",
+   "count": "three hundred"
+  }
+ ],
+ "ambience": [
+  {
+   "name": "room",
+   "to": "Here's why",
+   "db": -36
+  },
+  {
+   "name": "tunnel",
+   "from": "Here's why",
+   "to": "The result",
+   "db": -33
+  },
+  {
+   "name": "wind",
+   "from": "The result",
+   "db": -31
+  }
+ ],
+ "motionBlur": {
+  "samples": 6,
+  "shutter": 0.5
+ },
+ "tail": 2.4
+}

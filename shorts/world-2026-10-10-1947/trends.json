@@ -1,0 +1,142 @@
+{
+ "stories": [
+  {
+   "headline": "Trump announces deal to buy Russian diesel, Zelensky calls it a gift to Putin",
+   "region": "US/Russia/Ukraine",
+   "item_ids": [
+    0,
+    1,
+    40,
+    91,
+    107,
+    131,
+    63,
+    67,
+    126,
+    58
+   ],
+   "why": "Major reversal of US policy on Russia ahead of midterms, with direct impact on fuel prices and the Ukraine war; Ukraine struck a Russian fuel site hours later.",
+   "ids": [
+    0,
+    1,
+    40,
+    91,
+    107,
+    131,
+    63,
+    67,
+    126,
+    58
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World",
+    "NPR World"
+   ]
+  },
+  {
+   "headline": "Navi Pillay wins 2026 Nobel Peace Prize; Trump criticises Norway",
+   "region": "Global",
+   "item_ids": [
+    39,
+    43,
+    74,
+    129,
+    135,
+    140,
+    149,
+    143,
+    35,
+    7,
+    55,
+    90
+   ],
+   "why": "The year's biggest global prize, with a notable reaction from Trump and praise from human rights advocates.",
+   "ids": [
+    39,
+    43,
+    74,
+    129,
+    135,
+    140,
+    149,
+    143,
+    35,
+    7,
+    55,
+    90
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World",
+    "NPR World",
+    "Sky News World"
+   ]
+  },
+  {
+   "headline": "Powerful 7.7 earthquake strikes Panama, tsunami warnings issued",
+   "region": "Central America",
+   "item_ids": [
+    6,
+    69,
+    80,
+    133
+   ],
+   "why": "Major natural disaster with building damage and tsunami warnings across the region.",
+   "ids": [
+    6,
+    69,
+    80,
+    133
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World"
+   ]
+  },
+  {
+   "headline": "India locks down Delhi and detains 'Cockroach' movement leaders before mass protest",
+   "region": "South Asia",
+   "item_ids": [
+    31,
+    38,
+    53,
+    54,
+    57,
+    64,
+    100,
+    118,
+    128,
+    146
+   ],
+   "why": "A large Gen Z-led protest movement against the election chief is facing a crackdown in the world's largest democracy.",
+   "ids": [
+    31,
+    38,
+    53,
+    54,
+    57,
+    64,
+    100,
+    118,
+    128,
+    146
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "DW",
+    "France24",
+    "Guardian World",
+    "NPR World",
+    "Sky News World"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "style": "real",
+ "voice": "Puck",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "title": "Why Countries Trade (Even When One Is Better at Everything)",
+ "kit": "islands",
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seconds": 48,
+  "db": -16,
+  "seed": 2207,
+  "bpm": 104,
+  "key": "G major",
+  "prompt": "instrumental, sunny adventurous documentary, ukulele, steel drum, marimba, light shaker, upbeat and curious, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "pop": "Small cork pop, one-shot",
+  "splash": "Fish splashing out of water, short",
+  "thunk": "Coconut thunk falling on sand, one-shot",
+  "waves": "Gentle ocean waves lapping on a beach, short",
+  "boat": "Small wooden boat creak and paddle splash, short"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "two",
+   "at": "Picture two-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "faster",
+   "at": "Big Island is faster-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "why",
+   "at": "So why would-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "hour",
+   "at": "Because every-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "amazing",
+   "at": "Big Island is amazing-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "fish",
+   "at": "So Big Island fishes-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "coco",
+   "at": "Small Island picks-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "swap",
+   "at": "Then they swap-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "both",
+   "at": "Together-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "comp",
+   "at": "Economists call-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "ricardo",
+   "at": "David Ricardo-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "phone",
+   "at": "It's why-0.1",
+   "tr": "zoom"
+  }
+ ]
+}

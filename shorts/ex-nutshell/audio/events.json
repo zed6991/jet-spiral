@@ -1,0 +1,338 @@
+{
+ "duration": 15.26,
+ "endHit": 13.66,
+ "drop": 2.828,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 2.828,
+   "name": "glass",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 5.65,
+   "name": "drop",
+   "gain": -22,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 5.77,
+   "name": "drop",
+   "gain": -22,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 5.89,
+   "name": "drop",
+   "gain": -22,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 6.01,
+   "name": "drop",
+   "gain": -22,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 6.13,
+   "name": "drop",
+   "gain": -22,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 6.59,
+   "name": "pluck",
+   "gain": -18,
+   "rate": 1
+  },
+  {
+   "kind": "sample",
+   "t": 6.69,
+   "name": "pluck",
+   "gain": -18,
+   "rate": 1.08
+  },
+  {
+   "kind": "sample",
+   "t": 6.79,
+   "name": "pluck",
+   "gain": -18,
+   "rate": 1.16
+  },
+  {
+   "kind": "sample",
+   "t": 6.89,
+   "name": "pluck",
+   "gain": -18,
+   "rate": 1.24
+  },
+  {
+   "kind": "sample",
+   "t": 6.99,
+   "name": "pluck",
+   "gain": -18,
+   "rate": 1.32
+  },
+  {
+   "kind": "sample",
+   "t": 3.31,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.38,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.45,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.52,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.59,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.66,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.73,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.8,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.87,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 3.94,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.01,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.08,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.15,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.22,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.29,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.36,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.43,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.5,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "sample",
+   "t": 4.57,
+   "name": "tick",
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.728,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 8.13,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 9.13,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 10.13,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.73,
+   "gain": -22
+  },
+  {
+   "kind": "whooshDown",
+   "t": 10.45,
+   "dur": 0.7,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 11.81,
+   "name": "glass",
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.35,
+   "gain": -22
+  }
+ ],
+ "musicAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 13.66
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.998,
+   "text": "Right now,"
+  },
+  {
+   "s": 0.998,
+   "e": 1.85,
+   "text": "your body is replacing"
+  },
+  {
+   "s": 1.85,
+   "e": 2.828,
+   "text": "itself."
+  },
+  {
+   "s": 2.828,
+   "e": 3.31,
+   "text": "Every day,"
+  },
+  {
+   "s": 3.31,
+   "e": 4.01,
+   "text": "about three hundred"
+  },
+  {
+   "s": 4.01,
+   "e": 5.39,
+   "text": "and thirty billion of"
+  },
+  {
+   "s": 5.39,
+   "e": 6.37,
+   "text": "your cells die..."
+  },
+  {
+   "s": 6.37,
+   "e": 6.99,
+   "text": "and new ones take"
+  },
+  {
+   "s": 6.99,
+   "e": 7.83,
+   "text": "their place."
+  },
+  {
+   "s": 7.83,
+   "e": 8.47,
+   "text": "That's nearly four"
+  },
+  {
+   "s": 8.47,
+   "e": 10.08,
+   "text": "million every second."
+  },
+  {
+   "s": 10.45,
+   "e": 11.41,
+   "text": "So technically..."
+  },
+  {
+   "s": 11.41,
+   "e": 11.93,
+   "text": "you're not the same"
+  },
+  {
+   "s": 11.93,
+   "e": 12.99,
+   "text": "you who started this"
+  },
+  {
+   "s": 12.99,
+   "e": 14.11,
+   "text": "video."
+  }
+ ],
+ "moves": [
+  [
+   2.828,
+   3.2279999999999998
+  ],
+  [
+   7.83,
+   8.23
+  ],
+  [
+   10.45,
+   10.85
+  ]
+ ]
+}

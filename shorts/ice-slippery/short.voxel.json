@@ -1,0 +1,164 @@
+{
+ "title": "Ice Isn't Slippery Because It Melts",
+ "style": "voxel",
+ "kit": "ice",
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Myth-busting confidence on the opening line, mocking on 'That's what we were all taught', blunt on 'You're not heavy enough', excited on 'molecule by molecule', satisfying and visual on 'crumbles into a wet, wobbly film', amazed on 'near absolute zero', cool punchline on 'It falls apart.'",
+ "tts_seed": 21,
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.75
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "myth",
+   "at": "That's what-0.1"
+  },
+  {
+   "type": "sim",
+   "at": "So in-0.1"
+  },
+  {
+   "type": "poles",
+   "at": "Every ice-0.1"
+  },
+  {
+   "type": "touch",
+   "at": "The moment-0.1"
+  },
+  {
+   "type": "cold",
+   "at": "It even-0.1",
+   "tr": "cut"
+  },
+  {
+   "type": "end",
+   "at": "Ice doesn't-0.1"
+  }
+ ],
+ "keywords": [
+  "slippery",
+  "melts",
+  "taught",
+  "squeezes",
+  "slide",
+  "math",
+  "heavy",
+  "computer",
+  "molecule",
+  "plus",
+  "minus",
+  "shoe",
+  "tugs",
+  "crumbles",
+  "wobbly",
+  "film",
+  "melting",
+  "zero",
+  "apart"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 5101,
+  "file": "audio/music/score.mp3",
+  "drop": "The moment they",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 122,
+  "key": "B minor",
+  "prompt": "instrumental, icy winter video game soundtrack, sparkling glockenspiel and celesta, crisp plucky synth arpeggios, punchy modern drums, deep bouncy bass, playful and curious, frosty shimmer, catchy hook, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Quick icy whoosh swipe, crisp cold air, video game transition, one-shot",
+  "whooshDown": "Cartoon dive whoosh with descending pitch, video game zoom in, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Punchy video game title slam, heavy thud with icy crackle, one-shot",
+  "buzz": "Cartoon wrong answer buzzer, game show, short",
+  "riser": "Short magical icy shimmer riser, rising sparkle swell, ends abruptly",
+  "endhit": "Frosty video game level complete chime, sparkling bells, one-shot",
+  "step": [
+   "Boots crunching on snow, two footsteps",
+   0.6
+  ],
+  "slip": [
+   "Cartoon slip on ice, squeaky skid and whoosh, comedic",
+   0.6
+  ],
+  "thud": [
+   "Comedic body thump landing on ice, cartoon bonk",
+   0.6
+  ],
+  "birdies": [
+   "Cartoon dizzy tweeting birds circling after a bonk",
+   1.2
+  ],
+  "press": [
+   "Heavy boot pressing down on ice, deep creak and crunch",
+   0.8
+  ],
+  "drip": [
+   "Water droplets dripping, small melting drips",
+   0.8
+  ],
+  "swish": [
+   "Quick sliding swish across ice",
+   0.5
+  ],
+  "computer": [
+   "Retro computer booting up, digital chirps and hum",
+   1.0
+  ],
+  "blip": [
+   "Tiny digital blip, video game pickup, one-shot",
+   0.2
+  ],
+  "descend": [
+   "Heavy object descending with a mechanical whir",
+   0.8
+  ],
+  "contact": [
+   "Rubber shoe sole slapping onto ice with an electric zap crackle",
+   0.6
+  ],
+  "scrape": [
+   "Rubber sole scraping and skidding across ice, squeak",
+   0.8
+  ],
+  "wobble": [
+   "Wobbly jelly wobble, cartoon squishy boing",
+   0.8
+  ],
+  "freeze": [
+   "Ice freezing crackle, frost spreading, crystalline",
+   1.2
+  ],
+  "glideS": [
+   "Smooth ice skating glide, blades swooshing on ice",
+   1.5
+  ]
+ },
+ "ambience": [
+  {
+   "name": "wind",
+   "prompt": "Gentle winter wind ambience, soft snowy outdoors, continuous",
+   "db": -32
+  }
+ ]
+}

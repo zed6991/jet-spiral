@@ -1,0 +1,77 @@
+{
+ "title": "Tap to Pay Never Sends Your Card Number",
+ "style": "screen",
+ "kit": "tappay",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A warm, friendly young adult female narrator with a relaxed, wry, relatable American voice, like a big sister giving honest advice late at night. Natural and conversational.",
+ "direction": "Wry, friendly and conversational, like telling a friend a cool secret. Intriguing on the first line, clear and quick through the steps, satisfied on the payoff, and a knowing finish on the last line.",
+ "tts_seed": 5,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 3774,
+  "file": "audio/music/score.mp3",
+  "drop": "Your phone answers",
+  "drop_fill": true,
+  "seconds": 50,
+  "bpm": 84,
+  "key": "F major",
+  "prompt": "instrumental, sleek modern tech lo-fi beat, crisp finger snaps, warm electric piano, soft sub bass, subtle glitchy textures, confident and clever, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "sfx": {
+  "pin": "A soft modern phone notification chime, gentle two-tone ding, one-shot",
+  "buzz": "A phone vibrating on a wooden desk, short buzz, one-shot",
+  "slap": "A soft phone screen tap, light click, one-shot",
+  "zip": "A message sent swoosh sound from a phone, soft, one-shot",
+  "type": "Soft electronic data transfer chirps, quiet digital warble, continuous",
+  "whoosh": "A soft quick swipe whoosh, one-shot",
+  "stamp": "A short soft error thud, muted, one-shot",
+  "endhit": "A contactless payment success beep, bright two-tone chime, one-shot",
+  "riser": "A soft rising synth swell, building, ends abruptly"
+ },
+ "keywords": [
+  "never",
+  "card",
+  "number",
+  "radio",
+  "token",
+  "secret",
+  "once",
+  "nothing",
+  "yes"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "radio",
+   "at": "Your phone and-0.1"
+  },
+  {
+   "type": "ask",
+   "at": "The reader asks-0.1"
+  },
+  {
+   "type": "token",
+   "at": "Your phone answers-0.1"
+  },
+  {
+   "type": "thief",
+   "at": "A thief-0.1"
+  },
+  {
+   "type": "bank",
+   "at": "Your bank-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That's why-0.1"
+  }
+ ]
+}

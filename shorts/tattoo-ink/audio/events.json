@@ -1,0 +1,422 @@
+{
+ "duration": 32.59,
+ "endHit": 30.79,
+ "drop": 10.546,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 3.335,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.205,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 6.13,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 6,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 10.426,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.296,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 19.967,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.837,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 27.05,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.92,
+   "gain": -22
+  },
+  {
+   "kind": "zip",
+   "t": 1.09,
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 0.05,
+   "name": "lowFrequency_explosion",
+   "gain": -22
+  },
+  {
+   "kind": "type",
+   "t": 3.405,
+   "dur": 2.6950000000000003,
+   "gain": -16
+  },
+  {
+   "kind": "stamp",
+   "t": 4.53,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 6.53,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.67,
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 9.446,
+   "dur": 1,
+   "gain": -18
+  },
+  {
+   "kind": "boom",
+   "t": 10.446,
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 12.93,
+   "gain": -15
+  },
+  {
+   "kind": "zip",
+   "t": 15.15,
+   "gain": -15
+  },
+  {
+   "kind": "zip",
+   "t": 15.85,
+   "gain": -18
+  },
+  {
+   "kind": "stamp",
+   "t": 16.81,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 19.41,
+   "gain": -17
+  },
+  {
+   "kind": "sample",
+   "t": 20.77,
+   "name": "lowFrequency_explosion",
+   "gain": -20
+  },
+  {
+   "kind": "pin",
+   "t": 21.81,
+   "gain": -13
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.86,
+   "gain": -18
+  },
+  {
+   "kind": "zip",
+   "t": 23.53,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 25.28,
+   "gain": -16
+  },
+  {
+   "kind": "pin",
+   "t": 26.68,
+   "gain": -16
+  },
+  {
+   "kind": "zip",
+   "t": 25.58,
+   "gain": -18
+  },
+  {
+   "kind": "zip",
+   "t": 26.93,
+   "gain": -18
+  },
+  {
+   "kind": "whooshDown",
+   "t": 28.88,
+   "dur": 0.7,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 30.33,
+   "gain": -15
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 30.79
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 1.15,
+   "text": "Your tattoo is"
+  },
+  {
+   "s": 1.15,
+   "e": 2.41,
+   "text": "being eaten..."
+  },
+  {
+   "s": 2.41,
+   "e": 3.455,
+   "text": "right now."
+  },
+  {
+   "s": 3.455,
+   "e": 3.71,
+   "text": "A needle"
+  },
+  {
+   "s": 3.71,
+   "e": 4.53,
+   "text": "shoves ink"
+  },
+  {
+   "s": 4.53,
+   "e": 5.39,
+   "text": "deep into your"
+  },
+  {
+   "s": 5.39,
+   "e": 6.25,
+   "text": "skin."
+  },
+  {
+   "s": 6.25,
+   "e": 6.77,
+   "text": "Not the top"
+  },
+  {
+   "s": 6.77,
+   "e": 7.57,
+   "text": "layer."
+  },
+  {
+   "s": 7.57,
+   "e": 8.21,
+   "text": "That falls off"
+  },
+  {
+   "s": 8.21,
+   "e": 9.03,
+   "text": "every few"
+  },
+  {
+   "s": 9.03,
+   "e": 9.83,
+   "text": "weeks."
+  },
+  {
+   "s": 9.83,
+   "e": 10.546,
+   "text": "Deeper."
+  },
+  {
+   "s": 10.546,
+   "e": 11.47,
+   "text": "Down here,"
+  },
+  {
+   "s": 11.47,
+   "e": 11.87,
+   "text": "your body"
+  },
+  {
+   "s": 11.87,
+   "e": 12.61,
+   "text": "thinks the ink"
+  },
+  {
+   "s": 12.61,
+   "e": 13.15,
+   "text": "is a bad"
+  },
+  {
+   "s": 13.15,
+   "e": 14.01,
+   "text": "guy."
+  },
+  {
+   "s": 14.01,
+   "e": 14.41,
+   "text": "So tiny"
+  },
+  {
+   "s": 14.41,
+   "e": 15.25,
+   "text": "cleaner cells"
+  },
+  {
+   "s": 15.25,
+   "e": 16.13,
+   "text": "eat it."
+  },
+  {
+   "s": 16.13,
+   "e": 16.57,
+   "text": "But the ink"
+  },
+  {
+   "s": 16.57,
+   "e": 17.23,
+   "text": "is too big"
+  },
+  {
+   "s": 17.23,
+   "e": 18.35,
+   "text": "to chew up."
+  },
+  {
+   "s": 18.35,
+   "e": 18.57,
+   "text": "So they"
+  },
+  {
+   "s": 18.57,
+   "e": 19.32,
+   "text": "just..."
+  },
+  {
+   "s": 19.41,
+   "e": 20.087,
+   "text": "hold it."
+  },
+  {
+   "s": 20.087,
+   "e": 20.41,
+   "text": "When a cleaner"
+  },
+  {
+   "s": 20.41,
+   "e": 21.69,
+   "text": "cell dies,"
+  },
+  {
+   "s": 21.69,
+   "e": 22.35,
+   "text": "it spits the"
+  },
+  {
+   "s": 22.35,
+   "e": 23.33,
+   "text": "ink out."
+  },
+  {
+   "s": 23.33,
+   "e": 23.83,
+   "text": "A new one"
+  },
+  {
+   "s": 23.83,
+   "e": 24.83,
+   "text": "eats it."
+  },
+  {
+   "s": 24.83,
+   "e": 25.51,
+   "text": "Again..."
+  },
+  {
+   "s": 25.51,
+   "e": 26.31,
+   "text": "and again..."
+  },
+  {
+   "s": 26.31,
+   "e": 27.17,
+   "text": "and again."
+  },
+  {
+   "s": 27.17,
+   "e": 27.41,
+   "text": "That's why"
+  },
+  {
+   "s": 27.41,
+   "e": 27.81,
+   "text": "your tattoo"
+  },
+  {
+   "s": 27.81,
+   "e": 28.66,
+   "text": "stays."
+  },
+  {
+   "s": 29.03,
+   "e": 29.33,
+   "text": "It's being"
+  },
+  {
+   "s": 29.33,
+   "e": 29.7,
+   "text": "eaten..."
+  },
+  {
+   "s": 29.7,
+   "e": 31.24,
+   "text": "right now."
+  }
+ ],
+ "moves": [
+  [
+   3.355,
+   3.755
+  ],
+  [
+   6.15,
+   6.550000000000001
+  ],
+  [
+   10.446,
+   10.846
+  ],
+  [
+   19.987,
+   20.386999999999997
+  ],
+  [
+   27.07,
+   27.47
+  ]
+ ]
+}

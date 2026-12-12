@@ -1,0 +1,461 @@
+{
+ "text": " Soap has no colour. So why is every bubble a rainbow? Because the bubble's skin is about as thin as a wave of light. Light bounces off the outside of that skin, and off the inside too. The two reflections overlap. At some thicknesses, a colour cancels itself out. At others, it gets stronger. Gravity keeps pulling the soap down, so the thickness keeps changing, and the colours swirl. When the top turns black, the skin is too thin to make any colour at all. Which means it's about to pop.",
+ "words": [
+  {
+   "word": "Soap",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "word": "has",
+   "start": 0.42,
+   "end": 0.62
+  },
+  {
+   "word": "no",
+   "start": 0.62,
+   "end": 1.28
+  },
+  {
+   "word": "colour.",
+   "start": 1.28,
+   "end": 2.12
+  },
+  {
+   "word": "So",
+   "start": 2.12,
+   "end": 2.14
+  },
+  {
+   "word": "why",
+   "start": 2.14,
+   "end": 2.38
+  },
+  {
+   "word": "is",
+   "start": 2.38,
+   "end": 2.6
+  },
+  {
+   "word": "every",
+   "start": 2.6,
+   "end": 3.0
+  },
+  {
+   "word": "bubble",
+   "start": 3.0,
+   "end": 3.32
+  },
+  {
+   "word": "a",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "word": "rainbow?",
+   "start": 3.52,
+   "end": 4.12
+  },
+  {
+   "word": "Because",
+   "start": 4.38,
+   "end": 4.5
+  },
+  {
+   "word": "the",
+   "start": 4.5,
+   "end": 4.62
+  },
+  {
+   "word": "bubble's",
+   "start": 4.62,
+   "end": 5.02
+  },
+  {
+   "word": "skin",
+   "start": 5.06,
+   "end": 5.3
+  },
+  {
+   "word": "is",
+   "start": 5.3,
+   "end": 5.5
+  },
+  {
+   "word": "about",
+   "start": 5.5,
+   "end": 5.7
+  },
+  {
+   "word": "as",
+   "start": 5.7,
+   "end": 5.88
+  },
+  {
+   "word": "thin",
+   "start": 5.88,
+   "end": 6.24
+  },
+  {
+   "word": "as",
+   "start": 6.24,
+   "end": 6.56
+  },
+  {
+   "word": "a",
+   "start": 6.56,
+   "end": 6.66
+  },
+  {
+   "word": "wave",
+   "start": 6.66,
+   "end": 6.86
+  },
+  {
+   "word": "of",
+   "start": 6.86,
+   "end": 6.98
+  },
+  {
+   "word": "light.",
+   "start": 6.98,
+   "end": 7.48
+  },
+  {
+   "word": "Light",
+   "start": 7.92,
+   "end": 8.04
+  },
+  {
+   "word": "bounces",
+   "start": 8.04,
+   "end": 8.58
+  },
+  {
+   "word": "off",
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "word": "the",
+   "start": 8.86,
+   "end": 9.02
+  },
+  {
+   "word": "outside",
+   "start": 9.02,
+   "end": 9.24
+  },
+  {
+   "word": "of",
+   "start": 9.24,
+   "end": 9.74
+  },
+  {
+   "word": "that",
+   "start": 9.74,
+   "end": 9.9
+  },
+  {
+   "word": "skin,",
+   "start": 9.9,
+   "end": 10.56
+  },
+  {
+   "word": "and",
+   "start": 10.64,
+   "end": 10.68
+  },
+  {
+   "word": "off",
+   "start": 10.68,
+   "end": 10.84
+  },
+  {
+   "word": "the",
+   "start": 10.84,
+   "end": 11.0
+  },
+  {
+   "word": "inside",
+   "start": 11.0,
+   "end": 11.2
+  },
+  {
+   "word": "too.",
+   "start": 11.2,
+   "end": 11.6
+  },
+  {
+   "word": "The",
+   "start": 12.14,
+   "end": 12.2
+  },
+  {
+   "word": "two",
+   "start": 12.24,
+   "end": 12.34
+  },
+  {
+   "word": "reflections",
+   "start": 12.34,
+   "end": 12.74
+  },
+  {
+   "word": "overlap.",
+   "start": 12.74,
+   "end": 13.0
+  },
+  {
+   "word": "At",
+   "start": 13.94,
+   "end": 13.94
+  },
+  {
+   "word": "some",
+   "start": 14.02,
+   "end": 14.12
+  },
+  {
+   "word": "thicknesses,",
+   "start": 14.12,
+   "end": 14.37
+  },
+  {
+   "word": "a",
+   "start": 14.98,
+   "end": 15.0
+  },
+  {
+   "word": "colour",
+   "start": 15.08,
+   "end": 15.2
+  },
+  {
+   "word": "cancels",
+   "start": 15.2,
+   "end": 15.8
+  },
+  {
+   "word": "itself",
+   "start": 15.8,
+   "end": 15.98
+  },
+  {
+   "word": "out.",
+   "start": 15.98,
+   "end": 16.38
+  },
+  {
+   "word": "At",
+   "start": 16.86,
+   "end": 16.96
+  },
+  {
+   "word": "others,",
+   "start": 16.96,
+   "end": 17.42
+  },
+  {
+   "word": "it",
+   "start": 17.64,
+   "end": 17.72
+  },
+  {
+   "word": "gets",
+   "start": 17.72,
+   "end": 17.8
+  },
+  {
+   "word": "stronger.",
+   "start": 17.8,
+   "end": 18.05
+  },
+  {
+   "word": "Gravity",
+   "start": 18.96,
+   "end": 18.96
+  },
+  {
+   "word": "keeps",
+   "start": 18.96,
+   "end": 19.26
+  },
+  {
+   "word": "pulling",
+   "start": 19.26,
+   "end": 19.54
+  },
+  {
+   "word": "the",
+   "start": 19.54,
+   "end": 19.74
+  },
+  {
+   "word": "soap",
+   "start": 19.74,
+   "end": 19.94
+  },
+  {
+   "word": "down,",
+   "start": 19.94,
+   "end": 20.46
+  },
+  {
+   "word": "so",
+   "start": 20.48,
+   "end": 20.56
+  },
+  {
+   "word": "the",
+   "start": 20.56,
+   "end": 20.66
+  },
+  {
+   "word": "thickness",
+   "start": 20.84,
+   "end": 20.94
+  },
+  {
+   "word": "keeps",
+   "start": 20.94,
+   "end": 21.22
+  },
+  {
+   "word": "changing,",
+   "start": 21.22,
+   "end": 21.47
+  },
+  {
+   "word": "and",
+   "start": 22.28,
+   "end": 22.38
+  },
+  {
+   "word": "the",
+   "start": 22.38,
+   "end": 22.46
+  },
+  {
+   "word": "colours",
+   "start": 22.46,
+   "end": 22.68
+  },
+  {
+   "word": "swirl.",
+   "start": 22.84,
+   "end": 23.39
+  },
+  {
+   "word": "When",
+   "start": 23.72,
+   "end": 23.74
+  },
+  {
+   "word": "the",
+   "start": 23.74,
+   "end": 23.82
+  },
+  {
+   "word": "top",
+   "start": 23.82,
+   "end": 24.04
+  },
+  {
+   "word": "turns",
+   "start": 24.04,
+   "end": 24.32
+  },
+  {
+   "word": "black,",
+   "start": 24.32,
+   "end": 24.74
+  },
+  {
+   "word": "the",
+   "start": 25.2,
+   "end": 25.2
+  },
+  {
+   "word": "skin",
+   "start": 25.2,
+   "end": 25.46
+  },
+  {
+   "word": "is",
+   "start": 25.46,
+   "end": 25.66
+  },
+  {
+   "word": "too",
+   "start": 25.66,
+   "end": 25.84
+  },
+  {
+   "word": "thin",
+   "start": 25.86,
+   "end": 26.24
+  },
+  {
+   "word": "to",
+   "start": 26.24,
+   "end": 26.46
+  },
+  {
+   "word": "make",
+   "start": 26.46,
+   "end": 26.62
+  },
+  {
+   "word": "any",
+   "start": 26.74,
+   "end": 26.84
+  },
+  {
+   "word": "colour",
+   "start": 26.84,
+   "end": 27.24
+  },
+  {
+   "word": "at",
+   "start": 27.3,
+   "end": 27.4
+  },
+  {
+   "word": "all.",
+   "start": 27.4,
+   "end": 27.58
+  },
+  {
+   "word": "Which",
+   "start": 28.0,
+   "end": 28.04
+  },
+  {
+   "word": "means",
+   "start": 28.1,
+   "end": 28.24
+  },
+  {
+   "word": "it's",
+   "start": 28.24,
+   "end": 28.78
+  },
+  {
+   "word": "about",
+   "start": 28.86,
+   "end": 28.96
+  },
+  {
+   "word": "to",
+   "start": 28.96,
+   "end": 29.12
+  },
+  {
+   "word": "pop.",
+   "start": 29.12,
+   "end": 29.46
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

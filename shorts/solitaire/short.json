@@ -1,0 +1,12 @@
+{
+ "title": "Solitaire",
+ "style": "real",
+ "kit": "ring",
+ "captions": false,
+ "tail": 1.6,
+ "scenes": [
+  { "type": "macro", "at": "start" },
+  { "type": "orbit", "at": "orbit" },
+  { "type": "hero", "at": "hero" }
+ ]
+}

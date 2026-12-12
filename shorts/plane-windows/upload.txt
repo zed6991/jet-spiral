@@ -1,0 +1,11 @@
+Title: Why Plane Windows Are Never Square ✈️ #shorts
+
+Description:
+Plane windows are never square, and the reason cost lives. In 1954 the de Havilland Comet, the world's first jet airliner, began breaking apart in the sky. Every flight the cabin is pressurised and the fuselage expands slightly, then shrinks again after landing. Thousands of these cycles caused metal fatigue, and cracks started where stress piled up at sharp corners. Rounded corners spread the stress out, so modern plane windows are rounded.
+
+Every frame is a 3D voxel world built by code.
+#planes #aviation #engineering #science #howitworks #shorts
+
+Facts (checked 24 Oct 2026):
+- Comet jets lost in 1954 (BOAC Flight 781, South African Airways Flight 201); investigators found metal fatigue from repeated pressurisation, with cracks starting at the corners of cut-outs in the fuselage ([Wikipedia: de Havilland Comet](https://en.wikipedia.org/wiki/De_Havilland_Comet))
+- Stress concentrates at sharp corners; rounded openings spread it out ([Wikipedia: Stress concentration](https://en.wikipedia.org/wiki/Stress_concentration))

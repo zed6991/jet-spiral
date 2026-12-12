@@ -1,0 +1,785 @@
+{
+ "title": "What If Every Human Vanished Tomorrow?",
+ "style": "epic",
+ "kit": "whatif",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, resonant adult male narrator with a calm American accent, like a prestige nature documentary or a cinematic movie trailer voice. Intimate and awe-struck, clear and gripping, never rushed.",
+ "direction": "Haunting, quiet and cinematic, like a post-apocalyptic documentary. Eerie on the opening, matter-of-fact on the hours and days, softer and amazed on 'nature moves in', grand on 'Cities become forests', intrigued on 'what lasts the longest?', wistful and moving on the footprints line.",
+ "tts_seed": 44,
+ "tempo": 1.12,
+ "captionSize": 76,
+ "captionWords": 3,
+ "captionChars": 18,
+ "tail": 2.0,
+ "xf": 0.6,
+ "plates": {
+  "street": {
+   "seed": 2,
+   "prompt": "An empty city avenue at dawn with no people, abandoned cars, traffic lights still on, steam rising from street vents, tall skyscrapers, eerie silence, blank signs"
+  },
+  "skyline": {
+   "seed": 5,
+   "prompt": "A huge city skyline at night seen from across a river, thousands of lit office windows, bright streetlights reflecting in the water"
+  },
+  "subway": {
+   "seed": 29,
+   "prompt": "A flooded underground subway station, dark water rising over the tracks to the platform edge, a stalled train, flickering emergency lights, dripping ceiling"
+  },
+  "overgrown": {
+   "seed": 12,
+   "prompt": "A city street a few years after all people disappeared, weeds and young trees bursting through cracked asphalt, vines covering parked cars and shopfronts, morning sun, deer in the street"
+  },
+  "horses": {
+   "seed": 16,
+   "prompt": "Wild Przewalski's horses grazing in front of abandoned Soviet apartment blocks overgrown with trees, Chernobyl exclusion zone, misty morning, documentary photograph"
+  },
+  "bridge": {
+   "seed": 24,
+   "prompt": "A rusted steel suspension bridge collapsed into a river, broken cables, overgrown with vines and trees, a century after humans, moody overcast light"
+  },
+  "forest": {
+   "seed": 8,
+   "prompt": "A ruined skyscraper city completely swallowed by forest, trees growing on rooftops, vines hanging from broken towers, birds, sunbeams through mist, centuries after humanity"
+  },
+  "rubble": {
+   "seed": 41,
+   "prompt": "Low mossy mounds of rubble and a few broken concrete pillars in a dense ancient forest, thousands of years after a city fell, mist, soft light"
+  },
+  "statue": {
+   "seed": 18,
+   "prompt": "A weathered green bronze statue of a rider on a horse standing alone in a deep forest clearing, streaked with verdigris and moss, sunbeams"
+  },
+  "rushmore": {
+   "seed": 7,
+   "prompt": "Mount Rushmore granite mountain carving surrounded by wild untouched forest, no tourists, no buildings, dramatic clouds, golden light, far future"
+  },
+  "boot": {
+   "seed": 10,
+   "prompt": "Close-up of a single astronaut bootprint pressed in grey lunar dust on the Moon, harsh sunlight, pitch black sky, the small blue Earth above the horizon"
+  }
+ },
+ "scenes": [
+  {
+   "type": "plate",
+   "at": "start",
+   "plate": "street",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.8
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "fog": [
+    {
+     "pos": [
+      0,
+      -5,
+      -30
+     ],
+     "w": 70,
+     "h": 20,
+     "alpha": 0.3
+    }
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "WHAT IF EVERY HUMAN",
+       "size": 96
+      },
+      {
+       "text": "VANISHED TOMORROW?",
+       "size": 110
+      }
+     ],
+     "at": 0.2,
+     "until": "Within hours",
+     "y": 330
+    }
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Within hours-0.1",
+   "plate": "skyline",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.75
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ramps": {
+    "lightsOff": [
+     [
+      "the lights",
+      0
+     ],
+     [
+      "going out+0.8",
+      1
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "powerdown",
+     "the lights"
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "TIME SINCE WE VANISHED",
+      "value": "HOURS",
+      "at": 0.1,
+      "until": "end",
+      "y": 290
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Within two days-0.1",
+   "plate": "subway",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "rain",
+     "n": 500,
+     "vel": [
+      0,
+      -8,
+      0
+     ],
+     "glow": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "drip",
+     0.4
+    ],
+    [
+     "flood",
+     "flood"
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "TIME SINCE WE VANISHED",
+      "value": "2 DAYS",
+      "at": 0.1,
+      "until": "end",
+      "y": 290
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Within a few years-0.1",
+   "plate": "overgrown",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -0.8333333333333334,
+      -0.5
+     ],
+     "look": [
+      0,
+      -0.6,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      0.8333333333333334,
+      -2.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "rays": {
+    "at": [
+     0.3,
+     1,
+     1
+    ],
+    "k": 0.4
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "TIME SINCE WE VANISHED",
+      "value": "A FEW YEARS",
+      "at": 0.1,
+      "until": "end",
+      "y": 290
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Around Chernobyl-0.1",
+   "plate": "horses",
+   "cam": {
+    "from": {
+     "pos": [
+      -0.8333333333333334,
+      0,
+      -0.5
+     ],
+     "look": [
+      -0.8,
+      0,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0.8333333333333334,
+      0,
+      -2
+     ],
+     "look": [
+      0.8,
+      0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fog": [
+    {
+     "pos": [
+      0,
+      -4,
+      -35
+     ],
+     "w": 90,
+     "h": 25,
+     "alpha": 0.3
+    }
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "CHERNOBYL",
+      "value": "REAL, TODAY",
+      "at": "Chernobyl",
+      "until": "end",
+      "y": 290,
+      "col": "#7fe08a"
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "After a century-0.1",
+   "plate": "bridge",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ramps": {
+    "shake": [
+     [
+      "fall",
+      0
+     ],
+     [
+      "fall+0.1",
+      0.25
+     ],
+     [
+      "fall+0.8",
+      0
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "collapse",
+     "rust and fall"
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "TIME SINCE WE VANISHED",
+      "value": "100\u2013200 YEARS",
+      "at": 0.1,
+      "until": "end",
+      "y": 290
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Cities become-0.1",
+   "plate": "forest",
+   "cam": {
+    "from": {
+     "pos": [
+      0,
+      -1.0,
+      -0.5
+     ],
+     "look": [
+      0,
+      -0.6,
+      -40
+     ],
+     "fov": 43
+    },
+    "to": {
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "rays": {
+    "at": [
+     0.2,
+     1,
+     1
+    ],
+    "k": 0.5
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ]
+  },
+  {
+   "type": "plate",
+   "at": "In a few thousand-0.1",
+   "plate": "rubble",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fog": [
+    {
+     "pos": [
+      0,
+      -3,
+      -25
+     ],
+     "w": 60,
+     "h": 20,
+     "alpha": 0.35
+    }
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "TIME SINCE WE VANISHED",
+      "value": "THOUSANDS OF YEARS",
+      "at": 0.1,
+      "until": "end",
+      "y": 290
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "So what lasts-0.1",
+   "plate": "statue",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.4499999999999997
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "rays": {
+    "at": [
+     0.2,
+     1,
+     1
+    ],
+    "k": 0.45
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "WHAT LASTS",
+       "size": 120
+      },
+      {
+       "text": "LONGEST?",
+       "size": 150
+      }
+     ],
+     "at": "So what lasts",
+     "until": "Our plastic",
+     "y": 330,
+     "hit": "boom"
+    },
+    "chips": [
+     {
+      "label": "SURVIVOR #1",
+      "value": "PLASTIC",
+      "at": "plastic",
+      "until": "Bronze",
+      "y": 300
+     },
+     {
+      "label": "SURVIVOR #2",
+      "value": "BRONZE",
+      "at": "Bronze",
+      "until": "end",
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Mount Rushmore-0.1",
+   "plate": "rushmore",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.6,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.6,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "MOUNT RUSHMORE",
+      "value": "100,000s OF YEARS",
+      "at": "hundreds",
+      "until": "end",
+      "y": 290
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "And on the Moon-0.1",
+   "plate": "boot",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 46
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.4
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 40
+    }
+   },
+   "fx": [
+    {
+     "kind": "motes",
+     "glow": 0.5
+    }
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "OUR FOOTPRINTS",
+      "value": "MILLIONS OF YEARS",
+      "at": "millions",
+      "until": "end",
+      "y": 300
+     }
+    ]
+   }
+  }
+ ],
+ "keywords": [
+  "vanished",
+  "lights",
+  "subway",
+  "flood",
+  "nature",
+  "Chernobyl",
+  "wolves",
+  "bridges",
+  "forests",
+  "rubble",
+  "longest",
+  "plastic",
+  "Bronze",
+  "Rushmore",
+  "footprints",
+  "millions"
+ ],
+ "sfx": {
+  "trans": [
+   "Deep cinematic whoosh transition, airy swoosh with low sub tail",
+   1.0
+  ],
+  "impact": [
+   "Huge cinematic trailer impact hit with deep boom and metallic shimmer tail",
+   2.0
+  ],
+  "boom": "Deep cinematic trailer boom hit, one-shot",
+  "riser": "Cinematic tension riser, swelling strings and noise, ends abruptly",
+  "powerdown": [
+   "Electrical power grid shutting down, deep hum dying out with relay clicks",
+   2.0
+  ],
+  "drip": [
+   "Water dripping in a dark echoing tunnel",
+   2.0
+  ],
+  "flood": [
+   "Rushing water flooding into a tunnel, echoing",
+   2.5
+  ],
+  "collapse": [
+   "Rusted steel bridge groaning and collapsing into water, metal snapping",
+   3.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "empty",
+   "prompt": "Eerie empty city ambience, wind between buildings, distant birds, no traffic, no people, continuous",
+   "db": -27
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 2004,
+  "file": "audio/music/score.mp3",
+  "drop": "Cities become forests",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 76,
+  "key": "A minor",
+  "prompt": "instrumental, haunting post-apocalyptic cinematic score, lonely piano melody, ambient textures, soft strings swelling into a beautiful emotional orchestral climax, nature reclaiming the world, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 2,
+  "shutter": 0.5
+ }
+}

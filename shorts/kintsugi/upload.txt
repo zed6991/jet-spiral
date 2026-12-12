@@ -1,0 +1,12 @@
+Title: The Gold in the Cracks: Turn Heartbreak Into Fuel #shorts
+
+Description:
+You remember the night it broke. In Japan, broken bowls are mended with gold: kintsugi. The cracks become the most beautiful part. And research on scientists who just missed a major grant found the ones who kept going later published more breakthrough papers than those who barely won.
+
+Every frame is drawn by code: a 3D bowl rendered in WebGL.
+#heartbreak #motivation #kintsugi #shorts
+
+Facts (checked 11 Oct 2026):
+- People after a recent breakup viewing their ex's photo showed activity in brain areas also involved in physical pain (contested interpretation) ([Kross et al., PNAS 2011](https://pubmed.ncbi.nlm.nih.gov/21444827/))
+- Near-miss NIH applicants who stayed active: 16.1% of papers were hits vs 13.3% for narrow winners; near misses were also more likely to drop out ([Wang, Jones & Wang, Nature Communications 2019](https://www.kellogg.northwestern.edu/faculty/research/detail/2019/early-career-setback-and-future-career-impact))
+- Kintsugi: Japanese repair of broken ceramics with lacquer dusted with gold

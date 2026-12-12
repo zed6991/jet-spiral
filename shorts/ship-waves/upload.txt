@@ -1,0 +1,20 @@
+Title: How Do Ships Survive Waves Taller Than Them? 🌊 #shorts
+Category: 27
+
+Description:
+On 1 January 1995, a downward-pointing laser on the Draupner platform in the North Sea measured a single wave 25.6 metres (84 ft) from trough to crest: the first rogue wave ever confirmed by an instrument. That is roughly an eight-storey building of water.
+
+How ships cope:
+1. Face it. Captains turn the bow into big waves, so the pointed bow splits the water instead of the wave slamming into the side.
+2. Heavy at the bottom. Engines, fuel and ballast sit low in the hull, so when a wave rolls the ship it swings back upright.
+3. Let it drain. Openings in the bulwarks (the side walls along the deck), called freeing ports, let water that crashes aboard pour straight back out, so it can't pile up and make the ship unstable.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. Scenes are illustrative, not to scale.
+#ocean #ships #roguewave #physics #shorts
+
+Sources (checked 11 Nov 2026):
+- Wikipedia, Draupner wave: https://en.wikipedia.org/wiki/Draupner_wave
+- Guinness World Records, First proven rogue wave: https://guinnessworldrecords.com/world-records/first-proven-rogue-wave
+- Marine Insight, What are freeing ports on ships?: https://www.marineinsight.com/naval-architecture/what-are-freeing-ports-on-ships/
+- 46 CFR 42.15-70 (freeing ports): https://www.law.cornell.edu/cfr/text/46/42.15-70
+- Cruise Hive, Can a rogue wave sink a cruise ship?: https://www.cruisehive.com/rogue-wave-cruise-ship/156328

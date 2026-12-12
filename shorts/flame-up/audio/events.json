@@ -1,0 +1,342 @@
+{
+ "duration": 31.92,
+ "endHit": 30.12,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 2.43
+  },
+  {
+   "kind": "ding",
+   "t": 3.59
+  },
+  {
+   "kind": "stamp",
+   "t": 6.09
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.173
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.87
+  },
+  {
+   "kind": "ding",
+   "t": 16.57
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.483
+  },
+  {
+   "kind": "riser",
+   "t": 20.63
+  },
+  {
+   "kind": "ding",
+   "t": 23.503
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.47
+  },
+  {
+   "kind": "blip",
+   "t": 26.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.493
+  },
+  {
+   "kind": "riser",
+   "t": 28.47
+  },
+  {
+   "kind": "stamp",
+   "t": 3.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.59
+  },
+  {
+   "kind": "endhit",
+   "t": 30.12
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.273000000000001,
+  "finaleAt": 30.12
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.65,
+   "text": "Light a candle"
+  },
+  {
+   "s": 0.65,
+   "e": 1.17,
+   "text": "on a space"
+  },
+  {
+   "s": 1.17,
+   "e": 2.051,
+   "text": "station, and"
+  },
+  {
+   "s": 2.051,
+   "e": 2.41,
+   "text": "the flame"
+  },
+  {
+   "s": 2.41,
+   "e": 3.03,
+   "text": "becomes a"
+  },
+  {
+   "s": 3.03,
+   "e": 3.59,
+   "text": "glowing blue"
+  },
+  {
+   "s": 3.59,
+   "e": 4.373,
+   "text": "ball."
+  },
+  {
+   "s": 4.373,
+   "e": 4.99,
+   "text": "So why does"
+  },
+  {
+   "s": 4.99,
+   "e": 5.83,
+   "text": "fire on Earth"
+  },
+  {
+   "s": 5.83,
+   "e": 6.83,
+   "text": "point up?"
+  },
+  {
+   "s": 6.83,
+   "e": 7.61,
+   "text": "A flame makes"
+  },
+  {
+   "s": 7.61,
+   "e": 8.45,
+   "text": "hot gas,"
+  },
+  {
+   "s": 8.45,
+   "e": 8.97,
+   "text": "and hot gas"
+  },
+  {
+   "s": 8.97,
+   "e": 9.47,
+   "text": "is lighter"
+  },
+  {
+   "s": 9.47,
+   "e": 9.99,
+   "text": "than the air"
+  },
+  {
+   "s": 9.99,
+   "e": 10.87,
+   "text": "around it."
+  },
+  {
+   "s": 10.87,
+   "e": 11.99,
+   "text": "So it rises,"
+  },
+  {
+   "s": 11.99,
+   "e": 12.683,
+   "text": "fast."
+  },
+  {
+   "s": 12.683,
+   "e": 12.97,
+   "text": "That pulls"
+  },
+  {
+   "s": 12.97,
+   "e": 13.71,
+   "text": "fresh air in"
+  },
+  {
+   "s": 13.71,
+   "e": 13.95,
+   "text": "from the"
+  },
+  {
+   "s": 13.95,
+   "e": 14.71,
+   "text": "bottom, which"
+  },
+  {
+   "s": 14.71,
+   "e": 15.19,
+   "text": "feeds the"
+  },
+  {
+   "s": 15.19,
+   "e": 15.69,
+   "text": "flame and"
+  },
+  {
+   "s": 15.69,
+   "e": 16.27,
+   "text": "stretches it"
+  },
+  {
+   "s": 16.27,
+   "e": 16.57,
+   "text": "into a"
+  },
+  {
+   "s": 16.57,
+   "e": 17.52,
+   "text": "teardrop."
+  },
+  {
+   "s": 17.67,
+   "e": 18.624,
+   "text": "In space,"
+  },
+  {
+   "s": 18.624,
+   "e": 19.43,
+   "text": "hot gas isn't"
+  },
+  {
+   "s": 19.43,
+   "e": 19.85,
+   "text": "lighter than"
+  },
+  {
+   "s": 19.85,
+   "e": 20.73,
+   "text": "anything, so"
+  },
+  {
+   "s": 20.73,
+   "e": 21.03,
+   "text": "it just"
+  },
+  {
+   "s": 21.03,
+   "e": 21.65,
+   "text": "spreads out"
+  },
+  {
+   "s": 21.65,
+   "e": 22.25,
+   "text": "the same in"
+  },
+  {
+   "s": 22.25,
+   "e": 22.39,
+   "text": "every"
+  },
+  {
+   "s": 22.39,
+   "e": 23.34,
+   "text": "direction."
+  },
+  {
+   "s": 23.356,
+   "e": 24.55,
+   "text": "A round flame."
+  },
+  {
+   "s": 24.693,
+   "e": 24.83,
+   "text": "And the"
+  },
+  {
+   "s": 24.83,
+   "e": 25.48,
+   "text": "yellow?"
+  },
+  {
+   "s": 25.57,
+   "e": 25.93,
+   "text": "That's tiny"
+  },
+  {
+   "s": 25.93,
+   "e": 27.19,
+   "text": "bits of soot,"
+  },
+  {
+   "s": 27.19,
+   "e": 27.79,
+   "text": "glowing."
+  },
+  {
+   "s": 27.79,
+   "e": 28.55,
+   "text": "Less soot,"
+  },
+  {
+   "s": 28.55,
+   "e": 28.97,
+   "text": "and the flame"
+  },
+  {
+   "s": 28.97,
+   "e": 30.57,
+   "text": "burns blue."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.273000000000001,
+   4.673000000000001
+  ],
+  [
+   6.73,
+   7.130000000000001
+  ],
+  [
+   12.583,
+   12.983
+  ],
+  [
+   17.57,
+   17.97
+  ],
+  [
+   24.593,
+   24.993
+  ],
+  [
+   27.689999999999998,
+   28.089999999999996
+  ]
+ ]
+}

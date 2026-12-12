@@ -1,0 +1,651 @@
+{
+ "text": " Your car's airbag has about thirty milliseconds to save your life. That's faster than a blink. So how does it know you've crashed? Hidden in your car is a tiny chip. Inside it, a microscopic weight hangs on springs. Brake hard... and it barely moves. But in a crash, it slams forward... and the car fires the airbag. A spark lights a small chemical charge. It burns in an instant, and makes a huge burst of gas. Mostly nitrogen... the same stuff you're breathing right now. The bag bursts out of the wheel... and when your head hits it, it's already letting gas out through tiny holes, so you don't bounce back. The whole thing is over in about a tenth of a second. Blink... and you'd miss it.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.06,
+   "end": 0.14
+  },
+  {
+   "word": "car's",
+   "start": 0.14,
+   "end": 0.68
+  },
+  {
+   "word": "airbag",
+   "start": 0.76,
+   "end": 1.14
+  },
+  {
+   "word": "has",
+   "start": 1.14,
+   "end": 1.4
+  },
+  {
+   "word": "about",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": "thirty",
+   "start": 1.62,
+   "end": 2.02
+  },
+  {
+   "word": "milliseconds",
+   "start": 2.02,
+   "end": 2.44
+  },
+  {
+   "word": "to",
+   "start": 2.44,
+   "end": 2.94
+  },
+  {
+   "word": "save",
+   "start": 3.04,
+   "end": 3.16
+  },
+  {
+   "word": "your",
+   "start": 3.16,
+   "end": 3.3
+  },
+  {
+   "word": "life.",
+   "start": 3.3,
+   "end": 4.06
+  },
+  {
+   "word": "That's",
+   "start": 4.1,
+   "end": 4.3
+  },
+  {
+   "word": "faster",
+   "start": 4.38,
+   "end": 4.48
+  },
+  {
+   "word": "than",
+   "start": 4.48,
+   "end": 4.84
+  },
+  {
+   "word": "a",
+   "start": 4.84,
+   "end": 4.94
+  },
+  {
+   "word": "blink.",
+   "start": 4.94,
+   "end": 5.3
+  },
+  {
+   "word": "So",
+   "start": 5.74,
+   "end": 5.76
+  },
+  {
+   "word": "how",
+   "start": 5.76,
+   "end": 5.94
+  },
+  {
+   "word": "does",
+   "start": 5.94,
+   "end": 6.08
+  },
+  {
+   "word": "it",
+   "start": 6.08,
+   "end": 6.18
+  },
+  {
+   "word": "know",
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "word": "you've",
+   "start": 6.36,
+   "end": 6.6
+  },
+  {
+   "word": "crashed?",
+   "start": 6.6,
+   "end": 6.95
+  },
+  {
+   "word": "Hidden",
+   "start": 7.48,
+   "end": 7.56
+  },
+  {
+   "word": "in",
+   "start": 7.56,
+   "end": 7.74
+  },
+  {
+   "word": "your",
+   "start": 7.74,
+   "end": 7.86
+  },
+  {
+   "word": "car",
+   "start": 7.86,
+   "end": 8.14
+  },
+  {
+   "word": "is",
+   "start": 8.14,
+   "end": 8.44
+  },
+  {
+   "word": "a",
+   "start": 8.44,
+   "end": 8.54
+  },
+  {
+   "word": "tiny",
+   "start": 8.54,
+   "end": 8.84
+  },
+  {
+   "word": "chip.",
+   "start": 8.84,
+   "end": 9.54
+  },
+  {
+   "word": "Inside",
+   "start": 9.8,
+   "end": 9.98
+  },
+  {
+   "word": "it,",
+   "start": 9.98,
+   "end": 10.36
+  },
+  {
+   "word": "a",
+   "start": 10.52,
+   "end": 10.52
+  },
+  {
+   "word": "microscopic",
+   "start": 10.56,
+   "end": 10.96
+  },
+  {
+   "word": "weight",
+   "start": 11.04,
+   "end": 11.5
+  },
+  {
+   "word": "hangs",
+   "start": 11.5,
+   "end": 11.96
+  },
+  {
+   "word": "on",
+   "start": 11.96,
+   "end": 12.28
+  },
+  {
+   "word": "springs.",
+   "start": 12.28,
+   "end": 13.43
+  },
+  {
+   "word": "Brake",
+   "start": 13.5,
+   "end": 13.74
+  },
+  {
+   "word": "hard...",
+   "start": 13.74,
+   "end": 14.2
+  },
+  {
+   "word": "and",
+   "start": 14.44,
+   "end": 14.58
+  },
+  {
+   "word": "it",
+   "start": 14.58,
+   "end": 14.68
+  },
+  {
+   "word": "barely",
+   "start": 14.84,
+   "end": 14.94
+  },
+  {
+   "word": "moves.",
+   "start": 14.94,
+   "end": 15.29
+  },
+  {
+   "word": "But",
+   "start": 16.0,
+   "end": 16.1
+  },
+  {
+   "word": "in",
+   "start": 16.1,
+   "end": 16.22
+  },
+  {
+   "word": "a",
+   "start": 16.22,
+   "end": 16.28
+  },
+  {
+   "word": "crash,",
+   "start": 16.28,
+   "end": 16.74
+  },
+  {
+   "word": "it",
+   "start": 17.04,
+   "end": 17.12
+  },
+  {
+   "word": "slams",
+   "start": 17.28,
+   "end": 17.38
+  },
+  {
+   "word": "forward...",
+   "start": 17.38,
+   "end": 17.63
+  },
+  {
+   "word": "and",
+   "start": 18.16,
+   "end": 18.68
+  },
+  {
+   "word": "the",
+   "start": 18.68,
+   "end": 18.76
+  },
+  {
+   "word": "car",
+   "start": 18.9,
+   "end": 19.04
+  },
+  {
+   "word": "fires",
+   "start": 19.04,
+   "end": 19.54
+  },
+  {
+   "word": "the",
+   "start": 19.54,
+   "end": 19.9
+  },
+  {
+   "word": "airbag.",
+   "start": 19.9,
+   "end": 20.66
+  },
+  {
+   "word": "A",
+   "start": 20.9,
+   "end": 21.02
+  },
+  {
+   "word": "spark",
+   "start": 21.24,
+   "end": 21.34
+  },
+  {
+   "word": "lights",
+   "start": 21.34,
+   "end": 21.78
+  },
+  {
+   "word": "a",
+   "start": 21.78,
+   "end": 22.06
+  },
+  {
+   "word": "small",
+   "start": 22.06,
+   "end": 22.34
+  },
+  {
+   "word": "chemical",
+   "start": 22.34,
+   "end": 22.84
+  },
+  {
+   "word": "charge.",
+   "start": 22.84,
+   "end": 23.54
+  },
+  {
+   "word": "It",
+   "start": 24.06,
+   "end": 24.16
+  },
+  {
+   "word": "burns",
+   "start": 24.16,
+   "end": 24.44
+  },
+  {
+   "word": "in",
+   "start": 24.58,
+   "end": 24.76
+  },
+  {
+   "word": "an",
+   "start": 24.76,
+   "end": 24.84
+  },
+  {
+   "word": "instant,",
+   "start": 24.84,
+   "end": 25.29
+  },
+  {
+   "word": "and",
+   "start": 25.78,
+   "end": 25.78
+  },
+  {
+   "word": "makes",
+   "start": 25.78,
+   "end": 25.94
+  },
+  {
+   "word": "a",
+   "start": 25.94,
+   "end": 26.14
+  },
+  {
+   "word": "huge",
+   "start": 26.14,
+   "end": 26.48
+  },
+  {
+   "word": "burst",
+   "start": 26.48,
+   "end": 27.0
+  },
+  {
+   "word": "of",
+   "start": 27.0,
+   "end": 27.32
+  },
+  {
+   "word": "gas.",
+   "start": 27.32,
+   "end": 28.12
+  },
+  {
+   "word": "Mostly",
+   "start": 28.58,
+   "end": 28.6
+  },
+  {
+   "word": "nitrogen...",
+   "start": 28.6,
+   "end": 29.34
+  },
+  {
+   "word": "the",
+   "start": 29.66,
+   "end": 29.72
+  },
+  {
+   "word": "same",
+   "start": 29.86,
+   "end": 29.96
+  },
+  {
+   "word": "stuff",
+   "start": 29.96,
+   "end": 30.4
+  },
+  {
+   "word": "you're",
+   "start": 30.4,
+   "end": 30.68
+  },
+  {
+   "word": "breathing",
+   "start": 30.68,
+   "end": 31.04
+  },
+  {
+   "word": "right",
+   "start": 31.04,
+   "end": 31.38
+  },
+  {
+   "word": "now.",
+   "start": 31.38,
+   "end": 32.02
+  },
+  {
+   "word": "The",
+   "start": 32.18,
+   "end": 32.36
+  },
+  {
+   "word": "bag",
+   "start": 32.5,
+   "end": 32.68
+  },
+  {
+   "word": "bursts",
+   "start": 32.68,
+   "end": 33.16
+  },
+  {
+   "word": "out",
+   "start": 33.16,
+   "end": 33.56
+  },
+  {
+   "word": "of",
+   "start": 33.56,
+   "end": 33.7
+  },
+  {
+   "word": "the",
+   "start": 33.7,
+   "end": 33.8
+  },
+  {
+   "word": "wheel...",
+   "start": 33.8,
+   "end": 34.25
+  },
+  {
+   "word": "and",
+   "start": 34.58,
+   "end": 34.68
+  },
+  {
+   "word": "when",
+   "start": 34.68,
+   "end": 34.8
+  },
+  {
+   "word": "your",
+   "start": 34.8,
+   "end": 34.94
+  },
+  {
+   "word": "head",
+   "start": 34.94,
+   "end": 35.16
+  },
+  {
+   "word": "hits",
+   "start": 35.16,
+   "end": 35.36
+  },
+  {
+   "word": "it,",
+   "start": 35.36,
+   "end": 35.64
+  },
+  {
+   "word": "it's",
+   "start": 35.88,
+   "end": 36.08
+  },
+  {
+   "word": "already",
+   "start": 36.08,
+   "end": 36.32
+  },
+  {
+   "word": "letting",
+   "start": 36.32,
+   "end": 36.78
+  },
+  {
+   "word": "gas",
+   "start": 36.78,
+   "end": 37.12
+  },
+  {
+   "word": "out",
+   "start": 37.12,
+   "end": 37.48
+  },
+  {
+   "word": "through",
+   "start": 37.48,
+   "end": 37.74
+  },
+  {
+   "word": "tiny",
+   "start": 37.74,
+   "end": 38.08
+  },
+  {
+   "word": "holes,",
+   "start": 38.08,
+   "end": 38.52
+  },
+  {
+   "word": "so",
+   "start": 38.52,
+   "end": 39.14
+  },
+  {
+   "word": "you",
+   "start": 39.14,
+   "end": 39.32
+  },
+  {
+   "word": "don't",
+   "start": 39.32,
+   "end": 39.6
+  },
+  {
+   "word": "bounce",
+   "start": 39.64,
+   "end": 39.76
+  },
+  {
+   "word": "back.",
+   "start": 39.76,
+   "end": 40.34
+  },
+  {
+   "word": "The",
+   "start": 40.58,
+   "end": 40.68
+  },
+  {
+   "word": "whole",
+   "start": 40.72,
+   "end": 40.82
+  },
+  {
+   "word": "thing",
+   "start": 40.82,
+   "end": 41.22
+  },
+  {
+   "word": "is",
+   "start": 41.22,
+   "end": 41.48
+  },
+  {
+   "word": "over",
+   "start": 41.48,
+   "end": 41.76
+  },
+  {
+   "word": "in",
+   "start": 41.76,
+   "end": 41.92
+  },
+  {
+   "word": "about",
+   "start": 41.92,
+   "end": 42.12
+  },
+  {
+   "word": "a",
+   "start": 42.12,
+   "end": 42.3
+  },
+  {
+   "word": "tenth",
+   "start": 42.3,
+   "end": 42.54
+  },
+  {
+   "word": "of",
+   "start": 42.54,
+   "end": 42.78
+  },
+  {
+   "word": "a",
+   "start": 42.78,
+   "end": 42.86
+  },
+  {
+   "word": "second.",
+   "start": 42.86,
+   "end": 43.46
+  },
+  {
+   "word": "Blink...",
+   "start": 43.94,
+   "end": 44.1
+  },
+  {
+   "word": "and",
+   "start": 44.5,
+   "end": 44.62
+  },
+  {
+   "word": "you'd",
+   "start": 44.62,
+   "end": 44.9
+  },
+  {
+   "word": "miss",
+   "start": 44.9,
+   "end": 45.06
+  },
+  {
+   "word": "it.",
+   "start": 45.06,
+   "end": 45.34
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

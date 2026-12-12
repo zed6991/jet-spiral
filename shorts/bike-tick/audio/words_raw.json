@@ -1,0 +1,531 @@
+{
+ "text": " Why does a bike tick when you stop pedalling? Inside the back wheel is a ring of slanted teeth. And inside that ring sit little hinged hooks, called pawls. A tiny spring keeps each pawl pushed out. When you pedal, the pawls catch the steep side of the teeth. So the wheel has to turn with you. Now stop pedalling. The wheel keeps rolling, but the pawls stay still. The teeth slide over, and push each pawl down. Then the spring snaps it back up. Tick. Tick. Tick. The faster you roll, the faster it ticks. That sound means your legs are taking a break.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "does",
+   "start": 0.2,
+   "end": 0.34
+  },
+  {
+   "word": "a",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": "bike",
+   "start": 0.48,
+   "end": 0.68
+  },
+  {
+   "word": "tick",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "word": "when",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": "you",
+   "start": 1.2,
+   "end": 1.32
+  },
+  {
+   "word": "stop",
+   "start": 1.32,
+   "end": 1.56
+  },
+  {
+   "word": "pedalling?",
+   "start": 1.56,
+   "end": 2.06
+  },
+  {
+   "word": "Inside",
+   "start": 2.72,
+   "end": 2.76
+  },
+  {
+   "word": "the",
+   "start": 2.76,
+   "end": 3.0
+  },
+  {
+   "word": "back",
+   "start": 3.0,
+   "end": 3.2
+  },
+  {
+   "word": "wheel",
+   "start": 3.2,
+   "end": 3.44
+  },
+  {
+   "word": "is",
+   "start": 3.44,
+   "end": 3.64
+  },
+  {
+   "word": "a",
+   "start": 3.64,
+   "end": 3.7
+  },
+  {
+   "word": "ring",
+   "start": 3.7,
+   "end": 3.88
+  },
+  {
+   "word": "of",
+   "start": 3.88,
+   "end": 4.0
+  },
+  {
+   "word": "slanted",
+   "start": 4.0,
+   "end": 4.38
+  },
+  {
+   "word": "teeth.",
+   "start": 4.38,
+   "end": 4.72
+  },
+  {
+   "word": "And",
+   "start": 5.34,
+   "end": 5.4
+  },
+  {
+   "word": "inside",
+   "start": 5.4,
+   "end": 5.64
+  },
+  {
+   "word": "that",
+   "start": 5.64,
+   "end": 5.92
+  },
+  {
+   "word": "ring",
+   "start": 5.92,
+   "end": 6.16
+  },
+  {
+   "word": "sit",
+   "start": 6.16,
+   "end": 6.48
+  },
+  {
+   "word": "little",
+   "start": 6.48,
+   "end": 6.76
+  },
+  {
+   "word": "hinged",
+   "start": 6.76,
+   "end": 7.04
+  },
+  {
+   "word": "hooks,",
+   "start": 7.04,
+   "end": 7.4
+  },
+  {
+   "word": "called",
+   "start": 7.76,
+   "end": 7.86
+  },
+  {
+   "word": "pawls.",
+   "start": 7.86,
+   "end": 8.88
+  },
+  {
+   "word": "A",
+   "start": 8.88,
+   "end": 8.92
+  },
+  {
+   "word": "tiny",
+   "start": 8.92,
+   "end": 9.1
+  },
+  {
+   "word": "spring",
+   "start": 9.1,
+   "end": 9.46
+  },
+  {
+   "word": "keeps",
+   "start": 9.46,
+   "end": 9.82
+  },
+  {
+   "word": "each",
+   "start": 9.82,
+   "end": 10.14
+  },
+  {
+   "word": "pawl",
+   "start": 10.14,
+   "end": 10.56
+  },
+  {
+   "word": "pushed",
+   "start": 10.56,
+   "end": 10.84
+  },
+  {
+   "word": "out.",
+   "start": 10.84,
+   "end": 11.12
+  },
+  {
+   "word": "When",
+   "start": 11.48,
+   "end": 11.56
+  },
+  {
+   "word": "you",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "word": "pedal,",
+   "start": 11.68,
+   "end": 11.98
+  },
+  {
+   "word": "the",
+   "start": 12.36,
+   "end": 12.36
+  },
+  {
+   "word": "pawls",
+   "start": 12.48,
+   "end": 12.7
+  },
+  {
+   "word": "catch",
+   "start": 12.7,
+   "end": 12.88
+  },
+  {
+   "word": "the",
+   "start": 12.88,
+   "end": 13.16
+  },
+  {
+   "word": "steep",
+   "start": 13.28,
+   "end": 13.38
+  },
+  {
+   "word": "side",
+   "start": 13.38,
+   "end": 13.76
+  },
+  {
+   "word": "of",
+   "start": 13.76,
+   "end": 13.9
+  },
+  {
+   "word": "the",
+   "start": 13.9,
+   "end": 13.98
+  },
+  {
+   "word": "teeth.",
+   "start": 13.98,
+   "end": 14.28
+  },
+  {
+   "word": "So",
+   "start": 14.68,
+   "end": 14.76
+  },
+  {
+   "word": "the",
+   "start": 14.76,
+   "end": 14.86
+  },
+  {
+   "word": "wheel",
+   "start": 14.86,
+   "end": 15.02
+  },
+  {
+   "word": "has",
+   "start": 15.02,
+   "end": 15.26
+  },
+  {
+   "word": "to",
+   "start": 15.26,
+   "end": 15.4
+  },
+  {
+   "word": "turn",
+   "start": 15.4,
+   "end": 15.62
+  },
+  {
+   "word": "with",
+   "start": 15.62,
+   "end": 15.82
+  },
+  {
+   "word": "you.",
+   "start": 15.82,
+   "end": 16.32
+  },
+  {
+   "word": "Now",
+   "start": 16.42,
+   "end": 16.5
+  },
+  {
+   "word": "stop",
+   "start": 16.5,
+   "end": 16.7
+  },
+  {
+   "word": "pedalling.",
+   "start": 16.7,
+   "end": 17.2
+  },
+  {
+   "word": "The",
+   "start": 17.88,
+   "end": 17.9
+  },
+  {
+   "word": "wheel",
+   "start": 17.9,
+   "end": 18.04
+  },
+  {
+   "word": "keeps",
+   "start": 18.04,
+   "end": 18.28
+  },
+  {
+   "word": "rolling,",
+   "start": 18.28,
+   "end": 18.88
+  },
+  {
+   "word": "but",
+   "start": 19.14,
+   "end": 19.22
+  },
+  {
+   "word": "the",
+   "start": 19.22,
+   "end": 19.3
+  },
+  {
+   "word": "pawls",
+   "start": 19.46,
+   "end": 19.7
+  },
+  {
+   "word": "stay",
+   "start": 19.7,
+   "end": 19.9
+  },
+  {
+   "word": "still.",
+   "start": 19.96,
+   "end": 20.46
+  },
+  {
+   "word": "The",
+   "start": 20.78,
+   "end": 20.78
+  },
+  {
+   "word": "teeth",
+   "start": 20.78,
+   "end": 20.92
+  },
+  {
+   "word": "slide",
+   "start": 20.92,
+   "end": 21.3
+  },
+  {
+   "word": "over,",
+   "start": 21.3,
+   "end": 21.88
+  },
+  {
+   "word": "and",
+   "start": 22.24,
+   "end": 22.24
+  },
+  {
+   "word": "push",
+   "start": 22.24,
+   "end": 22.46
+  },
+  {
+   "word": "each",
+   "start": 22.46,
+   "end": 22.78
+  },
+  {
+   "word": "pawl",
+   "start": 22.78,
+   "end": 23.24
+  },
+  {
+   "word": "down.",
+   "start": 23.24,
+   "end": 24.04
+  },
+  {
+   "word": "Then",
+   "start": 24.28,
+   "end": 24.34
+  },
+  {
+   "word": "the",
+   "start": 24.34,
+   "end": 24.48
+  },
+  {
+   "word": "spring",
+   "start": 24.48,
+   "end": 24.74
+  },
+  {
+   "word": "snaps",
+   "start": 24.74,
+   "end": 25.16
+  },
+  {
+   "word": "it",
+   "start": 25.16,
+   "end": 25.5
+  },
+  {
+   "word": "back",
+   "start": 25.6,
+   "end": 25.7
+  },
+  {
+   "word": "up.",
+   "start": 25.7,
+   "end": 26.0
+  },
+  {
+   "word": "Tick.",
+   "start": 26.48,
+   "end": 26.58
+  },
+  {
+   "word": "Tick.",
+   "start": 26.96,
+   "end": 27.68
+  },
+  {
+   "word": "Tick.",
+   "start": 27.68,
+   "end": 27.78
+  },
+  {
+   "word": "The",
+   "start": 28.18,
+   "end": 28.28
+  },
+  {
+   "word": "faster",
+   "start": 28.28,
+   "end": 28.5
+  },
+  {
+   "word": "you",
+   "start": 28.5,
+   "end": 28.8
+  },
+  {
+   "word": "roll,",
+   "start": 28.8,
+   "end": 29.22
+  },
+  {
+   "word": "the",
+   "start": 29.42,
+   "end": 29.54
+  },
+  {
+   "word": "faster",
+   "start": 29.66,
+   "end": 29.82
+  },
+  {
+   "word": "it",
+   "start": 29.82,
+   "end": 30.06
+  },
+  {
+   "word": "ticks.",
+   "start": 30.06,
+   "end": 30.66
+  },
+  {
+   "word": "That",
+   "start": 31.02,
+   "end": 31.1
+  },
+  {
+   "word": "sound",
+   "start": 31.1,
+   "end": 31.38
+  },
+  {
+   "word": "means",
+   "start": 31.38,
+   "end": 31.62
+  },
+  {
+   "word": "your",
+   "start": 31.62,
+   "end": 31.84
+  },
+  {
+   "word": "legs",
+   "start": 31.84,
+   "end": 32.1
+  },
+  {
+   "word": "are",
+   "start": 32.1,
+   "end": 32.32
+  },
+  {
+   "word": "taking",
+   "start": 32.32,
+   "end": 32.52
+  },
+  {
+   "word": "a",
+   "start": 32.52,
+   "end": 32.72
+  },
+  {
+   "word": "break.",
+   "start": 32.72,
+   "end": 33.02
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

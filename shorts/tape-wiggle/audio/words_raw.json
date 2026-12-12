@@ -1,0 +1,541 @@
+{
+ "text": " Wiggle the tip of your tape measure. It's loose. It looks broken. It's not. The tip is built to slide, by exactly its own thickness. Here's why. Hook it over a board and pull. The tip slides out. Now zero starts at the inside of the hook. Next, push it against a wall. The tip slides in. Now zero starts at the outside. Both answers come out right. Glue it still, and one would always be wrong, by about a sixteenth of an inch. And that little slot? It grabs a nail, so you can measure alone. So don't fix the wiggle. The wiggle keeps it honest.",
+ "words": [
+  {
+   "word": "Wiggle",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "word": "the",
+   "start": 0.32,
+   "end": 0.5
+  },
+  {
+   "word": "tip",
+   "start": 0.5,
+   "end": 0.72
+  },
+  {
+   "word": "of",
+   "start": 0.72,
+   "end": 0.94
+  },
+  {
+   "word": "your",
+   "start": 0.94,
+   "end": 1.08
+  },
+  {
+   "word": "tape",
+   "start": 1.08,
+   "end": 1.26
+  },
+  {
+   "word": "measure.",
+   "start": 1.26,
+   "end": 1.71
+  },
+  {
+   "word": "It's",
+   "start": 2.38,
+   "end": 2.46
+  },
+  {
+   "word": "loose.",
+   "start": 2.46,
+   "end": 3.34
+  },
+  {
+   "word": "It",
+   "start": 3.34,
+   "end": 3.36
+  },
+  {
+   "word": "looks",
+   "start": 3.36,
+   "end": 3.5
+  },
+  {
+   "word": "broken.",
+   "start": 3.5,
+   "end": 3.85
+  },
+  {
+   "word": "It's",
+   "start": 4.72,
+   "end": 4.84
+  },
+  {
+   "word": "not.",
+   "start": 4.84,
+   "end": 5.2
+  },
+  {
+   "word": "The",
+   "start": 5.76,
+   "end": 5.78
+  },
+  {
+   "word": "tip",
+   "start": 5.78,
+   "end": 6.0
+  },
+  {
+   "word": "is",
+   "start": 6.0,
+   "end": 6.26
+  },
+  {
+   "word": "built",
+   "start": 6.26,
+   "end": 6.5
+  },
+  {
+   "word": "to",
+   "start": 6.5,
+   "end": 6.72
+  },
+  {
+   "word": "slide,",
+   "start": 6.72,
+   "end": 7.3
+  },
+  {
+   "word": "by",
+   "start": 7.58,
+   "end": 7.6
+  },
+  {
+   "word": "exactly",
+   "start": 7.6,
+   "end": 8.16
+  },
+  {
+   "word": "its",
+   "start": 8.16,
+   "end": 8.5
+  },
+  {
+   "word": "own",
+   "start": 8.52,
+   "end": 8.64
+  },
+  {
+   "word": "thickness.",
+   "start": 8.64,
+   "end": 9.49
+  },
+  {
+   "word": "Here's",
+   "start": 9.72,
+   "end": 9.86
+  },
+  {
+   "word": "why.",
+   "start": 9.86,
+   "end": 10.98
+  },
+  {
+   "word": "Hook",
+   "start": 10.98,
+   "end": 10.98
+  },
+  {
+   "word": "it",
+   "start": 10.98,
+   "end": 11.12
+  },
+  {
+   "word": "over",
+   "start": 11.12,
+   "end": 11.34
+  },
+  {
+   "word": "a",
+   "start": 11.34,
+   "end": 11.44
+  },
+  {
+   "word": "board",
+   "start": 11.44,
+   "end": 11.76
+  },
+  {
+   "word": "and",
+   "start": 11.76,
+   "end": 12.08
+  },
+  {
+   "word": "pull.",
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "word": "The",
+   "start": 13.04,
+   "end": 13.08
+  },
+  {
+   "word": "tip",
+   "start": 13.08,
+   "end": 13.24
+  },
+  {
+   "word": "slides",
+   "start": 13.24,
+   "end": 13.48
+  },
+  {
+   "word": "out.",
+   "start": 13.48,
+   "end": 14.06
+  },
+  {
+   "word": "Now",
+   "start": 14.92,
+   "end": 15.02
+  },
+  {
+   "word": "zero",
+   "start": 15.02,
+   "end": 15.34
+  },
+  {
+   "word": "starts",
+   "start": 15.34,
+   "end": 15.76
+  },
+  {
+   "word": "at",
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "word": "the",
+   "start": 16.0,
+   "end": 16.08
+  },
+  {
+   "word": "inside",
+   "start": 16.08,
+   "end": 16.34
+  },
+  {
+   "word": "of",
+   "start": 16.34,
+   "end": 16.76
+  },
+  {
+   "word": "the",
+   "start": 16.76,
+   "end": 16.86
+  },
+  {
+   "word": "hook.",
+   "start": 16.86,
+   "end": 17.51
+  },
+  {
+   "word": "Next,",
+   "start": 17.96,
+   "end": 18.18
+  },
+  {
+   "word": "push",
+   "start": 18.48,
+   "end": 18.56
+  },
+  {
+   "word": "it",
+   "start": 18.56,
+   "end": 18.7
+  },
+  {
+   "word": "against",
+   "start": 18.7,
+   "end": 18.92
+  },
+  {
+   "word": "a",
+   "start": 18.92,
+   "end": 19.12
+  },
+  {
+   "word": "wall.",
+   "start": 19.12,
+   "end": 19.46
+  },
+  {
+   "word": "The",
+   "start": 19.86,
+   "end": 19.88
+  },
+  {
+   "word": "tip",
+   "start": 19.98,
+   "end": 20.08
+  },
+  {
+   "word": "slides",
+   "start": 20.08,
+   "end": 20.46
+  },
+  {
+   "word": "in.",
+   "start": 20.46,
+   "end": 21.06
+  },
+  {
+   "word": "Now",
+   "start": 21.44,
+   "end": 21.52
+  },
+  {
+   "word": "zero",
+   "start": 21.52,
+   "end": 21.86
+  },
+  {
+   "word": "starts",
+   "start": 21.86,
+   "end": 22.24
+  },
+  {
+   "word": "at",
+   "start": 22.24,
+   "end": 22.46
+  },
+  {
+   "word": "the",
+   "start": 22.46,
+   "end": 22.56
+  },
+  {
+   "word": "outside.",
+   "start": 22.56,
+   "end": 23.41
+  },
+  {
+   "word": "Both",
+   "start": 23.54,
+   "end": 23.66
+  },
+  {
+   "word": "answers",
+   "start": 23.66,
+   "end": 24.06
+  },
+  {
+   "word": "come",
+   "start": 24.06,
+   "end": 24.38
+  },
+  {
+   "word": "out",
+   "start": 24.38,
+   "end": 24.58
+  },
+  {
+   "word": "right.",
+   "start": 24.58,
+   "end": 24.88
+  },
+  {
+   "word": "Glue",
+   "start": 25.46,
+   "end": 25.58
+  },
+  {
+   "word": "it",
+   "start": 25.58,
+   "end": 25.66
+  },
+  {
+   "word": "still,",
+   "start": 25.66,
+   "end": 25.96
+  },
+  {
+   "word": "and",
+   "start": 26.72,
+   "end": 26.74
+  },
+  {
+   "word": "one",
+   "start": 26.74,
+   "end": 26.92
+  },
+  {
+   "word": "would",
+   "start": 26.92,
+   "end": 27.06
+  },
+  {
+   "word": "always",
+   "start": 27.06,
+   "end": 27.5
+  },
+  {
+   "word": "be",
+   "start": 27.5,
+   "end": 27.76
+  },
+  {
+   "word": "wrong,",
+   "start": 27.76,
+   "end": 28.26
+  },
+  {
+   "word": "by",
+   "start": 28.56,
+   "end": 28.66
+  },
+  {
+   "word": "about",
+   "start": 28.66,
+   "end": 28.88
+  },
+  {
+   "word": "a",
+   "start": 28.88,
+   "end": 28.96
+  },
+  {
+   "word": "sixteenth",
+   "start": 28.96,
+   "end": 29.52
+  },
+  {
+   "word": "of",
+   "start": 29.52,
+   "end": 29.72
+  },
+  {
+   "word": "an",
+   "start": 29.72,
+   "end": 29.84
+  },
+  {
+   "word": "inch.",
+   "start": 29.84,
+   "end": 30.24
+  },
+  {
+   "word": "And",
+   "start": 30.72,
+   "end": 30.82
+  },
+  {
+   "word": "that",
+   "start": 30.82,
+   "end": 30.96
+  },
+  {
+   "word": "little",
+   "start": 30.96,
+   "end": 31.2
+  },
+  {
+   "word": "slot?",
+   "start": 31.2,
+   "end": 31.7
+  },
+  {
+   "word": "It",
+   "start": 32.14,
+   "end": 32.24
+  },
+  {
+   "word": "grabs",
+   "start": 32.24,
+   "end": 32.46
+  },
+  {
+   "word": "a",
+   "start": 32.46,
+   "end": 32.72
+  },
+  {
+   "word": "nail,",
+   "start": 32.72,
+   "end": 33.14
+  },
+  {
+   "word": "so",
+   "start": 33.34,
+   "end": 33.44
+  },
+  {
+   "word": "you",
+   "start": 33.44,
+   "end": 33.56
+  },
+  {
+   "word": "can",
+   "start": 33.56,
+   "end": 33.7
+  },
+  {
+   "word": "measure",
+   "start": 33.7,
+   "end": 33.96
+  },
+  {
+   "word": "alone.",
+   "start": 33.96,
+   "end": 34.51
+  },
+  {
+   "word": "So",
+   "start": 35.02,
+   "end": 35.12
+  },
+  {
+   "word": "don't",
+   "start": 35.12,
+   "end": 35.4
+  },
+  {
+   "word": "fix",
+   "start": 35.4,
+   "end": 35.58
+  },
+  {
+   "word": "the",
+   "start": 35.72,
+   "end": 35.82
+  },
+  {
+   "word": "wiggle.",
+   "start": 35.82,
+   "end": 36.26
+  },
+  {
+   "word": "The",
+   "start": 36.58,
+   "end": 36.68
+  },
+  {
+   "word": "wiggle",
+   "start": 36.68,
+   "end": 36.98
+  },
+  {
+   "word": "keeps",
+   "start": 37.3,
+   "end": 37.4
+  },
+  {
+   "word": "it",
+   "start": 37.4,
+   "end": 37.62
+  },
+  {
+   "word": "honest.",
+   "start": 37.62,
+   "end": 37.92
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

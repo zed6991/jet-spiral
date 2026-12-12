@@ -1,0 +1,14 @@
+Title: How Does a Lava Lamp Actually Work? 🫠 #shorts
+Category: 27
+
+Description:
+A lava lamp has no pump or motor. The wax is only slightly denser than the liquid around it when cool, so it sits at the bottom. The bulb in the base heats it; warm wax expands, becomes less dense than the liquid and rises. Far from the bulb it cools, becomes denser again and sinks, to be heated again: a convection loop. The same process (convection) drives weather in our atmosphere and slow movement of hot rock in Earth's mantle.
+
+Rendered entirely in code (a physically based raymarcher: refractive glass, ray-marched wax, no AI video). AI-generated narration.
+#lavalamp #science #physics #convection #shorts
+
+Sources (checked 8 Nov 2026):
+- Indiana Public Media, A Moment of Science, "The physics of a lava lamp": https://indianapublicmedia.org/amomentofscience/physics-lava-lamp/
+- Mental Floss, "What Is Inside a Lava Lamp?": https://www.mentalfloss.com/article/610455/what-is-inside-a-lava-lamp
+- University of Sheffield, All about thermofluids: lava lamps: https://sites.google.com/a/sheffield.ac.uk/all-about-thermofluids/research-project-pages/lava-lamps
+- Wikipedia, Mantle convection: https://en.wikipedia.org/wiki/Mantle_convection

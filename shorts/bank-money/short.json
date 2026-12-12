@@ -1,0 +1,100 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_takes": 3,
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 54,
+ "captionWords": 5,
+ "captionChars": 34,
+ "title": "How Banks Create Money (Out of Nothing)",
+ "style": "real",
+ "kit": "money",
+ "voice_design": "A calm, authoritative, warm adult male narrator, like a premium finance documentary host. Measured pace, clear, quietly intriguing, trustworthy.",
+ "direction": "Intriguing documentary narration. Measured and clear, with small pauses between ideas. Quiet emphasis on 'out of nothing', 'just appeared' and 'gone'. Confident, calm ending.",
+ "tts_seed": 73,
+ "tempo": 1.05,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "myths",
+   "at": "Most people-0.15"
+  },
+  {
+   "type": "nothing",
+   "at": "Most of the money-0.15"
+  },
+  {
+   "type": "yours",
+   "at": "Think about-0.15"
+  },
+  {
+   "type": "share",
+   "at": "And deposits are-0.15"
+  },
+  {
+   "type": "textbook",
+   "at": "So where do deposits-0.15"
+  },
+  {
+   "type": "loan",
+   "at": "The real version-0.15"
+  },
+  {
+   "type": "appeared",
+   "at": "Nobody else's-0.15"
+  },
+  {
+   "type": "circulate",
+   "at": "You pay the seller-0.15"
+  },
+  {
+   "type": "reverse",
+   "at": "It also works-0.15"
+  },
+  {
+   "type": "limits",
+   "at": "So can banks-0.15"
+  },
+  {
+   "type": "reserve",
+   "at": "And the cash banks-0.15"
+  },
+  {
+   "type": "matters",
+   "at": "Here's why it matters-0.15"
+  },
+  {
+   "type": "outro",
+   "at": "So next time-0.15"
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 7303,
+  "file": "audio/music/score.mp3",
+  "seconds": 200,
+  "bpm": 90,
+  "key": "C minor",
+  "prompt": "instrumental, sleek modern documentary underscore, minimal pulsing synth, soft piano motifs, subtle percussion, sophisticated finance thriller mood, steady and unobtrusive, no vocals",
+  "db": -19
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft deep cinematic whoosh, one-shot",
+  "whooshDown": "Soft downward cinematic whoosh, one-shot",
+  "stamp": "Deep cinematic impact hit, short boom, one-shot",
+  "ding": "Soft metallic coin chime ding, one-shot",
+  "blip": "Single gold coin dropping onto a coin stack, crisp metallic clink, one-shot",
+  "riser": "Short cinematic rising swell, one-shot",
+  "buzz": "Low muted wrong-answer tone, short, one-shot",
+  "endhit": "Warm cinematic final boom with soft metallic shimmer, one-shot"
+ },
+ "width": 1920,
+ "landscape": true
+}

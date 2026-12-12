@@ -1,0 +1,536 @@
+{
+ "text": " See those tiny freckles all over an octopus? They're not just spots. Each one is a bag of colour: red, yellow or brown. A ring of little muscles wraps around it. Nerves from the brain pull those muscles. The bag stretches wide, and colour floods out. Let go, and it shrinks to a speck. Fire thousands at once, and the octopus changes in under a second. Under them, shiny cells bounce light into blues and whites. And tiny bumps rise up, to copy rock. Here's the weird part: octopuses are colour blind. How they match colours still isn't proven. Its real trick? Blink, and it's gone.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.34,
+   "end": 0.34
+  },
+  {
+   "word": "those",
+   "start": 0.34,
+   "end": 0.6
+  },
+  {
+   "word": "tiny",
+   "start": 0.6,
+   "end": 0.92
+  },
+  {
+   "word": "freckles",
+   "start": 0.92,
+   "end": 1.4
+  },
+  {
+   "word": "all",
+   "start": 1.4,
+   "end": 1.66
+  },
+  {
+   "word": "over",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": "an",
+   "start": 1.84,
+   "end": 2.02
+  },
+  {
+   "word": "octopus?",
+   "start": 2.02,
+   "end": 2.58
+  },
+  {
+   "word": "They're",
+   "start": 3.0,
+   "end": 3.04
+  },
+  {
+   "word": "not",
+   "start": 3.04,
+   "end": 3.16
+  },
+  {
+   "word": "just",
+   "start": 3.16,
+   "end": 3.34
+  },
+  {
+   "word": "spots.",
+   "start": 3.34,
+   "end": 3.78
+  },
+  {
+   "word": "Each",
+   "start": 4.46,
+   "end": 4.48
+  },
+  {
+   "word": "one",
+   "start": 4.48,
+   "end": 4.76
+  },
+  {
+   "word": "is",
+   "start": 4.76,
+   "end": 4.9
+  },
+  {
+   "word": "a",
+   "start": 4.9,
+   "end": 5.06
+  },
+  {
+   "word": "bag",
+   "start": 5.06,
+   "end": 5.2
+  },
+  {
+   "word": "of",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "word": "colour:",
+   "start": 5.4,
+   "end": 6.08
+  },
+  {
+   "word": "red,",
+   "start": 6.16,
+   "end": 6.44
+  },
+  {
+   "word": "yellow",
+   "start": 6.7,
+   "end": 6.74
+  },
+  {
+   "word": "or",
+   "start": 6.74,
+   "end": 7.04
+  },
+  {
+   "word": "brown.",
+   "start": 7.04,
+   "end": 7.48
+  },
+  {
+   "word": "A",
+   "start": 7.92,
+   "end": 8.02
+  },
+  {
+   "word": "ring",
+   "start": 8.02,
+   "end": 8.24
+  },
+  {
+   "word": "of",
+   "start": 8.24,
+   "end": 8.4
+  },
+  {
+   "word": "little",
+   "start": 8.4,
+   "end": 8.62
+  },
+  {
+   "word": "muscles",
+   "start": 8.62,
+   "end": 8.98
+  },
+  {
+   "word": "wraps",
+   "start": 9.14,
+   "end": 9.32
+  },
+  {
+   "word": "around",
+   "start": 9.32,
+   "end": 9.68
+  },
+  {
+   "word": "it.",
+   "start": 9.68,
+   "end": 10.23
+  },
+  {
+   "word": "Nerves",
+   "start": 10.28,
+   "end": 10.4
+  },
+  {
+   "word": "from",
+   "start": 10.4,
+   "end": 10.64
+  },
+  {
+   "word": "the",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "word": "brain",
+   "start": 10.8,
+   "end": 11.08
+  },
+  {
+   "word": "pull",
+   "start": 11.08,
+   "end": 11.36
+  },
+  {
+   "word": "those",
+   "start": 11.36,
+   "end": 11.64
+  },
+  {
+   "word": "muscles.",
+   "start": 11.64,
+   "end": 11.94
+  },
+  {
+   "word": "The",
+   "start": 12.74,
+   "end": 12.86
+  },
+  {
+   "word": "bag",
+   "start": 12.86,
+   "end": 13.14
+  },
+  {
+   "word": "stretches",
+   "start": 13.14,
+   "end": 13.56
+  },
+  {
+   "word": "wide,",
+   "start": 13.56,
+   "end": 14.14
+  },
+  {
+   "word": "and",
+   "start": 14.38,
+   "end": 14.44
+  },
+  {
+   "word": "colour",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "word": "floods",
+   "start": 14.72,
+   "end": 15.06
+  },
+  {
+   "word": "out.",
+   "start": 15.06,
+   "end": 15.4
+  },
+  {
+   "word": "Let",
+   "start": 15.9,
+   "end": 16.08
+  },
+  {
+   "word": "go,",
+   "start": 16.08,
+   "end": 16.18
+  },
+  {
+   "word": "and",
+   "start": 16.86,
+   "end": 16.88
+  },
+  {
+   "word": "it",
+   "start": 16.9,
+   "end": 17.0
+  },
+  {
+   "word": "shrinks",
+   "start": 17.0,
+   "end": 17.3
+  },
+  {
+   "word": "to",
+   "start": 17.3,
+   "end": 17.48
+  },
+  {
+   "word": "a",
+   "start": 17.48,
+   "end": 17.62
+  },
+  {
+   "word": "speck.",
+   "start": 17.62,
+   "end": 17.94
+  },
+  {
+   "word": "Fire",
+   "start": 18.68,
+   "end": 18.84
+  },
+  {
+   "word": "thousands",
+   "start": 18.84,
+   "end": 19.26
+  },
+  {
+   "word": "at",
+   "start": 19.26,
+   "end": 19.58
+  },
+  {
+   "word": "once,",
+   "start": 19.58,
+   "end": 19.92
+  },
+  {
+   "word": "and",
+   "start": 20.12,
+   "end": 20.12
+  },
+  {
+   "word": "the",
+   "start": 20.12,
+   "end": 20.22
+  },
+  {
+   "word": "octopus",
+   "start": 20.22,
+   "end": 20.68
+  },
+  {
+   "word": "changes",
+   "start": 20.68,
+   "end": 21.08
+  },
+  {
+   "word": "in",
+   "start": 21.08,
+   "end": 21.44
+  },
+  {
+   "word": "under",
+   "start": 21.44,
+   "end": 21.74
+  },
+  {
+   "word": "a",
+   "start": 21.74,
+   "end": 21.92
+  },
+  {
+   "word": "second.",
+   "start": 21.92,
+   "end": 22.12
+  },
+  {
+   "word": "Under",
+   "start": 22.86,
+   "end": 22.86
+  },
+  {
+   "word": "them,",
+   "start": 22.86,
+   "end": 23.4
+  },
+  {
+   "word": "shiny",
+   "start": 23.5,
+   "end": 23.56
+  },
+  {
+   "word": "cells",
+   "start": 23.56,
+   "end": 23.98
+  },
+  {
+   "word": "bounce",
+   "start": 23.98,
+   "end": 24.34
+  },
+  {
+   "word": "light",
+   "start": 24.34,
+   "end": 24.68
+  },
+  {
+   "word": "into",
+   "start": 24.68,
+   "end": 25.0
+  },
+  {
+   "word": "blues",
+   "start": 25.1,
+   "end": 25.3
+  },
+  {
+   "word": "and",
+   "start": 25.3,
+   "end": 25.62
+  },
+  {
+   "word": "whites.",
+   "start": 25.62,
+   "end": 26.16
+  },
+  {
+   "word": "And",
+   "start": 26.52,
+   "end": 26.6
+  },
+  {
+   "word": "tiny",
+   "start": 26.64,
+   "end": 26.88
+  },
+  {
+   "word": "bumps",
+   "start": 26.88,
+   "end": 27.24
+  },
+  {
+   "word": "rise",
+   "start": 27.24,
+   "end": 27.54
+  },
+  {
+   "word": "up,",
+   "start": 27.54,
+   "end": 27.78
+  },
+  {
+   "word": "to",
+   "start": 27.96,
+   "end": 28.0
+  },
+  {
+   "word": "copy",
+   "start": 28.08,
+   "end": 28.3
+  },
+  {
+   "word": "rock.",
+   "start": 28.3,
+   "end": 28.64
+  },
+  {
+   "word": "Here's",
+   "start": 29.18,
+   "end": 29.36
+  },
+  {
+   "word": "the",
+   "start": 29.36,
+   "end": 29.48
+  },
+  {
+   "word": "weird",
+   "start": 29.48,
+   "end": 29.66
+  },
+  {
+   "word": "part:",
+   "start": 29.66,
+   "end": 30.46
+  },
+  {
+   "word": "octopuses",
+   "start": 30.58,
+   "end": 30.98
+  },
+  {
+   "word": "are",
+   "start": 30.98,
+   "end": 31.24
+  },
+  {
+   "word": "colour",
+   "start": 31.3,
+   "end": 31.5
+  },
+  {
+   "word": "blind.",
+   "start": 31.5,
+   "end": 31.82
+  },
+  {
+   "word": "How",
+   "start": 32.3,
+   "end": 32.4
+  },
+  {
+   "word": "they",
+   "start": 32.4,
+   "end": 32.58
+  },
+  {
+   "word": "match",
+   "start": 32.58,
+   "end": 32.86
+  },
+  {
+   "word": "colours",
+   "start": 32.86,
+   "end": 33.22
+  },
+  {
+   "word": "still",
+   "start": 33.22,
+   "end": 33.56
+  },
+  {
+   "word": "isn't",
+   "start": 33.56,
+   "end": 33.9
+  },
+  {
+   "word": "proven.",
+   "start": 33.9,
+   "end": 34.34
+  },
+  {
+   "word": "Its",
+   "start": 34.7,
+   "end": 34.82
+  },
+  {
+   "word": "real",
+   "start": 34.82,
+   "end": 35.04
+  },
+  {
+   "word": "trick?",
+   "start": 35.04,
+   "end": 35.34
+  },
+  {
+   "word": "Blink,",
+   "start": 35.9,
+   "end": 36.16
+  },
+  {
+   "word": "and",
+   "start": 36.46,
+   "end": 36.5
+  },
+  {
+   "word": "it's",
+   "start": 36.5,
+   "end": 36.7
+  },
+  {
+   "word": "gone.",
+   "start": 36.7,
+   "end": 37.06
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

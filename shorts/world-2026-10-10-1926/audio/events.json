@@ -1,0 +1,508 @@
+{
+ "duration": 65.56,
+ "endHit": 63.16,
+ "drop": 5.39,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0,
+   "dur": 1.2
+  },
+  {
+   "kind": "slap",
+   "t": 1.53
+  },
+  {
+   "kind": "slap",
+   "t": 1.89
+  },
+  {
+   "kind": "sample",
+   "t": 3.232,
+   "name": "select"
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.89,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 5.63,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.485,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 6.035
+  },
+  {
+   "kind": "type",
+   "t": 8.63,
+   "dur": 0.7
+  },
+  {
+   "kind": "stamp",
+   "t": 20.17
+  },
+  {
+   "kind": "boom",
+   "t": 20.17
+  },
+  {
+   "kind": "sample",
+   "t": 23.183,
+   "name": "select"
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.23,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 8.97,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.67,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 27.41,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.387,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 27.937
+  },
+  {
+   "kind": "stamp",
+   "t": 36.29
+  },
+  {
+   "kind": "boom",
+   "t": 36.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 38.063,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 38.613
+  },
+  {
+   "kind": "type",
+   "t": 38.79,
+   "dur": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 43.807,
+   "name": "select"
+  },
+  {
+   "kind": "whoosh",
+   "t": 48.55,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 49.29,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 49.253,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 49.803
+  },
+  {
+   "kind": "stamp",
+   "t": 56.33
+  },
+  {
+   "kind": "boom",
+   "t": 56.33
+  },
+  {
+   "kind": "sample",
+   "t": 55.009,
+   "name": "select"
+  },
+  {
+   "kind": "whooshDown",
+   "t": 60.678
+  },
+  {
+   "kind": "whoosh",
+   "t": 63.86,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 64.16
+  },
+  {
+   "kind": "endhit",
+   "t": 63.16
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.39,
+  "finaleAt": 63.16
+ },
+ "captions": [
+  {
+   "s": 0.33,
+   "e": 0.87,
+   "text": "Here's what's"
+  },
+  {
+   "s": 0.87,
+   "e": 1.53,
+   "text": "happening in the"
+  },
+  {
+   "s": 1.53,
+   "e": 3.232,
+   "text": "world right now..."
+  },
+  {
+   "s": 3.232,
+   "e": 4.31,
+   "text": "in under a"
+  },
+  {
+   "s": 4.31,
+   "e": 5.39,
+   "text": "minute."
+  },
+  {
+   "s": 5.39,
+   "e": 5.885,
+   "text": "One."
+  },
+  {
+   "s": 5.885,
+   "e": 6.95,
+   "text": "President Trump says"
+  },
+  {
+   "s": 6.95,
+   "e": 8.29,
+   "text": "Russia will send"
+  },
+  {
+   "s": 8.29,
+   "e": 9.67,
+   "text": "America three"
+  },
+  {
+   "s": 9.67,
+   "e": 10.65,
+   "text": "hundred thousand"
+  },
+  {
+   "s": 10.65,
+   "e": 11.75,
+   "text": "tonnes of diesel"
+  },
+  {
+   "s": 11.75,
+   "e": 13.719999999999999,
+   "text": "right away."
+  },
+  {
+   "s": 13.73,
+   "e": 14.931,
+   "text": "Three weeks ago,"
+  },
+  {
+   "s": 14.931,
+   "e": 15.67,
+   "text": "he signed new"
+  },
+  {
+   "s": 15.67,
+   "e": 17.23,
+   "text": "sanctions on Russian"
+  },
+  {
+   "s": 17.23,
+   "e": 18.4,
+   "text": "oil buyers."
+  },
+  {
+   "s": 18.79,
+   "e": 19.33,
+   "text": "Ukraine's leader"
+  },
+  {
+   "s": 19.33,
+   "e": 20.17,
+   "text": "calls the deal"
+  },
+  {
+   "s": 20.17,
+   "e": 21.19,
+   "text": "a gift to"
+  },
+  {
+   "s": 21.19,
+   "e": 22.05,
+   "text": "Putin."
+  },
+  {
+   "s": 22.05,
+   "e": 23.183,
+   "text": "Hours later,"
+  },
+  {
+   "s": 23.183,
+   "e": 24.23,
+   "text": "a Ukrainian drone"
+  },
+  {
+   "s": 24.23,
+   "e": 25.21,
+   "text": "set a Russian"
+  },
+  {
+   "s": 25.21,
+   "e": 26.25,
+   "text": "fuel site on"
+  },
+  {
+   "s": 26.25,
+   "e": 27.17,
+   "text": "fire."
+  },
+  {
+   "s": 27.17,
+   "e": 27.787,
+   "text": "Two."
+  },
+  {
+   "s": 27.787,
+   "e": 28.95,
+   "text": "South African lawyer"
+  },
+  {
+   "s": 28.95,
+   "e": 30.91,
+   "text": "Navi Pillay has"
+  },
+  {
+   "s": 30.91,
+   "e": 31.75,
+   "text": "won the Nobel"
+  },
+  {
+   "s": 31.75,
+   "e": 33.17,
+   "text": "Peace Prize for"
+  },
+  {
+   "s": 33.17,
+   "e": 34.03,
+   "text": "defending human"
+  },
+  {
+   "s": 34.03,
+   "e": 35.02,
+   "text": "rights."
+  },
+  {
+   "s": 35.094,
+   "e": 36.09,
+   "text": "Trump said he"
+  },
+  {
+   "s": 36.09,
+   "e": 37.03,
+   "text": "had never heard"
+  },
+  {
+   "s": 37.03,
+   "e": 37.95,
+   "text": "of her."
+  },
+  {
+   "s": 37.95,
+   "e": 38.463,
+   "text": "Three."
+  },
+  {
+   "s": 38.463,
+   "e": 39.53,
+   "text": "A magnitude seven"
+  },
+  {
+   "s": 39.53,
+   "e": 40.49,
+   "text": "point seven"
+  },
+  {
+   "s": 40.49,
+   "e": 41.37,
+   "text": "earthquake hit"
+  },
+  {
+   "s": 41.37,
+   "e": 42.73,
+   "text": "Panama."
+  },
+  {
+   "s": 42.73,
+   "e": 43.704,
+   "text": "Buildings fell,"
+  },
+  {
+   "s": 43.704,
+   "e": 44.23,
+   "text": "and a cathedral"
+  },
+  {
+   "s": 44.23,
+   "e": 46.040000000000006,
+   "text": "wall collapsed."
+  },
+  {
+   "s": 46.07,
+   "e": 47.13,
+   "text": "No casualties have"
+  },
+  {
+   "s": 47.13,
+   "e": 48.19,
+   "text": "been reported so"
+  },
+  {
+   "s": 48.19,
+   "e": 49.05,
+   "text": "far."
+  },
+  {
+   "s": 49.05,
+   "e": 49.653,
+   "text": "Four."
+  },
+  {
+   "s": 49.653,
+   "e": 51.416,
+   "text": "Hurricane Isaias,"
+  },
+  {
+   "s": 51.416,
+   "e": 52.11,
+   "text": "the first of"
+  },
+  {
+   "s": 52.11,
+   "e": 53.138,
+   "text": "the season,"
+  },
+  {
+   "s": 53.138,
+   "e": 54.01,
+   "text": "hit Florida's Gulf"
+  },
+  {
+   "s": 54.01,
+   "e": 54.980000000000004,
+   "text": "coast."
+  },
+  {
+   "s": 55.009,
+   "e": 56.33,
+   "text": "Florida and Alabama"
+  },
+  {
+   "s": 56.33,
+   "e": 58.38,
+   "text": "ordered evacuations."
+  },
+  {
+   "s": 58.73,
+   "e": 59.69,
+   "text": "So from fuel"
+  },
+  {
+   "s": 59.69,
+   "e": 60.56,
+   "text": "to floods..."
+  },
+  {
+   "s": 60.978,
+   "e": 61.71,
+   "text": "the world is"
+  },
+  {
+   "s": 61.71,
+   "e": 62.47,
+   "text": "feeling the"
+  },
+  {
+   "s": 62.47,
+   "e": 63.61,
+   "text": "pressure."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   3.1
+  ],
+  [
+   5.484999999999999,
+   6.784999999999999
+  ],
+  [
+   27.387,
+   28.687
+  ],
+  [
+   38.063,
+   39.363
+  ],
+  [
+   49.253,
+   50.553
+  ],
+  [
+   60.678000000000004,
+   62.078
+  ],
+  [
+   63.36,
+   65.56
+  ]
+ ]
+}

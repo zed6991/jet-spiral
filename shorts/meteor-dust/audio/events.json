@@ -1,0 +1,478 @@
+{
+ "duration": 35.78,
+ "endHit": 33.98,
+ "drop": null,
+ "events": [
+  {
+   "kind": "zip",
+   "t": 0,
+   "gain": -2
+  },
+  {
+   "kind": "roar",
+   "t": 0.05,
+   "gain": -8
+  },
+  {
+   "kind": "riser",
+   "t": 0.3,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 2.513
+  },
+  {
+   "kind": "blip",
+   "t": 3.51
+  },
+  {
+   "kind": "ding",
+   "t": 4.08,
+   "gain": -4
+  },
+  {
+   "kind": "stamp",
+   "t": 2.263
+  },
+  {
+   "kind": "blip",
+   "t": 6.49
+  },
+  {
+   "kind": "stamp",
+   "t": 7.55
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.59
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.26
+  },
+  {
+   "kind": "roar",
+   "t": 8.41,
+   "gain": -6
+  },
+  {
+   "kind": "blip",
+   "t": 10.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.01
+  },
+  {
+   "kind": "seep",
+   "t": 12.59
+  },
+  {
+   "kind": "blip",
+   "t": 14.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.19
+  },
+  {
+   "kind": "stamp",
+   "t": 15.33
+  },
+  {
+   "kind": "sizzle",
+   "t": 15.43,
+   "gain": -4
+  },
+  {
+   "kind": "stamp",
+   "t": 14.79
+  },
+  {
+   "kind": "sizzle",
+   "t": 17.758,
+   "gain": -2
+  },
+  {
+   "kind": "ding",
+   "t": 20.03
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.458
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.926,
+   "gain": -4
+  },
+  {
+   "kind": "riser",
+   "t": 21.326,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 22.21,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 23.69,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.726
+  },
+  {
+   "kind": "ding",
+   "t": 24.866,
+   "gain": -6
+  },
+  {
+   "kind": "zip",
+   "t": 25.166,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 25.716,
+   "gain": -11
+  },
+  {
+   "kind": "zip",
+   "t": 26.266,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 26.816,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 27.366,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.466
+  },
+  {
+   "kind": "blip",
+   "t": 28.75
+  },
+  {
+   "kind": "zip",
+   "t": 28.612,
+   "gain": -12
+  },
+  {
+   "kind": "zip",
+   "t": 29.212,
+   "gain": -13
+  },
+  {
+   "kind": "zip",
+   "t": 29.812,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 30.412,
+   "gain": -15
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.012
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.11,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 32.41
+  },
+  {
+   "kind": "zip",
+   "t": 35.18,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.91
+  },
+  {
+   "kind": "endhit",
+   "t": 33.98
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.463,
+  "finaleAt": 33.98
+ },
+ "captions": [
+  {
+   "s": 0.27,
+   "e": 0.63,
+   "text": "You've wished"
+  },
+  {
+   "s": 0.63,
+   "e": 1.33,
+   "text": "on a shooting"
+  },
+  {
+   "s": 1.33,
+   "e": 2.2800000000000002,
+   "text": "star."
+  },
+  {
+   "s": 2.513,
+   "e": 3.51,
+   "text": "You were wishing on a"
+  },
+  {
+   "s": 3.51,
+   "e": 4.78,
+   "text": "speck of dust."
+  },
+  {
+   "s": 4.89,
+   "e": 5.23,
+   "text": "Most people"
+  },
+  {
+   "s": 5.23,
+   "e": 5.91,
+   "text": "think it burns"
+  },
+  {
+   "s": 5.91,
+   "e": 6.49,
+   "text": "up from"
+  },
+  {
+   "s": 6.49,
+   "e": 7.55,
+   "text": "friction."
+  },
+  {
+   "s": 7.55,
+   "e": 8.31,
+   "text": "Wrong."
+  },
+  {
+   "s": 8.31,
+   "e": 8.81,
+   "text": "It hits the"
+  },
+  {
+   "s": 8.81,
+   "e": 9.27,
+   "text": "air about"
+  },
+  {
+   "s": 9.27,
+   "e": 10.01,
+   "text": "forty times"
+  },
+  {
+   "s": 10.01,
+   "e": 10.79,
+   "text": "faster than a"
+  },
+  {
+   "s": 10.79,
+   "e": 12.02,
+   "text": "rifle bullet."
+  },
+  {
+   "s": 12.49,
+   "e": 13.477,
+   "text": "So fast,"
+  },
+  {
+   "s": 13.477,
+   "e": 14.23,
+   "text": "the air can't"
+  },
+  {
+   "s": 14.23,
+   "e": 15.09,
+   "text": "escape."
+  },
+  {
+   "s": 15.09,
+   "e": 16.13,
+   "text": "It gets crushed."
+  },
+  {
+   "s": 16.29,
+   "e": 16.71,
+   "text": "Thousands of"
+  },
+  {
+   "s": 16.71,
+   "e": 17.71,
+   "text": "degrees."
+  },
+  {
+   "s": 17.758,
+   "e": 18.31,
+   "text": "The dust boils"
+  },
+  {
+   "s": 18.31,
+   "e": 19.37,
+   "text": "away, and the"
+  },
+  {
+   "s": 19.37,
+   "e": 20.03,
+   "text": "air around it"
+  },
+  {
+   "s": 20.03,
+   "e": 21.026,
+   "text": "glows."
+  },
+  {
+   "s": 21.026,
+   "e": 22.09,
+   "text": "Every December,"
+  },
+  {
+   "s": 22.09,
+   "e": 22.79,
+   "text": "Earth smashes"
+  },
+  {
+   "s": 22.79,
+   "e": 23.19,
+   "text": "through a"
+  },
+  {
+   "s": 23.19,
+   "e": 23.87,
+   "text": "trail of this"
+  },
+  {
+   "s": 23.87,
+   "e": 24.599999999999998,
+   "text": "dust."
+  },
+  {
+   "s": 24.766,
+   "e": 25.916,
+   "text": "The Geminids."
+  },
+  {
+   "s": 25.916,
+   "e": 26.31,
+   "text": "Up to a"
+  },
+  {
+   "s": 26.31,
+   "e": 26.97,
+   "text": "hundred and"
+  },
+  {
+   "s": 26.97,
+   "e": 27.31,
+   "text": "twenty an"
+  },
+  {
+   "s": 27.31,
+   "e": 28.312,
+   "text": "hour."
+  },
+  {
+   "s": 28.312,
+   "e": 29.11,
+   "text": "Look up after"
+  },
+  {
+   "s": 29.11,
+   "e": 30.08,
+   "text": "midnight."
+  },
+  {
+   "s": 30.21,
+   "e": 30.71,
+   "text": "Every streak"
+  },
+  {
+   "s": 30.71,
+   "e": 31.47,
+   "text": "is a speck"
+  },
+  {
+   "s": 31.47,
+   "e": 32.41,
+   "text": "of dust,"
+  },
+  {
+   "s": 32.41,
+   "e": 33.17,
+   "text": "outshining the"
+  },
+  {
+   "s": 33.17,
+   "e": 34.43,
+   "text": "stars."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.463,
+   2.863
+  ],
+  [
+   4.79,
+   5.19
+  ],
+  [
+   8.21,
+   8.610000000000001
+  ],
+  [
+   12.39,
+   12.790000000000001
+  ],
+  [
+   14.99,
+   15.39
+  ],
+  [
+   17.657999999999998,
+   18.057999999999996
+  ],
+  [
+   20.926,
+   21.325999999999997
+  ],
+  [
+   24.665999999999997,
+   25.065999999999995
+  ],
+  [
+   28.212,
+   28.612
+  ],
+  [
+   30.11,
+   30.509999999999998
+  ]
+ ]
+}

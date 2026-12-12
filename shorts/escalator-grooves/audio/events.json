@@ -1,0 +1,391 @@
+{
+ "duration": 39.22,
+ "endHit": 37.42,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05
+  },
+  {
+   "kind": "hum",
+   "t": 0.15,
+   "gain": -8
+  },
+  {
+   "kind": "blip",
+   "t": 1.33
+  },
+  {
+   "kind": "blip",
+   "t": 4.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.59
+  },
+  {
+   "kind": "stamp",
+   "t": 6.77
+  },
+  {
+   "kind": "stamp",
+   "t": 6.52
+  },
+  {
+   "kind": "clack",
+   "t": 9.76,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.31
+  },
+  {
+   "kind": "alarm",
+   "t": 12.35,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 17.85
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.05
+  },
+  {
+   "kind": "clack",
+   "t": 20.37
+  },
+  {
+   "kind": "ding",
+   "t": 22.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.292,
+   "gain": -7
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.892
+  },
+  {
+   "kind": "trip",
+   "t": 28.06
+  },
+  {
+   "kind": "ding",
+   "t": 30.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.51
+  },
+  {
+   "kind": "blip",
+   "t": 32.177
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.827
+  },
+  {
+   "kind": "ding",
+   "t": 36.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.03
+  },
+  {
+   "kind": "endhit",
+   "t": 37.42
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.79,
+  "finaleAt": 37.42
+ },
+ "captions": [
+  {
+   "s": 0.418,
+   "e": 1.33,
+   "text": "See those deep"
+  },
+  {
+   "s": 1.33,
+   "e": 2.05,
+   "text": "grooves and"
+  },
+  {
+   "s": 2.05,
+   "e": 2.77,
+   "text": "yellow lines"
+  },
+  {
+   "s": 2.77,
+   "e": 3.31,
+   "text": "on every"
+  },
+  {
+   "s": 3.31,
+   "e": 3.87,
+   "text": "escalator"
+  },
+  {
+   "s": 3.87,
+   "e": 4.7,
+   "text": "step?"
+  },
+  {
+   "s": 4.89,
+   "e": 5.23,
+   "text": "They aren't"
+  },
+  {
+   "s": 5.23,
+   "e": 5.91,
+   "text": "just for shoe"
+  },
+  {
+   "s": 5.91,
+   "e": 6.58,
+   "text": "grip."
+  },
+  {
+   "s": 6.77,
+   "e": 7.15,
+   "text": "They're a"
+  },
+  {
+   "s": 7.15,
+   "e": 7.93,
+   "text": "trap-stopping"
+  },
+  {
+   "s": 7.93,
+   "e": 9.61,
+   "text": "safety system."
+  },
+  {
+   "s": 9.61,
+   "e": 9.99,
+   "text": "Look at where"
+  },
+  {
+   "s": 9.99,
+   "e": 10.73,
+   "text": "a moving step"
+  },
+  {
+   "s": 10.73,
+   "e": 11.47,
+   "text": "meets the flat"
+  },
+  {
+   "s": 11.47,
+   "e": 12.35,
+   "text": "floor."
+  },
+  {
+   "s": 12.35,
+   "e": 13.498,
+   "text": "Without grooves, there"
+  },
+  {
+   "s": 13.498,
+   "e": 13.95,
+   "text": "would have to"
+  },
+  {
+   "s": 13.95,
+   "e": 14.61,
+   "text": "be a wide"
+  },
+  {
+   "s": 14.61,
+   "e": 15.35,
+   "text": "gap where"
+  },
+  {
+   "s": 15.35,
+   "e": 16.43,
+   "text": "shoelaces or"
+  },
+  {
+   "s": 16.43,
+   "e": 17.21,
+   "text": "soft shoes"
+  },
+  {
+   "s": 17.21,
+   "e": 17.85,
+   "text": "could get"
+  },
+  {
+   "s": 17.85,
+   "e": 18.87,
+   "text": "pulled straight into"
+  },
+  {
+   "s": 18.87,
+   "e": 19.82,
+   "text": "the gears."
+  },
+  {
+   "s": 20.27,
+   "e": 21.04,
+   "text": "Instead, metal"
+  },
+  {
+   "s": 21.04,
+   "e": 21.81,
+   "text": "fingers on the"
+  },
+  {
+   "s": 21.81,
+   "e": 22.61,
+   "text": "floor called a"
+  },
+  {
+   "s": 22.61,
+   "e": 23.43,
+   "text": "comb plate fit"
+  },
+  {
+   "s": 23.43,
+   "e": 24.11,
+   "text": "right inside"
+  },
+  {
+   "s": 24.11,
+   "e": 25.192,
+   "text": "those grooves,"
+  },
+  {
+   "s": 25.192,
+   "e": 26.05,
+   "text": "sweeping everything"
+  },
+  {
+   "s": 26.05,
+   "e": 26.77,
+   "text": "safely onto"
+  },
+  {
+   "s": 26.77,
+   "e": 27.72,
+   "text": "the landing."
+  },
+  {
+   "s": 27.81,
+   "e": 28.31,
+   "text": "If anything"
+  },
+  {
+   "s": 28.31,
+   "e": 29.51,
+   "text": "jams, a hidden"
+  },
+  {
+   "s": 29.51,
+   "e": 30.59,
+   "text": "spring switch"
+  },
+  {
+   "s": 30.59,
+   "e": 30.93,
+   "text": "kills the"
+  },
+  {
+   "s": 30.93,
+   "e": 32.127,
+   "text": "power instantly."
+  },
+  {
+   "s": 32.127,
+   "e": 32.63,
+   "text": "And that"
+  },
+  {
+   "s": 32.63,
+   "e": 33.13,
+   "text": "bright yellow"
+  },
+  {
+   "s": 33.13,
+   "e": 34.14,
+   "text": "border?"
+  },
+  {
+   "s": 34.23,
+   "e": 34.91,
+   "text": "It keeps your"
+  },
+  {
+   "s": 34.91,
+   "e": 36.27,
+   "text": "feet away from"
+  },
+  {
+   "s": 36.27,
+   "e": 36.93,
+   "text": "the tight side"
+  },
+  {
+   "s": 36.93,
+   "e": 37.870000000000005,
+   "text": "gap."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.79,
+   5.19
+  ],
+  [
+   6.72,
+   7.12
+  ],
+  [
+   9.51,
+   9.91
+  ],
+  [
+   12.25,
+   12.65
+  ],
+  [
+   20.169999999999998,
+   20.569999999999997
+  ],
+  [
+   25.092,
+   25.491999999999997
+  ],
+  [
+   27.709999999999997,
+   28.109999999999996
+  ],
+  [
+   32.027,
+   32.427
+  ],
+  [
+   34.129999999999995,
+   34.529999999999994
+  ]
+ ]
+}

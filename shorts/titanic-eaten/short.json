@@ -1,0 +1,100 @@
+{
+ "title": "The Titanic Is Being Eaten",
+ "style": "real",
+ "kit": "titanic",
+ "tts": "clone",
+ "voice": "Narrator",
+ "voice_fx": "hq",
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  40
+ ],
+ "tts_temperature": 0.8,
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seconds": 46,
+  "bpm": 76,
+  "key": "D minor",
+  "db": -7,
+  "prompt": "instrumental, deep ocean documentary score, dark ambient pads, slow sub bass pulse, sparse distant piano, low strings swelling, eerie and awe-inspiring, mysterious then bittersweet, cinematic, no vocals",
+  "seed": 1912
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "sonar": "Single deep submarine sonar ping with a long echo, one-shot",
+  "groan": "Deep underwater metal ship hull groan, slow and eerie, one-shot",
+  "bubbles": "Soft underwater bubbles rising, one-shot",
+  "dive": "Fast underwater descent, rushing water whoosh sinking deeper, one-shot",
+  "squelch": "Tiny wet organic squelch, one-shot",
+  "creak": "Rusty metal creak and snap, muffled underwater, one-shot",
+  "thud": "Muffled underwater thud into soft mud, one-shot",
+  "rumble": "Low underwater rumble with debris settling, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "depth",
+   "at": "It lies-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "closer",
+   "at": "But look-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "rusticle",
+   "at": "They're called-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "bacteria",
+   "at": "They're built-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "named",
+   "at": "One kind-0.1"
+  },
+  {
+   "type": "kilos",
+   "at": "Together,-0.1",
+   "tr": "flash"
+  },
+  {
+   "type": "railing",
+   "at": "In 2024-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "gone",
+   "at": "Nobody-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "stain",
+   "at": "Just a-0.1"
+  }
+ ],
+ "voice_ref": "L3000",
+ "tts_seed": 16,
+ "tts_exaggeration": 0.5,
+ "tts_cfg": 0.5
+}

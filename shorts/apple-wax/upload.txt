@@ -1,0 +1,12 @@
+Title: Your Apples Are Waxed (Here's Why) 🍎 #shorts
+Category: 27
+
+Description:
+Apples make their own natural wax, which keeps moisture in and keeps them crisp. After harvest they're washed and brushed, which removes much of that wax, so packers add a thin food-grade coating back, usually carnauba wax (from Brazilian palm leaves) or shellac (from the lac bug). It's FDA-approved and tiny: about two drops at most per apple, according to the US Apple Association.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#apple #food #grocery #science #howitworks #shorts
+
+Sources (checked 1 Nov 2026):
+- US Apple Association, Apples and Wax backgrounder: https://usapple.org/wp-content/uploads/2020/01/USApple_ApplesandWax_Backgrounder_2023.pdf
+- APAL (Australia), Wax on apples: https://apal.org.au/consumer/consumer-faq/wax-on-apples/

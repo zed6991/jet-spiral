@@ -1,0 +1,490 @@
+{
+ "duration": 40.76,
+ "endHit": 38.96,
+ "drop": null,
+ "events": [
+  {
+   "kind": "sonar",
+   "t": 0.02
+  },
+  {
+   "kind": "groan",
+   "t": 0.25,
+   "gain": -5
+  },
+  {
+   "kind": "stamp",
+   "t": 1.66
+  },
+  {
+   "kind": "bubbles",
+   "t": 1.2,
+   "gain": -8
+  },
+  {
+   "kind": "dive",
+   "t": 3.509
+  },
+  {
+   "kind": "blip",
+   "t": 4.22
+  },
+  {
+   "kind": "stamp",
+   "t": 5.15
+  },
+  {
+   "kind": "sonar",
+   "t": 6.87,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.309
+  },
+  {
+   "kind": "groan",
+   "t": 7.93,
+   "gain": -8
+  },
+  {
+   "kind": "riser",
+   "t": 8.56
+  },
+  {
+   "kind": "blip",
+   "t": 9.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.53
+  },
+  {
+   "kind": "stamp",
+   "t": 11.84
+  },
+  {
+   "kind": "ding",
+   "t": 12.19,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.17
+  },
+  {
+   "kind": "riser",
+   "t": 12.78
+  },
+  {
+   "kind": "squelch",
+   "t": 13.83
+  },
+  {
+   "kind": "squelch",
+   "t": 14.85,
+   "gain": -3
+  },
+  {
+   "kind": "blip",
+   "t": 15.76
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.93
+  },
+  {
+   "kind": "ding",
+   "t": 17.27
+  },
+  {
+   "kind": "stamp",
+   "t": 19.19
+  },
+  {
+   "kind": "squelch",
+   "t": 16.85,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.35
+  },
+  {
+   "kind": "groan",
+   "t": 21.43,
+   "gain": -6
+  },
+  {
+   "kind": "riser",
+   "t": 22.43
+  },
+  {
+   "kind": "stamp",
+   "t": 23.4
+  },
+  {
+   "kind": "bubbles",
+   "t": 24.33,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 21.13
+  },
+  {
+   "kind": "stamp",
+   "t": 25.97
+  },
+  {
+   "kind": "creak",
+   "t": 28.48
+  },
+  {
+   "kind": "thud",
+   "t": 30.21
+  },
+  {
+   "kind": "rumble",
+   "t": 30.26,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.65
+  },
+  {
+   "kind": "riser",
+   "t": 33.47
+  },
+  {
+   "kind": "groan",
+   "t": 31.43
+  },
+  {
+   "kind": "rumble",
+   "t": 34.17
+  },
+  {
+   "kind": "groan",
+   "t": 35.33,
+   "gain": -3
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.93
+  },
+  {
+   "kind": "sonar",
+   "t": 36.8,
+   "gain": -4
+  },
+  {
+   "kind": "ding",
+   "t": 37.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 36.55
+  },
+  {
+   "kind": "endhit",
+   "t": 38.96
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.509,
+  "finaleAt": 38.96
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 1.41,
+   "text": "The Titanic is"
+  },
+  {
+   "s": 1.41,
+   "e": 2.514,
+   "text": "being eaten."
+  },
+  {
+   "s": 2.514,
+   "e": 3.609,
+   "text": "Right now."
+  },
+  {
+   "s": 3.609,
+   "e": 4.27,
+   "text": "It lies almost"
+  },
+  {
+   "s": 4.27,
+   "e": 4.59,
+   "text": "four"
+  },
+  {
+   "s": 4.59,
+   "e": 5.05,
+   "text": "kilometres"
+  },
+  {
+   "s": 5.05,
+   "e": 5.85,
+   "text": "down, in"
+  },
+  {
+   "s": 5.85,
+   "e": 6.67,
+   "text": "freezing,"
+  },
+  {
+   "s": 6.67,
+   "e": 6.99,
+   "text": "pitch-black"
+  },
+  {
+   "s": 6.99,
+   "e": 7.83,
+   "text": "water."
+  },
+  {
+   "s": 7.83,
+   "e": 8.94,
+   "text": "But look closer."
+  },
+  {
+   "s": 9.01,
+   "e": 9.33,
+   "text": "See those"
+  },
+  {
+   "s": 9.33,
+   "e": 10.13,
+   "text": "rusty icicles"
+  },
+  {
+   "s": 10.13,
+   "e": 10.59,
+   "text": "hanging off"
+  },
+  {
+   "s": 10.59,
+   "e": 11.47,
+   "text": "the hull?"
+  },
+  {
+   "s": 11.47,
+   "e": 11.79,
+   "text": "They're called"
+  },
+  {
+   "s": 11.79,
+   "e": 12.69,
+   "text": "rusticles."
+  },
+  {
+   "s": 13.23,
+   "e": 13.57,
+   "text": "They're built"
+  },
+  {
+   "s": 13.57,
+   "e": 14.29,
+   "text": "by bacteria"
+  },
+  {
+   "s": 14.29,
+   "e": 15.19,
+   "text": "that feed on"
+  },
+  {
+   "s": 15.19,
+   "e": 15.71,
+   "text": "the ship's"
+  },
+  {
+   "s": 15.71,
+   "e": 16.48,
+   "text": "iron."
+  },
+  {
+   "s": 16.55,
+   "e": 17.27,
+   "text": "One kind was"
+  },
+  {
+   "s": 17.27,
+   "e": 17.91,
+   "text": "brand new to"
+  },
+  {
+   "s": 17.91,
+   "e": 18.74,
+   "text": "science."
+  },
+  {
+   "s": 18.77,
+   "e": 19.09,
+   "text": "So it was"
+  },
+  {
+   "s": 19.09,
+   "e": 19.79,
+   "text": "named after"
+  },
+  {
+   "s": 19.79,
+   "e": 20.96,
+   "text": "the Titanic."
+  },
+  {
+   "s": 21.43,
+   "e": 22.03,
+   "text": "Together, they"
+  },
+  {
+   "s": 22.03,
+   "e": 22.83,
+   "text": "may carry off"
+  },
+  {
+   "s": 22.83,
+   "e": 23.35,
+   "text": "more than a"
+  },
+  {
+   "s": 23.35,
+   "e": 24.13,
+   "text": "hundred kilos"
+  },
+  {
+   "s": 24.13,
+   "e": 24.89,
+   "text": "of iron every"
+  },
+  {
+   "s": 24.89,
+   "e": 25.95,
+   "text": "single day."
+  },
+  {
+   "s": 25.95,
+   "e": 27.39,
+   "text": "In 2024,"
+  },
+  {
+   "s": 27.39,
+   "e": 27.97,
+   "text": "a piece of"
+  },
+  {
+   "s": 27.97,
+   "e": 28.73,
+   "text": "the famous bow"
+  },
+  {
+   "s": 28.73,
+   "e": 29.29,
+   "text": "railing was"
+  },
+  {
+   "s": 29.29,
+   "e": 30.21,
+   "text": "found lying on"
+  },
+  {
+   "s": 30.21,
+   "e": 31.23,
+   "text": "the seabed."
+  },
+  {
+   "s": 31.23,
+   "e": 31.81,
+   "text": "Nobody knows"
+  },
+  {
+   "s": 31.81,
+   "e": 32.73,
+   "text": "exactly how"
+  },
+  {
+   "s": 32.73,
+   "e": 33.900000000000006,
+   "text": "long is left."
+  },
+  {
+   "s": 33.97,
+   "e": 34.834,
+   "text": "But one day,"
+  },
+  {
+   "s": 34.834,
+   "e": 35.29,
+   "text": "the Titanic"
+  },
+  {
+   "s": 35.29,
+   "e": 36.7,
+   "text": "will be gone."
+  },
+  {
+   "s": 36.75,
+   "e": 37.25,
+   "text": "Just a rust"
+  },
+  {
+   "s": 37.25,
+   "e": 37.97,
+   "text": "stain on the"
+  },
+  {
+   "s": 37.97,
+   "e": 39.410000000000004,
+   "text": "ocean floor."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.509,
+   3.909
+  ],
+  [
+   7.73,
+   8.13
+  ],
+  [
+   11.370000000000001,
+   11.770000000000001
+  ],
+  [
+   13.13,
+   13.530000000000001
+  ],
+  [
+   16.45,
+   16.849999999999998
+  ],
+  [
+   21.33,
+   21.729999999999997
+  ],
+  [
+   25.849999999999998,
+   26.249999999999996
+  ],
+  [
+   31.13,
+   31.529999999999998
+  ],
+  [
+   36.65,
+   37.05
+  ]
+ ]
+}

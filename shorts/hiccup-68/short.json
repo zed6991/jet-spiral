@@ -1,0 +1,140 @@
+{
+ "title": "The Man Who Hiccupped for 68 Years",
+ "style": "voxel",
+ "kit": "hiccup",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Comic disbelief on 'sixty-eight years. Straight.', amazed on 'four hundred million hics', clear and curious on the explanation, a playful punch on 'Hic!', intrigued and mysterious on 'Scientists think it's a leftover', wonder on 'a tiny echo, from millions of years ago', dry humour on the last line.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "years",
+   "at": "Charles Osborne-0.1"
+  },
+  {
+   "type": "body",
+   "at": "So what-0.1"
+  },
+  {
+   "type": "pond",
+   "at": "But why-0.1"
+  },
+  {
+   "type": "echo",
+   "at": "So every-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Charles just-0.1"
+  }
+ ],
+ "keywords": [
+  "hiccupped",
+  "sixty-eight",
+  "Straight",
+  "1922",
+  "1990",
+  "million",
+  "diaphragm",
+  "twitches",
+  "gulp",
+  "slams",
+  "Hic!",
+  "leftover",
+  "water",
+  "Tadpoles",
+  "gills",
+  "echo",
+  "millions"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 1288,
+  "file": "audio/music/score.mp3",
+  "drop": "Scientists think",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 104,
+  "key": "Bb major",
+  "prompt": "instrumental, quirky comedic retro game soundtrack, bouncy tuba bass, staccato woodwinds, hiccupy synth blips, then a mysterious watery ambient section with deep pads and bubbles, wonder-filled, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Playful cartoon whoosh swipe, transition, one-shot",
+  "whooshDown": "Cartoon dive whoosh descending, one-shot",
+  "pin": "Bright cheerful video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Playful cartoon title slam, bouncy impact, one-shot",
+  "boom": "Cartoon bass boom thump, one-shot",
+  "riser": "Quick magical rising swell, ends abruptly",
+  "hicS": [
+   "Comedic cartoon hiccup sound, single loud hic, one-shot",
+   0.5
+  ],
+  "farm": [
+   "Countryside farm morning, rooster crow and birds",
+   2.0
+  ],
+  "flip": [
+   "Calendar pages flipping fast, rapid paper fluttering",
+   2.0
+  ],
+  "poof": [
+   "Magic poof smoke puff, cartoon transformation",
+   0.8
+  ],
+  "ding": [
+   "Slot machine jackpot counter ding, coins",
+   1.2
+  ],
+  "twang": [
+   "Rubber band twang wobble, cartoon muscle spasm",
+   0.6
+  ],
+  "gulpS": [
+   "Big cartoon gulp swallowing air, comedic",
+   0.6
+  ],
+  "slamS": [
+   "Door slamming shut hard, wooden slam",
+   0.5
+  ],
+  "bubbles": [
+   "Underwater bubbles gurgling up",
+   1.2
+  ],
+  "echoS": [
+   "Deep mysterious echoing whoosh fading, ancient reverb",
+   1.5
+  ]
+ },
+ "ambience": [
+  {
+   "name": "farm",
+   "prompt": "Peaceful countryside farm ambience, birds, distant rooster, gentle breeze, continuous",
+   "db": -30,
+   "to": "So what"
+  },
+  {
+   "name": "pondA",
+   "prompt": "Underwater pond ambience, muffled bubbling water, continuous",
+   "db": -30,
+   "from": "But why",
+   "to": "Charles just"
+  }
+ ]
+}

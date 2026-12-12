@@ -1,0 +1,445 @@
+{
+ "duration": 35.24,
+ "endHit": 33.44,
+ "drop": 22.754,
+ "events": [
+  {
+   "kind": "stamp",
+   "t": 1.39,
+   "gain": -12
+  },
+  {
+   "kind": "tickleS",
+   "t": 3.07,
+   "gain": -14
+  },
+  {
+   "kind": "cricket",
+   "t": 3.98,
+   "gain": -10
+  },
+  {
+   "kind": "whooshDown",
+   "t": 4.67
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.272
+  },
+  {
+   "kind": "pin",
+   "t": 5.822
+  },
+  {
+   "kind": "zap",
+   "t": 7.33,
+   "gain": -10
+  },
+  {
+   "kind": "fly",
+   "t": 7.43,
+   "gain": -12
+  },
+  {
+   "kind": "ding",
+   "t": 10.49,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 11.79
+  },
+  {
+   "kind": "knob",
+   "t": 14.71,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 15.99,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.58
+  },
+  {
+   "kind": "tickleS",
+   "t": 18.29,
+   "gain": -8
+  },
+  {
+   "kind": "giggle",
+   "t": 18.49,
+   "gain": -10
+  },
+  {
+   "kind": "buzz",
+   "t": 19.83,
+   "gain": -14
+  },
+  {
+   "kind": "alarm",
+   "t": 20.61,
+   "gain": -8
+  },
+  {
+   "kind": "glitch",
+   "t": 20.71,
+   "gain": -12
+  },
+  {
+   "kind": "laughS",
+   "t": 21.765,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.504
+  },
+  {
+   "kind": "ding",
+   "t": 23.75,
+   "gain": -10
+  },
+  {
+   "kind": "servo",
+   "t": 24.83,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 25.93
+  },
+  {
+   "kind": "servo",
+   "t": 27.31,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.84
+  },
+  {
+   "kind": "tick",
+   "t": 28.27,
+   "gain": -12
+  },
+  {
+   "kind": "tick",
+   "t": 29.53,
+   "gain": -12
+  },
+  {
+   "kind": "glitch",
+   "t": 31.03,
+   "gain": -8
+  },
+  {
+   "kind": "giggle",
+   "t": 31.33,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 32.21,
+   "gain": -10
+  },
+  {
+   "kind": "laughS",
+   "t": 32.31,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 33.44
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 5.422000000000001,
+  "finaleAt": 33.44
+ },
+ "captions": [
+  {
+   "s": 0.89,
+   "e": 1.81,
+   "text": "You can't"
+  },
+  {
+   "s": 1.81,
+   "e": 2.09,
+   "text": "tickle"
+  },
+  {
+   "s": 2.09,
+   "e": 2.9200000000000004,
+   "text": "yourself."
+  },
+  {
+   "s": 3.07,
+   "e": 3.74,
+   "text": "Try it."
+  },
+  {
+   "s": 3.93,
+   "e": 4.67,
+   "text": "Nothing."
+  },
+  {
+   "s": 4.67,
+   "e": 5.522,
+   "text": "Here's why."
+  },
+  {
+   "s": 5.522,
+   "e": 6.13,
+   "text": "Every time you"
+  },
+  {
+   "s": 6.13,
+   "e": 7.129,
+   "text": "move, your"
+  },
+  {
+   "s": 7.129,
+   "e": 7.77,
+   "text": "brain sends a"
+  },
+  {
+   "s": 7.77,
+   "e": 8.35,
+   "text": "copy of the"
+  },
+  {
+   "s": 8.35,
+   "e": 8.99,
+   "text": "plan to a"
+  },
+  {
+   "s": 8.99,
+   "e": 9.53,
+   "text": "spot at the"
+  },
+  {
+   "s": 9.53,
+   "e": 10.31,
+   "text": "back, called"
+  },
+  {
+   "s": 10.31,
+   "e": 10.49,
+   "text": "the"
+  },
+  {
+   "s": 10.49,
+   "e": 11.389999999999999,
+   "text": "cerebellum."
+  },
+  {
+   "s": 11.71,
+   "e": 12.03,
+   "text": "It predicts"
+  },
+  {
+   "s": 12.03,
+   "e": 13.37,
+   "text": "exactly what"
+  },
+  {
+   "s": 13.37,
+   "e": 13.71,
+   "text": "you're about"
+  },
+  {
+   "s": 13.71,
+   "e": 14.61,
+   "text": "to feel,"
+  },
+  {
+   "s": 14.61,
+   "e": 15.19,
+   "text": "and turns it"
+  },
+  {
+   "s": 15.19,
+   "e": 15.739999999999998,
+   "text": "down."
+  },
+  {
+   "s": 15.99,
+   "e": 16.91,
+   "text": "No surprise,"
+  },
+  {
+   "s": 16.91,
+   "e": 17.83,
+   "text": "no tickle."
+  },
+  {
+   "s": 17.83,
+   "e": 18.29,
+   "text": "Someone else's"
+  },
+  {
+   "s": 18.29,
+   "e": 19.03,
+   "text": "fingers?"
+  },
+  {
+   "s": 19.03,
+   "e": 19.41,
+   "text": "Your brain"
+  },
+  {
+   "s": 19.41,
+   "e": 20.01,
+   "text": "can't predict"
+  },
+  {
+   "s": 20.01,
+   "e": 20.62,
+   "text": "them."
+  },
+  {
+   "s": 20.71,
+   "e": 21.25,
+   "text": "So it freaks"
+  },
+  {
+   "s": 21.25,
+   "e": 21.99,
+   "text": "out, and you"
+  },
+  {
+   "s": 21.99,
+   "e": 22.689999999999998,
+   "text": "laugh."
+  },
+  {
+   "s": 22.754,
+   "e": 23.27,
+   "text": "But scientists"
+  },
+  {
+   "s": 23.27,
+   "e": 24.417,
+   "text": "found a cheat."
+  },
+  {
+   "s": 24.417,
+   "e": 24.83,
+   "text": "They built a"
+  },
+  {
+   "s": 24.83,
+   "e": 25.43,
+   "text": "robot you"
+  },
+  {
+   "s": 25.43,
+   "e": 25.93,
+   "text": "control with"
+  },
+  {
+   "s": 25.93,
+   "e": 26.86,
+   "text": "one hand,"
+  },
+  {
+   "s": 26.91,
+   "e": 27.41,
+   "text": "to tickle the"
+  },
+  {
+   "s": 27.41,
+   "e": 28.09,
+   "text": "other."
+  },
+  {
+   "s": 28.09,
+   "e": 28.51,
+   "text": "Add a tiny"
+  },
+  {
+   "s": 28.51,
+   "e": 29.63,
+   "text": "delay, a fifth"
+  },
+  {
+   "s": 29.63,
+   "e": 30.57,
+   "text": "of a second,"
+  },
+  {
+   "s": 30.57,
+   "e": 30.75,
+   "text": "and the"
+  },
+  {
+   "s": 30.75,
+   "e": 31.03,
+   "text": "prediction"
+  },
+  {
+   "s": 31.03,
+   "e": 32.11,
+   "text": "breaks."
+  },
+  {
+   "s": 32.11,
+   "e": 32.93,
+   "text": "Now you can"
+  },
+  {
+   "s": 32.93,
+   "e": 33.03,
+   "text": "tickle"
+  },
+  {
+   "s": 33.03,
+   "e": 33.89,
+   "text": "yourself."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   5.422000000000001,
+   5.822000000000001
+  ],
+  [
+   17.729999999999997,
+   18.129999999999995
+  ],
+  [
+   20.61,
+   21.009999999999998
+  ],
+  [
+   21.715,
+   22.115
+  ],
+  [
+   22.654,
+   23.054
+  ],
+  [
+   27.99,
+   28.389999999999997
+  ],
+  [
+   32.01,
+   32.41
+  ]
+ ]
+}

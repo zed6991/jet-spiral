@@ -1,0 +1,518 @@
+{
+ "duration": 17.06,
+ "endHit": 15.46,
+ "drop": 3.17,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 0.05,
+   "name": "impactPunch_medium",
+   "gain": -15
+  },
+  {
+   "kind": "stamp",
+   "t": 1.66,
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 1.51,
+   "name": "pluck",
+   "gain": -16
+  },
+  {
+   "kind": "boom",
+   "t": 2.45,
+   "gain": -15
+  },
+  {
+   "kind": "sample",
+   "t": 3.22,
+   "name": "impactPunch_medium",
+   "gain": -15
+  },
+  {
+   "kind": "sample",
+   "t": 4.507,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 4.637,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 4.767,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 4.897,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.027,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.157,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.287,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.417,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.547,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.677,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.807,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.937,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 6.067,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 6.197,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 6.327,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 6.457,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 6.587,
+   "name": "footstep_grass",
+   "gain": -26,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.99,
+   "name": "impactWood_heavy",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 6.65,
+   "name": "spaceEngineLow",
+   "gain": -20,
+   "rate": 0.6
+  },
+  {
+   "kind": "sample",
+   "t": 8.09,
+   "name": "impactPunch_heavy",
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 8.34,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 8.42,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 8.5,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 8.58,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 8.66,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 8.74,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 8.82,
+   "name": "impactPlate_light",
+   "gain": -18,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.29,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.4,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.51,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.62,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.73,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.84,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 9.95,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 10.06,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 10.17,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 10.28,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 10.39,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 10.5,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 10.61,
+   "name": "footstep_concrete",
+   "gain": -24,
+   "rate": 1.4
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.29,
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 10.89,
+   "name": "click",
+   "gain": -10
+  },
+  {
+   "kind": "sample",
+   "t": 11.14,
+   "name": "error",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 11.99,
+   "name": "scratch",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 12.59,
+   "name": "footstep_carpet",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 12.99,
+   "name": "footstep_carpet",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 13.39,
+   "name": "footstep_carpet",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 13.79,
+   "name": "footstep_carpet",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 14.19,
+   "name": "footstep_carpet",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 14.39,
+   "name": "confirmation",
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 14.81,
+   "gain": -12
+  },
+  {
+   "kind": "boom",
+   "t": 14.81,
+   "gain": -18
+  }
+ ],
+ "musicAt": [],
+ "board": {
+  "start": 0,
+  "finaleAt": 15.46
+ },
+ "captions": [
+  {
+   "s": 0.25,
+   "e": 0.45,
+   "text": "In nineteen"
+  },
+  {
+   "s": 0.45,
+   "e": 1.51,
+   "text": "thirty-two,"
+  },
+  {
+   "s": 1.51,
+   "e": 2.23,
+   "text": "Australia went"
+  },
+  {
+   "s": 2.23,
+   "e": 3.17,
+   "text": "to war..."
+  },
+  {
+   "s": 3.17,
+   "e": 4.507,
+   "text": "with emus."
+  },
+  {
+   "s": 4.507,
+   "e": 5.05,
+   "text": "Twenty thousand"
+  },
+  {
+   "s": 5.05,
+   "e": 5.55,
+   "text": "of them were"
+  },
+  {
+   "s": 5.55,
+   "e": 6.65,
+   "text": "wrecking farms."
+  },
+  {
+   "s": 6.65,
+   "e": 7.17,
+   "text": "So the army"
+  },
+  {
+   "s": 7.17,
+   "e": 7.77,
+   "text": "sent soldiers"
+  },
+  {
+   "s": 7.77,
+   "e": 8.47,
+   "text": "with machine"
+  },
+  {
+   "s": 8.47,
+   "e": 9.28,
+   "text": "guns."
+  },
+  {
+   "s": 9.29,
+   "e": 9.71,
+   "text": "The emus"
+  },
+  {
+   "s": 9.71,
+   "e": 10.79,
+   "text": "scattered, the"
+  },
+  {
+   "s": 10.79,
+   "e": 11.739999999999998,
+   "text": "guns jammed..."
+  },
+  {
+   "s": 11.99,
+   "e": 12.29,
+   "text": "and a month"
+  },
+  {
+   "s": 12.29,
+   "e": 13.33,
+   "text": "later, the army"
+  },
+  {
+   "s": 13.33,
+   "e": 14.39,
+   "text": "gave up."
+  },
+  {
+   "s": 14.39,
+   "e": 15.91,
+   "text": "The emus won."
+  }
+ ],
+ "moves": [
+  [
+   1.51,
+   1.56
+  ],
+  [
+   3.17,
+   3.2199999999999998
+  ],
+  [
+   4.507,
+   4.5569999999999995
+  ],
+  [
+   6.65,
+   6.7
+  ],
+  [
+   10.89,
+   11.290000000000001
+  ],
+  [
+   9.29,
+   9.34
+  ],
+  [
+   11.99,
+   12.040000000000001
+  ],
+  [
+   14.39,
+   14.440000000000001
+  ]
+ ]
+}

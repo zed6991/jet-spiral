@@ -1,0 +1,11 @@
+Title: Your Phone Never Sends Your Card Number 📱 #shorts
+
+Description:
+When you tap your phone to pay, your real card number never leaves it. Your phone and the reader talk by NFC radio, only a few centimetres apart. The phone sends a stand-in number (a token) plus a one-time security code, so a thief who copies it gets nothing. Your bank checks it and approves it in about a second.
+
+Footage: The Wall Street Journal, Apple, Apple Support, ABC News Nightline, Wikipedia (Tokenization), Apple Pay Security and Privacy Overview. Used for commentary and education.
+#applepay #tech #howitworks #security #shorts
+
+Facts (checked 17 Oct 2026):
+- Apple Pay uses a Device Account Number instead of your card number, plus a dynamic security code unique to each transaction ([Apple](https://support.apple.com/en-us/101554))
+- Tokenization replaces a sensitive value with a surrogate value called a token ([Wikipedia](https://en.wikipedia.org/wiki/Tokenization_%28data_security%29))

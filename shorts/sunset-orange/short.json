@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "title": "Why Is the Sky Blue but Sunsets Orange?",
+ "style": "real",
+ "kit": "sunset",
+ "voice_design": "A calm, warm, intelligent adult male narrator, like a premium nature documentary voice. Clear, intimate, slightly amazed, never shouty.",
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "tts_seed": 241,
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  40.5
+ ],
+ "tempo": 1.0,
+ "tail": 1.8,
+ "music": {
+  "engine": "ace",
+  "seed": 8401,
+  "file": "audio/music/score.mp3",
+  "seconds": 45,
+  "bpm": 78,
+  "key": "G major",
+  "prompt": "instrumental, warm golden hour cinematic documentary, gentle acoustic guitar, soft airy pads, warm strings swell, peaceful awe, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "endhit": "Warm cinematic final boom with soft shimmer tail, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "whooshDown": "Soft descending airy whoosh, one-shot",
+  "tick": "Soft subtle mechanical tick, one-shot",
+  "beam": "Soft warm light beam swell, one-shot",
+  "ping": "Tiny bright pinball ping, one-shot",
+  "wind": "Soft high altitude wind, one-shot",
+  "birds": "Distant evening birdsong, short, one-shot"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "white",
+   "at": "Sunlight looks-0.1"
+  },
+  {
+   "type": "scatter",
+   "at": "When it hits-0.1"
+  },
+  {
+   "type": "sky",
+   "at": "Look up-0.1"
+  },
+  {
+   "type": "low",
+   "at": "At sunset-0.1"
+  },
+  {
+   "type": "long",
+   "at": "By the time-0.1"
+  },
+  {
+   "type": "outro",
+   "at": "Same sun-0.1"
+  }
+ ]
+}

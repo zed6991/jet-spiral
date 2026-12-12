@@ -1,0 +1,14 @@
+Title: This Comet Came From Another Star ☄️ #shorts
+Category: 27
+
+Description:
+3I/ATLAS, found on July 1, 2025 by the ATLAS telescope in Chile, is only the third interstellar object ever confirmed. In a Nature Astronomy paper, JWST data show its methane has a deuterium-to-hydrogen ratio of about 3.2-3.3%, roughly 14 times that of comet 67P and higher than any direct measurement of organic molecules in the Solar System. The authors link this to ices formed in a cold, low-metallicity environment. Other studies suggest the comet formed over 3 billion years ago. Deuterium ("heavy hydrogen") has one extra neutron. The nucleus shown is an artist's rendering: no close-up photo of it exists. Claims that this is alien technology have no support in the scientific papers.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#3iatlas #comet #space #astronomy #jwst #shorts
+
+Sources (checked 6 Nov 2026):
+- Roth et al., Nature Astronomy: https://www.nature.com/articles/s41550-026-03002-5
+- Sci.News: https://www.sci.news/astronomy/interstellar-comet-3i-atlas-deuterated-methane-15176.html
+- Phys.org: https://phys.org/news/2026-10-heavy-hydrogen-3iatlas-methane-frigid.html
+- NASA, 3I/ATLAS facts: https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/

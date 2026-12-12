@@ -1,0 +1,408 @@
+{
+ "duration": 34.36,
+ "endHit": 32.56,
+ "drop": null,
+ "events": [
+  {
+   "kind": "glass",
+   "t": 0.15
+  },
+  {
+   "kind": "swoosh",
+   "t": 1.11
+  },
+  {
+   "kind": "tick",
+   "t": 2.91
+  },
+  {
+   "kind": "buzz",
+   "t": 3.21
+  },
+  {
+   "kind": "stamp",
+   "t": 5.582
+  },
+  {
+   "kind": "riser",
+   "t": 4.41
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.21
+  },
+  {
+   "kind": "wood",
+   "t": 7.328
+  },
+  {
+   "kind": "pop",
+   "t": 10.11
+  },
+  {
+   "kind": "blip",
+   "t": 8.752
+  },
+  {
+   "kind": "tick",
+   "t": 9.18
+  },
+  {
+   "kind": "ding",
+   "t": 10.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.028
+  },
+  {
+   "kind": "blip",
+   "t": 11.43
+  },
+  {
+   "kind": "ding",
+   "t": 11.71
+  },
+  {
+   "kind": "blip",
+   "t": 12.73
+  },
+  {
+   "kind": "ding",
+   "t": 13.03
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.13
+  },
+  {
+   "kind": "swoosh",
+   "t": 14.57
+  },
+  {
+   "kind": "stamp",
+   "t": 15.72
+  },
+  {
+   "kind": "glass",
+   "t": 17.51
+  },
+  {
+   "kind": "pop",
+   "t": 19.44
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.37
+  },
+  {
+   "kind": "riser",
+   "t": 20.89
+  },
+  {
+   "kind": "swoosh",
+   "t": 21.49
+  },
+  {
+   "kind": "glass",
+   "t": 21.89
+  },
+  {
+   "kind": "pop",
+   "t": 23.38
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.787
+  },
+  {
+   "kind": "wood",
+   "t": 26.57
+  },
+  {
+   "kind": "swoosh",
+   "t": 26.87
+  },
+  {
+   "kind": "buzz",
+   "t": 28.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.496
+  },
+  {
+   "kind": "glass",
+   "t": 29.191
+  },
+  {
+   "kind": "stamp",
+   "t": 31.54
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.891
+  },
+  {
+   "kind": "endhit",
+   "t": 32.56
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.3100000000000005,
+  "finaleAt": 32.56
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.67,
+   "text": "Why does a"
+  },
+  {
+   "s": 0.67,
+   "e": 1.21,
+   "text": "mirror flip"
+  },
+  {
+   "s": 1.21,
+   "e": 1.65,
+   "text": "left and"
+  },
+  {
+   "s": 1.65,
+   "e": 2.578,
+   "text": "right, but"
+  },
+  {
+   "s": 2.578,
+   "e": 3.37,
+   "text": "never up and"
+  },
+  {
+   "s": 3.37,
+   "e": 4.28,
+   "text": "down?"
+  },
+  {
+   "s": 4.41,
+   "e": 5.3100000000000005,
+   "text": "Here's the twist."
+  },
+  {
+   "s": 5.374,
+   "e": 5.69,
+   "text": "It doesn't"
+  },
+  {
+   "s": 5.69,
+   "e": 6.29,
+   "text": "flip left and"
+  },
+  {
+   "s": 6.29,
+   "e": 7.228,
+   "text": "right at all."
+  },
+  {
+   "s": 7.228,
+   "e": 7.57,
+   "text": "Raise your"
+  },
+  {
+   "s": 7.57,
+   "e": 8.573,
+   "text": "right hand."
+  },
+  {
+   "s": 8.573,
+   "e": 8.93,
+   "text": "Your reflection"
+  },
+  {
+   "s": 8.93,
+   "e": 9.63,
+   "text": "raises the"
+  },
+  {
+   "s": 9.63,
+   "e": 10.21,
+   "text": "hand on the"
+  },
+  {
+   "s": 10.21,
+   "e": 11.33,
+   "text": "same side."
+  },
+  {
+   "s": 11.33,
+   "e": 12.55,
+   "text": "Your head stays up."
+  },
+  {
+   "s": 12.55,
+   "e": 13.49,
+   "text": "Your feet stay"
+  },
+  {
+   "s": 13.49,
+   "e": 14.57,
+   "text": "down."
+  },
+  {
+   "s": 14.57,
+   "e": 14.99,
+   "text": "What actually"
+  },
+  {
+   "s": 14.99,
+   "e": 15.97,
+   "text": "flips is front"
+  },
+  {
+   "s": 15.97,
+   "e": 17.45,
+   "text": "and back."
+  },
+  {
+   "s": 17.45,
+   "e": 18.05,
+   "text": "You face the"
+  },
+  {
+   "s": 18.05,
+   "e": 18.89,
+   "text": "mirror, but"
+  },
+  {
+   "s": 18.89,
+   "e": 19.39,
+   "text": "your reflection"
+  },
+  {
+   "s": 19.39,
+   "e": 20.987,
+   "text": "faces you."
+  },
+  {
+   "s": 20.987,
+   "e": 21.27,
+   "text": "It's like you"
+  },
+  {
+   "s": 21.27,
+   "e": 21.89,
+   "text": "got pressed"
+  },
+  {
+   "s": 21.89,
+   "e": 22.13,
+   "text": "through the"
+  },
+  {
+   "s": 22.13,
+   "e": 23.09,
+   "text": "glass and came"
+  },
+  {
+   "s": 23.09,
+   "e": 23.67,
+   "text": "out inside"
+  },
+  {
+   "s": 23.67,
+   "e": 24.47,
+   "text": "out."
+  },
+  {
+   "s": 24.696,
+   "e": 25.15,
+   "text": "We only call"
+  },
+  {
+   "s": 25.15,
+   "e": 25.79,
+   "text": "it left and"
+  },
+  {
+   "s": 25.79,
+   "e": 26.41,
+   "text": "right because"
+  },
+  {
+   "s": 26.41,
+   "e": 26.87,
+   "text": "we picture"
+  },
+  {
+   "s": 26.87,
+   "e": 27.69,
+   "text": "turning around"
+  },
+  {
+   "s": 27.69,
+   "e": 28.15,
+   "text": "to stand"
+  },
+  {
+   "s": 28.15,
+   "e": 29.35,
+   "text": "there. The mirror"
+  },
+  {
+   "s": 29.35,
+   "e": 30.07,
+   "text": "never turned"
+  },
+  {
+   "s": 30.07,
+   "e": 30.99,
+   "text": "you."
+  },
+  {
+   "s": 30.99,
+   "e": 31.49,
+   "text": "It flipped you"
+  },
+  {
+   "s": 31.49,
+   "e": 33.010000000000005,
+   "text": "front to back."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.3100000000000005,
+   4.710000000000001
+  ],
+  [
+   7.128,
+   7.5280000000000005
+  ],
+  [
+   11.23,
+   11.63
+  ],
+  [
+   14.47,
+   14.870000000000001
+  ],
+  [
+   20.886999999999997,
+   21.286999999999995
+  ],
+  [
+   24.596,
+   24.996
+  ],
+  [
+   28.991,
+   29.391
+  ]
+ ]
+}

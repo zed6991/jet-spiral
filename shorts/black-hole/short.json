@@ -1,0 +1,133 @@
+{
+ "title": "What a Black Hole Would Do to You",
+ "style": "voxel",
+ "kit": "black",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Cosmic wonder with a cheeky edge. Ominous on 'stretched into spaghetti', drawn out and stretching on 'Longer. Thinner.', amused on 'Scientists really call it spaghettification', conspiratorial on the twist, calm and floaty on 'feel nothing', slow and eerie on 'slow down, turn red, and freeze', playful on the last line.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "pull",
+   "at": "Gravity gets-0.1"
+  },
+  {
+   "type": "stretch",
+   "at": "You stretch-0.1"
+  },
+  {
+   "type": "word",
+   "at": "Scientists really-0.1"
+  },
+  {
+   "type": "giant",
+   "at": "But here's-0.1"
+  },
+  {
+   "type": "friend",
+   "at": "Meanwhile-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Like spaghetti-0.1"
+  }
+ ],
+ "keywords": [
+  "spaghetti",
+  "Feet",
+  "Gravity",
+  "harder",
+  "stretch",
+  "Longer",
+  "Thinner",
+  "noodle",
+  "spaghettification",
+  "twist",
+  "giant",
+  "gentle",
+  "nothing",
+  "red",
+  "freeze",
+  "Forever"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 3491,
+  "file": "audio/music/score.mp3",
+  "drop": "But here's the twist",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 96,
+  "key": "C# minor",
+  "prompt": "instrumental, vast cosmic synthwave space soundtrack, deep evolving pads, pulsing sub bass, shimmering arpeggios, slow ominous build, then a weightless dreamy euphoric section, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Cosmic sci-fi whoosh swipe, transition, one-shot",
+  "pin": "Bright sci-fi UI blip pop with sparkle, one-shot",
+  "stamp": "Deep cinematic space title hit, one-shot",
+  "riser": "Cosmic tension riser, swelling shimmer, ends abruptly",
+  "space": [
+   "Deep space rumble drone swell",
+   2.0
+  ],
+  "rumble": [
+   "Ominous deep gravitational rumble, low bass",
+   2.0
+  ],
+  "stretchS": [
+   "Cartoon rubbery stretching sound, elastic boing being pulled long",
+   0.9
+  ],
+  "pull": [
+   "Strong magnetic pull whoosh, sucking force",
+   1.0
+  ],
+  "swirl": [
+   "Swirling cosmic vortex whoosh, spiralling into a drain",
+   1.6
+  ],
+  "boing": [
+   "Cartoon spring boing, comedic",
+   0.5
+  ],
+  "deep": [
+   "Massive deep cosmic bass drone hit, awe-inspiring",
+   2.0
+  ],
+  "float": [
+   "Gentle floating airy shimmer, weightless calm",
+   1.5
+  ],
+  "slowmo": [
+   "Time slowing down, deep pitched-down warble whoosh",
+   1.4
+  ],
+  "freezeS": [
+   "Freeze frame ice crack and time stop effect",
+   0.8
+  ]
+ },
+ "ambience": [
+  {
+   "name": "space",
+   "prompt": "Deep space ambience, low cosmic drone hum with faint shimmering tones, continuous",
+   "db": -28
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Title: Why Do You Feel Cold When You Have a Fever? 🤒 #shorts
+Category: 27
+
+Description:
+A small area at the base of your brain, the hypothalamus, works like a thermostat. During an infection, the immune system releases chemical messengers (such as prostaglandin E2) that raise the thermostat's set point by a couple of degrees. Your body is now below its new target, so it acts as if it is cold: blood vessels in the skin narrow, muscles shiver to make heat, and you reach for blankets. Once you reach the new set point, the chills stop. When the fever breaks, the set point drops back and you sweat to shed the extra heat.
+
+This is a general science explainer, not medical advice.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. Temperatures shown are illustrative.
+#fever #science #body #howitworks #shorts
+
+Sources (checked 11 Nov 2026):
+- Wikipedia, Chills: https://en.wikipedia.org/wiki/Chills
+- Gavi VaccinesWork, Why we get the chills when we're burning up with fever: https://www.gavi.org/vaccineswork/why-we-get-chills-when-were-burning-fever
+- Harrison's Manual of Medicine, Fever: https://harrisons.unboundmedicine.com/harrisons/pview/Harrisons-Manual-of-Medicine/623540/all/FEVER
+- Mental Floss, Why does having a fever make you feel cold?: https://mentalfloss.com/article/504325/why-does-having-fever-make-you-feel-cold

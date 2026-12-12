@@ -1,0 +1,266 @@
+{
+ "duration": 16.2,
+ "endHit": 14.6,
+ "drop": 3.49,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 2.27,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.14,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 3.47,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.34,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 5.365,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.235,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 9.63,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.5,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 12.37,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.24,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 0.81,
+   "name": "glass",
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 2.19,
+   "dur": 1,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 3.59,
+   "gain": -19
+  },
+  {
+   "kind": "sample",
+   "t": 4.17,
+   "name": "select",
+   "gain": -18,
+   "rate": 1
+  },
+  {
+   "kind": "sample",
+   "t": 4.42,
+   "name": "select",
+   "gain": -18,
+   "rate": 1.1
+  },
+  {
+   "kind": "sample",
+   "t": 4.67,
+   "name": "select",
+   "gain": -18,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 5.585,
+   "name": "forceField",
+   "gain": -24,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 7.77,
+   "name": "impactMetal_heavy",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 9.85,
+   "name": "confirmation",
+   "gain": -17
+  },
+  {
+   "kind": "sample",
+   "t": 13.71,
+   "name": "glass",
+   "gain": -18,
+   "rate": 0.8
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 0,
+  "finaleAt": 14.6
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.81,
+   "text": "See this tiny"
+  },
+  {
+   "s": 0.81,
+   "e": 1.41,
+   "text": "hole in a"
+  },
+  {
+   "s": 1.41,
+   "e": 2.29,
+   "text": "plane window?"
+  },
+  {
+   "s": 2.29,
+   "e": 2.65,
+   "text": "It's not a"
+  },
+  {
+   "s": 2.65,
+   "e": 3.3000000000000003,
+   "text": "defect."
+  },
+  {
+   "s": 3.49,
+   "e": 4.17,
+   "text": "Every window has"
+  },
+  {
+   "s": 4.17,
+   "e": 5.0200000000000005,
+   "text": "three panes."
+  },
+  {
+   "s": 5.385,
+   "e": 5.91,
+   "text": "The hole lets"
+  },
+  {
+   "s": 5.91,
+   "e": 6.67,
+   "text": "cabin air into"
+  },
+  {
+   "s": 6.67,
+   "e": 7.47,
+   "text": "the gap..."
+  },
+  {
+   "s": 7.47,
+   "e": 8.03,
+   "text": "so the outer"
+  },
+  {
+   "s": 8.03,
+   "e": 8.81,
+   "text": "pane takes all"
+  },
+  {
+   "s": 8.81,
+   "e": 9.65,
+   "text": "the pressure,"
+  },
+  {
+   "s": 9.65,
+   "e": 10.29,
+   "text": "and the middle"
+  },
+  {
+   "s": 10.29,
+   "e": 10.99,
+   "text": "pane stays in"
+  },
+  {
+   "s": 10.99,
+   "e": 11.65,
+   "text": "reserve as a"
+  },
+  {
+   "s": 11.65,
+   "e": 12.39,
+   "text": "backup."
+  },
+  {
+   "s": 12.39,
+   "e": 12.925,
+   "text": "Bonus:"
+  },
+  {
+   "s": 12.925,
+   "e": 13.47,
+   "text": "it stops your"
+  },
+  {
+   "s": 13.47,
+   "e": 14.13,
+   "text": "window fogging"
+  },
+  {
+   "s": 14.13,
+   "e": 15.049999999999999,
+   "text": "up."
+  }
+ ],
+ "moves": [
+  [
+   2.29,
+   2.69
+  ],
+  [
+   3.49,
+   3.89
+  ],
+  [
+   5.385,
+   5.785
+  ],
+  [
+   9.65,
+   10.05
+  ],
+  [
+   12.39,
+   12.790000000000001
+  ]
+ ]
+}

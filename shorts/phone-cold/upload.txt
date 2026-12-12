@@ -1,0 +1,11 @@
+Title: Why Your Phone Dies in the Cold 🥶 #shorts
+
+Description:
+Your phone says 30%, then dies in the cold. But the charge never left. Inside the battery, lithium ions travel through a liquid from one side to the other, and that flow is what powers your phone. Cold makes that liquid thicker and slows the ions down, so the battery can't push out enough power. The voltage drops, and your phone shuts itself off to stay safe. Warm it up (a pocket works) and the ions get moving again, and your 30% comes back.
+
+Every frame is a 3D voxel world built by code.
+#battery #science #iphone #winter #howitworks #shorts
+
+Facts (checked 24 Oct 2026):
+- Phones work best at 0-35 °C. Battery life drops in very cold conditions, but it's temporary and returns to normal once the battery warms up ([Apple: Maximizing battery performance](https://www.apple.com/batteries/maximizing-performance/))
+- Cold raises a lithium-ion cell's internal resistance and lowers the capacity it can deliver. Under load the voltage drops, and the loss recovers at room temperature ([Battery University BU-502](https://batteryuniversity.com/article/bu-502-discharging-at-high-and-low-temperatures))

@@ -1,0 +1,117 @@
+{
+ "fps": 60,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "style": "real",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  40
+ ],
+ "voice_design": "A friendly, natural American man in his early thirties, talking to a friend across the table. Warm, bright and genuinely curious, with a light smile in his voice. Conversational, not an announcer.",
+ "title": "Why Jet Engines Have a Spiral Painted On",
+ "kit": "jet",
+ "tts_seed": 1301,
+ "music": {
+  "engine": "ace",
+  "seed": 8811,
+  "file": "audio/music/score.mp3",
+  "seconds": 46,
+  "bpm": 104,
+  "key": "D minor",
+  "db": -16,
+  "prompt": "instrumental, sleek modern aviation documentary, pulsing synth bass, airy pads, crisp electronic percussion, tense then confident, cinematic, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "click": "Single crisp small plastic click, one-shot",
+  "paper": "Cardboard lid lifted off a box, light papery scrape, one-shot",
+  "tug": "Fabric tug and stretch, one-shot",
+  "sweep": "Soft broom sweep, short, one-shot",
+  "squish": "Soft clay squish, short, one-shot",
+  "pop": "Small cork pop, one-shot",
+  "thud": "Soft clay thud, one-shot",
+  "hum": "Low idling jet engine hum, distant, one-shot",
+  "alarm": "Short low warning alarm tone, two pulses, one-shot",
+  "spool": "Jet engine spooling up, rising turbine whine, two seconds, one-shot",
+  "muffle": "Muffled engine roar heard through ear defenders, one-shot",
+  "spray": "Short spray paint can hiss, one-shot",
+  "whirr": "Smooth fast turbine whirr, one-shot",
+  "wings": "Birds wings flapping, short, one-shot"
+ },
+ "direction": "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "deco",
+   "at": "It's not-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "warn",
+   "at": "It's a warning-0.05",
+   "tr": "flash"
+  },
+  {
+   "type": "spin",
+   "at": "When the engine-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "blur",
+   "at": "At that speed-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "ears",
+   "at": "And ground-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "paint",
+   "at": "So engineers-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "swirl",
+   "at": "When it turns-0.1",
+   "tr": "whip",
+   "trDir": -1
+  },
+  {
+   "type": "alive",
+   "at": "One glance-0.1",
+   "tr": "zoom"
+  },
+  {
+   "type": "back",
+   "at": "Stay back-0.05",
+   "tr": "flash"
+  },
+  {
+   "type": "birds",
+   "at": "Some people-0.1",
+   "tr": "whip"
+  },
+  {
+   "type": "end",
+   "at": "Its real job-0.1"
+  }
+ ]
+}

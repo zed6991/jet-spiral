@@ -1,0 +1,82 @@
+{
+ "title": "Soap Doesn't Wash Germs Off. It Rips Them Apart",
+ "style": "nutshell",
+ "kit": "soap",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A calm, warm, gently curious adult male narrator with a soft neutral accent, like the narrator of a beloved animated science channel. Clear diction, quiet wonder, a tiny smile in the voice.",
+ "direction": "Narrate like a calm, warm animated-science narrator. Intriguing on the hook, gentle wonder on the mechanism, a little drama on the key moment, then a quiet, satisfying finish on the last line.",
+ "tts_seed": 11,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 3848,
+  "file": "audio/music/score.mp3",
+  "drop": "The tails stab",
+  "drop_fill": true,
+  "seconds": 50,
+  "bpm": 90,
+  "key": "D major",
+  "prompt": "instrumental, playful bubbly animated science underscore, pizzicato strings, marimba, soft synth plucks, light percussion, curious then triumphant, cinematic, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "sfx": {
+  "pin": "Soft glassy pluck, bright bell-like ping, gentle, one-shot",
+  "stamp": "Soft cartoon bubble pop, light and cute, one-shot",
+  "whoosh": "Soft airy whoosh transition, smooth, one-shot",
+  "zip": "Small soft electric zap, gentle crackle, one-shot",
+  "vibrate": "Low gentle electric hum, steady, continuous",
+  "buzz": "Soft cartoon wrong-answer buzz, low and gentle, one-shot",
+  "type": "Soapy hands scrubbing with lots of bubbles, squishy lather, continuous",
+  "riser": "Soft rising synth swell, building tension, ends abruptly",
+  "boom": "Soft low synth thud, deep and round, one-shot",
+  "endhit": "Warm soft synth chord swell resolving, gentle, one-shot",
+  "slap": "Soft cartoon tap, light and cute, one-shot",
+  "rip": "Soft cartoon tearing rip, squishy, one-shot",
+  "whooshDown": "Soft descending airy whoosh, one-shot"
+ },
+ "keywords": [
+  "rips",
+  "apart",
+  "fat",
+  "tadpoles",
+  "water",
+  "tails",
+  "stab",
+  "pieces",
+  "rinses",
+  "twenty"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "coat",
+   "at": "Lots of-0.1"
+  },
+  {
+   "type": "tadpole",
+   "at": "Soap is made-0.1"
+  },
+  {
+   "type": "stab",
+   "at": "The tails stab-0.1"
+  },
+  {
+   "type": "rinse",
+   "at": "Then water-0.1"
+  },
+  {
+   "type": "scrub",
+   "at": "That's why-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Soap doesn't just#2-0.1"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "duration": 36.43,
+ "endHit": 34.63,
+ "drop": 20.91,
+ "events": [
+  {
+   "kind": "glideS",
+   "t": 0.05
+  },
+  {
+   "kind": "wobble",
+   "t": 0.6
+  },
+  {
+   "kind": "slip",
+   "t": 0.65
+  },
+  {
+   "kind": "drip",
+   "t": 1.44
+  },
+  {
+   "kind": "pin",
+   "t": 1.59
+  },
+  {
+   "kind": "stamp",
+   "t": 0.1
+  },
+  {
+   "kind": "riser",
+   "t": 3.83
+  },
+  {
+   "kind": "descend",
+   "t": 4.03
+  },
+  {
+   "kind": "thud",
+   "t": 4.23
+  },
+  {
+   "kind": "press",
+   "t": 4.28
+  },
+  {
+   "kind": "pin",
+   "t": 4.28
+  },
+  {
+   "kind": "pin",
+   "t": 5.732
+  },
+  {
+   "kind": "swish",
+   "t": 6.32
+  },
+  {
+   "kind": "buzz",
+   "t": 7.57
+  },
+  {
+   "kind": "blip",
+   "t": 8.97
+  },
+  {
+   "kind": "stamp",
+   "t": 9.02
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.55
+  },
+  {
+   "kind": "computer",
+   "t": 13.09
+  },
+  {
+   "kind": "pin",
+   "t": 11.47
+  },
+  {
+   "kind": "blip",
+   "t": 11.69
+  },
+  {
+   "kind": "blip",
+   "t": 12.19
+  },
+  {
+   "kind": "stamp",
+   "t": 10.17
+  },
+  {
+   "kind": "blip",
+   "t": 13.89
+  },
+  {
+   "kind": "blip",
+   "t": 14.11
+  },
+  {
+   "kind": "blip",
+   "t": 14.33
+  },
+  {
+   "kind": "blip",
+   "t": 14.55
+  },
+  {
+   "kind": "blip",
+   "t": 14.77
+  },
+  {
+   "kind": "blip",
+   "t": 14.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.745
+  },
+  {
+   "kind": "pin",
+   "t": 17.2
+  },
+  {
+   "kind": "pin",
+   "t": 18.1
+  },
+  {
+   "kind": "whooshDown",
+   "t": 19.33
+  },
+  {
+   "kind": "blip",
+   "t": 20.31
+  },
+  {
+   "kind": "blip",
+   "t": 20.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.41
+  },
+  {
+   "kind": "descend",
+   "t": 20.91
+  },
+  {
+   "kind": "contact",
+   "t": 21.55
+  },
+  {
+   "kind": "scrape",
+   "t": 22.63
+  },
+  {
+   "kind": "pin",
+   "t": 23.87
+  },
+  {
+   "kind": "wobble",
+   "t": 25.21
+  },
+  {
+   "kind": "drip",
+   "t": 26.31
+  },
+  {
+   "kind": "stamp",
+   "t": 27.87
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.69
+  },
+  {
+   "kind": "freeze",
+   "t": 29.06
+  },
+  {
+   "kind": "descend",
+   "t": 29.83
+  },
+  {
+   "kind": "wobble",
+   "t": 30.69
+  },
+  {
+   "kind": "glideS",
+   "t": 31.59
+  },
+  {
+   "kind": "slip",
+   "t": 33.63
+  },
+  {
+   "kind": "thud",
+   "t": 33.98
+  },
+  {
+   "kind": "birdies",
+   "t": 34.08
+  },
+  {
+   "kind": "stamp",
+   "t": 33.73
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.47
+  },
+  {
+   "kind": "endhit",
+   "t": 34.63
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 2.67,
+  "finaleAt": 34.63
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.65,
+   "text": "Ice isn't"
+  },
+  {
+   "s": 0.65,
+   "e": 0.87,
+   "text": "slippery"
+  },
+  {
+   "s": 0.87,
+   "e": 1.49,
+   "text": "because it"
+  },
+  {
+   "s": 1.49,
+   "e": 1.85,
+   "text": "melts under"
+  },
+  {
+   "s": 1.85,
+   "e": 2.77,
+   "text": "your feet."
+  },
+  {
+   "s": 2.77,
+   "e": 3.05,
+   "text": "That's what we"
+  },
+  {
+   "s": 3.05,
+   "e": 3.29,
+   "text": "were all"
+  },
+  {
+   "s": 3.29,
+   "e": 3.992,
+   "text": "taught."
+  },
+  {
+   "s": 3.992,
+   "e": 4.23,
+   "text": "Your weight"
+  },
+  {
+   "s": 4.23,
+   "e": 5.03,
+   "text": "squeezes the"
+  },
+  {
+   "s": 5.03,
+   "e": 6.19,
+   "text": "ice, it melts,"
+  },
+  {
+   "s": 6.19,
+   "e": 7.07,
+   "text": "and you slide."
+  },
+  {
+   "s": 7.204,
+   "e": 7.57,
+   "text": "But the math"
+  },
+  {
+   "s": 7.57,
+   "e": 8.73,
+   "text": "never worked."
+  },
+  {
+   "s": 8.73,
+   "e": 8.97,
+   "text": "You're not"
+  },
+  {
+   "s": 8.97,
+   "e": 9.965,
+   "text": "heavy enough."
+  },
+  {
+   "s": 9.965,
+   "e": 10.92,
+   "text": "So in 2025,"
+  },
+  {
+   "s": 11.47,
+   "e": 11.69,
+   "text": "physicists"
+  },
+  {
+   "s": 11.69,
+   "e": 13.21,
+   "text": "rebuilt ice in"
+  },
+  {
+   "s": 13.21,
+   "e": 14.09,
+   "text": "a computer,"
+  },
+  {
+   "s": 14.09,
+   "e": 14.69,
+   "text": "molecule by"
+  },
+  {
+   "s": 14.69,
+   "e": 15.63,
+   "text": "molecule."
+  },
+  {
+   "s": 15.63,
+   "e": 16.15,
+   "text": "Every ice"
+  },
+  {
+   "s": 16.15,
+   "e": 17.25,
+   "text": "molecule has a"
+  },
+  {
+   "s": 17.25,
+   "e": 18.05,
+   "text": "plus end and"
+  },
+  {
+   "s": 18.05,
+   "e": 19.21,
+   "text": "a minus end."
+  },
+  {
+   "s": 19.21,
+   "e": 19.63,
+   "text": "So does the"
+  },
+  {
+   "s": 19.63,
+   "e": 20.21,
+   "text": "bottom of your"
+  },
+  {
+   "s": 20.21,
+   "e": 20.91,
+   "text": "shoe."
+  },
+  {
+   "s": 20.91,
+   "e": 21.31,
+   "text": "The moment"
+  },
+  {
+   "s": 21.31,
+   "e": 22.29,
+   "text": "they touch,"
+  },
+  {
+   "s": 22.29,
+   "e": 23.01,
+   "text": "your shoe tugs"
+  },
+  {
+   "s": 23.01,
+   "e": 23.55,
+   "text": "the molecules"
+  },
+  {
+   "s": 23.55,
+   "e": 24.725,
+   "text": "out of line."
+  },
+  {
+   "s": 24.725,
+   "e": 24.93,
+   "text": "The neat"
+  },
+  {
+   "s": 24.93,
+   "e": 25.21,
+   "text": "crystal"
+  },
+  {
+   "s": 25.21,
+   "e": 26.17,
+   "text": "crumbles into"
+  },
+  {
+   "s": 26.17,
+   "e": 26.75,
+   "text": "a wet,"
+  },
+  {
+   "s": 26.75,
+   "e": 27.87,
+   "text": "wobbly film."
+  },
+  {
+   "s": 27.87,
+   "e": 28.33,
+   "text": "No melting"
+  },
+  {
+   "s": 28.33,
+   "e": 29.11,
+   "text": "needed."
+  },
+  {
+   "s": 29.11,
+   "e": 29.49,
+   "text": "It even"
+  },
+  {
+   "s": 29.49,
+   "e": 30.15,
+   "text": "happened near"
+  },
+  {
+   "s": 30.15,
+   "e": 31.69,
+   "text": "absolute zero."
+  },
+  {
+   "s": 31.69,
+   "e": 32.33,
+   "text": "Ice doesn't"
+  },
+  {
+   "s": 32.33,
+   "e": 32.77,
+   "text": "melt under"
+  },
+  {
+   "s": 32.77,
+   "e": 33.37,
+   "text": "you."
+  },
+  {
+   "s": 33.37,
+   "e": 33.83,
+   "text": "It falls"
+  },
+  {
+   "s": 33.83,
+   "e": 35.080000000000005,
+   "text": "apart."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.67,
+   3.07
+  ],
+  [
+   9.865,
+   10.265
+  ],
+  [
+   15.530000000000001,
+   15.930000000000001
+  ],
+  [
+   20.81,
+   21.209999999999997
+  ],
+  [
+   29.009999999999998,
+   29.409999999999997
+  ],
+  [
+   31.59,
+   31.99
+  ]
+ ]
+}

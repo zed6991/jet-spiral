@@ -1,0 +1,59 @@
+{
+ "title": "The Gold in the Cracks",
+ "style": "lumen",
+ "kit": "kintsugi",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A warm, deep, calm adult male narrator with a soft, intimate, cinematic documentary voice. Unhurried and grounded, quietly confident, slight natural rasp.",
+ "direction": "Narrate like the voice-over of an award-winning short film about heartbreak: intimate and tender at first, almost a whisper on the memories, then steadily stronger and resolute from 'So don't bury the pain'. Let the ellipses breathe. Finish quiet, warm and certain.",
+ "tts_seed": 11,
+ "tempo": 1.0,
+ "music": {
+  "engine": "ace",
+  "seed": 5150,
+  "file": "audio/music/score.mp3",
+  "drop": "So don't bury",
+  "drop_fill": true,
+  "seconds": 100,
+  "bpm": 70,
+  "key": "C minor",
+  "prompt": "instrumental, intimate cinematic score, sparse felt piano, solo cello, soft room tone, slow heartbeat pulse, melancholic then hopeful, gradual build into warm swelling strings and deep drums, emotional film soundtrack, polished, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 2.4,
+ "scenes": [
+  {
+   "type": "bowl",
+   "at": "start"
+  }
+ ],
+ "keywords": [
+  "broke",
+  "pain",
+  "kintsugi",
+  "beautiful",
+  "failed",
+  "sharpened",
+  "work",
+  "strong",
+  "gold"
+ ],
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.5
+ },
+ "sfx": {
+  "type": "Soft rain on a window at night, quiet room, calm continuous ambience",
+  "stamp": "A single sharp porcelain crack, ceramic bowl splitting, close-up, one-shot",
+  "boom": "A ceramic bowl shattering, porcelain shards scattering on stone, with a deep soft cinematic impact, one-shot",
+  "buzz": "A single deep slow heartbeat thump, muffled, cinematic, one-shot",
+  "zip": "Small porcelain pieces clicking together, delicate ceramic clink, one-shot",
+  "marker": "Molten gold pouring slowly, soft liquid metal flow with gentle sizzle, continuous",
+  "pin": "A single soft glassy chime, gentle bell ping with a short warm shimmer, one-shot",
+  "whoosh": "A soft airy cinematic whoosh, gentle swish passing by, one-shot",
+  "whooshDown": "A soft descending airy swoosh fading away, gentle, one-shot",
+  "riser": "A slow soft cinematic swell, rising strings and airy shimmer building to a peak, ends abruptly",
+  "endhit": "A huge warm cinematic impact, deep boom with a soft orchestral hit and long reverb tail, one-shot"
+ }
+}

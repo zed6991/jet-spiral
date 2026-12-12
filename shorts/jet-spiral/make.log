@@ -1,0 +1,91 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+39.60s -> 37.42s -> 37.40s (12 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+Align:   0%|          | 0/37.4 [00:00<?, ?sec/s]Align:  61%|██████    | 22.68/37.4 [00:00<00:00, 28.37sec/s]Align: 100%|█████████▉| 37.38/37.4 [00:00<00:00, 43.60sec/s]Align: 100%|██████████| 37.4/37.4 [00:00<00:00, 39.73sec/s] 
+Adjustment:   0%|          | 0/37.38 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 37.38/37.38 [00:00<00:00, 41031.95sec/s]
+100 words, narration ends 37.33s (7 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral score
+  ACE-Step 1.5: 32s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 8811)
+   music done in 32s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+31 events, duration 39.38s, end hit 37.58s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+  Stable Audio 3: alarm: 12s in ComfyUI
+  Stable Audio 3: blip: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: hum: 4s in ComfyUI
+  Stable Audio 3: muffle: 4s in ComfyUI
+  Stable Audio 3: riser: 2s in ComfyUI
+  Stable Audio 3: spool: 4s in ComfyUI
+  Stable Audio 3: spray: 4s in ComfyUI
+  Stable Audio 3: stamp: 2s in ComfyUI
+  Stable Audio 3: whirr: 4s in ComfyUI
+  Stable Audio 3: whoosh: 2s in ComfyUI
+  Stable Audio 3: wings: 4s in ComfyUI
+AI sfx pack: 37 files in /Users/zaeed/one-shot-video-local/shorts/jet-spiral/audio/sfx
+   sfx done in 57s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 18.1 dB
+31 sound events; measured -13.95 LUFS -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/audio/mix.wav
+   mix done in 7s
+== check
+FAIL  word 'a' at 4.45s has a 0.06s timing: the aligner guessed, so cues near it may drift
+WARN  dead moment 20.89-23.86s (3.0s with no camera move or sound): add a stamp, note or focus
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+1 failure(s), 1 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+24 stills (0.7 1.4 3.4 3.5 5.0 4.8 6.0 7.5 10.4 11.7 14.4 15.8 18.5 19.1 21.2 22.3 24.8 26.1 28.8 28.5 29.6 31.2 34.2 36.5) -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/out/sheet.jpg 
+   snaps done in 7s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/jet-spiral 1080 /Users/zaeed/one-shot-video-local/shorts/jet-spiral/out/jet-spiral.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1181  13s  eta 237s
+frame 120/1181  23s  eta 205s
+frame 180/1181  34s  eta 191s
+frame 240/1181  46s  eta 180s
+frame 300/1181  58s  eta 169s
+frame 360/1181  69s  eta 158s
+frame 420/1181  81s  eta 146s
+frame 480/1181  93s  eta 135s
+frame 540/1181  104s  eta 124s
+frame 600/1181  116s  eta 112s
+frame 660/1181  128s  eta 101s
+frame 720/1181  139s  eta 89s
+frame 780/1181  151s  eta 78s
+frame 840/1181  163s  eta 66s
+frame 900/1181  174s  eta 54s
+frame 960/1181  184s  eta 42s
+frame 1020/1181  195s  eta 31s
+frame 1080/1181  205s  eta 19s
+frame 1140/1181  216s  eta 8s
+done 1080px x 1181 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/out/jet-spiral.mp4 in 232s
+   render done in 233s
+all done in 340s

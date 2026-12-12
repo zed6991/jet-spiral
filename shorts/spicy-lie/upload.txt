@@ -1,0 +1,12 @@
+Title: Chili Peppers Trick Your Brain Into Feeling Fire 🌶️ #shorts
+
+Description:
+Spicy food isn't actually hot. Your tongue has heat sensors (TRPV1) that fire when something is hot enough to burn you. Capsaicin, the chemical in chili peppers, switches on that same sensor, so your brain gets a "fire!" signal even though nothing is hot: you sweat and go red. Capsaicin doesn't mix with water, so water won't wash it off; milk works better. And birds can't feel it at all: their version of the sensor doesn't respond to capsaicin, so they eat chilies and spread the seeds far away.
+
+A cut-out collage animated by code. The photo cut-outs are AI-generated illustrations, not real photos. The chili plant plate is from Köhler's Medizinal-Pflanzen (public domain).
+#spicy #chili #science #food #howitworks #shorts
+
+Facts (checked 26 Oct 2026):
+- Capsaicin activates TRPV1, the heat-pain receptor (the work behind the 2021 Nobel Prize in Physiology or Medicine) ([Nobel Prize 2021 press release](https://www.nobelprize.org/prizes/medicine/2021/press-release/))
+- Birds' TRPV1 is insensitive to capsaicin (Jordt & Julius, Cell 2002), and birds disperse chili seeds while mammals are deterred (Tewksbury & Nabhan, Nature 2001) ([eScholarship review](https://escholarship.org/content/qt79z5f54v/qt79z5f54v.pdf), [Daily Maverick](https://www.dailymaverick.co.za/article/2022-12-12-why-some-like-it-hot-the-science-of-spiciness.md))
+- Capsaicin is fat-soluble, not water-soluble; milk (casein and fat) eases the burn better than water ([National Dairy Council](https://www.dairy.org/news-articles/does-milk-help-with-spicy-food), Nolden et al. 2019, Penn State, Physiology & Behavior)

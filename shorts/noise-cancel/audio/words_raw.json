@@ -1,0 +1,481 @@
+{
+ "text": " How can headphones make noise disappear, by adding more sound? Sound is a wave in the air, pushing and pulling. Tiny microphones on the outside listen to the noise around you. A chip flips that wave upside down. Where the noise pushes, the new sound pulls. The speaker plays this flipped wave into your ear. When the two waves meet, they cancel out. Push plus pull equals nothing. It works best on steady hums, like a plane engine. Sudden sounds, like voices, are harder to catch. So the soft cushions block those the old way.",
+ "words": [
+  {
+   "word": "How",
+   "start": 0.2,
+   "end": 0.22
+  },
+  {
+   "word": "can",
+   "start": 0.22,
+   "end": 0.48
+  },
+  {
+   "word": "headphones",
+   "start": 0.48,
+   "end": 0.98
+  },
+  {
+   "word": "make",
+   "start": 0.98,
+   "end": 1.4
+  },
+  {
+   "word": "noise",
+   "start": 1.4,
+   "end": 2.0
+  },
+  {
+   "word": "disappear,",
+   "start": 2.0,
+   "end": 2.84
+  },
+  {
+   "word": "by",
+   "start": 3.34,
+   "end": 3.34
+  },
+  {
+   "word": "adding",
+   "start": 3.34,
+   "end": 3.76
+  },
+  {
+   "word": "more",
+   "start": 3.76,
+   "end": 4.1
+  },
+  {
+   "word": "sound?",
+   "start": 4.1,
+   "end": 5.04
+  },
+  {
+   "word": "Sound",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "word": "is",
+   "start": 5.22,
+   "end": 5.5
+  },
+  {
+   "word": "a",
+   "start": 5.56,
+   "end": 5.66
+  },
+  {
+   "word": "wave",
+   "start": 5.66,
+   "end": 5.88
+  },
+  {
+   "word": "in",
+   "start": 5.88,
+   "end": 6.14
+  },
+  {
+   "word": "the",
+   "start": 6.14,
+   "end": 6.26
+  },
+  {
+   "word": "air,",
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "word": "pushing",
+   "start": 7.06,
+   "end": 7.08
+  },
+  {
+   "word": "and",
+   "start": 7.08,
+   "end": 7.48
+  },
+  {
+   "word": "pulling.",
+   "start": 7.48,
+   "end": 8.2
+  },
+  {
+   "word": "Tiny",
+   "start": 8.2,
+   "end": 8.34
+  },
+  {
+   "word": "microphones",
+   "start": 8.34,
+   "end": 8.96
+  },
+  {
+   "word": "on",
+   "start": 8.96,
+   "end": 9.22
+  },
+  {
+   "word": "the",
+   "start": 9.22,
+   "end": 9.32
+  },
+  {
+   "word": "outside",
+   "start": 9.32,
+   "end": 9.78
+  },
+  {
+   "word": "listen",
+   "start": 9.78,
+   "end": 10.26
+  },
+  {
+   "word": "to",
+   "start": 10.26,
+   "end": 10.56
+  },
+  {
+   "word": "the",
+   "start": 10.58,
+   "end": 10.68
+  },
+  {
+   "word": "noise",
+   "start": 10.68,
+   "end": 10.92
+  },
+  {
+   "word": "around",
+   "start": 10.92,
+   "end": 11.18
+  },
+  {
+   "word": "you.",
+   "start": 11.18,
+   "end": 11.32
+  },
+  {
+   "word": "A",
+   "start": 11.72,
+   "end": 11.9
+  },
+  {
+   "word": "chip",
+   "start": 11.94,
+   "end": 12.2
+  },
+  {
+   "word": "flips",
+   "start": 12.64,
+   "end": 12.8
+  },
+  {
+   "word": "that",
+   "start": 12.8,
+   "end": 13.14
+  },
+  {
+   "word": "wave",
+   "start": 13.14,
+   "end": 13.52
+  },
+  {
+   "word": "upside",
+   "start": 13.86,
+   "end": 13.98
+  },
+  {
+   "word": "down.",
+   "start": 13.98,
+   "end": 14.28
+  },
+  {
+   "word": "Where",
+   "start": 14.62,
+   "end": 14.74
+  },
+  {
+   "word": "the",
+   "start": 14.74,
+   "end": 14.9
+  },
+  {
+   "word": "noise",
+   "start": 14.9,
+   "end": 15.12
+  },
+  {
+   "word": "pushes,",
+   "start": 15.12,
+   "end": 15.8
+  },
+  {
+   "word": "the",
+   "start": 16.04,
+   "end": 16.04
+  },
+  {
+   "word": "new",
+   "start": 16.04,
+   "end": 16.28
+  },
+  {
+   "word": "sound",
+   "start": 16.28,
+   "end": 16.66
+  },
+  {
+   "word": "pulls.",
+   "start": 16.66,
+   "end": 17.04
+  },
+  {
+   "word": "The",
+   "start": 17.44,
+   "end": 17.54
+  },
+  {
+   "word": "speaker",
+   "start": 17.54,
+   "end": 17.78
+  },
+  {
+   "word": "plays",
+   "start": 17.78,
+   "end": 18.2
+  },
+  {
+   "word": "this",
+   "start": 18.2,
+   "end": 18.46
+  },
+  {
+   "word": "flipped",
+   "start": 18.66,
+   "end": 18.84
+  },
+  {
+   "word": "wave",
+   "start": 18.94,
+   "end": 19.24
+  },
+  {
+   "word": "into",
+   "start": 19.24,
+   "end": 19.6
+  },
+  {
+   "word": "your",
+   "start": 19.6,
+   "end": 19.82
+  },
+  {
+   "word": "ear.",
+   "start": 19.82,
+   "end": 19.92
+  },
+  {
+   "word": "When",
+   "start": 20.46,
+   "end": 20.56
+  },
+  {
+   "word": "the",
+   "start": 20.56,
+   "end": 20.7
+  },
+  {
+   "word": "two",
+   "start": 20.7,
+   "end": 20.86
+  },
+  {
+   "word": "waves",
+   "start": 20.86,
+   "end": 21.08
+  },
+  {
+   "word": "meet,",
+   "start": 21.08,
+   "end": 21.42
+  },
+  {
+   "word": "they",
+   "start": 21.9,
+   "end": 21.9
+  },
+  {
+   "word": "cancel",
+   "start": 21.9,
+   "end": 22.28
+  },
+  {
+   "word": "out.",
+   "start": 22.28,
+   "end": 22.6
+  },
+  {
+   "word": "Push",
+   "start": 23.12,
+   "end": 23.12
+  },
+  {
+   "word": "plus",
+   "start": 23.12,
+   "end": 23.48
+  },
+  {
+   "word": "pull",
+   "start": 23.48,
+   "end": 23.84
+  },
+  {
+   "word": "equals",
+   "start": 23.84,
+   "end": 24.44
+  },
+  {
+   "word": "nothing.",
+   "start": 24.44,
+   "end": 24.84
+  },
+  {
+   "word": "It",
+   "start": 25.54,
+   "end": 25.66
+  },
+  {
+   "word": "works",
+   "start": 25.66,
+   "end": 25.86
+  },
+  {
+   "word": "best",
+   "start": 26.0,
+   "end": 26.14
+  },
+  {
+   "word": "on",
+   "start": 26.14,
+   "end": 26.48
+  },
+  {
+   "word": "steady",
+   "start": 26.48,
+   "end": 26.88
+  },
+  {
+   "word": "hums,",
+   "start": 26.88,
+   "end": 27.62
+  },
+  {
+   "word": "like",
+   "start": 27.64,
+   "end": 27.68
+  },
+  {
+   "word": "a",
+   "start": 27.68,
+   "end": 27.88
+  },
+  {
+   "word": "plane",
+   "start": 27.98,
+   "end": 28.12
+  },
+  {
+   "word": "engine.",
+   "start": 28.12,
+   "end": 28.62
+  },
+  {
+   "word": "Sudden",
+   "start": 29.02,
+   "end": 29.08
+  },
+  {
+   "word": "sounds,",
+   "start": 29.08,
+   "end": 29.5
+  },
+  {
+   "word": "like",
+   "start": 29.92,
+   "end": 29.92
+  },
+  {
+   "word": "voices,",
+   "start": 29.92,
+   "end": 30.44
+  },
+  {
+   "word": "are",
+   "start": 30.78,
+   "end": 30.8
+  },
+  {
+   "word": "harder",
+   "start": 30.8,
+   "end": 31.04
+  },
+  {
+   "word": "to",
+   "start": 31.04,
+   "end": 31.26
+  },
+  {
+   "word": "catch.",
+   "start": 31.26,
+   "end": 31.42
+  },
+  {
+   "word": "So",
+   "start": 31.94,
+   "end": 32.06
+  },
+  {
+   "word": "the",
+   "start": 32.06,
+   "end": 32.36
+  },
+  {
+   "word": "soft",
+   "start": 32.36,
+   "end": 32.72
+  },
+  {
+   "word": "cushions",
+   "start": 32.84,
+   "end": 33.18
+  },
+  {
+   "word": "block",
+   "start": 33.18,
+   "end": 33.42
+  },
+  {
+   "word": "those",
+   "start": 33.42,
+   "end": 33.84
+  },
+  {
+   "word": "the",
+   "start": 33.84,
+   "end": 34.12
+  },
+  {
+   "word": "old",
+   "start": 34.12,
+   "end": 34.26
+  },
+  {
+   "word": "way.",
+   "start": 34.26,
+   "end": 34.36
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

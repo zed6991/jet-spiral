@@ -1,0 +1,675 @@
+{
+ "duration": 43.02,
+ "endHit": 40.62,
+ "drop": 3.05,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0,
+   "dur": 1.2
+  },
+  {
+   "kind": "slap",
+   "t": 0.95
+  },
+  {
+   "kind": "slap",
+   "t": 1.09
+  },
+  {
+   "kind": "sample",
+   "t": 2.048,
+   "name": "select"
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.55,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 3.29,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whooshDown",
+   "t": 3.05
+  },
+  {
+   "kind": "sample",
+   "t": 3.97,
+   "name": "forceField",
+   "rate": 1.2
+  },
+  {
+   "kind": "zip",
+   "t": 5.078
+  },
+  {
+   "kind": "sample",
+   "t": 6.41,
+   "name": "select"
+  },
+  {
+   "kind": "slap",
+   "t": 8.57
+  },
+  {
+   "kind": "type",
+   "t": 9.276,
+   "dur": 0.6
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.65
+  },
+  {
+   "kind": "sample",
+   "t": 10.95,
+   "name": "impactMetal_heavy"
+  },
+  {
+   "kind": "boom",
+   "t": 10.95
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.61
+  },
+  {
+   "kind": "riser",
+   "t": 11.99,
+   "dur": 0.8
+  },
+  {
+   "kind": "slap",
+   "t": 13.04
+  },
+  {
+   "kind": "sample",
+   "t": 13.49,
+   "name": "impactPlate_heavy"
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.51,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 14.25,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 14.837,
+   "name": "impactMetal_light"
+  },
+  {
+   "kind": "sample",
+   "t": 15.087,
+   "name": "impactMetal_light"
+  },
+  {
+   "kind": "riser",
+   "t": 14.63,
+   "dur": 0.7
+  },
+  {
+   "kind": "boom",
+   "t": 15.43
+  },
+  {
+   "kind": "sample",
+   "t": 17.03,
+   "name": "computerNoise",
+   "rate": 1.3
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.17
+  },
+  {
+   "kind": "glitch",
+   "t": 20.41
+  },
+  {
+   "kind": "sample",
+   "t": 20.41,
+   "name": "lowFrequency_explosion"
+  },
+  {
+   "kind": "sample",
+   "t": 21.268,
+   "name": "select"
+  },
+  {
+   "kind": "type",
+   "t": 22.65,
+   "dur": 0.9
+  },
+  {
+   "kind": "stamp",
+   "t": 23.41
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.8,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 24.54,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.72
+  },
+  {
+   "kind": "type",
+   "t": 25.09,
+   "dur": 0.8
+  },
+  {
+   "kind": "slap",
+   "t": 25.79
+  },
+  {
+   "kind": "sample",
+   "t": 26.75,
+   "name": "thrusterFire",
+   "rate": 0.9
+  },
+  {
+   "kind": "sample",
+   "t": 27.87,
+   "name": "confirmation"
+  },
+  {
+   "kind": "sample",
+   "t": 28.95,
+   "name": "impactGlass_light",
+   "v": 0,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 29.17,
+   "name": "impactGlass_light",
+   "v": 1,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 29.39,
+   "name": "impactGlass_light",
+   "v": 2,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 29.61,
+   "name": "impactGlass_light",
+   "v": 3,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 29.83,
+   "name": "impactGlass_light",
+   "v": 4,
+   "rate": 1.2
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.03,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 30.77,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.75,
+   "gain": -20
+  },
+  {
+   "kind": "slap",
+   "t": 31.15
+  },
+  {
+   "kind": "sample",
+   "t": 32.93,
+   "name": "impactPlate_light",
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 33.05,
+   "name": "impactPlate_light",
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 33.17,
+   "name": "impactPlate_light",
+   "v": 2
+  },
+  {
+   "kind": "stamp",
+   "t": 33.29
+  },
+  {
+   "kind": "type",
+   "t": 34.19,
+   "dur": 0.8
+  },
+  {
+   "kind": "slap",
+   "t": 35.51
+  },
+  {
+   "kind": "whooshDown",
+   "t": 36.14
+  },
+  {
+   "kind": "sample",
+   "t": 37.81,
+   "name": "forceField",
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 40.09,
+   "name": "impactMetal_medium"
+  },
+  {
+   "kind": "whoosh",
+   "t": 41.32,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 41.62
+  },
+  {
+   "kind": "endhit",
+   "t": 40.62
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.05,
+  "finaleAt": 40.62
+ },
+ "captions": [
+  {
+   "s": 0.27,
+   "e": 0.63,
+   "text": "Here's what's"
+  },
+  {
+   "s": 0.63,
+   "e": 0.95,
+   "text": "happening in the"
+  },
+  {
+   "s": 0.95,
+   "e": 2.048,
+   "text": "world right now..."
+  },
+  {
+   "s": 2.048,
+   "e": 2.61,
+   "text": "in under a"
+  },
+  {
+   "s": 2.61,
+   "e": 3.05,
+   "text": "minute."
+  },
+  {
+   "s": 3.05,
+   "e": 3.55,
+   "text": "One."
+  },
+  {
+   "s": 3.55,
+   "e": 3.97,
+   "text": "The Strait of"
+  },
+  {
+   "s": 3.97,
+   "e": 4.87,
+   "text": "Hormuz."
+  },
+  {
+   "s": 4.987,
+   "e": 5.51,
+   "text": "A narrow gap"
+  },
+  {
+   "s": 5.51,
+   "e": 6.17,
+   "text": "of sea where"
+  },
+  {
+   "s": 6.17,
+   "e": 6.69,
+   "text": "about a fifth"
+  },
+  {
+   "s": 6.69,
+   "e": 7.29,
+   "text": "of the world's"
+  },
+  {
+   "s": 7.29,
+   "e": 8.47,
+   "text": "oil sails through."
+  },
+  {
+   "s": 8.47,
+   "e": 9.276,
+   "text": "But Iran,"
+  },
+  {
+   "s": 9.276,
+   "e": 9.75,
+   "text": "eight months into"
+  },
+  {
+   "s": 9.75,
+   "e": 10.21,
+   "text": "a war with"
+  },
+  {
+   "s": 10.21,
+   "e": 11.21,
+   "text": "America, has shut"
+  },
+  {
+   "s": 11.21,
+   "e": 11.71,
+   "text": "it."
+  },
+  {
+   "s": 11.71,
+   "e": 12.15,
+   "text": "That's why oil"
+  },
+  {
+   "s": 12.15,
+   "e": 12.79,
+   "text": "is over a"
+  },
+  {
+   "s": 12.79,
+   "e": 13.49,
+   "text": "hundred dollars a"
+  },
+  {
+   "s": 13.49,
+   "e": 14.01,
+   "text": "barrel."
+  },
+  {
+   "s": 14.01,
+   "e": 14.537,
+   "text": "Two."
+  },
+  {
+   "s": 14.537,
+   "e": 15.19,
+   "text": "America is sending"
+  },
+  {
+   "s": 15.19,
+   "e": 15.83,
+   "text": "a third aircraft"
+  },
+  {
+   "s": 15.83,
+   "e": 16.79,
+   "text": "carrier..."
+  },
+  {
+   "s": 16.79,
+   "e": 17.03,
+   "text": "and up to"
+  },
+  {
+   "s": 17.03,
+   "e": 17.89,
+   "text": "ten thousand more"
+  },
+  {
+   "s": 17.89,
+   "e": 19.47,
+   "text": "sailors and Marines."
+  },
+  {
+   "s": 19.47,
+   "e": 20.05,
+   "text": "Meanwhile, Iran's"
+  },
+  {
+   "s": 20.05,
+   "e": 21.268,
+   "text": "money has crashed."
+  },
+  {
+   "s": 21.268,
+   "e": 21.93,
+   "text": "One dollar now"
+  },
+  {
+   "s": 21.93,
+   "e": 22.69,
+   "text": "buys almost two"
+  },
+  {
+   "s": 22.69,
+   "e": 23.05,
+   "text": "and a half"
+  },
+  {
+   "s": 23.05,
+   "e": 24.259999999999998,
+   "text": "million rials."
+  },
+  {
+   "s": 24.3,
+   "e": 24.919999999999998,
+   "text": "Three."
+  },
+  {
+   "s": 25.12,
+   "e": 25.65,
+   "text": "Twenty-three years"
+  },
+  {
+   "s": 25.65,
+   "e": 26.75,
+   "text": "after the invasion,"
+  },
+  {
+   "s": 26.75,
+   "e": 27.25,
+   "text": "the last American"
+  },
+  {
+   "s": 27.25,
+   "e": 27.99,
+   "text": "troops have left"
+  },
+  {
+   "s": 27.99,
+   "e": 28.73,
+   "text": "Iraq."
+  },
+  {
+   "s": 28.73,
+   "e": 29.25,
+   "text": "Iraq threw a"
+  },
+  {
+   "s": 29.25,
+   "e": 30.53,
+   "text": "four-day holiday."
+  },
+  {
+   "s": 30.53,
+   "e": 31.05,
+   "text": "Four."
+  },
+  {
+   "s": 31.05,
+   "e": 31.65,
+   "text": "Russia's army is"
+  },
+  {
+   "s": 31.65,
+   "e": 32.81,
+   "text": "growing again."
+  },
+  {
+   "s": 32.89,
+   "e": 33.49,
+   "text": "Putin's fourth order"
+  },
+  {
+   "s": 33.49,
+   "e": 34.11,
+   "text": "this year pushes"
+  },
+  {
+   "s": 34.11,
+   "e": 34.83,
+   "text": "it past one"
+  },
+  {
+   "s": 34.83,
+   "e": 35.21,
+   "text": "and a half"
+  },
+  {
+   "s": 35.21,
+   "e": 36.440000000000005,
+   "text": "million soldiers."
+  },
+  {
+   "s": 36.49,
+   "e": 37.15,
+   "text": "So keep an"
+  },
+  {
+   "s": 37.15,
+   "e": 37.51,
+   "text": "eye on that"
+  },
+  {
+   "s": 37.51,
+   "e": 38.53,
+   "text": "tiny strait..."
+  },
+  {
+   "s": 38.63,
+   "e": 39.17,
+   "text": "because what happens"
+  },
+  {
+   "s": 39.17,
+   "e": 39.89,
+   "text": "there ends up"
+  },
+  {
+   "s": 39.89,
+   "e": 40.27,
+   "text": "in your fuel"
+  },
+  {
+   "s": 40.27,
+   "e": 41.07,
+   "text": "tank."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   3.1
+  ],
+  [
+   3,
+   4.5
+  ],
+  [
+   4.878,
+   5.878
+  ],
+  [
+   6.21,
+   7.41
+  ],
+  [
+   8.42,
+   9.42
+  ],
+  [
+   10.649999999999999,
+   11.2
+  ],
+  [
+   11.610000000000001,
+   12.81
+  ],
+  [
+   14.137,
+   15.537
+  ],
+  [
+   19.169999999999998,
+   20.369999999999997
+  ],
+  [
+   24.720000000000002,
+   26.020000000000003
+  ],
+  [
+   26.55,
+   27.75
+  ],
+  [
+   28.95,
+   30.349999999999998
+  ],
+  [
+   30.6,
+   32
+  ],
+  [
+   33.03,
+   36.03
+  ],
+  [
+   36.14,
+   37.54
+  ],
+  [
+   39.89,
+   42.49
+  ]
+ ]
+}

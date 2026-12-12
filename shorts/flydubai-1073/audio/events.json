@@ -1,0 +1,860 @@
+{
+ "duration": 69.02,
+ "endHit": 66.02,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0,
+   "dur": 3.4,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 0.3,
+   "name": "spaceEngineLow",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 5.02,
+   "name": "error",
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 5.07,
+   "dur": 1.6
+  },
+  {
+   "kind": "boom",
+   "t": 5.12
+  },
+  {
+   "kind": "slap",
+   "t": 6.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.859,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 7.509,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 7.809,
+   "dur": 0.8,
+   "gain": -26
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.15,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 10.55,
+   "name": "tick",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 11.97,
+   "name": "spaceEngineLow",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 12.37,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 12.95,
+   "name": "select",
+   "gain": -18,
+   "rate": 1.2
+  },
+  {
+   "kind": "type",
+   "t": 13.79,
+   "dur": 1.6,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 15.29,
+   "name": "confirmation",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 16.85,
+   "name": "tick",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 18.69,
+   "name": "forceField",
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.83,
+   "gain": -22
+  },
+  {
+   "kind": "type",
+   "t": 20.23,
+   "dur": 0.9,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 21.57,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 22.09,
+   "name": "impactPunch_heavy",
+   "gain": -14
+  },
+  {
+   "kind": "buzz",
+   "t": 22.24,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 24.31,
+   "name": "impactMetal_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 25.71,
+   "name": "error",
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 25.51,
+   "dur": 1.2,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.267,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 29.4,
+   "name": "error",
+   "gain": -15
+  },
+  {
+   "kind": "whooshDown",
+   "t": 29.4,
+   "dur": 1.2,
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 29.5,
+   "name": "lowFrequency_explosion",
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 31.712
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.657,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 33.457,
+   "name": "switch",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 33.607,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 34.657,
+   "name": "computerNoise",
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 35.99,
+   "name": "click",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 36.11,
+   "name": "click",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 36.23,
+   "name": "click",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 36.35,
+   "name": "click",
+   "gain": -18
+  },
+  {
+   "kind": "buzz",
+   "t": 36.64,
+   "gain": -18
+  },
+  {
+   "kind": "stamp",
+   "t": 37.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 38.79,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 41.96,
+   "name": "switch",
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 42.31,
+   "name": "doorOpen",
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 44.23,
+   "name": "footstep_carpet",
+   "gain": -16,
+   "v": 0
+  },
+  {
+   "kind": "sample",
+   "t": 44.39,
+   "name": "footstep_carpet",
+   "gain": -16,
+   "v": 1
+  },
+  {
+   "kind": "sample",
+   "t": 44.55,
+   "name": "footstep_carpet",
+   "gain": -16,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 44.71,
+   "name": "footstep_carpet",
+   "gain": -16,
+   "v": 3
+  },
+  {
+   "kind": "sample",
+   "t": 44.87,
+   "name": "footstep_carpet",
+   "gain": -16,
+   "v": 4
+  },
+  {
+   "kind": "sample",
+   "t": 45.03,
+   "name": "footstep_carpet",
+   "gain": -16,
+   "v": 5
+  },
+  {
+   "kind": "sample",
+   "t": 45.51,
+   "name": "impactSoft_heavy",
+   "gain": -12
+  },
+  {
+   "kind": "sample",
+   "t": 45.66,
+   "name": "impactPunch_medium",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 46.37,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 46.84,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 47.29,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 47.54,
+   "name": "select",
+   "gain": -18,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 50.85,
+   "name": "toggle",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 52.07,
+   "name": "spaceEngineLow",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 53.13,
+   "name": "confirmation",
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 54.097,
+   "dur": 1,
+   "gain": -22
+  },
+  {
+   "kind": "boom",
+   "t": 55.097,
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 56.67,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 57.13,
+   "name": "tick",
+   "gain": -16,
+   "rate": 1
+  },
+  {
+   "kind": "sample",
+   "t": 57.3,
+   "name": "tick",
+   "gain": -16,
+   "rate": 1.05
+  },
+  {
+   "kind": "sample",
+   "t": 57.47,
+   "name": "tick",
+   "gain": -16,
+   "rate": 1.1
+  },
+  {
+   "kind": "sample",
+   "t": 57.64,
+   "name": "tick",
+   "gain": -16,
+   "rate": 1.15
+  },
+  {
+   "kind": "sample",
+   "t": 57.81,
+   "name": "tick",
+   "gain": -16,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 57.98,
+   "name": "tick",
+   "gain": -16,
+   "rate": 1.25
+  },
+  {
+   "kind": "sample",
+   "t": 59.67,
+   "name": "forceField",
+   "gain": -16
+  },
+  {
+   "kind": "stamp",
+   "t": 60.77
+  },
+  {
+   "kind": "slap",
+   "t": 62.99
+  },
+  {
+   "kind": "whoosh",
+   "t": 64.11,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 64.71,
+   "name": "doorClose",
+   "gain": -14
+  },
+  {
+   "kind": "endhit",
+   "t": 66.02
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   56
+  ]
+ ],
+ "board": {
+  "start": 7.309,
+  "finaleAt": 66.02
+ },
+ "captions": [
+  {
+   "s": 0.35,
+   "e": 1.47,
+   "text": "Thirty-four thousand"
+  },
+  {
+   "s": 1.47,
+   "e": 2.51,
+   "text": "feet over the"
+  },
+  {
+   "s": 2.51,
+   "e": 3.77,
+   "text": "Saudi desert..."
+  },
+  {
+   "s": 3.77,
+   "e": 4.61,
+   "text": "a passenger jet"
+  },
+  {
+   "s": 4.61,
+   "e": 5.91,
+   "text": "suddenly falls more"
+  },
+  {
+   "s": 5.91,
+   "e": 7.309,
+   "text": "than three miles."
+  },
+  {
+   "s": 7.309,
+   "e": 8.19,
+   "text": "This is flydubai"
+  },
+  {
+   "s": 8.19,
+   "e": 8.87,
+   "text": "flight ten"
+  },
+  {
+   "s": 8.87,
+   "e": 10.25,
+   "text": "seventy-three."
+  },
+  {
+   "s": 10.25,
+   "e": 11.738,
+   "text": "September thirtieth."
+  },
+  {
+   "s": 11.738,
+   "e": 12.37,
+   "text": "The plane leaves"
+  },
+  {
+   "s": 12.37,
+   "e": 13.09,
+   "text": "Dubai for Tel"
+  },
+  {
+   "s": 13.09,
+   "e": 14.33,
+   "text": "Aviv, with more"
+  },
+  {
+   "s": 14.33,
+   "e": 14.97,
+   "text": "than one hundred"
+  },
+  {
+   "s": 14.97,
+   "e": 15.83,
+   "text": "and seventy people"
+  },
+  {
+   "s": 15.83,
+   "e": 16.83,
+   "text": "on board."
+  },
+  {
+   "s": 16.83,
+   "e": 17.61,
+   "text": "About two hours"
+  },
+  {
+   "s": 17.61,
+   "e": 18.69,
+   "text": "in, near the"
+  },
+  {
+   "s": 18.69,
+   "e": 19.21,
+   "text": "border with"
+  },
+  {
+   "s": 19.21,
+   "e": 20.13,
+   "text": "Jordan..."
+  },
+  {
+   "s": 20.13,
+   "e": 21.43,
+   "text": "UAE prosecutors say"
+  },
+  {
+   "s": 21.43,
+   "e": 22.45,
+   "text": "the co-pilot attacks"
+  },
+  {
+   "s": 22.45,
+   "e": 23.55,
+   "text": "the captain,"
+  },
+  {
+   "s": 23.55,
+   "e": 24.31,
+   "text": "with the cockpit's"
+  },
+  {
+   "s": 24.31,
+   "e": 25.16,
+   "text": "emergency axe..."
+  },
+  {
+   "s": 25.16,
+   "e": 26.15,
+   "text": "and tries to"
+  },
+  {
+   "s": 26.15,
+   "e": 27.49,
+   "text": "take the controls."
+  },
+  {
+   "s": 27.517,
+   "e": 28.25,
+   "text": "The jet plunges"
+  },
+  {
+   "s": 28.25,
+   "e": 29.01,
+   "text": "from thirty-four"
+  },
+  {
+   "s": 29.01,
+   "e": 29.91,
+   "text": "thousand feet to"
+  },
+  {
+   "s": 29.91,
+   "e": 30.49,
+   "text": "about seventeen"
+  },
+  {
+   "s": 30.49,
+   "e": 31.615,
+   "text": "thousand..."
+  },
+  {
+   "s": 31.615,
+   "e": 32.09,
+   "text": "in under two"
+  },
+  {
+   "s": 32.09,
+   "e": 32.907,
+   "text": "minutes."
+  },
+  {
+   "s": 32.907,
+   "e": 33.61,
+   "text": "Its transponder"
+  },
+  {
+   "s": 33.61,
+   "e": 34.45,
+   "text": "flashes a code"
+  },
+  {
+   "s": 34.45,
+   "e": 35.53,
+   "text": "pilots almost never"
+  },
+  {
+   "s": 35.53,
+   "e": 36.59,
+   "text": "use:"
+  },
+  {
+   "s": 36.59,
+   "e": 37.73,
+   "text": "seven-five-hundred."
+  },
+  {
+   "s": 37.73,
+   "e": 38.84,
+   "text": "It means hijack."
+  },
+  {
+   "s": 39.09,
+   "e": 40.03,
+   "text": "Wounded, the captain"
+  },
+  {
+   "s": 40.03,
+   "e": 40.77,
+   "text": "fights him off"
+  },
+  {
+   "s": 40.77,
+   "e": 41.720000000000006,
+   "text": "long enough..."
+  },
+  {
+   "s": 41.81,
+   "e": 42.53,
+   "text": "to unlock the"
+  },
+  {
+   "s": 42.53,
+   "e": 43.470000000000006,
+   "text": "cockpit door."
+  },
+  {
+   "s": 43.71,
+   "e": 44.43,
+   "text": "Passengers and crew"
+  },
+  {
+   "s": 44.43,
+   "e": 44.95,
+   "text": "rush in..."
+  },
+  {
+   "s": 44.95,
+   "e": 45.87,
+   "text": "and pin the"
+  },
+  {
+   "s": 45.87,
+   "e": 47.19,
+   "text": "co-pilot down."
+  },
+  {
+   "s": 47.19,
+   "e": 47.77,
+   "text": "Two off-duty"
+  },
+  {
+   "s": 47.77,
+   "e": 49.400000000000006,
+   "text": "flydubai pilots,"
+  },
+  {
+   "s": 49.57,
+   "e": 49.83,
+   "text": "flying as"
+  },
+  {
+   "s": 49.83,
+   "e": 51.19,
+   "text": "passengers, take the"
+  },
+  {
+   "s": 51.19,
+   "e": 51.63,
+   "text": "controls..."
+  },
+  {
+   "s": 51.63,
+   "e": 52.83,
+   "text": "and land safely"
+  },
+  {
+   "s": 52.83,
+   "e": 53.91,
+   "text": "in Tabuk,"
+  },
+  {
+   "s": 53.91,
+   "e": 55.097,
+   "text": "Saudi Arabia."
+  },
+  {
+   "s": 55.097,
+   "e": 55.85,
+   "text": "Everyone on board"
+  },
+  {
+   "s": 55.85,
+   "e": 56.95,
+   "text": "survives."
+  },
+  {
+   "s": 56.97,
+   "e": 57.75,
+   "text": "Now six countries"
+  },
+  {
+   "s": 57.75,
+   "e": 59.040000000000006,
+   "text": "are investigating."
+  },
+  {
+   "s": 59.17,
+   "e": 60.01,
+   "text": "Reports say Oman"
+  },
+  {
+   "s": 60.01,
+   "e": 60.97,
+   "text": "had already banned"
+  },
+  {
+   "s": 60.97,
+   "e": 61.83,
+   "text": "this pilot from"
+  },
+  {
+   "s": 61.83,
+   "e": 62.07,
+   "text": "flying..."
+  },
+  {
+   "s": 62.07,
+   "e": 63.27,
+   "text": "over his extremist"
+  },
+  {
+   "s": 63.27,
+   "e": 64.41,
+   "text": "views."
+  },
+  {
+   "s": 64.41,
+   "e": 64.81,
+   "text": "So how did"
+  },
+  {
+   "s": 64.81,
+   "e": 65.19,
+   "text": "he get into"
+  },
+  {
+   "s": 65.19,
+   "e": 66.47,
+   "text": "the cockpit?"
+  }
+ ],
+ "moves": [
+  [
+   0,
+   4.6
+  ],
+  [
+   4.970000000000001,
+   6.870000000000001
+  ],
+  [
+   7.229,
+   7.449
+  ],
+  [
+   7.509,
+   10.709
+  ],
+  [
+   10.05,
+   12.450000000000001
+  ],
+  [
+   16.95,
+   19.15
+  ],
+  [
+   18.39,
+   19.79
+  ],
+  [
+   19.83,
+   21.029999999999998
+  ],
+  [
+   38.790000000000006,
+   39.790000000000006
+  ],
+  [
+   46.79,
+   48.79
+  ],
+  [
+   54.797000000000004,
+   56.197
+  ],
+  [
+   56.67,
+   58.870000000000005
+  ],
+  [
+   59.370000000000005,
+   60.970000000000006
+  ],
+  [
+   64.11,
+   66.61
+  ]
+ ]
+}

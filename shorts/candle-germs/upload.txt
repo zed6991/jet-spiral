@@ -1,0 +1,18 @@
+Title: Blowing Out Candles Sprays Your Cake 🎂 #shorts
+Category: 27
+
+Description:
+Food scientists at Clemson University tested what happens when you blow out birthday candles. Volunteers ate pizza (to mimic a party), then blew out candles on a fake cake: foam covered in foil and real frosting. The team collected the frosting and grew whatever landed on it.
+
+On average, the blown-on frosting had about 1,400% more bacteria (around 15 times as much) as frosting that wasn't blown on. When you blow hard, your breath carries tiny droplets of saliva onto the icing. It varied a lot from person to person: one volunteer's blow raised the count more than 120 times.
+
+Should you panic? No. Lead researcher Paul Dawson said the chance of getting sick is very small. But if the birthday person is ill, maybe skip that slice.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration: voice cloned from a LibriTTS-R reader (speaker 3000, CC BY 4.0). The droplets and petri dishes are illustrations, not footage from the study.
+#science #birthday #germs #foodscience #shorts
+
+Sources (checked 16 Nov 2026):
+- Dawson et al., Bacterial transfer associated with blowing out candles on a birthday cake, Journal of Food Research (2017), as reported by:
+- Global News, Blowing out birthday candles? Here's how many germs end up on your dessert: https://globalnews.ca/news/3639099/blowing-out-birthday-candles-heres-how-many-germs-end-up-on-your-dessert
+- Fox News, Blowing out birthday candles increases cake bacteria by 1,400 percent, study reveals: https://www.foxnews.com/food-drink/blowing-out-birthday-candles-increases-cake-bacteria-by-1400-percent-study-reveals
+- The Express Tribune, Blowing out candles on birthday cakes boost frosting bacteria by 1400%: https://tribune.com.pk/story/1471381/entertainment

@@ -1,0 +1,66 @@
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest score
+  ACE-Step 1.5: 45s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 7301)
+   music done in 45s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+35 events, duration 33.45s, end hit 31.65s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/ship-arrest/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+  Stable Audio 3: blip: 17s in ComfyUI
+  Stable Audio 3: coins: 6s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: gavel: 4s in ComfyUI
+  Stable Audio 3: horn: 4s in ComfyUI
+  Stable Audio 3: paper: 4s in ComfyUI
+  Stable Audio 3: riser: 2s in ComfyUI
+  Stable Audio 3: stamp: 41s in ComfyUI
+  Stable Audio 3: thud: 6s in ComfyUI
+  Stable Audio 3: tug: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+AI sfx pack: 34 files in /Users/zaeed/one-shot-video-local/shorts/ship-arrest/audio/sfx
+   sfx done in 101s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 20.0 dB
+35 sound events; measured -14.14 LUFS -> /Users/zaeed/one-shot-video-local/shorts/ship-arrest/audio/mix.wav
+   mix done in 6s
+== check
+WARN  dead moment 8.47-11.23s (2.8s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 13.35-15.99s (2.6s with no camera move or sound): add a stamp, note or focus
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 2 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/ship-arrest 1080 /Users/zaeed/one-shot-video-local/shorts/ship-arrest/out/ship-arrest.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1004  48s  eta 747s
+frame 120/1004  94s  eta 689s
+frame 180/1004  139s  eta 636s
+frame 240/1004  314s  eta 998s
+frame 300/1004  460s  eta 1078s
+frame 360/1004  499s  eta 893s
+frame 420/1004  539s  eta 749s
+frame 480/1004  577s  eta 629s
+frame 540/1004  617s  eta 531s
+frame 600/1004  658s  eta 443s
+frame 660/1004  699s  eta 364s
+frame 720/1004  741s  eta 292s
+frame 780/1004  780s  eta 224s
+frame 840/1004  822s  eta 160s
+frame 900/1004  861s  eta 99s
+frame 960/1004  900s  eta 41s
+done 1080px x 1004 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/ship-arrest/out/ship-arrest.mp4 in 934s
+   render done in 934s
+all done in 1088s

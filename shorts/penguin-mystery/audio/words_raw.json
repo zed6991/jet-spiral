@@ -1,0 +1,461 @@
+{
+ "text": " Scientists sailed to Antarctica to check on penguins. What they found was a mystery. On one stretch of beach, more than five hundred dead penguins, hidden under the snow. Everyone suspected bird flu. It had just arrived in Antarctica. But the tests were weird. There was only a tiny bit of virus. Not enough to kill this many birds. So scientists looked closer, under a microscope. And there it was. Not a virus. Bacteria. A bird disease called avian cholera. And nobody had checked for it there in twenty five years.",
+ "words": [
+  {
+   "word": "Scientists",
+   "start": 0.48,
+   "end": 0.48
+  },
+  {
+   "word": "sailed",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "word": "to",
+   "start": 0.8,
+   "end": 1.0
+  },
+  {
+   "word": "Antarctica",
+   "start": 1.0,
+   "end": 1.44
+  },
+  {
+   "word": "to",
+   "start": 1.44,
+   "end": 1.74
+  },
+  {
+   "word": "check",
+   "start": 1.8,
+   "end": 1.94
+  },
+  {
+   "word": "on",
+   "start": 1.94,
+   "end": 2.16
+  },
+  {
+   "word": "penguins.",
+   "start": 2.16,
+   "end": 2.26
+  },
+  {
+   "word": "What",
+   "start": 3.16,
+   "end": 3.16
+  },
+  {
+   "word": "they",
+   "start": 3.2,
+   "end": 3.3
+  },
+  {
+   "word": "found",
+   "start": 3.3,
+   "end": 3.64
+  },
+  {
+   "word": "was",
+   "start": 3.64,
+   "end": 3.92
+  },
+  {
+   "word": "a",
+   "start": 3.92,
+   "end": 4.06
+  },
+  {
+   "word": "mystery.",
+   "start": 4.06,
+   "end": 4.76
+  },
+  {
+   "word": "On",
+   "start": 4.92,
+   "end": 4.94
+  },
+  {
+   "word": "one",
+   "start": 4.94,
+   "end": 5.2
+  },
+  {
+   "word": "stretch",
+   "start": 5.2,
+   "end": 5.48
+  },
+  {
+   "word": "of",
+   "start": 5.48,
+   "end": 5.68
+  },
+  {
+   "word": "beach,",
+   "start": 5.68,
+   "end": 6.33
+  },
+  {
+   "word": "more",
+   "start": 6.46,
+   "end": 6.46
+  },
+  {
+   "word": "than",
+   "start": 6.46,
+   "end": 6.68
+  },
+  {
+   "word": "five",
+   "start": 6.68,
+   "end": 6.98
+  },
+  {
+   "word": "hundred",
+   "start": 6.98,
+   "end": 7.4
+  },
+  {
+   "word": "dead",
+   "start": 7.4,
+   "end": 7.7
+  },
+  {
+   "word": "penguins,",
+   "start": 7.7,
+   "end": 8.08
+  },
+  {
+   "word": "hidden",
+   "start": 8.72,
+   "end": 8.72
+  },
+  {
+   "word": "under",
+   "start": 8.72,
+   "end": 9.04
+  },
+  {
+   "word": "the",
+   "start": 9.04,
+   "end": 9.22
+  },
+  {
+   "word": "snow.",
+   "start": 9.22,
+   "end": 9.32
+  },
+  {
+   "word": "Everyone",
+   "start": 9.96,
+   "end": 10.34
+  },
+  {
+   "word": "suspected",
+   "start": 10.34,
+   "end": 10.82
+  },
+  {
+   "word": "bird",
+   "start": 10.82,
+   "end": 11.28
+  },
+  {
+   "word": "flu.",
+   "start": 11.28,
+   "end": 11.7
+  },
+  {
+   "word": "It",
+   "start": 12.02,
+   "end": 12.1
+  },
+  {
+   "word": "had",
+   "start": 12.1,
+   "end": 12.24
+  },
+  {
+   "word": "just",
+   "start": 12.3,
+   "end": 12.48
+  },
+  {
+   "word": "arrived",
+   "start": 12.54,
+   "end": 12.88
+  },
+  {
+   "word": "in",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "word": "Antarctica.",
+   "start": 13.12,
+   "end": 13.62
+  },
+  {
+   "word": "But",
+   "start": 14.02,
+   "end": 14.14
+  },
+  {
+   "word": "the",
+   "start": 14.14,
+   "end": 14.3
+  },
+  {
+   "word": "tests",
+   "start": 14.38,
+   "end": 14.64
+  },
+  {
+   "word": "were",
+   "start": 14.86,
+   "end": 14.98
+  },
+  {
+   "word": "weird.",
+   "start": 14.98,
+   "end": 15.08
+  },
+  {
+   "word": "There",
+   "start": 15.74,
+   "end": 15.84
+  },
+  {
+   "word": "was",
+   "start": 15.84,
+   "end": 15.92
+  },
+  {
+   "word": "only",
+   "start": 16.08,
+   "end": 16.18
+  },
+  {
+   "word": "a",
+   "start": 16.18,
+   "end": 16.38
+  },
+  {
+   "word": "tiny",
+   "start": 16.5,
+   "end": 16.68
+  },
+  {
+   "word": "bit",
+   "start": 16.68,
+   "end": 17.0
+  },
+  {
+   "word": "of",
+   "start": 17.0,
+   "end": 17.18
+  },
+  {
+   "word": "virus.",
+   "start": 17.18,
+   "end": 17.54
+  },
+  {
+   "word": "Not",
+   "start": 18.04,
+   "end": 18.14
+  },
+  {
+   "word": "enough",
+   "start": 18.14,
+   "end": 18.36
+  },
+  {
+   "word": "to",
+   "start": 18.36,
+   "end": 18.56
+  },
+  {
+   "word": "kill",
+   "start": 18.62,
+   "end": 18.76
+  },
+  {
+   "word": "this",
+   "start": 18.76,
+   "end": 18.98
+  },
+  {
+   "word": "many",
+   "start": 18.98,
+   "end": 19.24
+  },
+  {
+   "word": "birds.",
+   "start": 19.24,
+   "end": 19.64
+  },
+  {
+   "word": "So",
+   "start": 20.18,
+   "end": 20.28
+  },
+  {
+   "word": "scientists",
+   "start": 20.28,
+   "end": 20.62
+  },
+  {
+   "word": "looked",
+   "start": 20.62,
+   "end": 21.1
+  },
+  {
+   "word": "closer,",
+   "start": 21.1,
+   "end": 21.62
+  },
+  {
+   "word": "under",
+   "start": 22.04,
+   "end": 22.14
+  },
+  {
+   "word": "a",
+   "start": 22.14,
+   "end": 22.3
+  },
+  {
+   "word": "microscope.",
+   "start": 22.3,
+   "end": 22.46
+  },
+  {
+   "word": "And",
+   "start": 23.18,
+   "end": 23.36
+  },
+  {
+   "word": "there",
+   "start": 23.36,
+   "end": 23.52
+  },
+  {
+   "word": "it",
+   "start": 23.54,
+   "end": 23.66
+  },
+  {
+   "word": "was.",
+   "start": 23.66,
+   "end": 23.96
+  },
+  {
+   "word": "Not",
+   "start": 24.44,
+   "end": 24.54
+  },
+  {
+   "word": "a",
+   "start": 24.54,
+   "end": 24.66
+  },
+  {
+   "word": "virus.",
+   "start": 24.66,
+   "end": 24.96
+  },
+  {
+   "word": "Bacteria.",
+   "start": 25.58,
+   "end": 26.12
+  },
+  {
+   "word": "A",
+   "start": 26.56,
+   "end": 26.64
+  },
+  {
+   "word": "bird",
+   "start": 26.7,
+   "end": 26.88
+  },
+  {
+   "word": "disease",
+   "start": 26.88,
+   "end": 27.3
+  },
+  {
+   "word": "called",
+   "start": 27.56,
+   "end": 27.72
+  },
+  {
+   "word": "avian",
+   "start": 27.72,
+   "end": 28.3
+  },
+  {
+   "word": "cholera.",
+   "start": 28.3,
+   "end": 28.68
+  },
+  {
+   "word": "And",
+   "start": 29.22,
+   "end": 29.24
+  },
+  {
+   "word": "nobody",
+   "start": 29.24,
+   "end": 29.5
+  },
+  {
+   "word": "had",
+   "start": 29.5,
+   "end": 29.8
+  },
+  {
+   "word": "checked",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "for",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "it",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "there",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "in",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "twenty",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "five",
+   "start": 32.08,
+   "end": 32.08
+  },
+  {
+   "word": "years.",
+   "start": 32.08,
+   "end": 32.08
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

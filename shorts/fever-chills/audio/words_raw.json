@@ -1,0 +1,526 @@
+{
+ "text": " Why does a fever make you shiver, even when you're burning up? Blame your brain's thermostat. In your brain, a tiny area keeps you at a normal temperature. When germs get in, your immune system sends a chemical message to that spot. And the thermostat gets turned up, a couple of degrees. Now your normal body feels too cold. Your body acts like it's freezing. Blood pulls away from your skin. Your muscles shiver to make heat. And you grab every blanket. Once you reach the new number, the chills stop. When the fever breaks, the dial drops, and you sweat it all out.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.1,
+   "end": 0.24
+  },
+  {
+   "word": "does",
+   "start": 0.24,
+   "end": 0.38
+  },
+  {
+   "word": "a",
+   "start": 0.38,
+   "end": 0.5
+  },
+  {
+   "word": "fever",
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "word": "make",
+   "start": 0.68,
+   "end": 1.04
+  },
+  {
+   "word": "you",
+   "start": 1.04,
+   "end": 1.18
+  },
+  {
+   "word": "shiver,",
+   "start": 1.18,
+   "end": 1.5
+  },
+  {
+   "word": "even",
+   "start": 1.88,
+   "end": 2.0
+  },
+  {
+   "word": "when",
+   "start": 2.0,
+   "end": 2.16
+  },
+  {
+   "word": "you're",
+   "start": 2.16,
+   "end": 2.28
+  },
+  {
+   "word": "burning",
+   "start": 2.34,
+   "end": 2.5
+  },
+  {
+   "word": "up?",
+   "start": 2.5,
+   "end": 2.86
+  },
+  {
+   "word": "Blame",
+   "start": 3.22,
+   "end": 3.32
+  },
+  {
+   "word": "your",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "word": "brain's",
+   "start": 3.44,
+   "end": 3.8
+  },
+  {
+   "word": "thermostat.",
+   "start": 3.8,
+   "end": 4.56
+  },
+  {
+   "word": "In",
+   "start": 4.88,
+   "end": 4.92
+  },
+  {
+   "word": "your",
+   "start": 4.92,
+   "end": 5.0
+  },
+  {
+   "word": "brain,",
+   "start": 5.0,
+   "end": 5.2
+  },
+  {
+   "word": "a",
+   "start": 5.8,
+   "end": 5.82
+  },
+  {
+   "word": "tiny",
+   "start": 5.9,
+   "end": 6.0
+  },
+  {
+   "word": "area",
+   "start": 6.0,
+   "end": 6.46
+  },
+  {
+   "word": "keeps",
+   "start": 6.46,
+   "end": 6.74
+  },
+  {
+   "word": "you",
+   "start": 6.74,
+   "end": 6.96
+  },
+  {
+   "word": "at",
+   "start": 6.96,
+   "end": 7.08
+  },
+  {
+   "word": "a",
+   "start": 7.08,
+   "end": 7.14
+  },
+  {
+   "word": "normal",
+   "start": 7.2,
+   "end": 7.3
+  },
+  {
+   "word": "temperature.",
+   "start": 7.3,
+   "end": 7.6
+  },
+  {
+   "word": "When",
+   "start": 8.32,
+   "end": 8.38
+  },
+  {
+   "word": "germs",
+   "start": 8.48,
+   "end": 8.68
+  },
+  {
+   "word": "get",
+   "start": 8.68,
+   "end": 8.84
+  },
+  {
+   "word": "in,",
+   "start": 8.84,
+   "end": 9.24
+  },
+  {
+   "word": "your",
+   "start": 9.46,
+   "end": 9.56
+  },
+  {
+   "word": "immune",
+   "start": 9.56,
+   "end": 9.76
+  },
+  {
+   "word": "system",
+   "start": 9.76,
+   "end": 10.22
+  },
+  {
+   "word": "sends",
+   "start": 10.22,
+   "end": 10.48
+  },
+  {
+   "word": "a",
+   "start": 10.48,
+   "end": 10.68
+  },
+  {
+   "word": "chemical",
+   "start": 10.78,
+   "end": 10.92
+  },
+  {
+   "word": "message",
+   "start": 10.92,
+   "end": 11.32
+  },
+  {
+   "word": "to",
+   "start": 11.32,
+   "end": 11.64
+  },
+  {
+   "word": "that",
+   "start": 11.7,
+   "end": 11.8
+  },
+  {
+   "word": "spot.",
+   "start": 11.8,
+   "end": 12.24
+  },
+  {
+   "word": "And",
+   "start": 12.54,
+   "end": 12.64
+  },
+  {
+   "word": "the",
+   "start": 12.64,
+   "end": 12.72
+  },
+  {
+   "word": "thermostat",
+   "start": 12.72,
+   "end": 13.32
+  },
+  {
+   "word": "gets",
+   "start": 13.32,
+   "end": 13.52
+  },
+  {
+   "word": "turned",
+   "start": 13.72,
+   "end": 13.84
+  },
+  {
+   "word": "up,",
+   "start": 13.84,
+   "end": 14.18
+  },
+  {
+   "word": "a",
+   "start": 14.4,
+   "end": 14.52
+  },
+  {
+   "word": "couple",
+   "start": 14.52,
+   "end": 14.74
+  },
+  {
+   "word": "of",
+   "start": 14.76,
+   "end": 14.86
+  },
+  {
+   "word": "degrees.",
+   "start": 14.86,
+   "end": 15.41
+  },
+  {
+   "word": "Now",
+   "start": 15.78,
+   "end": 15.92
+  },
+  {
+   "word": "your",
+   "start": 15.92,
+   "end": 16.12
+  },
+  {
+   "word": "normal",
+   "start": 16.12,
+   "end": 16.32
+  },
+  {
+   "word": "body",
+   "start": 16.32,
+   "end": 16.82
+  },
+  {
+   "word": "feels",
+   "start": 16.82,
+   "end": 17.1
+  },
+  {
+   "word": "too",
+   "start": 17.1,
+   "end": 17.28
+  },
+  {
+   "word": "cold.",
+   "start": 17.28,
+   "end": 17.76
+  },
+  {
+   "word": "Your",
+   "start": 18.08,
+   "end": 18.12
+  },
+  {
+   "word": "body",
+   "start": 18.2,
+   "end": 18.38
+  },
+  {
+   "word": "acts",
+   "start": 18.38,
+   "end": 18.64
+  },
+  {
+   "word": "like",
+   "start": 18.64,
+   "end": 18.86
+  },
+  {
+   "word": "it's",
+   "start": 18.86,
+   "end": 19.06
+  },
+  {
+   "word": "freezing.",
+   "start": 19.06,
+   "end": 19.61
+  },
+  {
+   "word": "Blood",
+   "start": 20.18,
+   "end": 20.18
+  },
+  {
+   "word": "pulls",
+   "start": 20.18,
+   "end": 20.42
+  },
+  {
+   "word": "away",
+   "start": 20.42,
+   "end": 20.72
+  },
+  {
+   "word": "from",
+   "start": 20.9,
+   "end": 21.0
+  },
+  {
+   "word": "your",
+   "start": 21.0,
+   "end": 21.14
+  },
+  {
+   "word": "skin.",
+   "start": 21.14,
+   "end": 21.66
+  },
+  {
+   "word": "Your",
+   "start": 21.96,
+   "end": 21.96
+  },
+  {
+   "word": "muscles",
+   "start": 21.96,
+   "end": 22.28
+  },
+  {
+   "word": "shiver",
+   "start": 22.28,
+   "end": 22.76
+  },
+  {
+   "word": "to",
+   "start": 22.76,
+   "end": 22.96
+  },
+  {
+   "word": "make",
+   "start": 22.98,
+   "end": 23.1
+  },
+  {
+   "word": "heat.",
+   "start": 23.1,
+   "end": 23.42
+  },
+  {
+   "word": "And",
+   "start": 23.84,
+   "end": 23.88
+  },
+  {
+   "word": "you",
+   "start": 23.88,
+   "end": 23.96
+  },
+  {
+   "word": "grab",
+   "start": 24.1,
+   "end": 24.2
+  },
+  {
+   "word": "every",
+   "start": 24.2,
+   "end": 24.46
+  },
+  {
+   "word": "blanket.",
+   "start": 24.46,
+   "end": 24.71
+  },
+  {
+   "word": "Once",
+   "start": 25.32,
+   "end": 25.42
+  },
+  {
+   "word": "you",
+   "start": 25.42,
+   "end": 25.52
+  },
+  {
+   "word": "reach",
+   "start": 25.56,
+   "end": 25.66
+  },
+  {
+   "word": "the",
+   "start": 25.78,
+   "end": 25.88
+  },
+  {
+   "word": "new",
+   "start": 25.88,
+   "end": 26.02
+  },
+  {
+   "word": "number,",
+   "start": 26.02,
+   "end": 26.56
+  },
+  {
+   "word": "the",
+   "start": 26.78,
+   "end": 26.86
+  },
+  {
+   "word": "chills",
+   "start": 27.0,
+   "end": 27.12
+  },
+  {
+   "word": "stop.",
+   "start": 27.12,
+   "end": 27.37
+  },
+  {
+   "word": "When",
+   "start": 27.9,
+   "end": 27.94
+  },
+  {
+   "word": "the",
+   "start": 27.94,
+   "end": 28.02
+  },
+  {
+   "word": "fever",
+   "start": 28.12,
+   "end": 28.22
+  },
+  {
+   "word": "breaks,",
+   "start": 28.22,
+   "end": 28.7
+  },
+  {
+   "word": "the",
+   "start": 29.08,
+   "end": 29.24
+  },
+  {
+   "word": "dial",
+   "start": 29.32,
+   "end": 29.42
+  },
+  {
+   "word": "drops,",
+   "start": 31.91,
+   "end": 31.91
+  },
+  {
+   "word": "and",
+   "start": 31.91,
+   "end": 31.91
+  },
+  {
+   "word": "you",
+   "start": 31.91,
+   "end": 31.91
+  },
+  {
+   "word": "sweat",
+   "start": 31.91,
+   "end": 31.91
+  },
+  {
+   "word": "it",
+   "start": 31.91,
+   "end": 31.91
+  },
+  {
+   "word": "all",
+   "start": 31.91,
+   "end": 31.91
+  },
+  {
+   "word": "out.",
+   "start": 31.91,
+   "end": 31.91
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,460 @@
+{
+ "duration": 37.74,
+ "endHit": 35.94,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05,
+   "gain": -6
+  },
+  {
+   "kind": "dots",
+   "t": 0.37
+  },
+  {
+   "kind": "glue",
+   "t": 2.83
+  },
+  {
+   "kind": "ding",
+   "t": 4.03,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.223
+  },
+  {
+   "kind": "sun",
+   "t": 5.685
+  },
+  {
+   "kind": "creak",
+   "t": 6.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.385
+  },
+  {
+   "kind": "bake",
+   "t": 8.73
+  },
+  {
+   "kind": "ding",
+   "t": 10.63
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.55
+  },
+  {
+   "kind": "ding",
+   "t": 12.15,
+   "gain": -4
+  },
+  {
+   "kind": "stamp",
+   "t": 13.61
+  },
+  {
+   "kind": "stamp",
+   "t": 11.45
+  },
+  {
+   "kind": "oven",
+   "t": 14.4
+  },
+  {
+   "kind": "creak",
+   "t": 15.85,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.15
+  },
+  {
+   "kind": "riser",
+   "t": 17.63,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 18.53
+  },
+  {
+   "kind": "blip",
+   "t": 18.81
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.33
+  },
+  {
+   "kind": "warp",
+   "t": 21.15
+  },
+  {
+   "kind": "stamp",
+   "t": 22.79,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.79
+  },
+  {
+   "kind": "dots",
+   "t": 25.792
+  },
+  {
+   "kind": "dots",
+   "t": 26.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.861
+  },
+  {
+   "kind": "sun",
+   "t": 27.409,
+   "gain": -5
+  },
+  {
+   "kind": "ding",
+   "t": 28.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.109
+  },
+  {
+   "kind": "car",
+   "t": 29.471
+  },
+  {
+   "kind": "ding",
+   "t": 30.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.171
+  },
+  {
+   "kind": "blip",
+   "t": 31.17
+  },
+  {
+   "kind": "blip",
+   "t": 32.15,
+   "gain": -3
+  },
+  {
+   "kind": "ding",
+   "t": 35.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.97
+  },
+  {
+   "kind": "endhit",
+   "t": 35.94
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.423,
+  "finaleAt": 35.94
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.67,
+   "text": "See the black"
+  },
+  {
+   "s": 0.67,
+   "e": 1.39,
+   "text": "dots around"
+  },
+  {
+   "s": 1.39,
+   "e": 2.5,
+   "text": "your windshield?"
+  },
+  {
+   "s": 2.523,
+   "e": 3.05,
+   "text": "It starts with"
+  },
+  {
+   "s": 3.05,
+   "e": 4.19,
+   "text": "glue, holding"
+  },
+  {
+   "s": 4.19,
+   "e": 4.81,
+   "text": "the glass in"
+  },
+  {
+   "s": 4.81,
+   "e": 5.685,
+   "text": "your car."
+  },
+  {
+   "s": 5.685,
+   "e": 6.11,
+   "text": "But sunlight"
+  },
+  {
+   "s": 6.11,
+   "e": 6.99,
+   "text": "weakens that"
+  },
+  {
+   "s": 6.99,
+   "e": 7.85,
+   "text": "glue."
+  },
+  {
+   "s": 7.85,
+   "e": 8.27,
+   "text": "So a black"
+  },
+  {
+   "s": 8.27,
+   "e": 9.09,
+   "text": "band is baked"
+  },
+  {
+   "s": 9.09,
+   "e": 9.63,
+   "text": "onto the"
+  },
+  {
+   "s": 9.63,
+   "e": 10.63,
+   "text": "glass, like a"
+  },
+  {
+   "s": 10.63,
+   "e": 11.43,
+   "text": "sunshade."
+  },
+  {
+   "s": 11.75,
+   "e": 12.49,
+   "text": "That fixed one"
+  },
+  {
+   "s": 12.49,
+   "e": 13.41,
+   "text": "problem, and"
+  },
+  {
+   "s": 13.41,
+   "e": 14.45,
+   "text": "made another."
+  },
+  {
+   "s": 14.45,
+   "e": 14.79,
+   "text": "To get its"
+  },
+  {
+   "s": 14.79,
+   "e": 15.55,
+   "text": "curve, the"
+  },
+  {
+   "s": 15.55,
+   "e": 16.33,
+   "text": "glass is bent"
+  },
+  {
+   "s": 16.33,
+   "e": 16.95,
+   "text": "in a hot"
+  },
+  {
+   "s": 16.95,
+   "e": 17.63,
+   "text": "oven."
+  },
+  {
+   "s": 17.63,
+   "e": 17.97,
+   "text": "And black"
+  },
+  {
+   "s": 17.97,
+   "e": 18.53,
+   "text": "heats up"
+  },
+  {
+   "s": 18.53,
+   "e": 19.13,
+   "text": "faster than"
+  },
+  {
+   "s": 19.13,
+   "e": 20.04,
+   "text": "clear."
+  },
+  {
+   "s": 20.09,
+   "e": 20.49,
+   "text": "That sudden"
+  },
+  {
+   "s": 20.49,
+   "e": 21.35,
+   "text": "hot edge can"
+  },
+  {
+   "s": 21.35,
+   "e": 21.85,
+   "text": "warp the"
+  },
+  {
+   "s": 21.85,
+   "e": 22.79,
+   "text": "glass, and"
+  },
+  {
+   "s": 22.79,
+   "e": 23.43,
+   "text": "bend what you"
+  },
+  {
+   "s": 23.43,
+   "e": 24.161,
+   "text": "see."
+  },
+  {
+   "s": 24.161,
+   "e": 24.61,
+   "text": "So the band"
+  },
+  {
+   "s": 24.61,
+   "e": 25.595,
+   "text": "fades away,"
+  },
+  {
+   "s": 25.595,
+   "e": 26.25,
+   "text": "in smaller and"
+  },
+  {
+   "s": 26.25,
+   "e": 27.409,
+   "text": "smaller dots."
+  },
+  {
+   "s": 27.409,
+   "e": 28.17,
+   "text": "Now the heat"
+  },
+  {
+   "s": 28.17,
+   "e": 29.22,
+   "text": "changes gently."
+  },
+  {
+   "s": 29.471,
+   "e": 29.81,
+   "text": "And the view"
+  },
+  {
+   "s": 29.81,
+   "e": 31,
+   "text": "stays clearer."
+  },
+  {
+   "s": 31.17,
+   "e": 32.15,
+   "text": "Big dots,"
+  },
+  {
+   "s": 32.15,
+   "e": 32.915,
+   "text": "small dots,"
+  },
+  {
+   "s": 32.915,
+   "e": 33.955,
+   "text": "then nothing."
+  },
+  {
+   "s": 33.955,
+   "e": 34.29,
+   "text": "They're hiding"
+  },
+  {
+   "s": 34.29,
+   "e": 35.01,
+   "text": "a problem you"
+  },
+  {
+   "s": 35.01,
+   "e": 36.39,
+   "text": "never noticed."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.423,
+   2.823
+  ],
+  [
+   5.585,
+   5.985
+  ],
+  [
+   7.75,
+   8.15
+  ],
+  [
+   11.65,
+   12.05
+  ],
+  [
+   14.35,
+   14.75
+  ],
+  [
+   17.529999999999998,
+   17.929999999999996
+  ],
+  [
+   19.99,
+   20.389999999999997
+  ],
+  [
+   24.061,
+   24.461
+  ],
+  [
+   27.308999999999997,
+   27.708999999999996
+  ],
+  [
+   29.371,
+   29.770999999999997
+  ],
+  [
+   31.07,
+   31.47
+  ]
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "text": " How do you arrest a whole cruise ship? A court in Singapore did exactly that. The ship's owner owed people money, reportedly for fuel. And here's the weird part. When a ship owes you money, you can sue the ship itself. A judge signs a warrant. An officer climbs aboard and serves it, and a guard stays on deck. Now the ship can't leave. Not one meter. To set it free, the owner has to put up enough money to cover the debt. If nobody pays, the court can sell the ship at auction. A giant floating hotel, stopped by a piece of paper.",
+ "words": [
+  {
+   "word": "How",
+   "start": 0.2,
+   "end": 0.2
+  },
+  {
+   "word": "do",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "word": "you",
+   "start": 0.32,
+   "end": 0.44
+  },
+  {
+   "word": "arrest",
+   "start": 0.44,
+   "end": 0.72
+  },
+  {
+   "word": "a",
+   "start": 0.72,
+   "end": 0.94
+  },
+  {
+   "word": "whole",
+   "start": 0.94,
+   "end": 1.16
+  },
+  {
+   "word": "cruise",
+   "start": 1.16,
+   "end": 1.44
+  },
+  {
+   "word": "ship?",
+   "start": 1.44,
+   "end": 1.99
+  },
+  {
+   "word": "A",
+   "start": 2.22,
+   "end": 2.24
+  },
+  {
+   "word": "court",
+   "start": 2.24,
+   "end": 2.44
+  },
+  {
+   "word": "in",
+   "start": 2.44,
+   "end": 2.68
+  },
+  {
+   "word": "Singapore",
+   "start": 2.7,
+   "end": 3.04
+  },
+  {
+   "word": "did",
+   "start": 3.04,
+   "end": 3.34
+  },
+  {
+   "word": "exactly",
+   "start": 3.34,
+   "end": 3.74
+  },
+  {
+   "word": "that.",
+   "start": 3.74,
+   "end": 4.49
+  },
+  {
+   "word": "The",
+   "start": 4.64,
+   "end": 4.64
+  },
+  {
+   "word": "ship's",
+   "start": 4.64,
+   "end": 4.96
+  },
+  {
+   "word": "owner",
+   "start": 5.0,
+   "end": 5.22
+  },
+  {
+   "word": "owed",
+   "start": 5.22,
+   "end": 5.5
+  },
+  {
+   "word": "people",
+   "start": 5.72,
+   "end": 5.82
+  },
+  {
+   "word": "money,",
+   "start": 5.82,
+   "end": 6.24
+  },
+  {
+   "word": "reportedly",
+   "start": 6.86,
+   "end": 7.0
+  },
+  {
+   "word": "for",
+   "start": 7.0,
+   "end": 7.32
+  },
+  {
+   "word": "fuel.",
+   "start": 7.32,
+   "end": 8.1
+  },
+  {
+   "word": "And",
+   "start": 8.1,
+   "end": 8.12
+  },
+  {
+   "word": "here's",
+   "start": 8.12,
+   "end": 8.44
+  },
+  {
+   "word": "the",
+   "start": 8.44,
+   "end": 8.56
+  },
+  {
+   "word": "weird",
+   "start": 8.56,
+   "end": 8.74
+  },
+  {
+   "word": "part.",
+   "start": 8.74,
+   "end": 8.84
+  },
+  {
+   "word": "When",
+   "start": 9.44,
+   "end": 9.44
+  },
+  {
+   "word": "a",
+   "start": 9.44,
+   "end": 9.6
+  },
+  {
+   "word": "ship",
+   "start": 9.6,
+   "end": 9.76
+  },
+  {
+   "word": "owes",
+   "start": 9.76,
+   "end": 10.02
+  },
+  {
+   "word": "you",
+   "start": 10.02,
+   "end": 10.32
+  },
+  {
+   "word": "money,",
+   "start": 10.32,
+   "end": 10.68
+  },
+  {
+   "word": "you",
+   "start": 11.0,
+   "end": 11.04
+  },
+  {
+   "word": "can",
+   "start": 11.04,
+   "end": 11.18
+  },
+  {
+   "word": "sue",
+   "start": 11.18,
+   "end": 11.42
+  },
+  {
+   "word": "the",
+   "start": 11.42,
+   "end": 11.58
+  },
+  {
+   "word": "ship",
+   "start": 11.58,
+   "end": 11.76
+  },
+  {
+   "word": "itself.",
+   "start": 11.76,
+   "end": 12.21
+  },
+  {
+   "word": "A",
+   "start": 12.62,
+   "end": 12.74
+  },
+  {
+   "word": "judge",
+   "start": 12.74,
+   "end": 13.0
+  },
+  {
+   "word": "signs",
+   "start": 13.0,
+   "end": 13.42
+  },
+  {
+   "word": "a",
+   "start": 13.42,
+   "end": 13.6
+  },
+  {
+   "word": "warrant.",
+   "start": 13.6,
+   "end": 13.92
+  },
+  {
+   "word": "An",
+   "start": 14.28,
+   "end": 14.38
+  },
+  {
+   "word": "officer",
+   "start": 14.38,
+   "end": 14.66
+  },
+  {
+   "word": "climbs",
+   "start": 14.9,
+   "end": 15.04
+  },
+  {
+   "word": "aboard",
+   "start": 15.04,
+   "end": 15.42
+  },
+  {
+   "word": "and",
+   "start": 15.42,
+   "end": 15.66
+  },
+  {
+   "word": "serves",
+   "start": 15.74,
+   "end": 15.92
+  },
+  {
+   "word": "it,",
+   "start": 15.92,
+   "end": 16.18
+  },
+  {
+   "word": "and",
+   "start": 16.48,
+   "end": 16.52
+  },
+  {
+   "word": "a",
+   "start": 16.56,
+   "end": 16.66
+  },
+  {
+   "word": "guard",
+   "start": 16.66,
+   "end": 16.86
+  },
+  {
+   "word": "stays",
+   "start": 16.86,
+   "end": 17.18
+  },
+  {
+   "word": "on",
+   "start": 17.18,
+   "end": 17.46
+  },
+  {
+   "word": "deck.",
+   "start": 17.46,
+   "end": 17.68
+  },
+  {
+   "word": "Now",
+   "start": 18.08,
+   "end": 18.24
+  },
+  {
+   "word": "the",
+   "start": 18.24,
+   "end": 18.42
+  },
+  {
+   "word": "ship",
+   "start": 18.42,
+   "end": 18.6
+  },
+  {
+   "word": "can't",
+   "start": 18.6,
+   "end": 18.96
+  },
+  {
+   "word": "leave.",
+   "start": 18.96,
+   "end": 19.3
+  },
+  {
+   "word": "Not",
+   "start": 19.62,
+   "end": 19.74
+  },
+  {
+   "word": "one",
+   "start": 19.74,
+   "end": 19.98
+  },
+  {
+   "word": "meter.",
+   "start": 19.98,
+   "end": 20.4
+  },
+  {
+   "word": "To",
+   "start": 20.68,
+   "end": 20.78
+  },
+  {
+   "word": "set",
+   "start": 20.78,
+   "end": 20.98
+  },
+  {
+   "word": "it",
+   "start": 20.98,
+   "end": 21.12
+  },
+  {
+   "word": "free,",
+   "start": 21.12,
+   "end": 21.56
+  },
+  {
+   "word": "the",
+   "start": 21.9,
+   "end": 21.9
+  },
+  {
+   "word": "owner",
+   "start": 21.9,
+   "end": 22.14
+  },
+  {
+   "word": "has",
+   "start": 22.14,
+   "end": 22.4
+  },
+  {
+   "word": "to",
+   "start": 22.4,
+   "end": 22.58
+  },
+  {
+   "word": "put",
+   "start": 22.62,
+   "end": 22.72
+  },
+  {
+   "word": "up",
+   "start": 22.72,
+   "end": 22.86
+  },
+  {
+   "word": "enough",
+   "start": 22.86,
+   "end": 23.12
+  },
+  {
+   "word": "money",
+   "start": 23.12,
+   "end": 23.4
+  },
+  {
+   "word": "to",
+   "start": 23.4,
+   "end": 23.64
+  },
+  {
+   "word": "cover",
+   "start": 23.72,
+   "end": 23.86
+  },
+  {
+   "word": "the",
+   "start": 23.86,
+   "end": 24.04
+  },
+  {
+   "word": "debt.",
+   "start": 24.04,
+   "end": 24.64
+  },
+  {
+   "word": "If",
+   "start": 24.78,
+   "end": 24.78
+  },
+  {
+   "word": "nobody",
+   "start": 24.82,
+   "end": 25.1
+  },
+  {
+   "word": "pays,",
+   "start": 25.1,
+   "end": 25.68
+  },
+  {
+   "word": "the",
+   "start": 26.1,
+   "end": 26.1
+  },
+  {
+   "word": "court",
+   "start": 26.1,
+   "end": 26.28
+  },
+  {
+   "word": "can",
+   "start": 26.28,
+   "end": 26.5
+  },
+  {
+   "word": "sell",
+   "start": 26.5,
+   "end": 26.74
+  },
+  {
+   "word": "the",
+   "start": 26.74,
+   "end": 26.9
+  },
+  {
+   "word": "ship",
+   "start": 26.9,
+   "end": 27.08
+  },
+  {
+   "word": "at",
+   "start": 27.08,
+   "end": 27.24
+  },
+  {
+   "word": "auction.",
+   "start": 27.24,
+   "end": 27.44
+  },
+  {
+   "word": "A",
+   "start": 28.08,
+   "end": 28.16
+  },
+  {
+   "word": "giant",
+   "start": 28.16,
+   "end": 28.5
+  },
+  {
+   "word": "floating",
+   "start": 28.5,
+   "end": 28.9
+  },
+  {
+   "word": "hotel,",
+   "start": 28.9,
+   "end": 29.5
+  },
+  {
+   "word": "stopped",
+   "start": 31.51,
+   "end": 31.51
+  },
+  {
+   "word": "by",
+   "start": 31.51,
+   "end": 31.51
+  },
+  {
+   "word": "a",
+   "start": 31.51,
+   "end": 31.51
+  },
+  {
+   "word": "piece",
+   "start": 31.51,
+   "end": 31.51
+  },
+  {
+   "word": "of",
+   "start": 31.51,
+   "end": 31.51
+  },
+  {
+   "word": "paper.",
+   "start": 31.51,
+   "end": 31.51
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

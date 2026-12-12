@@ -1,0 +1,476 @@
+{
+ "text": " See those little holes in your plug? Most people think they click onto bumps inside the outlet. That was true, back in 1904. Harvey Hubbell's first plugs had springs that snapped into those holes. Today, most outlets just squeeze the prongs. No bumps. Pure friction. So why keep the holes? Factories use them to hold the prongs still while the plastic is moulded around them. And they let you lock a plug, with a tiny padlock. Some people think they save metal. Nobody has proven that. It's a hole that outlived its first job.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "word": "those",
+   "start": 0.18,
+   "end": 0.4
+  },
+  {
+   "word": "little",
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "word": "holes",
+   "start": 0.58,
+   "end": 0.98
+  },
+  {
+   "word": "in",
+   "start": 0.98,
+   "end": 1.34
+  },
+  {
+   "word": "your",
+   "start": 1.34,
+   "end": 1.42
+  },
+  {
+   "word": "plug?",
+   "start": 1.42,
+   "end": 1.97
+  },
+  {
+   "word": "Most",
+   "start": 2.48,
+   "end": 2.48
+  },
+  {
+   "word": "people",
+   "start": 2.48,
+   "end": 2.66
+  },
+  {
+   "word": "think",
+   "start": 2.66,
+   "end": 3.02
+  },
+  {
+   "word": "they",
+   "start": 3.02,
+   "end": 3.2
+  },
+  {
+   "word": "click",
+   "start": 3.2,
+   "end": 3.48
+  },
+  {
+   "word": "onto",
+   "start": 3.48,
+   "end": 3.84
+  },
+  {
+   "word": "bumps",
+   "start": 3.84,
+   "end": 4.34
+  },
+  {
+   "word": "inside",
+   "start": 4.34,
+   "end": 4.94
+  },
+  {
+   "word": "the",
+   "start": 4.94,
+   "end": 5.14
+  },
+  {
+   "word": "outlet.",
+   "start": 5.14,
+   "end": 5.92
+  },
+  {
+   "word": "That",
+   "start": 5.92,
+   "end": 5.96
+  },
+  {
+   "word": "was",
+   "start": 5.96,
+   "end": 6.28
+  },
+  {
+   "word": "true,",
+   "start": 6.28,
+   "end": 6.84
+  },
+  {
+   "word": "back",
+   "start": 7.04,
+   "end": 7.1
+  },
+  {
+   "word": "in",
+   "start": 7.1,
+   "end": 7.3
+  },
+  {
+   "word": "1904.",
+   "start": 7.3,
+   "end": 9.42
+  },
+  {
+   "word": "Harvey",
+   "start": 9.42,
+   "end": 9.5
+  },
+  {
+   "word": "Hubbell's",
+   "start": 9.5,
+   "end": 9.94
+  },
+  {
+   "word": "first",
+   "start": 9.94,
+   "end": 10.18
+  },
+  {
+   "word": "plugs",
+   "start": 10.18,
+   "end": 10.52
+  },
+  {
+   "word": "had",
+   "start": 10.52,
+   "end": 10.94
+  },
+  {
+   "word": "springs",
+   "start": 11.16,
+   "end": 11.26
+  },
+  {
+   "word": "that",
+   "start": 11.26,
+   "end": 11.76
+  },
+  {
+   "word": "snapped",
+   "start": 11.88,
+   "end": 12.02
+  },
+  {
+   "word": "into",
+   "start": 12.02,
+   "end": 12.34
+  },
+  {
+   "word": "those",
+   "start": 12.34,
+   "end": 12.52
+  },
+  {
+   "word": "holes.",
+   "start": 12.52,
+   "end": 13.32
+  },
+  {
+   "word": "Today,",
+   "start": 13.86,
+   "end": 14.14
+  },
+  {
+   "word": "most",
+   "start": 14.38,
+   "end": 14.54
+  },
+  {
+   "word": "outlets",
+   "start": 14.54,
+   "end": 14.76
+  },
+  {
+   "word": "just",
+   "start": 14.76,
+   "end": 15.16
+  },
+  {
+   "word": "squeeze",
+   "start": 15.16,
+   "end": 15.6
+  },
+  {
+   "word": "the",
+   "start": 15.6,
+   "end": 15.86
+  },
+  {
+   "word": "prongs.",
+   "start": 15.86,
+   "end": 16.2
+  },
+  {
+   "word": "No",
+   "start": 16.68,
+   "end": 16.76
+  },
+  {
+   "word": "bumps.",
+   "start": 16.76,
+   "end": 17.1
+  },
+  {
+   "word": "Pure",
+   "start": 17.6,
+   "end": 17.7
+  },
+  {
+   "word": "friction.",
+   "start": 17.7,
+   "end": 19.14
+  },
+  {
+   "word": "So",
+   "start": 19.14,
+   "end": 19.26
+  },
+  {
+   "word": "why",
+   "start": 19.26,
+   "end": 19.64
+  },
+  {
+   "word": "keep",
+   "start": 19.7,
+   "end": 19.8
+  },
+  {
+   "word": "the",
+   "start": 19.8,
+   "end": 19.92
+  },
+  {
+   "word": "holes?",
+   "start": 19.92,
+   "end": 20.22
+  },
+  {
+   "word": "Factories",
+   "start": 20.76,
+   "end": 21.02
+  },
+  {
+   "word": "use",
+   "start": 21.02,
+   "end": 21.28
+  },
+  {
+   "word": "them",
+   "start": 21.28,
+   "end": 21.46
+  },
+  {
+   "word": "to",
+   "start": 21.48,
+   "end": 21.64
+  },
+  {
+   "word": "hold",
+   "start": 21.66,
+   "end": 21.9
+  },
+  {
+   "word": "the",
+   "start": 21.9,
+   "end": 22.06
+  },
+  {
+   "word": "prongs",
+   "start": 22.06,
+   "end": 22.42
+  },
+  {
+   "word": "still",
+   "start": 22.42,
+   "end": 22.74
+  },
+  {
+   "word": "while",
+   "start": 22.74,
+   "end": 23.08
+  },
+  {
+   "word": "the",
+   "start": 23.08,
+   "end": 23.22
+  },
+  {
+   "word": "plastic",
+   "start": 23.22,
+   "end": 23.56
+  },
+  {
+   "word": "is",
+   "start": 23.56,
+   "end": 23.84
+  },
+  {
+   "word": "moulded",
+   "start": 23.84,
+   "end": 24.32
+  },
+  {
+   "word": "around",
+   "start": 24.32,
+   "end": 24.56
+  },
+  {
+   "word": "them.",
+   "start": 24.56,
+   "end": 24.7
+  },
+  {
+   "word": "And",
+   "start": 25.26,
+   "end": 25.42
+  },
+  {
+   "word": "they",
+   "start": 25.72,
+   "end": 25.82
+  },
+  {
+   "word": "let",
+   "start": 25.82,
+   "end": 25.96
+  },
+  {
+   "word": "you",
+   "start": 25.96,
+   "end": 26.12
+  },
+  {
+   "word": "lock",
+   "start": 26.12,
+   "end": 26.38
+  },
+  {
+   "word": "a",
+   "start": 26.38,
+   "end": 26.52
+  },
+  {
+   "word": "plug,",
+   "start": 26.52,
+   "end": 26.92
+  },
+  {
+   "word": "with",
+   "start": 27.16,
+   "end": 27.18
+  },
+  {
+   "word": "a",
+   "start": 27.18,
+   "end": 27.28
+  },
+  {
+   "word": "tiny",
+   "start": 27.28,
+   "end": 27.58
+  },
+  {
+   "word": "padlock.",
+   "start": 27.58,
+   "end": 28.08
+  },
+  {
+   "word": "Some",
+   "start": 29.02,
+   "end": 29.12
+  },
+  {
+   "word": "people",
+   "start": 29.12,
+   "end": 29.34
+  },
+  {
+   "word": "think",
+   "start": 29.34,
+   "end": 29.6
+  },
+  {
+   "word": "they",
+   "start": 29.62,
+   "end": 29.72
+  },
+  {
+   "word": "save",
+   "start": 29.72,
+   "end": 29.88
+  },
+  {
+   "word": "metal.",
+   "start": 29.88,
+   "end": 30.32
+  },
+  {
+   "word": "Nobody",
+   "start": 30.64,
+   "end": 30.82
+  },
+  {
+   "word": "has",
+   "start": 30.82,
+   "end": 31.06
+  },
+  {
+   "word": "proven",
+   "start": 31.06,
+   "end": 31.28
+  },
+  {
+   "word": "that.",
+   "start": 31.28,
+   "end": 31.86
+  },
+  {
+   "word": "It's",
+   "start": 31.88,
+   "end": 32.0
+  },
+  {
+   "word": "a",
+   "start": 32.0,
+   "end": 32.08
+  },
+  {
+   "word": "hole",
+   "start": 32.08,
+   "end": 32.26
+  },
+  {
+   "word": "that",
+   "start": 32.26,
+   "end": 32.6
+  },
+  {
+   "word": "outlived",
+   "start": 32.6,
+   "end": 33.26
+  },
+  {
+   "word": "its",
+   "start": 33.26,
+   "end": 33.5
+  },
+  {
+   "word": "first",
+   "start": 33.5,
+   "end": 33.66
+  },
+  {
+   "word": "job.",
+   "start": 33.66,
+   "end": 34.12
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

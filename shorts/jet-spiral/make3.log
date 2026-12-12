@@ -1,0 +1,50 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+35 events, duration 39.38s, end hit 37.58s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+AI sfx pack: 37 files in /Users/zaeed/one-shot-video-local/shorts/jet-spiral/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/jet-spiral
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 17.5 dB
+35 sound events; measured -13.93 LUFS -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/audio/mix.wav
+   mix done in 7s
+== check
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 0 warning(s)
+   check done in 0s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/jet-spiral 1080 /Users/zaeed/one-shot-video-local/shorts/jet-spiral/out/jet-spiral.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1181  12s  eta 229s
+frame 120/1181  23s  eta 199s
+frame 180/1181  34s  eta 188s
+frame 240/1181  45s  eta 176s
+frame 300/1181  57s  eta 166s
+frame 360/1181  68s  eta 155s
+frame 420/1181  79s  eta 143s
+frame 480/1181  90s  eta 132s
+frame 540/1181  101s  eta 120s
+frame 600/1181  113s  eta 109s
+frame 660/1181  124s  eta 98s
+frame 720/1181  136s  eta 87s
+frame 780/1181  147s  eta 76s
+frame 840/1181  158s  eta 64s
+frame 900/1181  169s  eta 53s
+frame 960/1181  179s  eta 41s
+frame 1020/1181  190s  eta 30s
+frame 1080/1181  200s  eta 19s
+frame 1140/1181  210s  eta 8s
+done 1080px x 1181 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/jet-spiral/out/jet-spiral.mp4 in 225s
+   render done in 226s
+all done in 234s

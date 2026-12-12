@@ -1,0 +1,92 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/zipper
+45.20s -> 39.62s -> 39.61s (20 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/zipper
+Align:   0%|          | 0/39.61 [00:00<?, ?sec/s]Align:  61%|██████▏   | 24.3/39.61 [00:00<00:00, 31.90sec/s]Align: 100%|█████████▉| 39.6/39.61 [00:00<00:00, 47.89sec/s]Align: 100%|██████████| 39.61/39.61 [00:00<00:00, 43.84sec/s]
+Adjustment:   0%|          | 0/39.6 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 39.6/39.6 [00:00<00:00, 40158.23sec/s]
+106 words, narration ends 39.48s (9 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/zipper score
+  ACE-Step 1.5: 33s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 4417)
+   music done in 33s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/zipper
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+39 events, duration 41.53s, end hit 39.73s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/zipper/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/zipper
+  Stable Audio 3: blip: 10s in ComfyUI
+  Stable Audio 3: click: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: paper: 4s in ComfyUI
+  Stable Audio 3: riser: 2s in ComfyUI
+  Stable Audio 3: stamp: 2s in ComfyUI
+  Stable Audio 3: thud: 4s in ComfyUI
+  Stable Audio 3: tug: 4s in ComfyUI
+  Stable Audio 3: unzip: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+  Stable Audio 3: zip: 4s in ComfyUI
+AI sfx pack: 34 files in /Users/zaeed/one-shot-video-local/shorts/zipper/audio/sfx
+   sfx done in 53s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/zipper
+music: drops [30.02, 35.02]; track starts at 0.00s
+narration over bed: min 6.5 dB, median 19.9 dB
+39 sound events; measured -14.11 LUFS -> /Users/zaeed/one-shot-video-local/shorts/zipper/audio/mix.wav
+   mix done in 7s
+== check
+WARN  dead moment 18.41-21.25s (2.8s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 21.25-25.73s (4.5s with no camera move or sound): add a stamp, note or focus
+WARN  caption 'That's the' at 13.47s is on screen for only 0.26s
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 3 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/zipper
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+22 stills (0.3 1.5 2.0 2.9 3.5 5.5 6.6 9.1 10.9 14.1 15.7 19.0 23.1 27.3 28.4 29.3 30.1 32.4 33.8 36.7 38.5 41.2) -> /Users/zaeed/one-shot-video-local/shorts/zipper/out/sheet.jpg 
+   snaps done in 9s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/zipper 1080 /Users/zaeed/one-shot-video-local/shorts/zipper/out/zipper.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1246  55s  eta 1078s
+frame 120/1246  106s  eta 994s
+frame 180/1246  156s  eta 926s
+frame 240/1246  206s  eta 863s
+frame 300/1246  252s  eta 794s
+frame 360/1246  290s  eta 714s
+frame 420/1246  330s  eta 648s
+frame 480/1246  371s  eta 592s
+frame 540/1246  411s  eta 538s
+frame 600/1246  453s  eta 488s
+frame 660/1246  494s  eta 438s
+frame 720/1246  535s  eta 391s
+frame 780/1246  575s  eta 344s
+frame 840/1246  615s  eta 297s
+frame 900/1246  656s  eta 252s
+frame 960/1246  695s  eta 207s
+frame 1020/1246  737s  eta 163s
+frame 1080/1246  784s  eta 121s
+frame 1140/1246  833s  eta 77s
+frame 1200/1246  884s  eta 34s
+done 1080px x 1246 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/zipper/out/zipper.mp4 in 940s
+   render done in 941s
+all done in 1047s

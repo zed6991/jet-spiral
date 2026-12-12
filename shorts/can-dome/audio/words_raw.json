@@ -1,0 +1,536 @@
+{
+ "text": " See the bottom of a soda can? It curves in. It's not to cheat you out of soda. It's there to fight the fizz. The gas inside pushes on every wall. A can is built to take about ninety PSI. That's close to three times a car tire. Yet its sides are paper thin. So a flat bottom would bulge, and the can would wobble. The fix is a dome, like an arch in a bridge. Push on it, and the force runs out to the rim. Push way too hard, and the dome snaps inside out. That little curve is holding back all that fizz.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "word": "the",
+   "start": 0.18,
+   "end": 0.32
+  },
+  {
+   "word": "bottom",
+   "start": 0.32,
+   "end": 0.62
+  },
+  {
+   "word": "of",
+   "start": 0.62,
+   "end": 0.78
+  },
+  {
+   "word": "a",
+   "start": 0.78,
+   "end": 0.84
+  },
+  {
+   "word": "soda",
+   "start": 0.84,
+   "end": 1.04
+  },
+  {
+   "word": "can?",
+   "start": 1.04,
+   "end": 1.44
+  },
+  {
+   "word": "It",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "word": "curves",
+   "start": 2.0,
+   "end": 2.22
+  },
+  {
+   "word": "in.",
+   "start": 2.22,
+   "end": 2.77
+  },
+  {
+   "word": "It's",
+   "start": 3.24,
+   "end": 3.34
+  },
+  {
+   "word": "not",
+   "start": 3.34,
+   "end": 3.48
+  },
+  {
+   "word": "to",
+   "start": 3.48,
+   "end": 3.64
+  },
+  {
+   "word": "cheat",
+   "start": 3.64,
+   "end": 3.9
+  },
+  {
+   "word": "you",
+   "start": 3.9,
+   "end": 4.1
+  },
+  {
+   "word": "out",
+   "start": 4.1,
+   "end": 4.26
+  },
+  {
+   "word": "of",
+   "start": 4.26,
+   "end": 4.34
+  },
+  {
+   "word": "soda.",
+   "start": 4.34,
+   "end": 4.44
+  },
+  {
+   "word": "It's",
+   "start": 5.22,
+   "end": 5.38
+  },
+  {
+   "word": "there",
+   "start": 5.38,
+   "end": 5.54
+  },
+  {
+   "word": "to",
+   "start": 5.54,
+   "end": 5.74
+  },
+  {
+   "word": "fight",
+   "start": 5.74,
+   "end": 5.98
+  },
+  {
+   "word": "the",
+   "start": 5.98,
+   "end": 6.24
+  },
+  {
+   "word": "fizz.",
+   "start": 6.24,
+   "end": 6.84
+  },
+  {
+   "word": "The",
+   "start": 7.3,
+   "end": 7.32
+  },
+  {
+   "word": "gas",
+   "start": 7.32,
+   "end": 7.56
+  },
+  {
+   "word": "inside",
+   "start": 7.56,
+   "end": 7.86
+  },
+  {
+   "word": "pushes",
+   "start": 7.86,
+   "end": 8.38
+  },
+  {
+   "word": "on",
+   "start": 8.38,
+   "end": 8.68
+  },
+  {
+   "word": "every",
+   "start": 8.68,
+   "end": 8.9
+  },
+  {
+   "word": "wall.",
+   "start": 8.9,
+   "end": 9.4
+  },
+  {
+   "word": "A",
+   "start": 9.92,
+   "end": 9.98
+  },
+  {
+   "word": "can",
+   "start": 9.98,
+   "end": 10.26
+  },
+  {
+   "word": "is",
+   "start": 10.26,
+   "end": 10.52
+  },
+  {
+   "word": "built",
+   "start": 10.52,
+   "end": 10.76
+  },
+  {
+   "word": "to",
+   "start": 10.76,
+   "end": 10.94
+  },
+  {
+   "word": "take",
+   "start": 10.94,
+   "end": 11.18
+  },
+  {
+   "word": "about",
+   "start": 11.18,
+   "end": 11.4
+  },
+  {
+   "word": "ninety",
+   "start": 11.4,
+   "end": 11.74
+  },
+  {
+   "word": "PSI.",
+   "start": 11.74,
+   "end": 12.74
+  },
+  {
+   "word": "That's",
+   "start": 13.08,
+   "end": 13.24
+  },
+  {
+   "word": "close",
+   "start": 13.24,
+   "end": 13.44
+  },
+  {
+   "word": "to",
+   "start": 13.44,
+   "end": 13.68
+  },
+  {
+   "word": "three",
+   "start": 13.82,
+   "end": 14.02
+  },
+  {
+   "word": "times",
+   "start": 14.02,
+   "end": 14.32
+  },
+  {
+   "word": "a",
+   "start": 14.32,
+   "end": 14.5
+  },
+  {
+   "word": "car",
+   "start": 14.5,
+   "end": 14.68
+  },
+  {
+   "word": "tire.",
+   "start": 14.68,
+   "end": 15.18
+  },
+  {
+   "word": "Yet",
+   "start": 15.66,
+   "end": 15.74
+  },
+  {
+   "word": "its",
+   "start": 15.74,
+   "end": 15.86
+  },
+  {
+   "word": "sides",
+   "start": 15.86,
+   "end": 16.22
+  },
+  {
+   "word": "are",
+   "start": 16.22,
+   "end": 16.5
+  },
+  {
+   "word": "paper",
+   "start": 16.5,
+   "end": 16.66
+  },
+  {
+   "word": "thin.",
+   "start": 16.66,
+   "end": 17.36
+  },
+  {
+   "word": "So",
+   "start": 17.62,
+   "end": 17.68
+  },
+  {
+   "word": "a",
+   "start": 17.68,
+   "end": 17.86
+  },
+  {
+   "word": "flat",
+   "start": 17.86,
+   "end": 18.06
+  },
+  {
+   "word": "bottom",
+   "start": 18.06,
+   "end": 18.5
+  },
+  {
+   "word": "would",
+   "start": 18.5,
+   "end": 18.7
+  },
+  {
+   "word": "bulge,",
+   "start": 18.7,
+   "end": 19.2
+  },
+  {
+   "word": "and",
+   "start": 19.4,
+   "end": 19.4
+  },
+  {
+   "word": "the",
+   "start": 19.4,
+   "end": 19.48
+  },
+  {
+   "word": "can",
+   "start": 19.48,
+   "end": 19.74
+  },
+  {
+   "word": "would",
+   "start": 19.74,
+   "end": 19.98
+  },
+  {
+   "word": "wobble.",
+   "start": 19.98,
+   "end": 20.52
+  },
+  {
+   "word": "The",
+   "start": 21.26,
+   "end": 21.3
+  },
+  {
+   "word": "fix",
+   "start": 21.3,
+   "end": 21.54
+  },
+  {
+   "word": "is",
+   "start": 21.54,
+   "end": 21.82
+  },
+  {
+   "word": "a",
+   "start": 21.82,
+   "end": 21.96
+  },
+  {
+   "word": "dome,",
+   "start": 21.96,
+   "end": 22.48
+  },
+  {
+   "word": "like",
+   "start": 22.88,
+   "end": 22.88
+  },
+  {
+   "word": "an",
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "word": "arch",
+   "start": 22.96,
+   "end": 23.22
+  },
+  {
+   "word": "in",
+   "start": 23.22,
+   "end": 23.46
+  },
+  {
+   "word": "a",
+   "start": 23.46,
+   "end": 23.54
+  },
+  {
+   "word": "bridge.",
+   "start": 23.54,
+   "end": 23.94
+  },
+  {
+   "word": "Push",
+   "start": 24.54,
+   "end": 24.68
+  },
+  {
+   "word": "on",
+   "start": 24.68,
+   "end": 24.92
+  },
+  {
+   "word": "it,",
+   "start": 24.92,
+   "end": 25.02
+  },
+  {
+   "word": "and",
+   "start": 25.5,
+   "end": 25.54
+  },
+  {
+   "word": "the",
+   "start": 25.54,
+   "end": 25.64
+  },
+  {
+   "word": "force",
+   "start": 25.64,
+   "end": 25.94
+  },
+  {
+   "word": "runs",
+   "start": 25.94,
+   "end": 26.24
+  },
+  {
+   "word": "out",
+   "start": 26.24,
+   "end": 26.5
+  },
+  {
+   "word": "to",
+   "start": 26.5,
+   "end": 26.68
+  },
+  {
+   "word": "the",
+   "start": 26.68,
+   "end": 26.76
+  },
+  {
+   "word": "rim.",
+   "start": 26.76,
+   "end": 27.16
+  },
+  {
+   "word": "Push",
+   "start": 27.74,
+   "end": 27.86
+  },
+  {
+   "word": "way",
+   "start": 27.86,
+   "end": 28.2
+  },
+  {
+   "word": "too",
+   "start": 28.2,
+   "end": 28.46
+  },
+  {
+   "word": "hard,",
+   "start": 28.46,
+   "end": 29.0
+  },
+  {
+   "word": "and",
+   "start": 29.22,
+   "end": 29.32
+  },
+  {
+   "word": "the",
+   "start": 29.32,
+   "end": 29.42
+  },
+  {
+   "word": "dome",
+   "start": 29.42,
+   "end": 29.66
+  },
+  {
+   "word": "snaps",
+   "start": 29.66,
+   "end": 30.1
+  },
+  {
+   "word": "inside",
+   "start": 30.1,
+   "end": 30.44
+  },
+  {
+   "word": "out.",
+   "start": 30.44,
+   "end": 31.02
+  },
+  {
+   "word": "That",
+   "start": 31.7,
+   "end": 31.8
+  },
+  {
+   "word": "little",
+   "start": 31.8,
+   "end": 31.98
+  },
+  {
+   "word": "curve",
+   "start": 31.98,
+   "end": 32.32
+  },
+  {
+   "word": "is",
+   "start": 32.32,
+   "end": 32.54
+  },
+  {
+   "word": "holding",
+   "start": 32.54,
+   "end": 32.74
+  },
+  {
+   "word": "back",
+   "start": 32.74,
+   "end": 33.04
+  },
+  {
+   "word": "all",
+   "start": 33.04,
+   "end": 33.34
+  },
+  {
+   "word": "that",
+   "start": 33.34,
+   "end": 33.5
+  },
+  {
+   "word": "fizz.",
+   "start": 33.5,
+   "end": 34.05
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

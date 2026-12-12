@@ -1,0 +1,11 @@
+Title: Ice Isn't Slippery Because It Melts 🧊 #shorts
+
+Description:
+We were taught that your weight melts a thin layer of ice and you slide on the water. But the pressure from a person is far too small to melt ice. In 2025, physicists at Saarland University simulated ice molecule by molecule and found something else: water molecules have a plus end and a minus end (they're dipoles), and so do the molecules in your shoe sole. When they touch, the sole tugs the top layers of ice out of their crystal order, leaving a disordered, liquid-like film, even at very low temperatures, with no melting needed. It's a computer simulation, so treat it as a strong new explanation rather than the final word.
+
+Claymation-style 3D animation made in code.
+#ice #physics #science #howitworks #shorts
+
+Facts (checked 30 Oct 2026):
+- Atila, Sukhomlinov & Müser, "Cold Self-Lubrication of Sliding Ice", Physical Review Letters 135, 066204 (2025) ([Saarland University news](https://www.uni-saarland.de/en/news/why-we-slip-on-ice-physicists-challenge-centuries-old-assumptions-39295))
+- Coverage: [ScienceDaily](https://sciencedaily.com/releases/2025/09/250912081323.htm), [Science News Explores](https://www.snexplores.org/article/why-ice-is-slippery)

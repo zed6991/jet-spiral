@@ -1,0 +1,457 @@
+{
+ "duration": 40.75,
+ "endHit": 38.95,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.05
+  },
+  {
+   "kind": "click",
+   "t": 1.15
+  },
+  {
+   "kind": "blip",
+   "t": 1.49
+  },
+  {
+   "kind": "drip",
+   "t": 3.055
+  },
+  {
+   "kind": "stamp",
+   "t": 2.605
+  },
+  {
+   "kind": "dive",
+   "t": 4.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.93
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.75,
+   "gain": -4
+  },
+  {
+   "kind": "ding",
+   "t": 7.79
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.939
+  },
+  {
+   "kind": "dive",
+   "t": 8.93,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 10.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.73
+  },
+  {
+   "kind": "dive",
+   "t": 11.97,
+   "gain": -3
+  },
+  {
+   "kind": "stamp",
+   "t": 13.63,
+   "gain": -5
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.77
+  },
+  {
+   "kind": "riser",
+   "t": 16.55
+  },
+  {
+   "kind": "stamp",
+   "t": 18.17,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.69
+  },
+  {
+   "kind": "fill",
+   "t": 20.98
+  },
+  {
+   "kind": "ding",
+   "t": 22.05
+  },
+  {
+   "kind": "blip",
+   "t": 23.55
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.847
+  },
+  {
+   "kind": "drip",
+   "t": 24.74
+  },
+  {
+   "kind": "drip",
+   "t": 25.39
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.39
+  },
+  {
+   "kind": "pulse",
+   "t": 26.82
+  },
+  {
+   "kind": "pulse",
+   "t": 27.51
+  },
+  {
+   "kind": "stamp",
+   "t": 29.03,
+   "gain": -5
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.47
+  },
+  {
+   "kind": "powerdown",
+   "t": 30.689
+  },
+  {
+   "kind": "stamp",
+   "t": 30.439
+  },
+  {
+   "kind": "blip",
+   "t": 33.51
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.11
+  },
+  {
+   "kind": "whoosh",
+   "t": 36.17,
+   "gain": -8
+  },
+  {
+   "kind": "ding",
+   "t": 38.15
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.77
+  },
+  {
+   "kind": "endhit",
+   "t": 38.95
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.8049999999999997,
+  "finaleAt": 38.95
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.57,
+   "text": "This little"
+  },
+  {
+   "s": 0.57,
+   "e": 1.49,
+   "text": "stick costs a"
+  },
+  {
+   "s": 1.49,
+   "e": 2.07,
+   "text": "fortune right"
+  },
+  {
+   "s": 2.07,
+   "e": 2.905,
+   "text": "now."
+  },
+  {
+   "s": 2.905,
+   "e": 4.07,
+   "text": "And it's leaking."
+  },
+  {
+   "s": 4.23,
+   "e": 5.239,
+   "text": "Let's zoom in."
+  },
+  {
+   "s": 5.239,
+   "e": 5.85,
+   "text": "Under this"
+  },
+  {
+   "s": 5.85,
+   "e": 6.75,
+   "text": "black shell is"
+  },
+  {
+   "s": 6.75,
+   "e": 7.49,
+   "text": "a thin slice"
+  },
+  {
+   "s": 7.49,
+   "e": 8.94,
+   "text": "of silicon."
+  },
+  {
+   "s": 9.03,
+   "e": 10.039,
+   "text": "Go closer,"
+  },
+  {
+   "s": 10.039,
+   "e": 10.49,
+   "text": "and it looks"
+  },
+  {
+   "s": 10.49,
+   "e": 11.68,
+   "text": "like a city."
+  },
+  {
+   "s": 12.07,
+   "e": 13.075,
+   "text": "Closer still,"
+  },
+  {
+   "s": 13.075,
+   "e": 13.63,
+   "text": "and you find"
+  },
+  {
+   "s": 13.63,
+   "e": 14.51,
+   "text": "billions of"
+  },
+  {
+   "s": 14.51,
+   "e": 15.729999999999999,
+   "text": "tiny towers."
+  },
+  {
+   "s": 15.99,
+   "e": 16.55,
+   "text": "Each one is"
+  },
+  {
+   "s": 16.55,
+   "e": 17.23,
+   "text": "hundreds of"
+  },
+  {
+   "s": 17.23,
+   "e": 17.87,
+   "text": "times thinner"
+  },
+  {
+   "s": 17.87,
+   "e": 19.147,
+   "text": "than a hair."
+  },
+  {
+   "s": 19.147,
+   "e": 19.57,
+   "text": "Think of each"
+  },
+  {
+   "s": 19.57,
+   "e": 20.27,
+   "text": "tower as a"
+  },
+  {
+   "s": 20.27,
+   "e": 21.06,
+   "text": "bucket."
+  },
+  {
+   "s": 21.33,
+   "e": 21.85,
+   "text": "Full of charge"
+  },
+  {
+   "s": 21.85,
+   "e": 23.206,
+   "text": "means one."
+  },
+  {
+   "s": 23.206,
+   "e": 23.67,
+   "text": "Empty means"
+  },
+  {
+   "s": 23.67,
+   "e": 24.99,
+   "text": "zero. But every"
+  },
+  {
+   "s": 24.99,
+   "e": 26.64,
+   "text": "bucket leaks."
+  },
+  {
+   "s": 26.77,
+   "e": 27.75,
+   "text": "So your computer tops"
+  },
+  {
+   "s": 27.75,
+   "e": 28.93,
+   "text": "them all up,"
+  },
+  {
+   "s": 28.93,
+   "e": 29.33,
+   "text": "over thirty"
+  },
+  {
+   "s": 29.33,
+   "e": 29.89,
+   "text": "times a"
+  },
+  {
+   "s": 29.89,
+   "e": 30.66,
+   "text": "second."
+  },
+  {
+   "s": 30.739,
+   "e": 31.63,
+   "text": "Cut the power,"
+  },
+  {
+   "s": 31.63,
+   "e": 32.43,
+   "text": "and the buckets run"
+  },
+  {
+   "s": 32.43,
+   "e": 33.41,
+   "text": "dry."
+  },
+  {
+   "s": 33.41,
+   "e": 33.75,
+   "text": "That's why"
+  },
+  {
+   "s": 33.75,
+   "e": 34.57,
+   "text": "unsaved work"
+  },
+  {
+   "s": 34.57,
+   "e": 35.52,
+   "text": "disappears."
+  },
+  {
+   "s": 35.97,
+   "e": 36.43,
+   "text": "You paid all"
+  },
+  {
+   "s": 36.43,
+   "e": 37.13,
+   "text": "that money for"
+  },
+  {
+   "s": 37.13,
+   "e": 37.63,
+   "text": "memory that"
+  },
+  {
+   "s": 37.63,
+   "e": 38.15,
+   "text": "can't stop"
+  },
+  {
+   "s": 38.15,
+   "e": 39.400000000000006,
+   "text": "forgetting."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.8049999999999997,
+   3.2049999999999996
+  ],
+  [
+   4.130000000000001,
+   4.530000000000001
+  ],
+  [
+   5.139,
+   5.539000000000001
+  ],
+  [
+   8.93,
+   9.33
+  ],
+  [
+   11.97,
+   12.370000000000001
+  ],
+  [
+   15.89,
+   16.29
+  ],
+  [
+   19.046999999999997,
+   19.446999999999996
+  ],
+  [
+   24.59,
+   24.99
+  ],
+  [
+   26.669999999999998,
+   27.069999999999997
+  ],
+  [
+   30.639,
+   31.038999999999998
+  ],
+  [
+   33.309999999999995,
+   33.709999999999994
+  ],
+  [
+   35.87,
+   36.269999999999996
+  ]
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "duration": 27.2,
+ "endHit": 25.4,
+ "drop": null,
+ "events": [
+  {
+   "kind": "pop",
+   "t": 0.05
+  },
+  {
+   "kind": "buzz",
+   "t": 0.54
+  },
+  {
+   "kind": "zap",
+   "t": 1.85
+  },
+  {
+   "kind": "stamp",
+   "t": 1.95
+  },
+  {
+   "kind": "squish",
+   "t": 3.97
+  },
+  {
+   "kind": "draw",
+   "t": 4.25
+  },
+  {
+   "kind": "pop",
+   "t": 5.21
+  },
+  {
+   "kind": "blip",
+   "t": 6.67
+  },
+  {
+   "kind": "blip",
+   "t": 7.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.871
+  },
+  {
+   "kind": "squish",
+   "t": 8.05
+  },
+  {
+   "kind": "buzz",
+   "t": 9.66
+  },
+  {
+   "kind": "pop",
+   "t": 10.83
+  },
+  {
+   "kind": "blip",
+   "t": 12.06
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.87
+  },
+  {
+   "kind": "whooshDown",
+   "t": 14.6
+  },
+  {
+   "kind": "boot",
+   "t": 16.01
+  },
+  {
+   "kind": "zap",
+   "t": 17.47
+  },
+  {
+   "kind": "fizz",
+   "t": 17.75
+  },
+  {
+   "kind": "fizz",
+   "t": 19.87
+  },
+  {
+   "kind": "stamp",
+   "t": 20.42
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.21
+  },
+  {
+   "kind": "fizz",
+   "t": 21.666
+  },
+  {
+   "kind": "ding",
+   "t": 22.87
+  },
+  {
+   "kind": "boot",
+   "t": 24.05
+  },
+  {
+   "kind": "stamp",
+   "t": 24.75
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.536
+  },
+  {
+   "kind": "endhit",
+   "t": 25.4
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.951,
+  "finaleAt": 25.4
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.59,
+   "text": "Your foot"
+  },
+  {
+   "s": 0.59,
+   "e": 1.15,
+   "text": "doesn't fall"
+  },
+  {
+   "s": 1.15,
+   "e": 1.73,
+   "text": "asleep."
+  },
+  {
+   "s": 1.73,
+   "e": 1.95,
+   "text": "It gets"
+  },
+  {
+   "s": 1.95,
+   "e": 2.7,
+   "text": "disconnected."
+  },
+  {
+   "s": 3.051,
+   "e": 3.33,
+   "text": "When you sit"
+  },
+  {
+   "s": 3.33,
+   "e": 3.87,
+   "text": "on your leg,"
+  },
+  {
+   "s": 3.87,
+   "e": 4.45,
+   "text": "you squash a"
+  },
+  {
+   "s": 4.45,
+   "e": 5.21,
+   "text": "nerve, the"
+  },
+  {
+   "s": 5.21,
+   "e": 5.71,
+   "text": "cable carrying"
+  },
+  {
+   "s": 5.71,
+   "e": 6.05,
+   "text": "messages"
+  },
+  {
+   "s": 6.05,
+   "e": 6.67,
+   "text": "between your"
+  },
+  {
+   "s": 6.67,
+   "e": 7.13,
+   "text": "foot and your"
+  },
+  {
+   "s": 7.13,
+   "e": 8.05,
+   "text": "brain."
+  },
+  {
+   "s": 8.05,
+   "e": 8.81,
+   "text": "Squeeze it,"
+  },
+  {
+   "s": 8.81,
+   "e": 8.97,
+   "text": "and the"
+  },
+  {
+   "s": 8.97,
+   "e": 9.61,
+   "text": "signals can't"
+  },
+  {
+   "s": 9.61,
+   "e": 10.35,
+   "text": "get through."
+  },
+  {
+   "s": 10.35,
+   "e": 10.83,
+   "text": "Your foot goes"
+  },
+  {
+   "s": 10.83,
+   "e": 11.57,
+   "text": "numb, and your"
+  },
+  {
+   "s": 11.57,
+   "e": 11.77,
+   "text": "brain"
+  },
+  {
+   "s": 11.77,
+   "e": 12.11,
+   "text": "basically"
+  },
+  {
+   "s": 12.11,
+   "e": 12.93,
+   "text": "loses track of"
+  },
+  {
+   "s": 12.93,
+   "e": 13.39,
+   "text": "it."
+  },
+  {
+   "s": 13.39,
+   "e": 13.81,
+   "text": "Then you stand"
+  },
+  {
+   "s": 13.81,
+   "e": 14.47,
+   "text": "up."
+  },
+  {
+   "s": 14.47,
+   "e": 14.75,
+   "text": "The pressure"
+  },
+  {
+   "s": 14.75,
+   "e": 15.73,
+   "text": "comes off,"
+  },
+  {
+   "s": 15.73,
+   "e": 16.11,
+   "text": "and the nerve"
+  },
+  {
+   "s": 16.11,
+   "e": 17.03,
+   "text": "reboots all at"
+  },
+  {
+   "s": 17.03,
+   "e": 17.75,
+   "text": "once, firing"
+  },
+  {
+   "s": 17.75,
+   "e": 17.95,
+   "text": "random"
+  },
+  {
+   "s": 17.95,
+   "e": 18.97,
+   "text": "messages."
+  },
+  {
+   "s": 18.97,
+   "e": 19.37,
+   "text": "Your brain"
+  },
+  {
+   "s": 19.37,
+   "e": 19.87,
+   "text": "reads that"
+  },
+  {
+   "s": 19.87,
+   "e": 20.65,
+   "text": "static as pins"
+  },
+  {
+   "s": 20.65,
+   "e": 21.716,
+   "text": "and needles."
+  },
+  {
+   "s": 21.716,
+   "e": 22.27,
+   "text": "That fizzing"
+  },
+  {
+   "s": 22.27,
+   "e": 23.67,
+   "text": "isn't damage."
+  },
+  {
+   "s": 23.67,
+   "e": 24.15,
+   "text": "It's your foot"
+  },
+  {
+   "s": 24.15,
+   "e": 24.75,
+   "text": "logging back"
+  },
+  {
+   "s": 24.75,
+   "e": 25.849999999999998,
+   "text": "in."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   2.951,
+   3.351
+  ],
+  [
+   7.950000000000001,
+   8.350000000000001
+  ],
+  [
+   13.290000000000001,
+   13.690000000000001
+  ],
+  [
+   21.616,
+   22.016
+  ]
+ ]
+}

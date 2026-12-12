@@ -1,0 +1,86 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+38.40s -> 33.23s -> 33.20s (14 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+Align:   0%|          | 0/33.2 [00:00<?, ?sec/s]Align:  60%|█████▉    | 19.9/33.2 [00:00<00:00, 21.11sec/s]Align: 100%|█████████▉| 33.18/33.2 [00:01<00:00, 29.24sec/s]Align: 100%|██████████| 33.2/33.2 [00:01<00:00, 27.36sec/s] 
+Adjustment:   0%|          | 0/33.18 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 33.18/33.18 [00:00<00:00, 34635.89sec/s]
+105 words, narration ends 33.17s (8 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/bike-tick score
+  ACE-Step 1.5: 41s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 5203)
+   music done in 41s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/bike-tick
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+138 events, duration 35.22s, end hit 33.42s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/bike-tick/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+  Stable Audio 3: blip: 18s in ComfyUI
+  Stable Audio 3: click: 41s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 6s in ComfyUI
+  Stable Audio 3: paper: 4s in ComfyUI
+  Stable Audio 3: riser: 4s in ComfyUI
+  Stable Audio 3: stamp: 4s in ComfyUI
+  Stable Audio 3: tick: 4s in ComfyUI
+  Stable Audio 3: tug: 4s in ComfyUI
+  Stable Audio 3: whoosh: 4s in ComfyUI
+AI sfx pack: 28 files in /Users/zaeed/one-shot-video-local/shorts/bike-tick/audio/sfx
+   sfx done in 95s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 22.0 dB
+138 sound events; measured -14.48 LUFS -> /Users/zaeed/one-shot-video-local/shorts/bike-tick/audio/mix.wav
+   mix done in 6s
+== check
+WARN  dead moment 21.18-24.99s (3.8s with no camera move or sound): add a stamp, note or focus
+WARN  caption 'And inside' at 5.50s is on screen for only 0.29s
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 2 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/bike-tick
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+20 stills (0.3 1.4 2.4 3.3 4.0 5.9 8.7 9.6 10.9 13.7 15.9 17.2 18.6 22.8 25.1 27.9 28.9 29.6 31.9 34.9) -> /Users/zaeed/one-shot-video-local/shorts/bike-tick/out/sheet.jpg 
+   snaps done in 6s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/bike-tick 1080 /Users/zaeed/one-shot-video-local/shorts/bike-tick/out/bike-tick.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1057  20s  eta 339s
+frame 120/1057  41s  eta 322s
+frame 180/1057  61s  eta 300s
+frame 240/1057  82s  eta 280s
+frame 300/1057  103s  eta 260s
+frame 360/1057  124s  eta 241s
+frame 420/1057  145s  eta 220s
+frame 480/1057  167s  eta 200s
+frame 540/1057  188s  eta 180s
+frame 600/1057  209s  eta 159s
+frame 660/1057  229s  eta 138s
+frame 720/1057  250s  eta 117s
+frame 780/1057  270s  eta 96s
+frame 840/1057  291s  eta 75s
+frame 900/1057  312s  eta 54s
+frame 960/1057  333s  eta 34s
+frame 1020/1057  352s  eta 13s
+done 1080px x 1057 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/bike-tick/out/bike-tick.mp4 in 369s
+   render done in 370s
+all done in 522s

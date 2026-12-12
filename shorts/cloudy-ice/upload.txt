@@ -1,0 +1,13 @@
+Title: Why Is Freezer Ice Cloudy? 🧊 #shorts
+Category: 27
+
+Description:
+Tap water holds dissolved air. As water freezes, the growing ice crystal pushes that air (and dissolved minerals) out ahead of it. In a home freezer the cube freezes from every side at once, so the air gets squeezed into the centre, which freezes last and traps it as tiny bubbles: the white cloud. Clear "bar ice" is made by freezing in one direction (for example from the bottom up in a Clinebell machine, with the water kept moving), so the air is pushed out of the open side instead of being trapped.
+
+Rendered entirely in code (a physically based raymarcher with real refraction, no AI video). AI-generated narration.
+#ice #science #howitworks #cocktails #shorts
+
+Sources (checked 8 Nov 2026):
+- Purdue University Materials Engineering, why ice cubes are cloudy: https://engineering.purdue.edu/MSE/AboutUs/GotMaterials/Other/yoder.html
+- America's Test Kitchen, what is clear ice: https://cooksillustrated.com/articles/2090-what-is-clear-ice-and-how-can-i-make-it-at-home
+- Clinebell Equipment (bottom-up clear ice block machines): https://www.clinebell.com/

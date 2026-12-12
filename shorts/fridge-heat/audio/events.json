@@ -1,0 +1,351 @@
+{
+ "duration": 27.54,
+ "endHit": 25.74,
+ "drop": 11.31,
+ "events": [
+  {
+   "kind": "pin",
+   "t": 0.05,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 1.77,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 1.62,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 3.108,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 3.208,
+   "dur": 2.722,
+   "gain": -17
+  },
+  {
+   "kind": "stamp",
+   "t": 4.89,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.885,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 6.31,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.49,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 9.67,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.83,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 11.63,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 11.93,
+   "gain": -11
+  },
+  {
+   "kind": "riser",
+   "t": 11.63,
+   "dur": 1.8599999999999983,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 13.29,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.21,
+   "gain": -14
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.07,
+   "gain": -10
+  },
+  {
+   "kind": "type",
+   "t": 14.69,
+   "dur": 1.3399999999999974,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.49,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 16.21,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 17.43,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.77,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 19.07,
+   "gain": -12
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.03,
+   "gain": -14
+  },
+  {
+   "kind": "slap",
+   "t": 20.51,
+   "gain": -11
+  },
+  {
+   "kind": "pin",
+   "t": 21.21,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.85,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 24.77,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.61,
+   "gain": -14
+  },
+  {
+   "kind": "endhit",
+   "t": 25.74
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 2.885,
+  "finaleAt": 25.74
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.95,
+   "text": "Your fridge doesn't"
+  },
+  {
+   "s": 0.95,
+   "e": 1.71,
+   "text": "make cold."
+  },
+  {
+   "s": 1.71,
+   "e": 2.985,
+   "text": "It steals heat."
+  },
+  {
+   "s": 2.985,
+   "e": 3.57,
+   "text": "A special liquid"
+  },
+  {
+   "s": 3.57,
+   "e": 4.51,
+   "text": "flows through pipes"
+  },
+  {
+   "s": 4.51,
+   "e": 5.13,
+   "text": "hidden in the"
+  },
+  {
+   "s": 5.13,
+   "e": 5.93,
+   "text": "walls."
+  },
+  {
+   "s": 5.93,
+   "e": 6.31,
+   "text": "When it turns"
+  },
+  {
+   "s": 6.31,
+   "e": 7.43,
+   "text": "into a gas,"
+  },
+  {
+   "s": 7.43,
+   "e": 7.99,
+   "text": "it soaks up"
+  },
+  {
+   "s": 7.99,
+   "e": 8.53,
+   "text": "heat from your"
+  },
+  {
+   "s": 8.53,
+   "e": 9.67,
+   "text": "food, just like"
+  },
+  {
+   "s": 9.67,
+   "e": 10.57,
+   "text": "sweat cooling your"
+  },
+  {
+   "s": 10.57,
+   "e": 11.31,
+   "text": "skin."
+  },
+  {
+   "s": 11.31,
+   "e": 11.63,
+   "text": "Then a pump"
+  },
+  {
+   "s": 11.63,
+   "e": 12.77,
+   "text": "squeezes that gas,"
+  },
+  {
+   "s": 12.77,
+   "e": 13.29,
+   "text": "which makes it"
+  },
+  {
+   "s": 13.29,
+   "e": 14.559999999999999,
+   "text": "really hot."
+  },
+  {
+   "s": 14.59,
+   "e": 15.07,
+   "text": "The heat escapes"
+  },
+  {
+   "s": 15.07,
+   "e": 16.13,
+   "text": "out the back."
+  },
+  {
+   "s": 16.13,
+   "e": 17.22,
+   "text": "The gas cools,"
+  },
+  {
+   "s": 17.27,
+   "e": 17.83,
+   "text": "turns back to"
+  },
+  {
+   "s": 17.83,
+   "e": 18.77,
+   "text": "liquid, and goes"
+  },
+  {
+   "s": 18.77,
+   "e": 19.95,
+   "text": "round again."
+  },
+  {
+   "s": 19.95,
+   "e": 20.41,
+   "text": "That's why the"
+  },
+  {
+   "s": 20.41,
+   "e": 21.11,
+   "text": "outside of your"
+  },
+  {
+   "s": 21.11,
+   "e": 22.689999999999998,
+   "text": "fridge feels warm."
+  },
+  {
+   "s": 22.71,
+   "e": 23.27,
+   "text": "Because your fridge"
+  },
+  {
+   "s": 23.27,
+   "e": 24.69,
+   "text": "doesn't make cold."
+  },
+  {
+   "s": 24.69,
+   "e": 26.189999999999998,
+   "text": "It steals heat."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.42
+  ],
+  [
+   2.885,
+   3.3049999999999997
+  ],
+  [
+   5.83,
+   6.25
+  ],
+  [
+   11.21,
+   11.63
+  ],
+  [
+   14.49,
+   14.91
+  ],
+  [
+   16.029999999999998,
+   16.45
+  ],
+  [
+   19.849999999999998,
+   20.27
+  ],
+  [
+   22.61,
+   23.03
+  ]
+ ]
+}

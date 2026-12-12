@@ -1,0 +1,91 @@
+== voice
+  exists: Narrator.wav (--force to regenerate)
+   voice done in 0s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/cloudy-ice
+37.60s -> 32.84s -> 32.82s (15 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/cloudy-ice
+Align:   0%|          | 0/32.82 [00:00<?, ?sec/s]Align:  72%|███████▏  | 23.6/32.82 [00:00<00:00, 30.39sec/s]Align: 100%|█████████▉| 32.8/32.82 [00:00<00:00, 37.68sec/s]Align: 100%|██████████| 32.82/32.82 [00:00<00:00, 35.84sec/s]
+Adjustment:   0%|          | 0/32.8 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 32.8/32.8 [00:00<00:00, 33134.19sec/s]
+103 words, narration ends 32.77s (7 zero-length words snapped to pauses)
+   align done in 3s
+== broll
+  no clips in short.json
+   broll done in 0s
+== music
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/music.py /Users/zaeed/one-shot-video-local/shorts/cloudy-ice score
+  ACE-Step 1.5: 32s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 7511)
+   music done in 32s
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/cloudy-ice
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+25 events, duration 34.82s, end hit 33.02s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/cloudy-ice/audio/events.json
+   events done in 2s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/cloudy-ice
+  Stable Audio 3: bubble: 13s in ComfyUI
+  Stable Audio 3: clink: 4s in ComfyUI
+  Stable Audio 3: crack: 4s in ComfyUI
+  Stable Audio 3: ding: 4s in ComfyUI
+  Stable Audio 3: endhit: 4s in ComfyUI
+  Stable Audio 3: freeze: 4s in ComfyUI
+  Stable Audio 3: riser: 2s in ComfyUI
+  Stable Audio 3: stamp: 2s in ComfyUI
+  Stable Audio 3: whoosh: 2s in ComfyUI
+  Stable Audio 3: whooshDown: 2s in ComfyUI
+AI sfx pack: 27 files in /Users/zaeed/one-shot-video-local/shorts/cloudy-ice/audio/sfx
+   sfx done in 43s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/cloudy-ice
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 24.8 dB
+25 sound events; measured -13.69 LUFS -> /Users/zaeed/one-shot-video-local/shorts/cloudy-ice/audio/mix.wav
+   mix done in 6s
+== check
+WARN  dead moment 9.73-12.59s (2.9s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 21.27-25.17s (3.9s with no camera move or sound): add a stamp, note or focus
+WARN  dead moment 26.34-29.09s (2.7s with no camera move or sound): add a stamp, note or focus
+WARN  caption 'In your' at 14.22s is on screen for only 0.19s
+WARN  caption 'Then the' at 20.77s is on screen for only 0.22s
+WARN  caption 'That's the' at 25.07s is on screen for only 0.20s
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 6 warning(s)
+   check done in 0s
+== snaps
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/snap.js /Users/zaeed/one-shot-video-local/shorts/cloudy-ice
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+17 stills (1.0 3.3 4.3 4.3 5.7 7.2 10.0 11.7 14.8 17.4 21.5 23.4 25.8 26.6 28.2 31.1 32.6) -> /Users/zaeed/one-shot-video-local/shorts/cloudy-ice/out/sheet.jpg 
+   snaps done in 7s
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/cloudy-ice 1080 /Users/zaeed/one-shot-video-local/shorts/cloudy-ice/out/cloudy-ice.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1045  32s  eta 528s
+frame 120/1045  59s  eta 452s
+frame 180/1045  85s  eta 411s
+frame 240/1045  112s  eta 376s
+frame 300/1045  137s  eta 341s
+frame 360/1045  166s  eta 316s
+frame 420/1045  194s  eta 289s
+frame 480/1045  224s  eta 263s
+frame 540/1045  254s  eta 238s
+frame 600/1045  284s  eta 211s
+frame 660/1045  316s  eta 184s
+frame 720/1045  347s  eta 157s
+frame 780/1045  380s  eta 129s
+frame 840/1045  413s  eta 101s
+frame 900/1045  447s  eta 72s
+frame 960/1045  478s  eta 42s
+frame 1020/1045  511s  eta 13s
+done 1080px x 1045 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/cloudy-ice/out/cloudy-ice.mp4 in 528s
+   render done in 529s
+all done in 621s
+EXIT 0

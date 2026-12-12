@@ -1,0 +1,19 @@
+Title: Why Every Sand Pile Has the Same Slope ⏳ #shorts
+Category: 27
+
+Description:
+Pour dry sand onto a table and the pile always settles at the same slope. Pour more and it just gets bigger, not steeper. That slope is called the angle of repose.
+
+Each grain is a tiny, rough rock. Grains rest on one another and friction holds them in place. If the surface gets steeper than friction can hold, gravity wins: a small avalanche slides down until the slope is gentle again. For dry sand the angle is usually about 30 to 35 degrees (around 34 degrees is a common textbook value); rough, angular grains hold steeper slopes than smooth, round ones.
+
+Add a little water and tiny water bridges form between neighbouring grains. Surface tension pulls the grains together, which is why damp sand can stand in steep sandcastle walls (a few per cent water is best; too much and it slumps).
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration: voice cloned from a LibriTTS-R reader (speaker 3000, CC BY 4.0, Zen et al. / Koizumi et al.). The magnified grains and water bridges are illustrations.
+#physics #sand #science #howitworks #shorts
+
+Sources (checked 16 Nov 2026):
+- Wikipedia, Angle of repose: https://en.wikipedia.org/wiki/Angle_of_repose
+- Western Oregon University, Angle of repose lab activity: https://people.wou.edu/~taylors/g322/angle_of_repose_activity.pdf
+- Pakpour et al., How to construct the perfect sandcastle, Scientific Reports (2012): https://pmc.ncbi.nlm.nih.gov/articles/PMC3412320
+- University of Amsterdam, How do you make the perfect sandcastle?: https://www.uva.nl/en/content/news/news/2012/08/how-do-you-make-the-perfect-sandcastle.html
+- Physics World, Secret of sandcastle building revealed: https://physicsworld.com/a/secret-of-sandcastle-building-revealed/

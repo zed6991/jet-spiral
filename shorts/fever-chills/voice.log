@@ -1,0 +1,39 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1503.wav: 40.80s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1503)
+  seed 1503: score 91.6 (words 100.0%, long pauses 4, 40.8s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s1504.wav: 35.92s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1504)
+  seed 1504: score 98.5 (words 100.0%, long pauses 1, 35.9s)
+  Qwen3-TTS (VoiceDesign 1.7B): 20s in ComfyUI
+Narrator_s1505.wav: 36.24s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1505)
+  seed 1505: score 94.0 (words 100.0%, long pauses 4, 36.2s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s1506.wav: 40.80s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 1506)
+  seed 1506: score 93.1 (words 100.0%, long pauses 3, 40.8s)
+best take: seed 1504 (score 98.0) -> Narrator.wav
+   voice done in 97s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+35.92s -> 31.93s -> 31.91s (16 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/fever-chills
+Align:   0%|          | 0/31.91 [00:00<?, ?sec/s]Align:  65%|██████▍   | 20.72/31.91 [00:00<00:00, 24.75sec/s]Align:  94%|█████████▍| 30.0/31.91 [00:00<00:00, 33.15sec/s] Align: 100%|██████████| 31.91/31.91 [00:01<00:00, 29.24sec/s]
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/alignment.py:211: UserWarning: Failed to align the last 7/104 words after 00:29.420.
+  result = aligner.align(audio, text)
+Adjustment:   0%|          | 0/31.91 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 31.91/31.91 [00:00<00:00, 34539.42sec/s]
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/alignment.py:211: UserWarning: 1/17 segments failed to align.
+  result = aligner.align(audio, text)
+104 words, narration ends 32.30s (16 zero-length words snapped to pauses)
+   align done in 3s
+all done in 100s

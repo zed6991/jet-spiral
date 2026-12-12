@@ -1,0 +1,85 @@
+{
+ "title": "How Does an Airbag Know You Crashed?",
+ "style": "pixel",
+ "kit": "airbag",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling with game-show energy. Urgent and dramatic on 'thirty milliseconds', curious on 'how does it know', calm on 'barely moves', explosive on 'slams forward' and 'huge burst of gas', playful on 'the same stuff you're breathing', quick and precise on the timing, then a sly, satisfying finish on 'Blink... and you'd miss it.'",
+ "tts_seed": 21,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 3030,
+  "file": "audio/music/score.mp3",
+  "drop": "slams forward",
+  "drop_fill": true,
+  "seconds": 80,
+  "bpm": 140,
+  "key": "C major",
+  "prompt": "instrumental, fast 8-bit chiptune, retro NES racing game soundtrack, driving square wave lead, rapid arpeggios, pulsing triangle bass, punchy noise drums, tense then explosive, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 2.2,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "question",
+   "at": "So how-0.1"
+  },
+  {
+   "type": "chip",
+   "at": "Hidden in-0.1"
+  },
+  {
+   "type": "test",
+   "at": "Brake hard-0.2"
+  },
+  {
+   "type": "charge",
+   "at": "A spark-0.1"
+  },
+  {
+   "type": "air",
+   "at": "Mostly nitrogen-0.1"
+  },
+  {
+   "type": "bag",
+   "at": "The bag bursts-0.1"
+  },
+  {
+   "type": "end",
+   "at": "The whole thing-0.1"
+  }
+ ],
+ "keywords": [
+  "thirty",
+  "milliseconds",
+  "blink",
+  "chip",
+  "springs",
+  "crash",
+  "spark",
+  "gas",
+  "nitrogen",
+  "holes",
+  "tenth",
+  "miss"
+ ],
+ "sfx": {
+  "pin": "Retro 8-bit coin pickup sound, bright two-note blip, one-shot",
+  "buzz": "Retro 8-bit game over jingle, short descending square wave notes, one-shot",
+  "boom": "Retro 8-bit explosion, crunchy white noise burst, one-shot",
+  "stamp": "Retro 8-bit error buzz, harsh low square wave, one-shot",
+  "riser": "Retro 8-bit power-up, fast rising square wave arpeggio, ends abruptly",
+  "type": "Fast retro 8-bit counter blips ticking rapidly, continuous",
+  "whoosh": "Retro 8-bit swoosh, quick noise sweep, one-shot",
+  "whooshDown": "Retro 8-bit falling pitch slide, descending square wave, one-shot",
+  "zip": "Retro 8-bit power on sound, rising whirr, one-shot",
+  "endhit": "Retro 8-bit level complete fanfare, triumphant chiptune jingle, one-shot"
+ }
+}

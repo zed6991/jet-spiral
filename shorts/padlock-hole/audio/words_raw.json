@@ -1,0 +1,516 @@
+{
+ "text": " See that tiny hole under a padlock? Most people think it's a spare keyhole. It's not. Picture a freezing morning. You're at the gate, already late. The key slides in... and won't turn. Here's why. Rain sneaks inside locks left outdoors, on gates, sheds and bikes. It soaks the little pins. Then it rusts them, or freezes them solid. That tiny hole is a drain. Gravity pulls the water out, drip by drip. So hang your lock shackle up, hole facing down. Some people say it's for oil. Locksmiths still argue about that. But its real job? Letting the rain back out.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.28,
+   "end": 0.38
+  },
+  {
+   "word": "that",
+   "start": 0.38,
+   "end": 0.56
+  },
+  {
+   "word": "tiny",
+   "start": 0.56,
+   "end": 0.76
+  },
+  {
+   "word": "hole",
+   "start": 0.76,
+   "end": 1.1
+  },
+  {
+   "word": "under",
+   "start": 1.1,
+   "end": 1.46
+  },
+  {
+   "word": "a",
+   "start": 1.46,
+   "end": 1.6
+  },
+  {
+   "word": "padlock?",
+   "start": 1.6,
+   "end": 2.1
+  },
+  {
+   "word": "Most",
+   "start": 2.58,
+   "end": 2.68
+  },
+  {
+   "word": "people",
+   "start": 2.68,
+   "end": 2.96
+  },
+  {
+   "word": "think",
+   "start": 2.96,
+   "end": 3.22
+  },
+  {
+   "word": "it's",
+   "start": 3.22,
+   "end": 3.44
+  },
+  {
+   "word": "a",
+   "start": 3.44,
+   "end": 3.5
+  },
+  {
+   "word": "spare",
+   "start": 3.5,
+   "end": 3.74
+  },
+  {
+   "word": "keyhole.",
+   "start": 3.74,
+   "end": 4.34
+  },
+  {
+   "word": "It's",
+   "start": 4.66,
+   "end": 4.74
+  },
+  {
+   "word": "not.",
+   "start": 4.74,
+   "end": 5.62
+  },
+  {
+   "word": "Picture",
+   "start": 5.62,
+   "end": 5.8
+  },
+  {
+   "word": "a",
+   "start": 5.8,
+   "end": 5.96
+  },
+  {
+   "word": "freezing",
+   "start": 5.96,
+   "end": 6.14
+  },
+  {
+   "word": "morning.",
+   "start": 6.14,
+   "end": 6.59
+  },
+  {
+   "word": "You're",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "word": "at",
+   "start": 7.28,
+   "end": 7.38
+  },
+  {
+   "word": "the",
+   "start": 7.38,
+   "end": 7.52
+  },
+  {
+   "word": "gate,",
+   "start": 7.52,
+   "end": 7.82
+  },
+  {
+   "word": "already",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "word": "late.",
+   "start": 8.32,
+   "end": 8.72
+  },
+  {
+   "word": "The",
+   "start": 9.3,
+   "end": 9.3
+  },
+  {
+   "word": "key",
+   "start": 9.36,
+   "end": 9.46
+  },
+  {
+   "word": "slides",
+   "start": 9.46,
+   "end": 9.74
+  },
+  {
+   "word": "in...",
+   "start": 9.74,
+   "end": 10.32
+  },
+  {
+   "word": "and",
+   "start": 10.48,
+   "end": 10.58
+  },
+  {
+   "word": "won't",
+   "start": 10.58,
+   "end": 10.84
+  },
+  {
+   "word": "turn.",
+   "start": 10.84,
+   "end": 11.24
+  },
+  {
+   "word": "Here's",
+   "start": 11.46,
+   "end": 11.6
+  },
+  {
+   "word": "why.",
+   "start": 11.6,
+   "end": 12.86
+  },
+  {
+   "word": "Rain",
+   "start": 12.86,
+   "end": 12.86
+  },
+  {
+   "word": "sneaks",
+   "start": 12.86,
+   "end": 13.32
+  },
+  {
+   "word": "inside",
+   "start": 13.32,
+   "end": 13.48
+  },
+  {
+   "word": "locks",
+   "start": 13.48,
+   "end": 14.52
+  },
+  {
+   "word": "left",
+   "start": 14.52,
+   "end": 14.8
+  },
+  {
+   "word": "outdoors,",
+   "start": 14.8,
+   "end": 15.62
+  },
+  {
+   "word": "on",
+   "start": 15.76,
+   "end": 15.86
+  },
+  {
+   "word": "gates,",
+   "start": 15.86,
+   "end": 16.26
+  },
+  {
+   "word": "sheds",
+   "start": 16.52,
+   "end": 16.68
+  },
+  {
+   "word": "and",
+   "start": 16.68,
+   "end": 16.96
+  },
+  {
+   "word": "bikes.",
+   "start": 16.96,
+   "end": 17.66
+  },
+  {
+   "word": "It",
+   "start": 17.78,
+   "end": 17.86
+  },
+  {
+   "word": "soaks",
+   "start": 17.86,
+   "end": 18.26
+  },
+  {
+   "word": "the",
+   "start": 18.3,
+   "end": 18.4
+  },
+  {
+   "word": "little",
+   "start": 18.4,
+   "end": 18.58
+  },
+  {
+   "word": "pins.",
+   "start": 18.58,
+   "end": 19.03
+  },
+  {
+   "word": "Then",
+   "start": 19.58,
+   "end": 19.66
+  },
+  {
+   "word": "it",
+   "start": 19.66,
+   "end": 19.76
+  },
+  {
+   "word": "rusts",
+   "start": 19.76,
+   "end": 20.28
+  },
+  {
+   "word": "them,",
+   "start": 20.28,
+   "end": 20.6
+  },
+  {
+   "word": "or",
+   "start": 20.7,
+   "end": 20.76
+  },
+  {
+   "word": "freezes",
+   "start": 20.76,
+   "end": 21.06
+  },
+  {
+   "word": "them",
+   "start": 21.06,
+   "end": 21.36
+  },
+  {
+   "word": "solid.",
+   "start": 21.42,
+   "end": 22.17
+  },
+  {
+   "word": "That",
+   "start": 22.68,
+   "end": 22.68
+  },
+  {
+   "word": "tiny",
+   "start": 22.68,
+   "end": 22.92
+  },
+  {
+   "word": "hole",
+   "start": 22.92,
+   "end": 23.28
+  },
+  {
+   "word": "is",
+   "start": 23.28,
+   "end": 23.54
+  },
+  {
+   "word": "a",
+   "start": 23.54,
+   "end": 23.64
+  },
+  {
+   "word": "drain.",
+   "start": 23.64,
+   "end": 24.29
+  },
+  {
+   "word": "Gravity",
+   "start": 24.88,
+   "end": 24.9
+  },
+  {
+   "word": "pulls",
+   "start": 24.9,
+   "end": 25.22
+  },
+  {
+   "word": "the",
+   "start": 25.22,
+   "end": 25.5
+  },
+  {
+   "word": "water",
+   "start": 25.5,
+   "end": 25.7
+  },
+  {
+   "word": "out,",
+   "start": 25.7,
+   "end": 26.08
+  },
+  {
+   "word": "drip",
+   "start": 26.48,
+   "end": 26.6
+  },
+  {
+   "word": "by",
+   "start": 26.6,
+   "end": 27.0
+  },
+  {
+   "word": "drip.",
+   "start": 27.0,
+   "end": 27.4
+  },
+  {
+   "word": "So",
+   "start": 28.18,
+   "end": 28.26
+  },
+  {
+   "word": "hang",
+   "start": 28.26,
+   "end": 28.52
+  },
+  {
+   "word": "your",
+   "start": 28.52,
+   "end": 28.76
+  },
+  {
+   "word": "lock",
+   "start": 28.76,
+   "end": 29.0
+  },
+  {
+   "word": "shackle",
+   "start": 29.0,
+   "end": 29.5
+  },
+  {
+   "word": "up,",
+   "start": 29.5,
+   "end": 29.84
+  },
+  {
+   "word": "hole",
+   "start": 30.3,
+   "end": 30.36
+  },
+  {
+   "word": "facing",
+   "start": 30.36,
+   "end": 30.66
+  },
+  {
+   "word": "down.",
+   "start": 30.66,
+   "end": 31.12
+  },
+  {
+   "word": "Some",
+   "start": 31.52,
+   "end": 31.62
+  },
+  {
+   "word": "people",
+   "start": 31.62,
+   "end": 31.78
+  },
+  {
+   "word": "say",
+   "start": 31.78,
+   "end": 32.06
+  },
+  {
+   "word": "it's",
+   "start": 32.06,
+   "end": 32.24
+  },
+  {
+   "word": "for",
+   "start": 32.26,
+   "end": 32.36
+  },
+  {
+   "word": "oil.",
+   "start": 32.36,
+   "end": 32.81
+  },
+  {
+   "word": "Locksmiths",
+   "start": 33.02,
+   "end": 33.48
+  },
+  {
+   "word": "still",
+   "start": 33.6,
+   "end": 33.7
+  },
+  {
+   "word": "argue",
+   "start": 33.7,
+   "end": 33.94
+  },
+  {
+   "word": "about",
+   "start": 33.94,
+   "end": 34.36
+  },
+  {
+   "word": "that.",
+   "start": 34.36,
+   "end": 34.46
+  },
+  {
+   "word": "But",
+   "start": 35.02,
+   "end": 35.12
+  },
+  {
+   "word": "its",
+   "start": 35.12,
+   "end": 35.24
+  },
+  {
+   "word": "real",
+   "start": 35.24,
+   "end": 35.5
+  },
+  {
+   "word": "job?",
+   "start": 35.5,
+   "end": 36.14
+  },
+  {
+   "word": "Letting",
+   "start": 36.44,
+   "end": 36.7
+  },
+  {
+   "word": "the",
+   "start": 36.7,
+   "end": 36.82
+  },
+  {
+   "word": "rain",
+   "start": 36.82,
+   "end": 37.0
+  },
+  {
+   "word": "back",
+   "start": 37.0,
+   "end": 37.32
+  },
+  {
+   "word": "out.",
+   "start": 37.32,
+   "end": 37.76
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

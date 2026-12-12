@@ -1,0 +1,516 @@
+{
+ "text": " Ice isn't slippery because it melts under your feet. That's what we were all taught. Your weight squeezes the ice, it melts, and you slide. But the math never worked. You're not heavy enough. So in 2025, physicists rebuilt ice in a computer, molecule by molecule. Every ice molecule has a plus end and a minus end. So does the bottom of your shoe. The moment they touch, your shoe tugs the molecules out of line. The neat crystal crumbles into a wet, wobbly film. No melting needed. It even happened near absolute zero. Ice doesn't melt under you. It falls apart.",
+ "words": [
+  {
+   "word": "Ice",
+   "start": 0.04,
+   "end": 0.16
+  },
+  {
+   "word": "isn't",
+   "start": 0.16,
+   "end": 0.5
+  },
+  {
+   "word": "slippery",
+   "start": 0.5,
+   "end": 0.72
+  },
+  {
+   "word": "because",
+   "start": 0.72,
+   "end": 1.16
+  },
+  {
+   "word": "it",
+   "start": 1.16,
+   "end": 1.34
+  },
+  {
+   "word": "melts",
+   "start": 1.34,
+   "end": 1.48
+  },
+  {
+   "word": "under",
+   "start": 1.48,
+   "end": 1.7
+  },
+  {
+   "word": "your",
+   "start": 1.7,
+   "end": 1.88
+  },
+  {
+   "word": "feet.",
+   "start": 1.88,
+   "end": 2.18
+  },
+  {
+   "word": "That's",
+   "start": 2.62,
+   "end": 2.7
+  },
+  {
+   "word": "what",
+   "start": 2.7,
+   "end": 2.78
+  },
+  {
+   "word": "we",
+   "start": 2.8,
+   "end": 2.9
+  },
+  {
+   "word": "were",
+   "start": 2.9,
+   "end": 3.02
+  },
+  {
+   "word": "all",
+   "start": 3.02,
+   "end": 3.14
+  },
+  {
+   "word": "taught.",
+   "start": 3.14,
+   "end": 3.44
+  },
+  {
+   "word": "Your",
+   "start": 3.86,
+   "end": 3.88
+  },
+  {
+   "word": "weight",
+   "start": 3.98,
+   "end": 4.08
+  },
+  {
+   "word": "squeezes",
+   "start": 4.08,
+   "end": 4.76
+  },
+  {
+   "word": "the",
+   "start": 4.76,
+   "end": 4.88
+  },
+  {
+   "word": "ice,",
+   "start": 4.88,
+   "end": 5.16
+  },
+  {
+   "word": "it",
+   "start": 5.46,
+   "end": 5.46
+  },
+  {
+   "word": "melts,",
+   "start": 5.46,
+   "end": 5.78
+  },
+  {
+   "word": "and",
+   "start": 6.04,
+   "end": 6.08
+  },
+  {
+   "word": "you",
+   "start": 6.12,
+   "end": 6.22
+  },
+  {
+   "word": "slide.",
+   "start": 6.22,
+   "end": 6.47
+  },
+  {
+   "word": "But",
+   "start": 7.06,
+   "end": 7.1
+  },
+  {
+   "word": "the",
+   "start": 7.12,
+   "end": 7.22
+  },
+  {
+   "word": "math",
+   "start": 7.22,
+   "end": 7.42
+  },
+  {
+   "word": "never",
+   "start": 7.42,
+   "end": 7.76
+  },
+  {
+   "word": "worked.",
+   "start": 7.76,
+   "end": 8.2
+  },
+  {
+   "word": "You're",
+   "start": 8.58,
+   "end": 8.68
+  },
+  {
+   "word": "not",
+   "start": 8.68,
+   "end": 8.82
+  },
+  {
+   "word": "heavy",
+   "start": 8.82,
+   "end": 9.06
+  },
+  {
+   "word": "enough.",
+   "start": 9.06,
+   "end": 9.44
+  },
+  {
+   "word": "So",
+   "start": 9.86,
+   "end": 9.9
+  },
+  {
+   "word": "in",
+   "start": 9.9,
+   "end": 10.02
+  },
+  {
+   "word": "2025,",
+   "start": 10.02,
+   "end": 10.32
+  },
+  {
+   "word": "physicists",
+   "start": 11.32,
+   "end": 11.52
+  },
+  {
+   "word": "rebuilt",
+   "start": 11.54,
+   "end": 12.22
+  },
+  {
+   "word": "ice",
+   "start": 12.22,
+   "end": 12.74
+  },
+  {
+   "word": "in",
+   "start": 12.74,
+   "end": 13.06
+  },
+  {
+   "word": "a",
+   "start": 13.06,
+   "end": 13.14
+  },
+  {
+   "word": "computer,",
+   "start": 13.14,
+   "end": 13.76
+  },
+  {
+   "word": "molecule",
+   "start": 13.94,
+   "end": 14.16
+  },
+  {
+   "word": "by",
+   "start": 14.16,
+   "end": 14.54
+  },
+  {
+   "word": "molecule.",
+   "start": 14.54,
+   "end": 15.18
+  },
+  {
+   "word": "Every",
+   "start": 15.48,
+   "end": 15.72
+  },
+  {
+   "word": "ice",
+   "start": 15.72,
+   "end": 16.0
+  },
+  {
+   "word": "molecule",
+   "start": 16.0,
+   "end": 16.38
+  },
+  {
+   "word": "has",
+   "start": 16.38,
+   "end": 16.86
+  },
+  {
+   "word": "a",
+   "start": 16.86,
+   "end": 16.98
+  },
+  {
+   "word": "plus",
+   "start": 17.1,
+   "end": 17.2
+  },
+  {
+   "word": "end",
+   "start": 17.2,
+   "end": 17.54
+  },
+  {
+   "word": "and",
+   "start": 17.54,
+   "end": 17.9
+  },
+  {
+   "word": "a",
+   "start": 17.9,
+   "end": 18.0
+  },
+  {
+   "word": "minus",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "word": "end.",
+   "start": 18.24,
+   "end": 18.68
+  },
+  {
+   "word": "So",
+   "start": 19.06,
+   "end": 19.16
+  },
+  {
+   "word": "does",
+   "start": 19.16,
+   "end": 19.3
+  },
+  {
+   "word": "the",
+   "start": 19.3,
+   "end": 19.48
+  },
+  {
+   "word": "bottom",
+   "start": 19.48,
+   "end": 19.78
+  },
+  {
+   "word": "of",
+   "start": 19.78,
+   "end": 19.96
+  },
+  {
+   "word": "your",
+   "start": 19.96,
+   "end": 20.06
+  },
+  {
+   "word": "shoe.",
+   "start": 20.06,
+   "end": 20.51
+  },
+  {
+   "word": "The",
+   "start": 20.76,
+   "end": 20.86
+  },
+  {
+   "word": "moment",
+   "start": 20.86,
+   "end": 21.16
+  },
+  {
+   "word": "they",
+   "start": 21.16,
+   "end": 21.4
+  },
+  {
+   "word": "touch,",
+   "start": 21.4,
+   "end": 21.76
+  },
+  {
+   "word": "your",
+   "start": 22.14,
+   "end": 22.24
+  },
+  {
+   "word": "shoe",
+   "start": 22.24,
+   "end": 22.48
+  },
+  {
+   "word": "tugs",
+   "start": 22.48,
+   "end": 22.86
+  },
+  {
+   "word": "the",
+   "start": 22.86,
+   "end": 23.0
+  },
+  {
+   "word": "molecules",
+   "start": 23.0,
+   "end": 23.32
+  },
+  {
+   "word": "out",
+   "start": 23.4,
+   "end": 23.74
+  },
+  {
+   "word": "of",
+   "start": 23.74,
+   "end": 23.82
+  },
+  {
+   "word": "line.",
+   "start": 23.82,
+   "end": 24.62
+  },
+  {
+   "word": "The",
+   "start": 24.64,
+   "end": 24.64
+  },
+  {
+   "word": "neat",
+   "start": 24.64,
+   "end": 24.78
+  },
+  {
+   "word": "crystal",
+   "start": 24.78,
+   "end": 25.06
+  },
+  {
+   "word": "crumbles",
+   "start": 25.06,
+   "end": 25.76
+  },
+  {
+   "word": "into",
+   "start": 25.92,
+   "end": 26.02
+  },
+  {
+   "word": "a",
+   "start": 26.02,
+   "end": 26.16
+  },
+  {
+   "word": "wet,",
+   "start": 26.16,
+   "end": 26.42
+  },
+  {
+   "word": "wobbly",
+   "start": 26.6,
+   "end": 26.88
+  },
+  {
+   "word": "film.",
+   "start": 26.88,
+   "end": 27.72
+  },
+  {
+   "word": "No",
+   "start": 27.72,
+   "end": 27.8
+  },
+  {
+   "word": "melting",
+   "start": 27.8,
+   "end": 28.18
+  },
+  {
+   "word": "needed.",
+   "start": 28.18,
+   "end": 28.68
+  },
+  {
+   "word": "It",
+   "start": 28.96,
+   "end": 29.08
+  },
+  {
+   "word": "even",
+   "start": 29.16,
+   "end": 29.34
+  },
+  {
+   "word": "happened",
+   "start": 29.34,
+   "end": 29.68
+  },
+  {
+   "word": "near",
+   "start": 29.68,
+   "end": 30.0
+  },
+  {
+   "word": "absolute",
+   "start": 30.0,
+   "end": 30.34
+  },
+  {
+   "word": "zero.",
+   "start": 30.34,
+   "end": 31.19
+  },
+  {
+   "word": "Ice",
+   "start": 31.54,
+   "end": 31.64
+  },
+  {
+   "word": "doesn't",
+   "start": 31.64,
+   "end": 32.12
+  },
+  {
+   "word": "melt",
+   "start": 32.18,
+   "end": 32.28
+  },
+  {
+   "word": "under",
+   "start": 32.28,
+   "end": 32.62
+  },
+  {
+   "word": "you.",
+   "start": 32.62,
+   "end": 33.1
+  },
+  {
+   "word": "It",
+   "start": 33.22,
+   "end": 33.44
+  },
+  {
+   "word": "falls",
+   "start": 33.58,
+   "end": 33.68
+  },
+  {
+   "word": "apart.",
+   "start": 33.68,
+   "end": 34.23
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

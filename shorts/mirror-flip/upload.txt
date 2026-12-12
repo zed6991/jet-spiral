@@ -1,0 +1,13 @@
+Title: Why Do Mirrors Flip Left and Right (But Not Up and Down)? 🪞 #shorts
+Category: 27
+
+Description:
+A flat mirror doesn't swap left and right, and it doesn't swap up and down either. Point left and your reflection points to the same side; your head stays up and your feet stay down. What a mirror reverses is the direction perpendicular to the glass: front and back. Your reflection faces you, as if you'd been pressed through the glass and come out inside out. We call it a left-right flip because we imagine walking around to stand where the reflection is, which would turn us around. The mirror never turns you around.
+
+Rendered entirely in code (a physically based raymarcher: the reflection is a true mirror world with its own light and shadows, no AI video). AI-generated narration.
+#mirror #science #physics #brainteaser #shorts
+
+Sources (checked 8 Nov 2026):
+- DESY Physics FAQ, "Why does a mirror reverse left and right but not up and down?": https://www.desy.de/user/projects/Physics/General/mirrors.html
+- University of Toronto, Mirror symmetry (parity): https://faraday.physics.utoronto.ca/PVB/Harrison/Parity/Parity.html
+- University of Sydney, Mirrors and reflections (coordinate systems): https://www.physics.usyd.edu.au/super/physics_tut/activities/Mechanics/Mirrors_and_Reflections.pdf

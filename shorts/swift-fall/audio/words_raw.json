@@ -1,0 +1,496 @@
+{
+ "text": " This NASA telescope spent twenty two years watching exploding stars. On November fourth, it fell out of the sky. Why? Space isn't totally empty. There's still a tiny bit of air up there. Every lap around Earth, that air drags on Swift, like wind on a bike. So Swift slowed down, and sank lower. Then it hit thick air at twenty two times the speed of sound. The air in front can't get out of the way. It gets squashed so hard it glows hotter than lava. That's what tore Swift apart over Sumatra. Not fire. Squashed air.",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "NASA",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "word": "telescope",
+   "start": 0.32,
+   "end": 0.96
+  },
+  {
+   "word": "spent",
+   "start": 0.96,
+   "end": 1.26
+  },
+  {
+   "word": "twenty",
+   "start": 1.26,
+   "end": 1.54
+  },
+  {
+   "word": "two",
+   "start": 1.54,
+   "end": 1.84
+  },
+  {
+   "word": "years",
+   "start": 1.84,
+   "end": 2.1
+  },
+  {
+   "word": "watching",
+   "start": 2.1,
+   "end": 2.4
+  },
+  {
+   "word": "exploding",
+   "start": 2.4,
+   "end": 2.96
+  },
+  {
+   "word": "stars.",
+   "start": 2.96,
+   "end": 3.71
+  },
+  {
+   "word": "On",
+   "start": 4.28,
+   "end": 4.28
+  },
+  {
+   "word": "November",
+   "start": 4.28,
+   "end": 4.44
+  },
+  {
+   "word": "fourth,",
+   "start": 4.44,
+   "end": 5.16
+  },
+  {
+   "word": "it",
+   "start": 5.28,
+   "end": 5.28
+  },
+  {
+   "word": "fell",
+   "start": 5.38,
+   "end": 5.48
+  },
+  {
+   "word": "out",
+   "start": 5.48,
+   "end": 5.7
+  },
+  {
+   "word": "of",
+   "start": 5.7,
+   "end": 5.78
+  },
+  {
+   "word": "the",
+   "start": 5.78,
+   "end": 5.88
+  },
+  {
+   "word": "sky.",
+   "start": 5.88,
+   "end": 6.13
+  },
+  {
+   "word": "Why?",
+   "start": 6.72,
+   "end": 7.08
+  },
+  {
+   "word": "Space",
+   "start": 7.56,
+   "end": 7.62
+  },
+  {
+   "word": "isn't",
+   "start": 7.62,
+   "end": 7.94
+  },
+  {
+   "word": "totally",
+   "start": 8.02,
+   "end": 8.24
+  },
+  {
+   "word": "empty.",
+   "start": 8.24,
+   "end": 8.66
+  },
+  {
+   "word": "There's",
+   "start": 9.44,
+   "end": 9.52
+  },
+  {
+   "word": "still",
+   "start": 9.52,
+   "end": 9.7
+  },
+  {
+   "word": "a",
+   "start": 9.7,
+   "end": 9.78
+  },
+  {
+   "word": "tiny",
+   "start": 9.78,
+   "end": 10.02
+  },
+  {
+   "word": "bit",
+   "start": 10.02,
+   "end": 10.26
+  },
+  {
+   "word": "of",
+   "start": 10.26,
+   "end": 10.34
+  },
+  {
+   "word": "air",
+   "start": 10.34,
+   "end": 10.56
+  },
+  {
+   "word": "up",
+   "start": 10.56,
+   "end": 10.7
+  },
+  {
+   "word": "there.",
+   "start": 10.7,
+   "end": 11.15
+  },
+  {
+   "word": "Every",
+   "start": 11.4,
+   "end": 11.52
+  },
+  {
+   "word": "lap",
+   "start": 11.52,
+   "end": 11.82
+  },
+  {
+   "word": "around",
+   "start": 11.82,
+   "end": 12.12
+  },
+  {
+   "word": "Earth,",
+   "start": 12.12,
+   "end": 12.72
+  },
+  {
+   "word": "that",
+   "start": 12.72,
+   "end": 12.72
+  },
+  {
+   "word": "air",
+   "start": 12.72,
+   "end": 13.02
+  },
+  {
+   "word": "drags",
+   "start": 13.02,
+   "end": 13.62
+  },
+  {
+   "word": "on",
+   "start": 13.68,
+   "end": 13.78
+  },
+  {
+   "word": "Swift,",
+   "start": 13.78,
+   "end": 14.22
+  },
+  {
+   "word": "like",
+   "start": 14.72,
+   "end": 14.82
+  },
+  {
+   "word": "wind",
+   "start": 14.82,
+   "end": 15.02
+  },
+  {
+   "word": "on",
+   "start": 15.02,
+   "end": 15.28
+  },
+  {
+   "word": "a",
+   "start": 15.28,
+   "end": 15.36
+  },
+  {
+   "word": "bike.",
+   "start": 15.36,
+   "end": 15.64
+  },
+  {
+   "word": "So",
+   "start": 16.14,
+   "end": 16.24
+  },
+  {
+   "word": "Swift",
+   "start": 16.24,
+   "end": 16.56
+  },
+  {
+   "word": "slowed",
+   "start": 16.56,
+   "end": 16.84
+  },
+  {
+   "word": "down,",
+   "start": 16.84,
+   "end": 17.42
+  },
+  {
+   "word": "and",
+   "start": 17.42,
+   "end": 17.46
+  },
+  {
+   "word": "sank",
+   "start": 17.46,
+   "end": 17.7
+  },
+  {
+   "word": "lower.",
+   "start": 17.7,
+   "end": 18.4
+  },
+  {
+   "word": "Then",
+   "start": 18.74,
+   "end": 18.8
+  },
+  {
+   "word": "it",
+   "start": 18.8,
+   "end": 18.9
+  },
+  {
+   "word": "hit",
+   "start": 18.9,
+   "end": 19.06
+  },
+  {
+   "word": "thick",
+   "start": 19.26,
+   "end": 19.36
+  },
+  {
+   "word": "air",
+   "start": 19.36,
+   "end": 19.76
+  },
+  {
+   "word": "at",
+   "start": 19.76,
+   "end": 19.9
+  },
+  {
+   "word": "twenty",
+   "start": 19.9,
+   "end": 20.12
+  },
+  {
+   "word": "two",
+   "start": 20.12,
+   "end": 20.42
+  },
+  {
+   "word": "times",
+   "start": 20.42,
+   "end": 20.76
+  },
+  {
+   "word": "the",
+   "start": 20.76,
+   "end": 21.0
+  },
+  {
+   "word": "speed",
+   "start": 21.0,
+   "end": 21.26
+  },
+  {
+   "word": "of",
+   "start": 21.26,
+   "end": 21.42
+  },
+  {
+   "word": "sound.",
+   "start": 21.42,
+   "end": 21.88
+  },
+  {
+   "word": "The",
+   "start": 22.8,
+   "end": 22.9
+  },
+  {
+   "word": "air",
+   "start": 22.9,
+   "end": 23.1
+  },
+  {
+   "word": "in",
+   "start": 23.1,
+   "end": 23.26
+  },
+  {
+   "word": "front",
+   "start": 23.26,
+   "end": 23.5
+  },
+  {
+   "word": "can't",
+   "start": 23.6,
+   "end": 23.94
+  },
+  {
+   "word": "get",
+   "start": 23.94,
+   "end": 24.04
+  },
+  {
+   "word": "out",
+   "start": 24.04,
+   "end": 24.18
+  },
+  {
+   "word": "of",
+   "start": 24.18,
+   "end": 24.26
+  },
+  {
+   "word": "the",
+   "start": 24.26,
+   "end": 24.38
+  },
+  {
+   "word": "way.",
+   "start": 24.38,
+   "end": 24.64
+  },
+  {
+   "word": "It",
+   "start": 25.14,
+   "end": 25.14
+  },
+  {
+   "word": "gets",
+   "start": 25.18,
+   "end": 25.28
+  },
+  {
+   "word": "squashed",
+   "start": 25.28,
+   "end": 25.76
+  },
+  {
+   "word": "so",
+   "start": 25.76,
+   "end": 26.02
+  },
+  {
+   "word": "hard",
+   "start": 26.02,
+   "end": 26.4
+  },
+  {
+   "word": "it",
+   "start": 26.4,
+   "end": 26.52
+  },
+  {
+   "word": "glows",
+   "start": 26.52,
+   "end": 26.78
+  },
+  {
+   "word": "hotter",
+   "start": 26.78,
+   "end": 27.04
+  },
+  {
+   "word": "than",
+   "start": 27.04,
+   "end": 27.3
+  },
+  {
+   "word": "lava.",
+   "start": 27.3,
+   "end": 27.95
+  },
+  {
+   "word": "That's",
+   "start": 28.14,
+   "end": 28.3
+  },
+  {
+   "word": "what",
+   "start": 28.3,
+   "end": 28.4
+  },
+  {
+   "word": "tore",
+   "start": 28.5,
+   "end": 28.6
+  },
+  {
+   "word": "Swift",
+   "start": 28.82,
+   "end": 28.92
+  },
+  {
+   "word": "apart",
+   "start": 29.26,
+   "end": 29.36
+  },
+  {
+   "word": "over",
+   "start": 29.36,
+   "end": 29.66
+  },
+  {
+   "word": "Sumatra.",
+   "start": 29.66,
+   "end": 29.91
+  },
+  {
+   "word": "Not",
+   "start": 30.78,
+   "end": 30.88
+  },
+  {
+   "word": "fire.",
+   "start": 30.88,
+   "end": 32.04
+  },
+  {
+   "word": "Squashed",
+   "start": 32.04,
+   "end": 32.28
+  },
+  {
+   "word": "air.",
+   "start": 32.28,
+   "end": 32.7
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,130 @@
+{
+ "title": "Why Plane Windows Are Never Square",
+ "style": "voxel",
+ "kit": "plane",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling for a scrolling audience. Serious and gripping on 'the reason cost lives', grave on 'breaking apart in the sky', light and visual on 'puffs up like a balloon', rhythmic on 'Up, down', calm on 'smooth curve', tense and building on 'A crack starts... grows...', hard hit on 'rips the plane open', relieved and satisfied on the ending.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "captionSize": 96,
+ "captionWords": 3,
+ "captionChars": 14,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "crash",
+   "at": "In 1954-0.1"
+  },
+  {
+   "type": "balloon",
+   "at": "Every flight-0.1"
+  },
+  {
+   "type": "panel",
+   "at": "On a smooth-0.1"
+  },
+  {
+   "type": "crack",
+   "at": "A crack-0.1"
+  },
+  {
+   "type": "fix",
+   "at": "So engineers-0.1"
+  },
+  {
+   "type": "end",
+   "at": "And that's why-0.1"
+  }
+ ],
+ "keywords": [
+  "square",
+  "lives",
+  "1954",
+  "breaking",
+  "balloon",
+  "shrinks",
+  "thousands",
+  "smooth",
+  "curve",
+  "sharp",
+  "corner",
+  "crack",
+  "rips",
+  "rounded"
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 4411,
+  "file": "audio/music/score.mp3",
+  "drop": "So engineers",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 112,
+  "key": "C minor",
+  "prompt": "instrumental, cinematic orchestral hybrid video game soundtrack, ticking clock pulse, tense pizzicato strings, deep synth bass, airy jet-age brass, metallic hits, builds suspense then soars into a heroic uplifting resolution, no vocals",
+  "db": -15
+ },
+ "motionBlur": {
+  "samples": 3,
+  "shutter": 0.5
+ },
+ "sfx_ai": true,
+ "sfx": {
+  "whoosh": "Fast airy cinematic whoosh swipe, clean transition, one-shot",
+  "whooshDown": "Deep descending cinematic whoosh, dive transition, one-shot",
+  "pin": "Bright video game UI pop, bubbly click with sparkle, one-shot",
+  "stamp": "Heavy metallic slam hit, cinematic title impact, one-shot",
+  "boom": "Deep cinematic boom impact with sub bass rumble, one-shot",
+  "riser": "Tense cinematic riser, rising strings and noise swell, ends abruptly",
+  "buzz": "Warning alarm beep, tense electronic alert, short",
+  "jet": [
+   "Jet airliner flying past overhead, powerful roaring engines whoosh",
+   4
+  ],
+  "creak": [
+   "Metal aircraft fuselage groaning and creaking under pressure, deep metallic stress groan",
+   1.5
+  ],
+  "tear": [
+   "Sheet metal tearing apart violently, metal ripping explosion with debris",
+   2.0
+  ],
+  "crk": [
+   "Sharp metal crack snapping, brittle metal fracture, one-shot",
+   0.6
+  ],
+  "pump": [
+   "Air pump hissing, pressurized air rushing in, rising hiss",
+   1.6
+  ],
+  "tick": [
+   "Short mechanical counter tick click, one-shot",
+   0.15
+  ],
+  "hum": [
+   "Low electric hum swelling, scanner energy field turning on",
+   1.5
+  ],
+  "grind": [
+   "Metal grinder smoothing a metal edge, short sparking grind",
+   1.2
+  ],
+  "ding": [
+   "Bright satisfying success chime, video game level complete ding",
+   1.2
+  ]
+ },
+ "ambience": [
+  {
+   "name": "cabin",
+   "prompt": "Inside a jet airliner cabin at cruising altitude, steady low engine roar and air hiss, continuous ambience",
+   "db": -30
+  }
+ ]
+}

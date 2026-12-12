@@ -1,0 +1,110 @@
+{
+ "title": "Why Tattoos Never Fade",
+ "style": "cinema3d",
+ "kit": "tattoo",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, calm, slightly dramatic adult male American narrator, like a viral 3D animation science channel. Low warm voice, clear diction, quietly intriguing, with a hint of menace on the hook.",
+ "direction": "Narrate like a viral 3D science-animation channel: low, calm and gripping. Hushed and ominous on 'being eaten... right now', matter-of-fact and quick on the needle and skin layers, rising tension on 'invader' and 'swallow it', a small reveal on 'too big to break down', creepy wonder on 'spits the ink back out', a grim smile on 'lymph nodes', then a slow, hushed finish on the last line.",
+ "tts_seed": 11,
+ "tempo": 1.06,
+ "music": {
+  "engine": "ace",
+  "seed": 5151,
+  "file": "audio/music/score.mp3",
+  "drop": "Down here",
+  "drop_fill": true,
+  "seconds": 75,
+  "bpm": 96,
+  "key": "D minor",
+  "prompt": "instrumental, dark mysterious cinematic science documentary underscore, deep sub bass pulses, eerie glassy synth textures, ticking percussion, tense heartbeat rhythm, slow build into a big ominous drop, microscopic world, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 5,
+  "shutter": 0.5
+ },
+ "tail": 2.2,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start",
+   "gulp": "eaten"
+  },
+  {
+   "type": "arm",
+   "at": "And that's-0.1",
+   "fade": "fade"
+  },
+  {
+   "type": "needle",
+   "at": "A tattoo needle-0.1",
+   "hundred": "hundred"
+  },
+  {
+   "type": "layers",
+   "at": "It has to-0.1",
+   "top": "top layer",
+   "flake": "flake"
+  },
+  {
+   "type": "invader",
+   "at": "Down here-0.1",
+   "invader": "invader",
+   "swallow": "swallow",
+   "big": "too big",
+   "hold": "hold",
+   "guard": "Guard"
+  },
+  {
+   "type": "recycle",
+   "at": "Scientists found-0.1",
+   "dies": "dies",
+   "spits": "spits",
+   "fresh": "fresh",
+   "again": "Again"
+  },
+  {
+   "type": "lymph",
+   "at": "Some ink-0.1",
+   "escapes": "escapes",
+   "dyes": "dyes"
+  },
+  {
+   "type": "end",
+   "at": "So your tattoo-0.1",
+   "drawn": "drawn",
+   "gulp": "eaten#2"
+  }
+ ],
+ "keywords": [
+  "eaten",
+  "fade",
+  "hundred",
+  "deep",
+  "flake",
+  "invader",
+  "macrophages",
+  "swallow",
+  "big",
+  "hold",
+  "dies",
+  "spits",
+  "again",
+  "lymph",
+  "drawn"
+ ],
+ "sfx": {
+  "pin": "Soft wet organic pop, small squelch, one-shot",
+  "buzz": "Low ominous alarm pulse, dark warning tone, one-shot",
+  "boom": "Deep cinematic low boom with sub bass, one-shot",
+  "stamp": "Heavy cinematic impact hit, short, one-shot",
+  "riser": "Dark cinematic riser, rising tension swell, ends abruptly",
+  "type": "Electric tattoo machine buzzing continuously, rapid needle vibration, close up, steady",
+  "whoosh": "Fast cinematic whoosh, airy swish, one-shot",
+  "whooshDown": "Deep descending whoosh, diving down, one-shot",
+  "zip": "Wet slimy gulp, organic swallowing squelch, one-shot",
+  "endhit": "Deep cinematic final boom with long dark tail, one-shot"
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "duration": 32.95,
+ "endHit": 31.15,
+ "drop": 20.67,
+ "events": [
+  {
+   "kind": "riverS",
+   "t": 0,
+   "gain": -14
+  },
+  {
+   "kind": "pin",
+   "t": 0.73
+  },
+  {
+   "kind": "waves",
+   "t": 1.97,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 2.37,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.978
+  },
+  {
+   "kind": "stamp",
+   "t": 3.228,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 5.59
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.3
+  },
+  {
+   "kind": "rainS",
+   "t": 6.45,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 7.11
+  },
+  {
+   "kind": "fizzS",
+   "t": 8.37,
+   "gain": -8
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.728
+  },
+  {
+   "kind": "sparkle",
+   "t": 10.09,
+   "gain": -10
+  },
+  {
+   "kind": "riverS",
+   "t": 11.93,
+   "gain": -10
+  },
+  {
+   "kind": "splash",
+   "t": 13.97,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.527
+  },
+  {
+   "kind": "heatS",
+   "t": 15.21,
+   "gain": -10
+  },
+  {
+   "kind": "steam",
+   "t": 16.51,
+   "gain": -8
+  },
+  {
+   "kind": "buzz",
+   "t": 18.43,
+   "gain": -14
+  },
+  {
+   "kind": "lock",
+   "t": 19.69,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 20.67
+  },
+  {
+   "kind": "pin",
+   "t": 21.27
+  },
+  {
+   "kind": "pin",
+   "t": 21.87
+  },
+  {
+   "kind": "timelapse",
+   "t": 22.49,
+   "gain": -8
+  },
+  {
+   "kind": "riser",
+   "t": 23.51,
+   "gain": -12,
+   "dur": 1.2
+  },
+  {
+   "kind": "stamp",
+   "t": 24.93,
+   "gain": -10
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.499
+  },
+  {
+   "kind": "drain",
+   "t": 25.749,
+   "gain": -6
+  },
+  {
+   "kind": "rumbleS",
+   "t": 27.61,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 29.31,
+   "gain": -8
+  },
+  {
+   "kind": "pin",
+   "t": 27.91
+  },
+  {
+   "kind": "endhit",
+   "t": 31.15
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 3.128,
+  "finaleAt": 31.15
+ },
+ "captions": [
+  {
+   "s": 0.33,
+   "e": 1.13,
+   "text": "Rivers aren't"
+  },
+  {
+   "s": 1.13,
+   "e": 1.81,
+   "text": "salty."
+  },
+  {
+   "s": 1.81,
+   "e": 2.37,
+   "text": "So why is"
+  },
+  {
+   "s": 2.37,
+   "e": 3.228,
+   "text": "the ocean?"
+  },
+  {
+   "s": 3.228,
+   "e": 3.96,
+   "text": "Plot twist."
+  },
+  {
+   "s": 4.27,
+   "e": 4.63,
+   "text": "Rivers are"
+  },
+  {
+   "s": 4.63,
+   "e": 5.59,
+   "text": "salty, just a"
+  },
+  {
+   "s": 5.59,
+   "e": 6.49,
+   "text": "tiny bit."
+  },
+  {
+   "s": 6.55,
+   "e": 6.95,
+   "text": "Rain is a"
+  },
+  {
+   "s": 6.95,
+   "e": 7.45,
+   "text": "little acidic,"
+  },
+  {
+   "s": 7.45,
+   "e": 8.37,
+   "text": "so it slowly"
+  },
+  {
+   "s": 8.37,
+   "e": 9.15,
+   "text": "eats away at"
+  },
+  {
+   "s": 9.15,
+   "e": 9.978,
+   "text": "rocks."
+  },
+  {
+   "s": 9.978,
+   "e": 10.57,
+   "text": "It picks up"
+  },
+  {
+   "s": 10.57,
+   "e": 11.21,
+   "text": "tiny bits of"
+  },
+  {
+   "s": 11.21,
+   "e": 12.03,
+   "text": "salt, carries"
+  },
+  {
+   "s": 12.03,
+   "e": 12.43,
+   "text": "them into"
+  },
+  {
+   "s": 12.43,
+   "e": 13.21,
+   "text": "rivers, and"
+  },
+  {
+   "s": 13.21,
+   "e": 13.71,
+   "text": "rivers dump"
+  },
+  {
+   "s": 13.71,
+   "e": 14.15,
+   "text": "them in the"
+  },
+  {
+   "s": 14.15,
+   "e": 14.777,
+   "text": "sea."
+  },
+  {
+   "s": 14.777,
+   "e": 15.21,
+   "text": "Then the sun"
+  },
+  {
+   "s": 15.21,
+   "e": 15.81,
+   "text": "heats the"
+  },
+  {
+   "s": 15.81,
+   "e": 16.51,
+   "text": "ocean."
+  },
+  {
+   "s": 16.51,
+   "e": 16.89,
+   "text": "Water floats"
+  },
+  {
+   "s": 16.89,
+   "e": 17.97,
+   "text": "up as vapour,"
+  },
+  {
+   "s": 17.97,
+   "e": 18.43,
+   "text": "but the salt"
+  },
+  {
+   "s": 18.43,
+   "e": 19.57,
+   "text": "can't leave."
+  },
+  {
+   "s": 19.59,
+   "e": 20.52,
+   "text": "It's trapped."
+  },
+  {
+   "s": 20.67,
+   "e": 21.89,
+   "text": "Rain, rivers,"
+  },
+  {
+   "s": 21.89,
+   "e": 22.59,
+   "text": "sun."
+  },
+  {
+   "s": 22.59,
+   "e": 23.65,
+   "text": "Over and over,"
+  },
+  {
+   "s": 23.65,
+   "e": 24.05,
+   "text": "for hundreds"
+  },
+  {
+   "s": 24.05,
+   "e": 24.93,
+   "text": "of millions of"
+  },
+  {
+   "s": 24.93,
+   "e": 25.68,
+   "text": "years."
+  },
+  {
+   "s": 25.749,
+   "e": 26.27,
+   "text": "Dry out the"
+  },
+  {
+   "s": 26.27,
+   "e": 27.33,
+   "text": "ocean, and its"
+  },
+  {
+   "s": 27.33,
+   "e": 27.81,
+   "text": "salt would"
+  },
+  {
+   "s": 27.81,
+   "e": 28.39,
+   "text": "bury every"
+  },
+  {
+   "s": 28.39,
+   "e": 29.59,
+   "text": "continent, a"
+  },
+  {
+   "s": 29.59,
+   "e": 29.93,
+   "text": "hundred and"
+  },
+  {
+   "s": 29.93,
+   "e": 30.5,
+   "text": "fifty metres"
+  },
+  {
+   "s": 30.5,
+   "e": 31.599999999999998,
+   "text": "deep."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.128,
+   3.528
+  ],
+  [
+   6.45,
+   6.8500000000000005
+  ],
+  [
+   9.878,
+   10.278
+  ],
+  [
+   14.677,
+   15.077
+  ],
+  [
+   20.57,
+   20.97
+  ],
+  [
+   25.648999999999997,
+   26.048999999999996
+  ]
+ ]
+}

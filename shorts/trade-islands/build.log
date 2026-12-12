@@ -1,0 +1,96 @@
+== music
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\music.py C:\Users\User\one-shot-video\shorts\trade-islands score
+  ACE-Step 1.5: 64s in ComfyUI
+saved score.mp3 from local ACE-Step 1.5 (seed 2207)
+   music done in 65s
+== events
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\events.js C:\Users\User\one-shot-video\shorts\trade-islands
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+38 events, duration 38.84s, end hit 37.04s, drop cue null -> C:\Users\User\one-shot-video\shorts\trade-islands\audio\events.json
+   events done in 17s
+== sfx
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\sfx_ai.py C:\Users\User\one-shot-video\shorts\trade-islands
+  Stable Audio 3: blip: 16s in ComfyUI
+  Stable Audio 3: boat: 14s in ComfyUI
+  Stable Audio 3: ding: 14s in ComfyUI
+  Stable Audio 3: endhit: 14s in ComfyUI
+  Stable Audio 3: riser: 14s in ComfyUI
+  Stable Audio 3: splash: 12s in ComfyUI
+  Stable Audio 3: stamp: 12s in ComfyUI
+  Stable Audio 3: thunk: 12s in ComfyUI
+  Stable Audio 3: waves: 12s in ComfyUI
+  Stable Audio 3: whoosh: 14s in ComfyUI
+AI sfx pack: 28 files in C:\Users\User\one-shot-video\shorts\trade-islands\audio\sfx
+   sfx done in 138s
+== mix
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\mix.py C:\Users\User\one-shot-video\shorts\trade-islands
+music: drops []; track starts at 0.00s
+narration over bed: min 7.2 dB, median 23.8 dB
+38 sound events; measured -13.05 LUFS -> C:\Users\User\one-shot-video\shorts\trade-islands\audio\mix.wav
+   mix done in 8s
+== check
+FAIL  word 'Why' at 0.41s has a 0.00s timing: the aligner guessed, so cues near it may drift
+FAIL  word 'they' at 26.71s has a 0.00s timing: the aligner guessed, so cues near it may drift
+info  loudness -13.8 LUFS, true peak -1.9 dBFS
+2 failure(s), 0 warning(s)
+   check done in 0s
+== layout
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+WARN  5.1-5.7s  text "SMALL ISLAND" sits under the Shorts buttons on the right
+0 failure(s), 1 warning(s)
+   layout done in 14s
+== render
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\render.js C:\Users\User\one-shot-video\shorts\trade-islands 1080 C:\Users\User\one-shot-video\shorts\trade-islands\out\trade-islands.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/2330  150s  eta 5678s
+frame 120/2330  252s  eta 4638s
+frame 180/2330  356s  eta 4257s
+frame 240/2330  462s  eta 4021s
+frame 300/2330  567s  eta 3839s
+frame 360/2330  661s  eta 3616s
+frame 420/2330  757s  eta 3441s
+frame 480/2330  853s  eta 3287s
+frame 540/2330  951s  eta 3152s
+frame 600/2330  1046s  eta 3016s
+frame 660/2330  1141s  eta 2888s
+frame 720/2330  1229s  eta 2748s
+frame 780/2330  1296s  eta 2576s
+frame 840/2330  1349s  eta 2392s
+frame 900/2330  1412s  eta 2244s
+frame 960/2330  1505s  eta 2148s
+frame 1020/2330  1599s  eta 2054s
+frame 1080/2330  1694s  eta 1961s
+frame 1140/2330  1790s  eta 1869s
+frame 1200/2330  1887s  eta 1777s
+frame 1260/2330  1979s  eta 1680s
+frame 1320/2330  2069s  eta 1583s
+frame 1380/2330  2162s  eta 1489s
+frame 1440/2330  2247s  eta 1389s
+frame 1500/2330  2317s  eta 1282s
+frame 1560/2330  2382s  eta 1176s
+frame 1620/2330  2448s  eta 1073s
+frame 1680/2330  2505s  eta 969s
+frame 1740/2330  2557s  eta 867s
+frame 1800/2330  2638s  eta 777s
+frame 1860/2330  2737s  eta 692s
+frame 1920/2330  2837s  eta 606s
+frame 1980/2330  2941s  eta 520s
+frame 2040/2330  3045s  eta 433s
+frame 2100/2330  3149s  eta 345s
+frame 2160/2330  3253s  eta 256s
+frame 2220/2330  3361s  eta 167s
+frame 2280/2330  3489s  eta 77s
+upscaled master -> C:\Users\User\one-shot-video\shorts\trade-islands\out\trade-islands_1440.mp4
+done 1080px x 2330 frames, 6 workers -> C:\Users\User\one-shot-video\shorts\trade-islands\out\trade-islands.mp4 in 3704s
+   render done in 3718s
+== qc
+info  trade-islands.mp4: 1080x1920, 60 fps, 38.8s, mean brightness 110/255, 0% near-black frames
+0 failure(s), 0 warning(s)
+   qc done in 1s
+all done in 3962s

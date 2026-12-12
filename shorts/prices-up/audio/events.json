@@ -1,0 +1,371 @@
+{
+ "duration": 31.58,
+ "endHit": 29.78,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.1
+  },
+  {
+   "kind": "stamp",
+   "t": 2.09
+  },
+  {
+   "kind": "stamp",
+   "t": 5.79
+  },
+  {
+   "kind": "ding",
+   "t": 8.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.849
+  },
+  {
+   "kind": "blip",
+   "t": 10.89
+  },
+  {
+   "kind": "blip",
+   "t": 11.957
+  },
+  {
+   "kind": "blip",
+   "t": 12.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.73
+  },
+  {
+   "kind": "ding",
+   "t": 14.03
+  },
+  {
+   "kind": "riser",
+   "t": 15.93
+  },
+  {
+   "kind": "stamp",
+   "t": 17.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.15
+  },
+  {
+   "kind": "stamp",
+   "t": 19.59
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.21
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.75
+  },
+  {
+   "kind": "blip",
+   "t": 22.29
+  },
+  {
+   "kind": "ding",
+   "t": 23.854
+  },
+  {
+   "kind": "stamp",
+   "t": 25.03
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.89
+  },
+  {
+   "kind": "whooshDown",
+   "t": 26.49
+  },
+  {
+   "kind": "stamp",
+   "t": 29.19
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.751
+  },
+  {
+   "kind": "endhit",
+   "t": 29.78
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 6.949000000000001,
+  "finaleAt": 29.78
+ },
+ "captions": [
+  {
+   "s": 0.29,
+   "e": 0.69,
+   "text": "Hundreds of"
+  },
+  {
+   "s": 0.69,
+   "e": 1.43,
+   "text": "thousands of"
+  },
+  {
+   "s": 1.43,
+   "e": 1.97,
+   "text": "young people"
+  },
+  {
+   "s": 1.97,
+   "e": 2.39,
+   "text": "are marching"
+  },
+  {
+   "s": 2.39,
+   "e": 3.23,
+   "text": "in France and"
+  },
+  {
+   "s": 3.23,
+   "e": 4.32,
+   "text": "Germany."
+  },
+  {
+   "s": 4.37,
+   "e": 4.67,
+   "text": "One big"
+  },
+  {
+   "s": 4.67,
+   "e": 5.55,
+   "text": "reason?"
+  },
+  {
+   "s": 5.55,
+   "e": 5.79,
+   "text": "Everything"
+  },
+  {
+   "s": 5.79,
+   "e": 7.049,
+   "text": "costs more."
+  },
+  {
+   "s": 7.049,
+   "e": 7.41,
+   "text": "But why do"
+  },
+  {
+   "s": 7.41,
+   "e": 8.01,
+   "text": "prices keep"
+  },
+  {
+   "s": 8.01,
+   "e": 8.93,
+   "text": "going up?"
+  },
+  {
+   "s": 8.93,
+   "e": 9.27,
+   "text": "Take a loaf"
+  },
+  {
+   "s": 9.27,
+   "e": 10.11,
+   "text": "of bread."
+  },
+  {
+   "s": 10.11,
+   "e": 10.59,
+   "text": "To make it,"
+  },
+  {
+   "s": 10.59,
+   "e": 10.89,
+   "text": "you need a"
+  },
+  {
+   "s": 10.89,
+   "e": 12.45,
+   "text": "farm, an oven,"
+  },
+  {
+   "s": 12.45,
+   "e": 13.35,
+   "text": "and a truck."
+  },
+  {
+   "s": 13.35,
+   "e": 13.73,
+   "text": "And all of"
+  },
+  {
+   "s": 13.73,
+   "e": 14.03,
+   "text": "them need"
+  },
+  {
+   "s": 14.03,
+   "e": 14.85,
+   "text": "energy."
+  },
+  {
+   "s": 14.85,
+   "e": 15.79,
+   "text": "In Europe,"
+  },
+  {
+   "s": 15.79,
+   "e": 16.23,
+   "text": "energy costs"
+  },
+  {
+   "s": 16.23,
+   "e": 17.01,
+   "text": "almost twenty"
+  },
+  {
+   "s": 17.01,
+   "e": 17.67,
+   "text": "percent more"
+  },
+  {
+   "s": 17.67,
+   "e": 18.15,
+   "text": "than a year"
+  },
+  {
+   "s": 18.15,
+   "e": 19.07,
+   "text": "ago, partly"
+  },
+  {
+   "s": 19.07,
+   "e": 19.59,
+   "text": "because the"
+  },
+  {
+   "s": 19.59,
+   "e": 20.21,
+   "text": "war with Iran"
+  },
+  {
+   "s": 20.21,
+   "e": 20.83,
+   "text": "made oil"
+  },
+  {
+   "s": 20.83,
+   "e": 21.41,
+   "text": "harder to"
+  },
+  {
+   "s": 21.41,
+   "e": 22.09,
+   "text": "ship."
+  },
+  {
+   "s": 22.09,
+   "e": 22.49,
+   "text": "So the bakery"
+  },
+  {
+   "s": 22.49,
+   "e": 23.717,
+   "text": "pays more,"
+  },
+  {
+   "s": 23.717,
+   "e": 24.19,
+   "text": "and so do"
+  },
+  {
+   "s": 24.19,
+   "e": 24.93,
+   "text": "you."
+  },
+  {
+   "s": 24.93,
+   "e": 25.03,
+   "text": "That's"
+  },
+  {
+   "s": 25.03,
+   "e": 25.9,
+   "text": "inflation."
+  },
+  {
+   "s": 25.951,
+   "e": 26.31,
+   "text": "And when pay"
+  },
+  {
+   "s": 26.31,
+   "e": 26.87,
+   "text": "doesn't keep"
+  },
+  {
+   "s": 26.87,
+   "e": 27.87,
+   "text": "up, life gets"
+  },
+  {
+   "s": 27.87,
+   "e": 28.75,
+   "text": "harder."
+  },
+  {
+   "s": 28.75,
+   "e": 29.19,
+   "text": "That's why"
+  },
+  {
+   "s": 29.19,
+   "e": 29.29,
+   "text": "they're"
+  },
+  {
+   "s": 29.29,
+   "e": 30.23,
+   "text": "marching."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   6.949000000000001,
+   7.349000000000001
+  ],
+  [
+   8.83,
+   9.23
+  ],
+  [
+   13.25,
+   13.65
+  ],
+  [
+   18.849999999999998,
+   19.249999999999996
+  ],
+  [
+   21.99,
+   22.389999999999997
+  ],
+  [
+   25.851,
+   26.250999999999998
+  ]
+ ]
+}

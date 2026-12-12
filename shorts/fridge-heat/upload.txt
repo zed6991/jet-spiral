@@ -1,0 +1,10 @@
+Title: Your Fridge Doesn't Make Cold. It Steals Heat ❄️ #shorts
+
+Description:
+A fridge is a heat pump. A refrigerant flows through pipes in the walls. When it evaporates into a gas it absorbs heat from inside the fridge (like sweat cooling your skin). A compressor squeezes the gas, which makes it hot, and the heat is released through coils on the outside. The refrigerant cools, turns back into a liquid, and goes round again. That's why the outside of a fridge feels warm.
+
+Every frame is paper-craft animation drawn by code.
+#fridge #physics #science #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- Vapour-compression refrigeration: evaporator absorbs heat, compressor raises temperature and pressure, condenser releases heat ([Wikipedia: Vapor-compression refrigeration](https://en.wikipedia.org/wiki/Vapor-compression_refrigeration))

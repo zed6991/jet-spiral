@@ -1,0 +1,13 @@
+Title: How a Kettle Knows When to Turn Off ☕ #shorts
+Category: 27
+
+Description:
+An electric kettle has no brain. A flat heating element hidden under the floor heats the water: hot water rises and cooler water sinks until the whole kettle boils. Then steam is led through a small channel to a thermostat near the switch: a little disc made of two metals bonded together. One metal expands more than the other when it heats up, so the dished disc suddenly snaps the other way, pushes the switch up and cuts the power.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The cutaway is a simplified illustration; real kettle layouts vary.
+#kettle #howitworks #science #physics #shorts
+
+Sources (checked 30 Nov 2026):
+- Ingenia, How do kettles know when to switch off?: https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off
+- Explain That Stuff, Electric kettles: https://explainthatstuff.com/how-electric-kettles-work.html
+- Google Patents, US6914514B2 Switch for water boiling appliance such as a kettle: https://patents.google.com/patent/US6914514

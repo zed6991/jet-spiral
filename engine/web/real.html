@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>real engine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; }
+  body { display: grid; place-items: center; }
+  #stage { max-height: 100vh; max-width: 100vw; display: block; }
+  #play { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 600 28px 'Inter', sans-serif;
+    padding: 14px 34px; border: 0; border-radius: 40px; background: #fff; color: #000; cursor: pointer; }
+  body.render #play { display: none; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="play">▶ PLAY</button>
+<script>
+  if (location.search.includes('render')) document.body.classList.add('render');
+  // orientation comes from short.json "landscape" (read synchronously so core.js sees the stage size)
+  let LANDSCAPE = false;
+  try { const x = new XMLHttpRequest(); x.open('GET', 'short/short.json', false); x.send(); LANDSCAPE = !!JSON.parse(x.responseText).landscape; } catch (e) {}
+  window.STAGE_W = LANDSCAPE ? 1920 : 1080; window.STAGE_H = LANDSCAPE ? 1080 : 1920;
+</script>
+<script src="js/core.js"></script>
+<script src="js/spec.js"></script>
+<script src="js/shortkit.js"></script>
+<script src="js/real.js"></script>
+</body>
+</html>

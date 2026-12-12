@@ -1,0 +1,894 @@
+{
+ "title": "What If Earth Stopped Spinning?",
+ "style": "epic",
+ "kit": "whatif",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, resonant adult male narrator with a calm American accent, like a prestige nature documentary or a cinematic movie trailer voice. Intimate and awe-struck, clear and gripping, never rushed.",
+ "direction": "Gripping and cinematic. Calm and intimate on 'You don't feel it', building on 'The air. The oceans. You.', a sharp hit on 'stopped dead', urgent and powerful on the winds and oceans, curious and lighter on 'slowed down gently instead', amazed on 'one giant continent', slow and haunting on the last two lines.",
+ "tts_seed": 44,
+ "tempo": 1.12,
+ "captionSize": 76,
+ "captionWords": 3,
+ "captionChars": 18,
+ "tail": 2.0,
+ "xf": 0.6,
+ "plates": {
+  "city": {
+   "seed": 4,
+   "prompt": "A calm modern coastal city at golden hour seen from a high rooftop, glass skyscrapers, busy streets, a harbour with boats, clear sky, peaceful"
+  },
+  "wind": {
+   "seed": 17,
+   "prompt": "Catastrophic winds ripping through a modern city street, cars, trees and debris flying sideways, shattered glass, a wall of dust, buildings being stripped, apocalyptic, motion blur"
+  },
+  "wave": {
+   "seed": 23,
+   "prompt": "A gigantic ocean wave hundreds of metres tall towering over a modern city skyline and about to crash, spray and mist, dark stormy sky, disaster movie"
+  },
+  "ring": {
+   "seed": 6,
+   "prompt": "Photograph of Earth from space with two vast oceans covering the north and south poles and a single giant continent wrapped all the way around the equator like a belt, dry exposed sea floor, white clouds, black space, the planet centred"
+  },
+  "scorch": {
+   "seed": 13,
+   "prompt": "A scorched landscape under a sun that never sets, cracked dry earth, a dried riverbed, an abandoned farmhouse, heat haze, white-hot sky"
+  },
+  "night": {
+   "seed": 19,
+   "prompt": "A frozen landscape in endless night, ice and snow over abandoned houses and a road, starry sky with the Milky Way, eerie blue starlight"
+  }
+ },
+ "scenes": [
+  {
+   "type": "space",
+   "at": "start",
+   "earth": {
+    "spin": 28,
+    "rot0": -30,
+    "stopAt": "stopped spinning",
+    "stopDur": 0.35,
+    "tilt": 0
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       0,
+       3,
+       42
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     2.0,
+     {
+      "pos": [
+       0,
+       2,
+       34
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     2.5
+    ]
+   ],
+   "light": [
+    1,
+    0.2,
+    0.7
+   ],
+   "ramps": {
+    "shake": [
+     [
+      "stopped spinning",
+      0
+     ],
+     [
+      "stopped spinning+0.1",
+      0.5
+     ],
+     [
+      "stopped spinning+0.8",
+      0
+     ]
+    ],
+    "flash": [
+     [
+      "stopped spinning",
+      0
+     ],
+     [
+      "stopped spinning+0.05",
+      0.25
+     ],
+     [
+      "stopped spinning+0.4",
+      0
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "spin",
+     0
+    ],
+    [
+     "brake",
+     "stopped spinning-0.1"
+    ]
+   ],
+   "ui": {
+    "title": {
+     "lines": [
+      {
+       "text": "WHAT IF EARTH",
+       "size": 110
+      },
+      {
+       "text": "STOPPED SPINNING?",
+       "size": 110
+      }
+     ],
+     "at": 0.2,
+     "until": "Right now",
+     "y": 330
+    }
+   }
+  },
+  {
+   "type": "space",
+   "at": "Right now-0.1",
+   "earth": {
+    "spin": 10,
+    "rot0": 10,
+    "tilt": 0,
+    "equator": [
+     [
+      0,
+      0
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       0,
+       6,
+       30
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     0.3,
+     {
+      "pos": [
+       0,
+       1.5,
+       19
+      ],
+      "look": [
+       0,
+       -1,
+       0
+      ],
+      "fov": 42
+     },
+     2.5
+    ]
+   ],
+   "light": [
+    1,
+    0.3,
+    0.8
+   ],
+   "ui": {
+    "counters": [
+     {
+      "label": "GROUND SPEED AT THE EQUATOR",
+      "from": 0,
+      "to": 1670,
+      "dur": 1.8,
+      "suf": " KM/H",
+      "at": "racing east",
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "You don't feel-0.1",
+   "plate": "city",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "motes"
+    }
+   ],
+   "ui": {
+    "title": [
+     {
+      "lines": [
+       {
+        "text": "THE AIR.",
+        "size": 120
+       }
+      ],
+      "at": "The air",
+      "until": "end",
+      "y": 330
+     },
+     {
+      "lines": [
+       {
+        "text": "THE OCEANS.",
+        "size": 120
+       }
+      ],
+      "at": "The oceans",
+      "until": "end",
+      "y": 470
+     },
+     {
+      "lines": [
+       {
+        "text": "YOU.",
+        "size": 150
+       }
+      ],
+      "at": "You#3",
+      "until": "end",
+      "y": 630,
+      "hit": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "type": "space",
+   "at": "So if the planet-0.1",
+   "earth": {
+    "spin": 22,
+    "rot0": 40,
+    "stopAt": "stopped dead",
+    "stopDur": 0.25,
+    "tilt": 0
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       0,
+       2,
+       30
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     "stopped dead",
+     {
+      "pos": [
+       0,
+       0.5,
+       23
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 42
+     },
+     0.3
+    ]
+   ],
+   "light": [
+    1,
+    0.2,
+    0.6
+   ],
+   "ramps": {
+    "shake": [
+     [
+      "stopped dead",
+      0
+     ],
+     [
+      "stopped dead+0.05",
+      0.8
+     ],
+     [
+      "stopped dead+0.9",
+      0.05
+     ]
+    ],
+    "flash": [
+     [
+      "stopped dead",
+      0
+     ],
+     [
+      "stopped dead+0.05",
+      0.35
+     ],
+     [
+      "stopped dead+0.4",
+      0
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "impact",
+     "stopped dead"
+    ]
+   ]
+  },
+  {
+   "type": "plate",
+   "at": "Winds faster-0.1",
+   "plate": "wind",
+   "trans": "whip",
+   "cam": {
+    "from": {
+     "pos": [
+      -0.5,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.5,
+      0.0,
+      -1.75
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "fx": [
+    {
+     "kind": "debris"
+    },
+    {
+     "kind": "dust",
+     "vel": [
+      14,
+      0.4,
+      0
+     ],
+     "n": 2000
+    }
+   ],
+   "ramps": {
+    "shake": [
+     [
+      0,
+      0.25
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "wind",
+     0
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "WINDS",
+      "value": "FASTER THAN SOUND",
+      "at": "speed of sound",
+      "until": "end",
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Oceans surge-0.1",
+   "plate": "wave",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.8
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 40
+    }
+   },
+   "fx": [
+    {
+     "kind": "rain",
+     "vel": [
+      6,
+      -10,
+      0
+     ]
+    }
+   ],
+   "ramps": {
+    "shake": [
+     [
+      0,
+      0.15
+     ],
+     [
+      "end",
+      0.4
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "wave",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "space",
+   "at": "And if Earth-0.1",
+   "earth": {
+    "spin": 6,
+    "rot0": 0,
+    "tilt": 0,
+    "polar": [
+     [
+      "drain toward",
+      0
+     ],
+     [
+      "giant continent",
+      0.62
+     ]
+    ],
+    "equator": [
+     [
+      "bulges",
+      0
+     ],
+     [
+      "bulges+0.4",
+      0.8
+     ],
+     [
+      "Without the spin",
+      0
+     ]
+    ]
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       0,
+       12,
+       30
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     }
+    ],
+    [
+     "drain toward",
+     {
+      "pos": [
+       0,
+       7,
+       27
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 40
+     },
+     2.5
+    ]
+   ],
+   "light": [
+    1,
+    0.5,
+    0.8
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "EARTH'S MIDDLE",
+      "value": "BULGES 21 KM",
+      "at": "bulges",
+      "until": "Without the spin",
+      "y": 300
+     }
+    ],
+    "pins": [
+     {
+      "text": "NEW CONTINENT",
+      "at": "giant continent",
+      "off": [
+       0,
+       0,
+       10.2
+      ],
+      "dx": 120,
+      "dy": -260
+     }
+    ]
+   }
+  },
+  {
+   "type": "space",
+   "at": "And the Sun-0.1",
+   "earth": {
+    "spin": 0,
+    "rot0": 60,
+    "tilt": 0
+   },
+   "sun": {
+    "pos": [
+     -160,
+     10,
+     -260
+    ],
+    "r": 14
+   },
+   "cams": [
+    [
+     0,
+     {
+      "pos": [
+       12,
+       2,
+       30
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ],
+      "fov": 42
+     }
+    ],
+    [
+     0.5,
+     {
+      "pos": [
+       16,
+       3,
+       22
+      ],
+      "look": [
+       -4,
+       0,
+       0
+      ],
+      "fov": 44
+     },
+     3
+    ]
+   ],
+   "ui": {
+    "chips": [
+     {
+      "label": "ONE DAY",
+      "value": "= ONE YEAR",
+      "at": "once a year",
+      "until": "end",
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "Six months of blazing-0.1",
+   "plate": "scorch",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "ramps": {
+    "shimmer": [
+     [
+      0,
+      1.2
+     ]
+    ],
+    "burn": [
+     [
+      0,
+      0
+     ],
+     [
+      "end",
+      0.25
+     ]
+    ]
+   },
+   "fx": [
+    {
+     "kind": "dust",
+     "vel": [
+      0.6,
+      0.2,
+      0
+     ]
+    }
+   ],
+   "grade": {
+    "burnCol": 16747066
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "6 MONTHS",
+      "value": "DAY",
+      "at": 0.1,
+      "until": "end",
+      "y": 320,
+      "col": "#ffb347"
+     }
+    ]
+   }
+  },
+  {
+   "type": "plate",
+   "at": "then six months-0.1",
+   "plate": "night",
+   "cam": {
+    "from": {
+     "pos": [
+      0.0,
+      0.0,
+      0
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.0,
+      0.0,
+      -2.0999999999999996
+     ],
+     "look": [
+      0,
+      0.0,
+      -40
+     ],
+     "fov": 41
+    }
+   },
+   "stars": {
+    "k": 1
+   },
+   "fx": [
+    {
+     "kind": "snow",
+     "vel": [
+      1.5,
+      -1.2,
+      0
+     ]
+    }
+   ],
+   "ramps": {
+    "frost": [
+     [
+      0,
+      0.2
+     ],
+     [
+      "end",
+      0.6
+     ]
+    ]
+   },
+   "ui": {
+    "chips": [
+     {
+      "label": "6 MONTHS",
+      "value": "NIGHT",
+      "at": 0.1,
+      "until": "end",
+      "y": 320,
+      "col": "#9fd8ff"
+     }
+    ]
+   }
+  }
+ ],
+ "keywords": [
+  "equator",
+  "sixteen",
+  "everything",
+  "stopped",
+  "Winds",
+  "sound",
+  "Oceans",
+  "bulges",
+  "poles",
+  "continent",
+  "once",
+  "day",
+  "night"
+ ],
+ "sfx": {
+  "trans": [
+   "Deep cinematic whoosh transition, airy swoosh with low sub tail",
+   1.0
+  ],
+  "impact": [
+   "Huge cinematic trailer impact hit with deep boom and metallic shimmer tail",
+   2.0
+  ],
+  "boom": "Deep cinematic trailer boom hit, one-shot",
+  "riser": "Cinematic tension riser, swelling strings and noise, ends abruptly",
+  "spin": [
+   "Low rotating planetary hum whoosh, cosmic drone",
+   2.0
+  ],
+  "brake": [
+   "Gigantic grinding brake screech into a deep shuddering stop",
+   1.6
+  ],
+  "wind": [
+   "Catastrophic hurricane wind roar with debris and glass shattering",
+   3.0
+  ],
+  "wave": [
+   "Huge tsunami wave roar crashing, massive water rush",
+   3.0
+  ]
+ },
+ "ambience": [
+  {
+   "name": "space",
+   "prompt": "Deep space ambience, low cosmic drone hum with faint shimmering tones, continuous",
+   "db": -29
+  }
+ ],
+ "music": {
+  "engine": "ace",
+  "seed": 2002,
+  "file": "audio/music/score.mp3",
+  "drop": "stopped dead",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 100,
+  "key": "C minor",
+  "prompt": "instrumental, epic hybrid cinematic trailer score, pulsing synth ostinato, ticking clock percussion, deep brass braams, huge drums and impacts, tense build then massive drop, awe and dread, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 2,
+  "shutter": 0.5
+ }
+}

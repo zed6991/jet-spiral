@@ -1,0 +1,13 @@
+Title: Why Are Clear Winter Nights So Cold? 🥶 #shorts
+Category: 27
+
+Description:
+Everything around you, the ground, roads and houses, gives off heat as invisible infrared radiation. On a clear night that heat escapes straight up to space, so the ground keeps cooling and the coldest, frostiest mornings often follow clear, starry nights. On a cloudy night, low clouds absorb that infrared and send some of it back down, like a blanket made of water droplets, so the ground stays warmer.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The "IR view" is an artistic thermal-camera style, not measured data.
+#winter #weather #science #infrared #shorts
+
+Sources (checked 11 Nov 2026):
+- San José State University (Thayer Watkins), Why cloudy nights are warmer: https://www2.sjsu.edu/faculty/watkins/cloudiness.htm
+- Spectrum News / NY1 Weather, Why cloudy nights are warmer: https://ny1.com/nc/charlotte/weather/2021/03/08/why-cloudy-nights-are-warmer
+- Fox Weather (citing NASA), How do clouds affect the climate on Earth?: https://www.foxweather.com/learn/how-clouds-affect-climate-on-earth

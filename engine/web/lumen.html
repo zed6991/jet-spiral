@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lumen Engine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #020306; }
+  body { display: grid; place-items: center; }
+  #stage { height: min(100vh, 177.78vw); width: auto; display: block; }
+  #play { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 300 28px 'Inter', sans-serif; letter-spacing: 6px;
+    padding: 16px 38px; border: 1px solid #f3d9a4; border-radius: 40px; background: rgba(0,0,0,0.5); color: #f3d9a4; cursor: pointer; }
+  body.render #play { display: none; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<button id="play">PLAY WITH SOUND</button>
+<script>
+  if (location.search.includes('render')) document.body.classList.add('render');
+  window.STAGE_W = 1080; window.STAGE_H = 1920;
+</script>
+<script src="js/core.js"></script>
+<script src="js/spec.js"></script>
+<script src="js/shortkit.js"></script>
+<script src="js/lumen.js"></script>
+<!-- the film's kit (js/lm-<kit>.js, short.json "kit") is loaded by boot() -->
+</body>
+</html>

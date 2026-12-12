@@ -1,0 +1,82 @@
+{
+ "title": "Your Key Is a Secret Code Cut Into Metal",
+ "style": "craft",
+ "kit": "lock",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A friendly, energetic, warm young adult male narrator with a clear, upbeat, conversational American voice, like a popular YouTube explainer. Smiling, crisp diction.",
+ "direction": "Upbeat, punchy and friendly, like a favourite teacher sharing a surprising secret. Intriguing on the first line, playful through the middle, a little emphasis on the key moment, and a warm, knowing finish on the last line.",
+ "tts_seed": 3,
+ "tempo": 1.06,
+ "music": {
+  "engine": "ace",
+  "seed": 3959,
+  "file": "audio/music/score.mp3",
+  "drop": "The right key",
+  "drop_fill": true,
+  "seconds": 50,
+  "bpm": 112,
+  "key": "G major",
+  "prompt": "instrumental, playful clockwork puzzle music, ticking percussion, marimba and glockenspiel, plucky upright bass, light hand claps, clever and curious, satisfying, modern YouTube explainer music, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "sfx": {
+  "whoosh": "A sheet of paper sliding quickly across a wooden table, papery swish, one-shot",
+  "pin": "A single bright cheerful xylophone ding, one-shot",
+  "stamp": "A small rubber stamp pressed onto paper, soft thump, one-shot",
+  "type": "A metal key sliding into a lock, clicking pins, continuous",
+  "marker": "A felt-tip marker writing quickly on paper, squeaky strokes, continuous",
+  "endhit": "A cheerful upbeat cartoon ta-da sting with xylophone and claps, one-shot",
+  "slap": "A metal lock bolt click, crisp mechanical clack, one-shot",
+  "zip": "A quick paper zip swish, short, one-shot",
+  "buzz": "A short cartoon wrong-answer buzzer, soft, one-shot",
+  "rip": "Paper tearing quickly, crisp rip, one-shot",
+  "riser": "A short playful rising slide whistle, ends abruptly, one-shot",
+  "whooshDown": "A descending slide whistle, cartoon, one-shot"
+ },
+ "keywords": [
+  "secret",
+  "code",
+  "pins",
+  "split",
+  "springs",
+  "jam",
+  "bump",
+  "lifts",
+  "perfectly",
+  "turns",
+  "stuck"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "pins",
+   "at": "Inside the lock-0.1"
+  },
+  {
+   "type": "jam",
+   "at": "They jam-0.1"
+  },
+  {
+   "type": "lift",
+   "at": "Every bump-0.1"
+  },
+  {
+   "type": "right",
+   "at": "The right key-0.1"
+  },
+  {
+   "type": "wrong",
+   "at": "The wrong-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That's why-0.1"
+  }
+ ]
+}

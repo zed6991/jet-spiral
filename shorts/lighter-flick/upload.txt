@@ -1,0 +1,13 @@
+Title: How a Lighter Makes Fire in One Flick 🔥 #shorts
+Category: 27
+
+Description:
+A lighter holds butane squeezed under pressure, so it stays a liquid. Pressing the button opens a small valve: the butane rushes out and turns back into a gas. At the same time your thumb spins a rough steel wheel against a "flint" (a ferrocerium rod pushed up by a spring). The wheel scrapes off tiny bits of metal that catch fire as they fly. The sparks land in the gas and light it. Let go of the button, the valve closes, and the flame runs out of fuel.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. A generic lighter, simplified for the cutaway.
+#lighter #fire #howitworks #science #shorts
+
+Sources (checked 30 Nov 2026):
+- Wikipedia, Lighter: https://en.wikipedia.org/wiki/Lighter
+- Sciencing, How Do Butane Lighters Work?: https://sciencing.com/butane-lighters-work-4962894.html
+- Google Patents, US2724253A Butane cigarette lighter: https://patents.google.com/patent/US2724253

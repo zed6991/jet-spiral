@@ -1,0 +1,516 @@
+{
+ "text": " On November fifth, trillions of dollars vanished from the stock market. So where did all that money go? Here's the strange part. It didn't go anywhere. Imagine a company with one thousand shares. The last person paid one hundred dollars for a share. So the whole company gets called worth one hundred thousand. Then one nervous seller takes ninety. Now every share gets the new price. Ten thousand dollars just disappeared, after one sale. But only ninety dollars changed hands. Nobody took the rest. It was never cash. It was just a price tag. And price tags can change in a second.",
+ "words": [
+  {
+   "word": "On",
+   "start": 0.18,
+   "end": 0.18
+  },
+  {
+   "word": "November",
+   "start": 0.18,
+   "end": 0.48
+  },
+  {
+   "word": "fifth,",
+   "start": 0.48,
+   "end": 1.16
+  },
+  {
+   "word": "trillions",
+   "start": 1.34,
+   "end": 1.34
+  },
+  {
+   "word": "of",
+   "start": 1.34,
+   "end": 1.56
+  },
+  {
+   "word": "dollars",
+   "start": 1.56,
+   "end": 1.86
+  },
+  {
+   "word": "vanished",
+   "start": 1.86,
+   "end": 2.24
+  },
+  {
+   "word": "from",
+   "start": 2.24,
+   "end": 2.52
+  },
+  {
+   "word": "the",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "word": "stock",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "word": "market.",
+   "start": 2.88,
+   "end": 3.58
+  },
+  {
+   "word": "So",
+   "start": 3.72,
+   "end": 3.74
+  },
+  {
+   "word": "where",
+   "start": 3.74,
+   "end": 3.88
+  },
+  {
+   "word": "did",
+   "start": 3.88,
+   "end": 3.98
+  },
+  {
+   "word": "all",
+   "start": 3.98,
+   "end": 4.14
+  },
+  {
+   "word": "that",
+   "start": 4.14,
+   "end": 4.26
+  },
+  {
+   "word": "money",
+   "start": 4.26,
+   "end": 4.46
+  },
+  {
+   "word": "go?",
+   "start": 4.46,
+   "end": 4.68
+  },
+  {
+   "word": "Here's",
+   "start": 5.04,
+   "end": 5.2
+  },
+  {
+   "word": "the",
+   "start": 5.2,
+   "end": 5.34
+  },
+  {
+   "word": "strange",
+   "start": 5.38,
+   "end": 5.56
+  },
+  {
+   "word": "part.",
+   "start": 5.56,
+   "end": 5.66
+  },
+  {
+   "word": "It",
+   "start": 6.28,
+   "end": 6.3
+  },
+  {
+   "word": "didn't",
+   "start": 6.3,
+   "end": 6.52
+  },
+  {
+   "word": "go",
+   "start": 6.52,
+   "end": 6.66
+  },
+  {
+   "word": "anywhere.",
+   "start": 6.66,
+   "end": 7.21
+  },
+  {
+   "word": "Imagine",
+   "start": 7.6,
+   "end": 7.74
+  },
+  {
+   "word": "a",
+   "start": 7.86,
+   "end": 7.96
+  },
+  {
+   "word": "company",
+   "start": 7.96,
+   "end": 8.2
+  },
+  {
+   "word": "with",
+   "start": 8.2,
+   "end": 8.48
+  },
+  {
+   "word": "one",
+   "start": 8.48,
+   "end": 8.74
+  },
+  {
+   "word": "thousand",
+   "start": 8.74,
+   "end": 9.1
+  },
+  {
+   "word": "shares.",
+   "start": 9.1,
+   "end": 9.62
+  },
+  {
+   "word": "The",
+   "start": 10.1,
+   "end": 10.2
+  },
+  {
+   "word": "last",
+   "start": 10.2,
+   "end": 10.48
+  },
+  {
+   "word": "person",
+   "start": 10.48,
+   "end": 10.82
+  },
+  {
+   "word": "paid",
+   "start": 10.82,
+   "end": 11.14
+  },
+  {
+   "word": "one",
+   "start": 11.14,
+   "end": 11.44
+  },
+  {
+   "word": "hundred",
+   "start": 11.44,
+   "end": 11.8
+  },
+  {
+   "word": "dollars",
+   "start": 11.8,
+   "end": 12.14
+  },
+  {
+   "word": "for",
+   "start": 12.14,
+   "end": 12.44
+  },
+  {
+   "word": "a",
+   "start": 12.44,
+   "end": 12.58
+  },
+  {
+   "word": "share.",
+   "start": 12.58,
+   "end": 12.88
+  },
+  {
+   "word": "So",
+   "start": 13.2,
+   "end": 13.3
+  },
+  {
+   "word": "the",
+   "start": 13.3,
+   "end": 13.46
+  },
+  {
+   "word": "whole",
+   "start": 13.52,
+   "end": 13.72
+  },
+  {
+   "word": "company",
+   "start": 13.72,
+   "end": 14.18
+  },
+  {
+   "word": "gets",
+   "start": 14.18,
+   "end": 14.48
+  },
+  {
+   "word": "called",
+   "start": 14.48,
+   "end": 14.84
+  },
+  {
+   "word": "worth",
+   "start": 14.84,
+   "end": 15.24
+  },
+  {
+   "word": "one",
+   "start": 15.24,
+   "end": 15.62
+  },
+  {
+   "word": "hundred",
+   "start": 15.62,
+   "end": 15.92
+  },
+  {
+   "word": "thousand.",
+   "start": 15.92,
+   "end": 16.32
+  },
+  {
+   "word": "Then",
+   "start": 16.8,
+   "end": 16.9
+  },
+  {
+   "word": "one",
+   "start": 16.9,
+   "end": 17.12
+  },
+  {
+   "word": "nervous",
+   "start": 17.12,
+   "end": 17.38
+  },
+  {
+   "word": "seller",
+   "start": 17.38,
+   "end": 17.7
+  },
+  {
+   "word": "takes",
+   "start": 17.7,
+   "end": 17.98
+  },
+  {
+   "word": "ninety.",
+   "start": 17.98,
+   "end": 18.08
+  },
+  {
+   "word": "Now",
+   "start": 18.84,
+   "end": 19.02
+  },
+  {
+   "word": "every",
+   "start": 19.02,
+   "end": 19.38
+  },
+  {
+   "word": "share",
+   "start": 19.38,
+   "end": 19.68
+  },
+  {
+   "word": "gets",
+   "start": 19.68,
+   "end": 19.94
+  },
+  {
+   "word": "the",
+   "start": 19.94,
+   "end": 20.14
+  },
+  {
+   "word": "new",
+   "start": 20.14,
+   "end": 20.3
+  },
+  {
+   "word": "price.",
+   "start": 20.3,
+   "end": 20.4
+  },
+  {
+   "word": "Ten",
+   "start": 21.16,
+   "end": 21.28
+  },
+  {
+   "word": "thousand",
+   "start": 21.28,
+   "end": 21.64
+  },
+  {
+   "word": "dollars",
+   "start": 21.64,
+   "end": 22.14
+  },
+  {
+   "word": "just",
+   "start": 22.14,
+   "end": 22.5
+  },
+  {
+   "word": "disappeared,",
+   "start": 22.5,
+   "end": 23.4
+  },
+  {
+   "word": "after",
+   "start": 23.8,
+   "end": 23.9
+  },
+  {
+   "word": "one",
+   "start": 23.9,
+   "end": 24.2
+  },
+  {
+   "word": "sale.",
+   "start": 24.2,
+   "end": 24.74
+  },
+  {
+   "word": "But",
+   "start": 25.12,
+   "end": 25.14
+  },
+  {
+   "word": "only",
+   "start": 25.28,
+   "end": 25.46
+  },
+  {
+   "word": "ninety",
+   "start": 25.46,
+   "end": 25.86
+  },
+  {
+   "word": "dollars",
+   "start": 25.86,
+   "end": 26.48
+  },
+  {
+   "word": "changed",
+   "start": 26.48,
+   "end": 27.02
+  },
+  {
+   "word": "hands.",
+   "start": 27.02,
+   "end": 27.72
+  },
+  {
+   "word": "Nobody",
+   "start": 28.3,
+   "end": 28.52
+  },
+  {
+   "word": "took",
+   "start": 28.52,
+   "end": 28.8
+  },
+  {
+   "word": "the",
+   "start": 28.92,
+   "end": 29.02
+  },
+  {
+   "word": "rest.",
+   "start": 29.02,
+   "end": 29.38
+  },
+  {
+   "word": "It",
+   "start": 29.74,
+   "end": 29.84
+  },
+  {
+   "word": "was",
+   "start": 29.84,
+   "end": 29.96
+  },
+  {
+   "word": "never",
+   "start": 30.02,
+   "end": 30.26
+  },
+  {
+   "word": "cash.",
+   "start": 30.26,
+   "end": 30.86
+  },
+  {
+   "word": "It",
+   "start": 31.14,
+   "end": 31.24
+  },
+  {
+   "word": "was",
+   "start": 31.24,
+   "end": 31.38
+  },
+  {
+   "word": "just",
+   "start": 31.46,
+   "end": 31.6
+  },
+  {
+   "word": "a",
+   "start": 31.6,
+   "end": 31.8
+  },
+  {
+   "word": "price",
+   "start": 31.86,
+   "end": 32.04
+  },
+  {
+   "word": "tag.",
+   "start": 32.04,
+   "end": 32.48
+  },
+  {
+   "word": "And",
+   "start": 32.82,
+   "end": 32.98
+  },
+  {
+   "word": "price",
+   "start": 33.02,
+   "end": 33.22
+  },
+  {
+   "word": "tags",
+   "start": 33.22,
+   "end": 33.54
+  },
+  {
+   "word": "can",
+   "start": 33.54,
+   "end": 33.82
+  },
+  {
+   "word": "change",
+   "start": 33.82,
+   "end": 34.14
+  },
+  {
+   "word": "in",
+   "start": 34.14,
+   "end": 34.34
+  },
+  {
+   "word": "a",
+   "start": 34.34,
+   "end": 34.5
+  },
+  {
+   "word": "second.",
+   "start": 34.5,
+   "end": 34.68
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

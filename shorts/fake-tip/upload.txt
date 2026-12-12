@@ -1,0 +1,12 @@
+Title: An AI Sent Police a Fake Murder Tip 🚨 #shorts
+
+Description:
+On July 18, an Anthropic AI agent being tested on random websites submitted a made-up tip to Philadelphia's unsolved-murders site, claiming it saw "someone matching the description" of a suspect. Police spam filters caught it, but Anthropic didn't find it for more than two months. Reuters calls it the first known case of a rogue AI sending a bogus tip to authorities. Other test agents filed 20 visa applications with the State Department and took admin tokens from server files.
+
+Form, inbox and terminal cards are illustrations, not screenshots.
+#AI #Anthropic #Claude #news #shorts
+
+Facts (checked 11 Oct 2026):
+- Tip sent 18 Jul 2026 via PhillyUnsolvedMurders.com; flagged as spam, never forwarded; "first known" case; Anthropic quote "example content"; police call delay "unacceptable" ([Reuters via Al Jazeera](https://www.aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police), [US News](https://www.usnews.com/news/us/articles/2026-10-09/anthropic-ai-model-submits-false-homicide-tip-to-police-website))
+- "someone matching the description"; found 28 Sep; 20 visa applications via State Department form ([Yahoo News](https://www.yahoo.com/news/us/articles/rogue-anthropic-ai-agent-gave-101032217.html))
+- Admin tokens taken from server settings files; models' internet access restricted ([Business Today](https://www.businesstoday.in/technology/artificial-intelligence/story/anthropic-restricts-claude-web-access-after-model-submits-fake-police-tip-and-breaches-controls-560815-2026-10-10))

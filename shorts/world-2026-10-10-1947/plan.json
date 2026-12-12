@@ -1,0 +1,53 @@
+{
+ "hook_title": "Russian diesel, a Nobel win, a huge quake",
+ "stories": [
+  {
+   "headline": "Trump announces deal to buy Russian diesel, Zelensky calls it a gift to Putin",
+   "country": "United States of America",
+   "lon": -77.04,
+   "lat": 38.9,
+   "facts": [
+    "Trump says Putin agreed to release 300,000 tonnes of diesel immediately, then 500,000 tonnes in November and another million after that",
+    "Zelensky called it a gift to Putin and an investment in a war that must be ended, not prolonged",
+    "The deal comes ahead of the midterm elections as fuel prices have soared"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cm1dwgr666wno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "Navi Pillay wins 2026 Nobel Peace Prize",
+   "country": "South Africa",
+   "lon": 24.0,
+   "lat": -29.0,
+   "facts": [
+    "South African human rights lawyer Navi Pillay wins the 2026 Nobel Peace Prize",
+    "Honored for her lifelong defense of human rights and international law"
+   ],
+   "link": "https://www.npr.org/2026/10/09/nx-s1-5996461/south-african-human-rights-lawyer-navi-pillay-wins-nobel-peace-prize"
+  },
+  {
+   "headline": "Powerful 7.7 earthquake strikes Panama, tsunami warnings issued",
+   "country": "Panama",
+   "lon": -80.5,
+   "lat": 8.0,
+   "facts": [
+    "A magnitude 7.7 earthquake struck southern Panama on Friday",
+    "Buildings collapsed and damage was reported in towns including Penonom\u00e9 and Son\u00e1",
+    "Tsunami warnings were issued"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/c620r39zdp9wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "headline": "India locks down Delhi and detains protest leaders",
+   "country": "India",
+   "lon": 77.2,
+   "lat": 28.6,
+   "facts": [
+    "Indian authorities launched a major security crackdown in New Delhi, detaining thousands of protesters",
+    "Protesters demand the resignation of election chief Gyanesh Kumar",
+    "Leaders of the Cockroach Janta Party were detained after landing in Delhi"
+   ],
+   "link": "https://www.npr.org/2026/10/10/g-s1-147603/india-cracks-down-on-youth-protests-as-anger-grows-against-modi-and-election-chief"
+  }
+ ],
+ "script": "Here's what's happening in the world right now... in under a minute. One. President Trump says America will buy Russian diesel. Putin agreed to send five hundred thousand tonnes in November, and a million after that. Ukraine's president Zelensky calls it a gift to Putin. Two. South African lawyer Navi Pillay has won the Nobel Peace Prize. She is honored for defending human rights and international law. Three. A magnitude seven point seven earthquake hit Panama. Buildings collapsed, and tsunami warnings went out. Four. In India, police locked down Delhi. They detained thousands of young protesters who want the election chief to resign. From fuel to justice to shaking ground... the world feels on edge."
+}

@@ -1,0 +1,519 @@
+{
+ "duration": 47.94,
+ "endHit": 45.74,
+ "drop": 17.43,
+ "events": [
+  {
+   "kind": "type",
+   "t": 1.67,
+   "dur": 1.6199999999999999,
+   "gain": -14
+  },
+  {
+   "kind": "stamp",
+   "t": 3.19,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.33,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 5.19,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 5.752,
+   "gain": -13
+  },
+  {
+   "kind": "pin",
+   "t": 6.75,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.53,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 8.89,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 9.95,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 11.01,
+   "gain": -12
+  },
+  {
+   "kind": "type",
+   "t": 12.43,
+   "dur": 0.8,
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 13.65,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 15.19,
+   "gain": -13
+  },
+  {
+   "kind": "riser",
+   "t": 15.95,
+   "dur": 1.4799999999999998,
+   "gain": -14
+  },
+  {
+   "kind": "boom",
+   "t": 17.43,
+   "gain": -8
+  },
+  {
+   "kind": "stamp",
+   "t": 17.58,
+   "gain": -10
+  },
+  {
+   "kind": "zip",
+   "t": 19.19,
+   "gain": -9
+  },
+  {
+   "kind": "zip",
+   "t": 21.39,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 22.49,
+   "gain": -12
+  },
+  {
+   "kind": "riser",
+   "t": 24.21,
+   "dur": 2.0800000000000005,
+   "gain": -13
+  },
+  {
+   "kind": "boom",
+   "t": 26.39,
+   "gain": -7
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.15,
+   "gain": -10
+  },
+  {
+   "kind": "pin",
+   "t": 28.75,
+   "gain": -10
+  },
+  {
+   "kind": "type",
+   "t": 29.81,
+   "dur": 1,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 31.13,
+   "gain": -11
+  },
+  {
+   "kind": "boom",
+   "t": 32.75,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.85,
+   "gain": -10
+  },
+  {
+   "kind": "stamp",
+   "t": 35.19,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 36.47,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 38.09,
+   "gain": -12
+  },
+  {
+   "kind": "pin",
+   "t": 39.99,
+   "gain": -10
+  },
+  {
+   "kind": "type",
+   "t": 40.63,
+   "dur": 2.6800000000000024,
+   "gain": -15
+  },
+  {
+   "kind": "pin",
+   "t": 43.21,
+   "gain": -10
+  },
+  {
+   "kind": "whooshDown",
+   "t": 44.09,
+   "gain": -11
+  },
+  {
+   "kind": "stamp",
+   "t": 45.05,
+   "gain": -9
+  },
+  {
+   "kind": "endhit",
+   "t": 45.74
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 5.752000000000001,
+  "finaleAt": 45.74
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.91,
+   "text": "Your car's"
+  },
+  {
+   "s": 0.91,
+   "e": 1.77,
+   "text": "airbag has about"
+  },
+  {
+   "s": 1.77,
+   "e": 2.17,
+   "text": "thirty"
+  },
+  {
+   "s": 2.17,
+   "e": 3.19,
+   "text": "milliseconds to"
+  },
+  {
+   "s": 3.19,
+   "e": 4.25,
+   "text": "save your life."
+  },
+  {
+   "s": 4.25,
+   "e": 4.63,
+   "text": "That's faster"
+  },
+  {
+   "s": 4.63,
+   "e": 5.852,
+   "text": "than a blink."
+  },
+  {
+   "s": 5.852,
+   "e": 6.23,
+   "text": "So how does"
+  },
+  {
+   "s": 6.23,
+   "e": 6.75,
+   "text": "it know you've"
+  },
+  {
+   "s": 6.75,
+   "e": 7.55,
+   "text": "crashed?"
+  },
+  {
+   "s": 7.63,
+   "e": 8.01,
+   "text": "Hidden in your"
+  },
+  {
+   "s": 8.01,
+   "e": 8.69,
+   "text": "car is a"
+  },
+  {
+   "s": 8.69,
+   "e": 9.95,
+   "text": "tiny chip."
+  },
+  {
+   "s": 9.95,
+   "e": 10.57,
+   "text": "Inside it,"
+  },
+  {
+   "s": 10.57,
+   "e": 11.19,
+   "text": "a microscopic"
+  },
+  {
+   "s": 11.19,
+   "e": 12.43,
+   "text": "weight hangs on"
+  },
+  {
+   "s": 12.43,
+   "e": 13.65,
+   "text": "springs."
+  },
+  {
+   "s": 13.65,
+   "e": 14.59,
+   "text": "Brake hard..."
+  },
+  {
+   "s": 14.59,
+   "e": 15.09,
+   "text": "and it barely"
+  },
+  {
+   "s": 15.09,
+   "e": 15.889999999999999,
+   "text": "moves."
+  },
+  {
+   "s": 16.15,
+   "e": 16.43,
+   "text": "But in a"
+  },
+  {
+   "s": 16.43,
+   "e": 17.53,
+   "text": "crash, it slams"
+  },
+  {
+   "s": 17.53,
+   "e": 18.23,
+   "text": "forward..."
+  },
+  {
+   "s": 18.31,
+   "e": 19.19,
+   "text": "and the car"
+  },
+  {
+   "s": 19.19,
+   "e": 20.05,
+   "text": "fires the"
+  },
+  {
+   "s": 20.05,
+   "e": 21.05,
+   "text": "airbag."
+  },
+  {
+   "s": 21.05,
+   "e": 21.93,
+   "text": "A spark lights"
+  },
+  {
+   "s": 21.93,
+   "e": 22.99,
+   "text": "a small chemical"
+  },
+  {
+   "s": 22.99,
+   "e": 24.14,
+   "text": "charge."
+  },
+  {
+   "s": 24.21,
+   "e": 24.91,
+   "text": "It burns in"
+  },
+  {
+   "s": 24.91,
+   "e": 25.833,
+   "text": "an instant,"
+  },
+  {
+   "s": 25.833,
+   "e": 26.29,
+   "text": "and makes a"
+  },
+  {
+   "s": 26.29,
+   "e": 27.47,
+   "text": "huge burst of"
+  },
+  {
+   "s": 27.47,
+   "e": 28.379,
+   "text": "gas."
+  },
+  {
+   "s": 28.379,
+   "e": 28.75,
+   "text": "Mostly"
+  },
+  {
+   "s": 28.75,
+   "e": 29.81,
+   "text": "nitrogen..."
+  },
+  {
+   "s": 29.81,
+   "e": 30.55,
+   "text": "the same stuff"
+  },
+  {
+   "s": 30.55,
+   "e": 31.19,
+   "text": "you're breathing"
+  },
+  {
+   "s": 31.19,
+   "e": 32.33,
+   "text": "right now."
+  },
+  {
+   "s": 32.33,
+   "e": 33.31,
+   "text": "The bag bursts"
+  },
+  {
+   "s": 33.31,
+   "e": 33.95,
+   "text": "out of the"
+  },
+  {
+   "s": 33.95,
+   "e": 34.73,
+   "text": "wheel..."
+  },
+  {
+   "s": 34.73,
+   "e": 35.09,
+   "text": "and when your"
+  },
+  {
+   "s": 35.09,
+   "e": 36.03,
+   "text": "head hits it,"
+  },
+  {
+   "s": 36.03,
+   "e": 36.47,
+   "text": "it's already"
+  },
+  {
+   "s": 36.47,
+   "e": 37.63,
+   "text": "letting gas out"
+  },
+  {
+   "s": 37.63,
+   "e": 38.23,
+   "text": "through tiny"
+  },
+  {
+   "s": 38.23,
+   "e": 39.47,
+   "text": "holes, so you"
+  },
+  {
+   "s": 39.47,
+   "e": 39.91,
+   "text": "don't bounce"
+  },
+  {
+   "s": 39.91,
+   "e": 40.73,
+   "text": "back."
+  },
+  {
+   "s": 40.73,
+   "e": 41.37,
+   "text": "The whole thing"
+  },
+  {
+   "s": 41.37,
+   "e": 42.07,
+   "text": "is over in"
+  },
+  {
+   "s": 42.07,
+   "e": 42.69,
+   "text": "about a tenth"
+  },
+  {
+   "s": 42.69,
+   "e": 44.06,
+   "text": "of a second."
+  },
+  {
+   "s": 44.09,
+   "e": 44.65,
+   "text": "Blink..."
+  },
+  {
+   "s": 44.65,
+   "e": 45.21,
+   "text": "and you'd miss"
+  },
+  {
+   "s": 45.21,
+   "e": 46.190000000000005,
+   "text": "it."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.3
+  ],
+  [
+   5.752000000000001,
+   6.0520000000000005
+  ],
+  [
+   7.53,
+   7.83
+  ],
+  [
+   13.450000000000001,
+   13.750000000000002
+  ],
+  [
+   20.95,
+   21.25
+  ],
+  [
+   28.279,
+   28.579
+  ],
+  [
+   32.23,
+   32.529999999999994
+  ],
+  [
+   40.629999999999995,
+   40.92999999999999
+  ]
+ ]
+}

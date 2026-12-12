@@ -1,0 +1,611 @@
+{
+ "text": " What if the Moon disappeared tonight? First, the nights get darker. Every night is a moonless night. Just starlight. Then the tides. The Moon does most of the pulling on our oceans. Without it, tides shrink to about a third of their size, pulled only by the Sun. On coral reefs, mass spawning is timed by moonlight. On Christmas Island, millions of red crabs time their journey to the sea by the Moon. Those signals... gone. But the scariest part is slow. The Moon steadies Earth's tilt, like a hand on a spinning top. Without it, over millions of years, our tilt could swing much more wildly... and the seasons could turn brutal. One grey rock... quietly holding our world steady.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.08,
+   "end": 0.12
+  },
+  {
+   "word": "if",
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "word": "the",
+   "start": 0.26,
+   "end": 0.38
+  },
+  {
+   "word": "Moon",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "word": "disappeared",
+   "start": 0.6,
+   "end": 1.06
+  },
+  {
+   "word": "tonight?",
+   "start": 1.06,
+   "end": 1.61
+  },
+  {
+   "word": "First,",
+   "start": 2.46,
+   "end": 2.54
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 2.8
+  },
+  {
+   "word": "nights",
+   "start": 2.8,
+   "end": 3.0
+  },
+  {
+   "word": "get",
+   "start": 3.0,
+   "end": 3.18
+  },
+  {
+   "word": "darker.",
+   "start": 3.18,
+   "end": 3.63
+  },
+  {
+   "word": "Every",
+   "start": 4.32,
+   "end": 4.32
+  },
+  {
+   "word": "night",
+   "start": 4.32,
+   "end": 4.6
+  },
+  {
+   "word": "is",
+   "start": 4.6,
+   "end": 4.84
+  },
+  {
+   "word": "a",
+   "start": 4.84,
+   "end": 4.94
+  },
+  {
+   "word": "moonless",
+   "start": 4.94,
+   "end": 5.36
+  },
+  {
+   "word": "night.",
+   "start": 5.36,
+   "end": 6.06
+  },
+  {
+   "word": "Just",
+   "start": 6.12,
+   "end": 6.24
+  },
+  {
+   "word": "starlight.",
+   "start": 6.24,
+   "end": 7.3
+  },
+  {
+   "word": "Then",
+   "start": 7.3,
+   "end": 7.44
+  },
+  {
+   "word": "the",
+   "start": 7.44,
+   "end": 7.84
+  },
+  {
+   "word": "tides.",
+   "start": 7.84,
+   "end": 8.18
+  },
+  {
+   "word": "The",
+   "start": 8.88,
+   "end": 8.92
+  },
+  {
+   "word": "Moon",
+   "start": 8.92,
+   "end": 9.16
+  },
+  {
+   "word": "does",
+   "start": 9.16,
+   "end": 9.44
+  },
+  {
+   "word": "most",
+   "start": 9.44,
+   "end": 9.72
+  },
+  {
+   "word": "of",
+   "start": 9.72,
+   "end": 9.96
+  },
+  {
+   "word": "the",
+   "start": 9.96,
+   "end": 10.06
+  },
+  {
+   "word": "pulling",
+   "start": 10.06,
+   "end": 10.32
+  },
+  {
+   "word": "on",
+   "start": 10.32,
+   "end": 10.56
+  },
+  {
+   "word": "our",
+   "start": 10.56,
+   "end": 10.68
+  },
+  {
+   "word": "oceans.",
+   "start": 10.68,
+   "end": 11.28
+  },
+  {
+   "word": "Without",
+   "start": 11.62,
+   "end": 11.66
+  },
+  {
+   "word": "it,",
+   "start": 11.66,
+   "end": 11.92
+  },
+  {
+   "word": "tides",
+   "start": 12.6,
+   "end": 12.78
+  },
+  {
+   "word": "shrink",
+   "start": 12.78,
+   "end": 13.1
+  },
+  {
+   "word": "to",
+   "start": 13.1,
+   "end": 13.38
+  },
+  {
+   "word": "about",
+   "start": 13.38,
+   "end": 13.58
+  },
+  {
+   "word": "a",
+   "start": 13.58,
+   "end": 13.76
+  },
+  {
+   "word": "third",
+   "start": 13.76,
+   "end": 14.06
+  },
+  {
+   "word": "of",
+   "start": 14.06,
+   "end": 14.28
+  },
+  {
+   "word": "their",
+   "start": 14.28,
+   "end": 14.4
+  },
+  {
+   "word": "size,",
+   "start": 14.4,
+   "end": 14.9
+  },
+  {
+   "word": "pulled",
+   "start": 15.54,
+   "end": 15.64
+  },
+  {
+   "word": "only",
+   "start": 15.64,
+   "end": 15.92
+  },
+  {
+   "word": "by",
+   "start": 15.92,
+   "end": 16.3
+  },
+  {
+   "word": "the",
+   "start": 16.3,
+   "end": 16.44
+  },
+  {
+   "word": "Sun.",
+   "start": 16.44,
+   "end": 17.46
+  },
+  {
+   "word": "On",
+   "start": 17.46,
+   "end": 17.46
+  },
+  {
+   "word": "coral",
+   "start": 17.46,
+   "end": 17.64
+  },
+  {
+   "word": "reefs,",
+   "start": 17.64,
+   "end": 18.34
+  },
+  {
+   "word": "mass",
+   "start": 18.7,
+   "end": 18.78
+  },
+  {
+   "word": "spawning",
+   "start": 18.78,
+   "end": 19.1
+  },
+  {
+   "word": "is",
+   "start": 19.1,
+   "end": 19.4
+  },
+  {
+   "word": "timed",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "word": "by",
+   "start": 19.6,
+   "end": 20.0
+  },
+  {
+   "word": "moonlight.",
+   "start": 20.0,
+   "end": 20.46
+  },
+  {
+   "word": "On",
+   "start": 21.06,
+   "end": 21.16
+  },
+  {
+   "word": "Christmas",
+   "start": 21.16,
+   "end": 21.4
+  },
+  {
+   "word": "Island,",
+   "start": 21.4,
+   "end": 22.0
+  },
+  {
+   "word": "millions",
+   "start": 22.64,
+   "end": 22.92
+  },
+  {
+   "word": "of",
+   "start": 22.92,
+   "end": 23.14
+  },
+  {
+   "word": "red",
+   "start": 23.14,
+   "end": 23.34
+  },
+  {
+   "word": "crabs",
+   "start": 23.34,
+   "end": 23.64
+  },
+  {
+   "word": "time",
+   "start": 23.64,
+   "end": 24.22
+  },
+  {
+   "word": "their",
+   "start": 24.22,
+   "end": 24.52
+  },
+  {
+   "word": "journey",
+   "start": 24.52,
+   "end": 24.76
+  },
+  {
+   "word": "to",
+   "start": 24.76,
+   "end": 25.12
+  },
+  {
+   "word": "the",
+   "start": 25.12,
+   "end": 25.22
+  },
+  {
+   "word": "sea",
+   "start": 25.22,
+   "end": 25.44
+  },
+  {
+   "word": "by",
+   "start": 25.44,
+   "end": 25.68
+  },
+  {
+   "word": "the",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "word": "Moon.",
+   "start": 25.8,
+   "end": 26.2
+  },
+  {
+   "word": "Those",
+   "start": 26.8,
+   "end": 26.98
+  },
+  {
+   "word": "signals...",
+   "start": 26.98,
+   "end": 27.54
+  },
+  {
+   "word": "gone.",
+   "start": 27.94,
+   "end": 28.2
+  },
+  {
+   "word": "But",
+   "start": 28.54,
+   "end": 28.6
+  },
+  {
+   "word": "the",
+   "start": 28.62,
+   "end": 28.72
+  },
+  {
+   "word": "scariest",
+   "start": 28.72,
+   "end": 29.24
+  },
+  {
+   "word": "part",
+   "start": 29.24,
+   "end": 29.46
+  },
+  {
+   "word": "is",
+   "start": 29.62,
+   "end": 29.72
+  },
+  {
+   "word": "slow.",
+   "start": 29.72,
+   "end": 30.2
+  },
+  {
+   "word": "The",
+   "start": 30.74,
+   "end": 30.76
+  },
+  {
+   "word": "Moon",
+   "start": 30.76,
+   "end": 30.98
+  },
+  {
+   "word": "steadies",
+   "start": 30.98,
+   "end": 31.5
+  },
+  {
+   "word": "Earth's",
+   "start": 31.5,
+   "end": 31.94
+  },
+  {
+   "word": "tilt,",
+   "start": 31.94,
+   "end": 32.36
+  },
+  {
+   "word": "like",
+   "start": 32.82,
+   "end": 32.92
+  },
+  {
+   "word": "a",
+   "start": 32.92,
+   "end": 33.04
+  },
+  {
+   "word": "hand",
+   "start": 33.04,
+   "end": 33.28
+  },
+  {
+   "word": "on",
+   "start": 33.28,
+   "end": 33.52
+  },
+  {
+   "word": "a",
+   "start": 33.52,
+   "end": 33.62
+  },
+  {
+   "word": "spinning",
+   "start": 33.62,
+   "end": 33.82
+  },
+  {
+   "word": "top.",
+   "start": 33.82,
+   "end": 34.3
+  },
+  {
+   "word": "Without",
+   "start": 34.78,
+   "end": 34.96
+  },
+  {
+   "word": "it,",
+   "start": 34.96,
+   "end": 35.2
+  },
+  {
+   "word": "over",
+   "start": 35.52,
+   "end": 35.68
+  },
+  {
+   "word": "millions",
+   "start": 35.68,
+   "end": 35.88
+  },
+  {
+   "word": "of",
+   "start": 35.88,
+   "end": 36.22
+  },
+  {
+   "word": "years,",
+   "start": 36.22,
+   "end": 36.74
+  },
+  {
+   "word": "our",
+   "start": 36.98,
+   "end": 37.08
+  },
+  {
+   "word": "tilt",
+   "start": 37.08,
+   "end": 37.28
+  },
+  {
+   "word": "could",
+   "start": 37.28,
+   "end": 37.54
+  },
+  {
+   "word": "swing",
+   "start": 37.54,
+   "end": 37.78
+  },
+  {
+   "word": "much",
+   "start": 37.78,
+   "end": 38.06
+  },
+  {
+   "word": "more",
+   "start": 38.06,
+   "end": 38.34
+  },
+  {
+   "word": "wildly...",
+   "start": 38.34,
+   "end": 38.9
+  },
+  {
+   "word": "and",
+   "start": 39.4,
+   "end": 39.5
+  },
+  {
+   "word": "the",
+   "start": 39.5,
+   "end": 39.6
+  },
+  {
+   "word": "seasons",
+   "start": 39.6,
+   "end": 39.92
+  },
+  {
+   "word": "could",
+   "start": 39.92,
+   "end": 40.2
+  },
+  {
+   "word": "turn",
+   "start": 40.28,
+   "end": 40.44
+  },
+  {
+   "word": "brutal.",
+   "start": 40.44,
+   "end": 40.96
+  },
+  {
+   "word": "One",
+   "start": 41.24,
+   "end": 41.4
+  },
+  {
+   "word": "grey",
+   "start": 41.4,
+   "end": 41.6
+  },
+  {
+   "word": "rock...",
+   "start": 41.6,
+   "end": 41.98
+  },
+  {
+   "word": "quietly",
+   "start": 42.4,
+   "end": 42.5
+  },
+  {
+   "word": "holding",
+   "start": 42.5,
+   "end": 43.0
+  },
+  {
+   "word": "our",
+   "start": 43.0,
+   "end": 43.26
+  },
+  {
+   "word": "world",
+   "start": 43.26,
+   "end": 43.5
+  },
+  {
+   "word": "steady.",
+   "start": 43.5,
+   "end": 44.06
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

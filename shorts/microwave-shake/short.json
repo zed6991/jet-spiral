@@ -1,0 +1,92 @@
+{
+ "title": "Your Microwave Doesn't Cook Food",
+ "style": "pixel",
+ "kit": "microwave",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling with game-show energy, fast and snappy for a scrolling audience. Sly and surprising on 'Your microwave doesn't cook food. It shakes it.', curious on 'magnetron', playful on 'tiny magnet', fast and hyped on 'billions of times a second', building excitement on 'spins... and spins... and spins', satisfied on 'rubbing makes heat', teasing on 'The holes in the door?', then a sly finish on the last line.",
+ "tts_seed": 21,
+ "tempo": 1.08,
+ "music": {
+  "engine": "ace",
+  "seed": 2450,
+  "file": "audio/music/score.mp3",
+  "drop": "The waves flip",
+  "drop_fill": true,
+  "seconds": 60,
+  "bpm": 150,
+  "key": "E minor",
+  "prompt": "instrumental, fast 8-bit chiptune, retro arcade puzzle game soundtrack, bouncy square wave lead, rapid arpeggios, pulsing triangle bass, punchy noise drums, playful and curious then hyped, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "magnetron",
+   "at": "Inside-0.1"
+  },
+  {
+   "type": "water",
+   "at": "Almost all-0.1"
+  },
+  {
+   "type": "magnet",
+   "at": "And every-0.1"
+  },
+  {
+   "type": "flip",
+   "at": "The waves flip-0.1"
+  },
+  {
+   "type": "spin",
+   "at": "So the water-0.1"
+  },
+  {
+   "type": "heat",
+   "at": "All that-0.1"
+  },
+  {
+   "type": "door",
+   "at": "The holes-0.1"
+  },
+  {
+   "type": "end",
+   "at": "That's why-0.1"
+  }
+ ],
+ "keywords": [
+  "cook",
+  "shakes",
+  "magnetron",
+  "invisible",
+  "waves",
+  "water",
+  "magnet",
+  "flip",
+  "billions",
+  "spins",
+  "rubs",
+  "heat",
+  "holes",
+  "small"
+ ],
+ "sfx": {
+  "pin": "Retro 8-bit coin pickup sound, bright two-note blip, one-shot",
+  "buzz": "Retro 8-bit error buzzer, harsh low square wave wrong answer, one-shot",
+  "boom": "Retro 8-bit explosion, crunchy white noise burst, one-shot",
+  "stamp": "Retro 8-bit error buzz, harsh low square wave, one-shot",
+  "riser": "Retro 8-bit power-up, fast rising square wave arpeggio, ends abruptly",
+  "type": "Retro 8-bit electric hum and buzz, fast pulsing square wave, continuous",
+  "whoosh": "Retro 8-bit swoosh, quick noise sweep, one-shot",
+  "whooshDown": "Retro 8-bit falling pitch slide, descending square wave, one-shot",
+  "zip": "Retro 8-bit gulp, quick descending blip swallow sound, one-shot",
+  "endhit": "Retro 8-bit microwave ding, bright bell chime, one-shot",
+  "marker": "Microwave oven running, low electric hum with retro 8-bit buzz, steady"
+ }
+}

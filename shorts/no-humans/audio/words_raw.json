@@ -1,0 +1,606 @@
+{
+ "text": " What if every human vanished tomorrow? Within hours, with no one running the power stations, the lights start going out. Within two days, New York's subway tunnels flood, because no one is running the pumps. Within a few years, nature moves in. We've already seen it happen. Around Chernobyl, wolves, boar and wild horses now roam the empty towns. After a century or two, many steel bridges rust and fall. Cities become forests. In a few thousand years, most buildings are mounds of rubble. So what lasts the longest? Our plastic. Bronze statues. Mount Rushmore could stand for hundreds of thousands of years. And on the Moon, with no wind to wipe them away... our footprints could last for millions.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "word": "if",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": "every",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "word": "human",
+   "start": 0.56,
+   "end": 0.98
+  },
+  {
+   "word": "vanished",
+   "start": 0.98,
+   "end": 1.28
+  },
+  {
+   "word": "tomorrow?",
+   "start": 1.28,
+   "end": 2.08
+  },
+  {
+   "word": "Within",
+   "start": 2.3,
+   "end": 2.4
+  },
+  {
+   "word": "hours,",
+   "start": 2.4,
+   "end": 2.84
+  },
+  {
+   "word": "with",
+   "start": 3.3,
+   "end": 3.3
+  },
+  {
+   "word": "no",
+   "start": 3.36,
+   "end": 3.5
+  },
+  {
+   "word": "one",
+   "start": 3.5,
+   "end": 3.68
+  },
+  {
+   "word": "running",
+   "start": 3.68,
+   "end": 3.9
+  },
+  {
+   "word": "the",
+   "start": 3.9,
+   "end": 4.02
+  },
+  {
+   "word": "power",
+   "start": 4.02,
+   "end": 4.18
+  },
+  {
+   "word": "stations,",
+   "start": 4.18,
+   "end": 4.5
+  },
+  {
+   "word": "the",
+   "start": 4.5,
+   "end": 4.86
+  },
+  {
+   "word": "lights",
+   "start": 4.86,
+   "end": 5.02
+  },
+  {
+   "word": "start",
+   "start": 5.02,
+   "end": 5.28
+  },
+  {
+   "word": "going",
+   "start": 5.28,
+   "end": 5.54
+  },
+  {
+   "word": "out.",
+   "start": 5.54,
+   "end": 6.18
+  },
+  {
+   "word": "Within",
+   "start": 6.18,
+   "end": 6.3
+  },
+  {
+   "word": "two",
+   "start": 6.3,
+   "end": 6.5
+  },
+  {
+   "word": "days,",
+   "start": 6.5,
+   "end": 6.8
+  },
+  {
+   "word": "New",
+   "start": 6.8,
+   "end": 7.1
+  },
+  {
+   "word": "York's",
+   "start": 7.1,
+   "end": 7.48
+  },
+  {
+   "word": "subway",
+   "start": 7.48,
+   "end": 7.76
+  },
+  {
+   "word": "tunnels",
+   "start": 7.76,
+   "end": 8.06
+  },
+  {
+   "word": "flood,",
+   "start": 8.06,
+   "end": 8.8
+  },
+  {
+   "word": "because",
+   "start": 8.96,
+   "end": 9.14
+  },
+  {
+   "word": "no",
+   "start": 9.14,
+   "end": 9.34
+  },
+  {
+   "word": "one",
+   "start": 9.34,
+   "end": 9.58
+  },
+  {
+   "word": "is",
+   "start": 9.58,
+   "end": 9.68
+  },
+  {
+   "word": "running",
+   "start": 9.68,
+   "end": 9.88
+  },
+  {
+   "word": "the",
+   "start": 9.88,
+   "end": 10.06
+  },
+  {
+   "word": "pumps.",
+   "start": 10.06,
+   "end": 10.56
+  },
+  {
+   "word": "Within",
+   "start": 10.96,
+   "end": 11.1
+  },
+  {
+   "word": "a",
+   "start": 11.1,
+   "end": 11.2
+  },
+  {
+   "word": "few",
+   "start": 11.2,
+   "end": 11.42
+  },
+  {
+   "word": "years,",
+   "start": 11.42,
+   "end": 11.68
+  },
+  {
+   "word": "nature",
+   "start": 11.68,
+   "end": 12.2
+  },
+  {
+   "word": "moves",
+   "start": 12.2,
+   "end": 12.38
+  },
+  {
+   "word": "in.",
+   "start": 12.38,
+   "end": 12.66
+  },
+  {
+   "word": "We've",
+   "start": 12.96,
+   "end": 13.12
+  },
+  {
+   "word": "already",
+   "start": 13.16,
+   "end": 13.26
+  },
+  {
+   "word": "seen",
+   "start": 13.26,
+   "end": 13.58
+  },
+  {
+   "word": "it",
+   "start": 13.58,
+   "end": 13.7
+  },
+  {
+   "word": "happen.",
+   "start": 13.7,
+   "end": 13.8
+  },
+  {
+   "word": "Around",
+   "start": 14.58,
+   "end": 14.76
+  },
+  {
+   "word": "Chernobyl,",
+   "start": 14.76,
+   "end": 15.66
+  },
+  {
+   "word": "wolves,",
+   "start": 15.66,
+   "end": 15.86
+  },
+  {
+   "word": "boar",
+   "start": 16.26,
+   "end": 16.5
+  },
+  {
+   "word": "and",
+   "start": 16.72,
+   "end": 16.82
+  },
+  {
+   "word": "wild",
+   "start": 16.82,
+   "end": 16.98
+  },
+  {
+   "word": "horses",
+   "start": 16.98,
+   "end": 17.46
+  },
+  {
+   "word": "now",
+   "start": 17.46,
+   "end": 17.74
+  },
+  {
+   "word": "roam",
+   "start": 17.74,
+   "end": 18.0
+  },
+  {
+   "word": "the",
+   "start": 18.0,
+   "end": 18.26
+  },
+  {
+   "word": "empty",
+   "start": 18.26,
+   "end": 18.4
+  },
+  {
+   "word": "towns.",
+   "start": 18.4,
+   "end": 18.86
+  },
+  {
+   "word": "After",
+   "start": 19.54,
+   "end": 19.64
+  },
+  {
+   "word": "a",
+   "start": 19.64,
+   "end": 19.74
+  },
+  {
+   "word": "century",
+   "start": 19.74,
+   "end": 20.0
+  },
+  {
+   "word": "or",
+   "start": 20.0,
+   "end": 20.28
+  },
+  {
+   "word": "two,",
+   "start": 20.28,
+   "end": 20.38
+  },
+  {
+   "word": "many",
+   "start": 20.86,
+   "end": 21.04
+  },
+  {
+   "word": "steel",
+   "start": 21.04,
+   "end": 21.3
+  },
+  {
+   "word": "bridges",
+   "start": 21.3,
+   "end": 21.6
+  },
+  {
+   "word": "rust",
+   "start": 21.6,
+   "end": 21.96
+  },
+  {
+   "word": "and",
+   "start": 21.96,
+   "end": 22.28
+  },
+  {
+   "word": "fall.",
+   "start": 22.28,
+   "end": 23.08
+  },
+  {
+   "word": "Cities",
+   "start": 23.4,
+   "end": 23.4
+  },
+  {
+   "word": "become",
+   "start": 23.4,
+   "end": 23.72
+  },
+  {
+   "word": "forests.",
+   "start": 23.72,
+   "end": 24.08
+  },
+  {
+   "word": "In",
+   "start": 24.92,
+   "end": 24.92
+  },
+  {
+   "word": "a",
+   "start": 24.92,
+   "end": 24.98
+  },
+  {
+   "word": "few",
+   "start": 25.04,
+   "end": 25.14
+  },
+  {
+   "word": "thousand",
+   "start": 25.14,
+   "end": 25.44
+  },
+  {
+   "word": "years,",
+   "start": 25.44,
+   "end": 25.69
+  },
+  {
+   "word": "most",
+   "start": 26.38,
+   "end": 26.5
+  },
+  {
+   "word": "buildings",
+   "start": 26.5,
+   "end": 26.88
+  },
+  {
+   "word": "are",
+   "start": 26.88,
+   "end": 27.2
+  },
+  {
+   "word": "mounds",
+   "start": 27.24,
+   "end": 27.56
+  },
+  {
+   "word": "of",
+   "start": 27.56,
+   "end": 27.78
+  },
+  {
+   "word": "rubble.",
+   "start": 27.78,
+   "end": 27.96
+  },
+  {
+   "word": "So",
+   "start": 28.5,
+   "end": 28.6
+  },
+  {
+   "word": "what",
+   "start": 28.6,
+   "end": 28.74
+  },
+  {
+   "word": "lasts",
+   "start": 28.74,
+   "end": 28.96
+  },
+  {
+   "word": "the",
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "word": "longest?",
+   "start": 29.26,
+   "end": 29.52
+  },
+  {
+   "word": "Our",
+   "start": 30.0,
+   "end": 30.12
+  },
+  {
+   "word": "plastic.",
+   "start": 30.12,
+   "end": 30.52
+  },
+  {
+   "word": "Bronze",
+   "start": 31.2,
+   "end": 31.44
+  },
+  {
+   "word": "statues.",
+   "start": 31.44,
+   "end": 32.6
+  },
+  {
+   "word": "Mount",
+   "start": 32.6,
+   "end": 32.68
+  },
+  {
+   "word": "Rushmore",
+   "start": 32.68,
+   "end": 33.1
+  },
+  {
+   "word": "could",
+   "start": 33.1,
+   "end": 33.32
+  },
+  {
+   "word": "stand",
+   "start": 33.46,
+   "end": 33.56
+  },
+  {
+   "word": "for",
+   "start": 33.56,
+   "end": 33.78
+  },
+  {
+   "word": "hundreds",
+   "start": 33.96,
+   "end": 34.08
+  },
+  {
+   "word": "of",
+   "start": 34.08,
+   "end": 34.32
+  },
+  {
+   "word": "thousands",
+   "start": 34.44,
+   "end": 34.58
+  },
+  {
+   "word": "of",
+   "start": 34.58,
+   "end": 34.86
+  },
+  {
+   "word": "years.",
+   "start": 34.86,
+   "end": 35.14
+  },
+  {
+   "word": "And",
+   "start": 35.66,
+   "end": 35.76
+  },
+  {
+   "word": "on",
+   "start": 35.76,
+   "end": 35.84
+  },
+  {
+   "word": "the",
+   "start": 35.84,
+   "end": 35.94
+  },
+  {
+   "word": "Moon,",
+   "start": 35.94,
+   "end": 36.19
+  },
+  {
+   "word": "with",
+   "start": 36.74,
+   "end": 36.84
+  },
+  {
+   "word": "no",
+   "start": 36.84,
+   "end": 37.02
+  },
+  {
+   "word": "wind",
+   "start": 37.02,
+   "end": 37.28
+  },
+  {
+   "word": "to",
+   "start": 37.28,
+   "end": 37.54
+  },
+  {
+   "word": "wipe",
+   "start": 37.54,
+   "end": 37.72
+  },
+  {
+   "word": "them",
+   "start": 37.72,
+   "end": 37.88
+  },
+  {
+   "word": "away...",
+   "start": 37.88,
+   "end": 38.2
+  },
+  {
+   "word": "our",
+   "start": 38.68,
+   "end": 38.78
+  },
+  {
+   "word": "footprints",
+   "start": 38.78,
+   "end": 39.0
+  },
+  {
+   "word": "could",
+   "start": 39.0,
+   "end": 39.74
+  },
+  {
+   "word": "last",
+   "start": 39.74,
+   "end": 39.92
+  },
+  {
+   "word": "for",
+   "start": 39.92,
+   "end": 40.24
+  },
+  {
+   "word": "millions.",
+   "start": 40.24,
+   "end": 40.64
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

@@ -1,0 +1,39 @@
+TITLE
+The Narrow Gaps That Run the World (And Why 2026 Broke Them)
+
+ALTERNATIVES
+- Why Every Ship Avoids These 4 Stretches of Ocean
+- The World Economy Runs Through 4 Tiny Gaps. One Just Closed.
+
+DESCRIPTION
+In 2021, one ship stuck in the Suez Canal froze $400 million of trade every hour. In 2026, the world found out what happens when the gaps are closed on purpose.
+
+This is the story of the world's shipping chokepoints: the Strait of Hormuz, Bab el-Mandeb and the Suez Canal, the Strait of Malacca, and the Panama Canal. Where they are, how much of the world's oil and trade squeezes through them, and what happens to your shopping basket when one of them shuts.
+
+Current events are as of late September 2026.
+
+CHAPTERS
+0:00 The Ever Given
+0:49 What is a chokepoint?
+1:30 Chokepoint 1: The Strait of Hormuz
+3:59 Chokepoint 2: The Red Sea (Bab el-Mandeb and Suez)
+6:00 Chokepoint 3: The Strait of Malacca
+7:00 Chokepoint 4: The Panama Canal
+8:37 The rest of the map, and why it hits your wallet
+9:26 What comes next
+
+SOURCES
+- US EIA: oil flows through Hormuz, H1 2025 (20.9M b/d, ~1/5 of consumption, ~1/4 of seaborne oil; 89% to Asia)  https://www.eia.gov/todayinenergy/detail.php?id=65504
+- IEA: Strait of Hormuz  https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz
+- Wikipedia: 2026 Strait of Hormuz campaign; 2026 Iran war fuel crisis (closure 28 Feb 2026, June reopening, July collapse, ~1,000 ships / 20,000 crew stranded, Brent ~$118 peak, national responses)
+- Saudi East-West pipeline at 7M b/d (Al Arabiya, Fortune, March 2026)
+- Wikipedia: 2021 Suez Canal obstruction (six days, 400+ ships, ~$400M/hour, dredgers and 14 tugs)
+- Xeneta / Air Cargo News / S&P Global: Suez container transits (583 in Oct 2023 vs 120 in Nov 2025), Cape diversions
+- Suez Canal revenue loss of ~$7bn in 2024; Cape detour ~3,600 nm and up to two weeks longer (Singapore-Rotterdam)
+- Al Jazeera, Aug 2026: at least six killed in a Houthi attack in Bab el-Mandeb; Houthi blockade announced July 2026
+- Malaysia Marine Department via Al-Monitor / Gulf Times (April 2026): 102,500+ ships through Malacca in 2025; 23.2M b/d (H1 2025)
+- Panama Canal Authority: ~200 million litres of fresh water per transit; 2023 drought restrictions; 2026 rainfall 34% below average; Rio Indio reservoir
+- Yellow Fleet (1967-1975), Tanker War (1980s) and French Panama Canal attempt (~20,000 deaths): standard historical accounts
+
+TAGS
+strait of hormuz, suez canal, chokepoints, panama canal, strait of malacca, bab el-mandeb, red sea crisis, shipping, geopolitics, global trade, oil, ever given, houthis, documentary, explained

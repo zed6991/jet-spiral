@@ -1,0 +1,15 @@
+Title: How Hackers Stole $6.3 BILLION With One Laptop 💻 #shorts
+Category: 27
+
+Description:
+On 29 Oct 2026, about $6.3 billion in crypto was moved out of Binance, the world's biggest crypto exchange, most of it in roughly 20 minutes (blockchain firm TRM). Binance says the attack involved a compromised laptop. On 31 Oct the FBI said North Korea's TraderTraitor hacking group was responsible. It is the largest crypto theft on record. Binance says it is covering users' losses.
+
+Crypto isn't kept in a vault: it is numbers on computers, controlled by digital keys and access. So the thieves didn't need a gun. They needed one way in.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration.
+#crypto #hack #binance #northkorea #news #shorts
+
+Sources (checked 1 Nov 2026):
+- NPR, 30 Oct 2026: https://www.npr.org/2026/10/30/g-s1-150902/blockchain-intelligence-firms-link-north-korea-to-6-3b-hack-on-binance
+- Al Jazeera, 1 Nov 2026 (FBI statement): https://www.aljazeera.com/news/2026/11/1/fbi-blames-north-korea-for-record-6-3bn-crypto-heist
+- BBC, 31 Oct 2026: https://www.bbc.co.uk/news/articles/ckpdg3ql4169o

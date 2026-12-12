@@ -1,0 +1,124 @@
+{
+ "stories": [
+  {
+   "headline": "Trump strikes deal to buy Russian diesel, and Zelensky calls it a gift to Putin",
+   "region": "US / Europe",
+   "item_ids": [
+    0,
+    1,
+    39,
+    91,
+    107,
+    130
+   ],
+   "why": "A major geopolitical reversal on Russia sanctions that affects global fuel prices and the Ukraine war, ahead of the US midterms.",
+   "ids": [
+    0,
+    1,
+    39,
+    91,
+    107,
+    130
+   ],
+   "outlets": [
+    "BBC World",
+    "France24",
+    "Guardian World",
+    "NPR World"
+   ]
+  },
+  {
+   "headline": "South African jurist Navi Pillay wins the 2026 Nobel Peace Prize as Trump slams Norway",
+   "region": "Global / Africa",
+   "item_ids": [
+    38,
+    42,
+    74,
+    128,
+    134,
+    139,
+    148,
+    35,
+    142,
+    7,
+    54,
+    90
+   ],
+   "why": "The Nobel Peace Prize is a top global story, and Trump's angry reaction plus Israel's dissent add debate.",
+   "ids": [
+    38,
+    42,
+    74,
+    128,
+    134,
+    139,
+    148,
+    35,
+    142,
+    7,
+    54,
+    90
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World",
+    "NPR World",
+    "Sky News World"
+   ]
+  },
+  {
+   "headline": "Powerful 7.7 earthquake hits Panama, triggering tsunami warnings and a disaster declaration",
+   "region": "Latin America",
+   "item_ids": [
+    6,
+    68,
+    80,
+    132
+   ],
+   "why": "A major natural disaster with regional tsunami alerts and dramatic footage.",
+   "ids": [
+    6,
+    68,
+    80,
+    132
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "BBC World",
+    "France24",
+    "Guardian World"
+   ]
+  },
+  {
+   "headline": "New Delhi locked down as 'Cockroach' party leaders are detained ahead of mass protest",
+   "region": "South Asia",
+   "item_ids": [
+    52,
+    53,
+    56,
+    63,
+    100,
+    118,
+    127
+   ],
+   "why": "A youth-led movement challenges India's election chief in the world's largest democracy, with mass detentions and a capital under lockdown.",
+   "ids": [
+    52,
+    53,
+    56,
+    63,
+    100,
+    118,
+    127
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "DW",
+    "France24",
+    "Guardian World"
+   ]
+  }
+ ]
+}

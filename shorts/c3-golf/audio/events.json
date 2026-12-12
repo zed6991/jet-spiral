@@ -1,0 +1,388 @@
+{
+ "duration": 28.5,
+ "endHit": 26.1,
+ "drop": 2.17,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 2.15,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.02,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 6.83,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.7,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 12.75,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.62,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 16.81,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 16.68,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 20.404,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.274,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 23.31,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.18,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 6.85,
+   "name": "forceField",
+   "gain": -20,
+   "rate": 0.6
+  },
+  {
+   "kind": "sample",
+   "t": 8.71,
+   "name": "lowFrequency_explosion",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 14.37,
+   "name": "computerNoise",
+   "gain": -26,
+   "rate": 1.4
+  },
+  {
+   "kind": "sample",
+   "t": 16.83,
+   "name": "forceField",
+   "gain": -22,
+   "rate": 0.9
+  },
+  {
+   "kind": "sample",
+   "t": 19.67,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.624,
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 21.85,
+   "name": "impactSoft_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 22.65,
+   "name": "impactPunch_heavy",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 5.11,
+   "name": "impactPlate_light",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 5.79,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 24.49,
+   "name": "impactPunch_medium",
+   "gain": -18
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   6.85
+  ],
+  [
+   6.85,
+   20.424
+  ],
+  [
+   20.424,
+   null
+  ]
+ ],
+ "board": {
+  "start": 0,
+  "finaleAt": 26.1
+ },
+ "captions": [
+  {
+   "s": 0.19,
+   "e": 0.67,
+   "text": "Why does a"
+  },
+  {
+   "s": 0.67,
+   "e": 1.33,
+   "text": "golf ball have"
+  },
+  {
+   "s": 1.33,
+   "e": 2.17,
+   "text": "dimples?"
+  },
+  {
+   "s": 2.17,
+   "e": 2.71,
+   "text": "Early golf balls"
+  },
+  {
+   "s": 2.71,
+   "e": 3.75,
+   "text": "were smooth..."
+  },
+  {
+   "s": 3.75,
+   "e": 4.35,
+   "text": "until players"
+  },
+  {
+   "s": 4.35,
+   "e": 4.89,
+   "text": "noticed that"
+  },
+  {
+   "s": 4.89,
+   "e": 5.53,
+   "text": "old, scuffed"
+  },
+  {
+   "s": 5.53,
+   "e": 6.09,
+   "text": "balls flew"
+  },
+  {
+   "s": 6.09,
+   "e": 6.85,
+   "text": "further."
+  },
+  {
+   "s": 6.85,
+   "e": 7.680000000000001,
+   "text": "Here's why."
+  },
+  {
+   "s": 7.71,
+   "e": 8.25,
+   "text": "A smooth ball"
+  },
+  {
+   "s": 8.25,
+   "e": 8.89,
+   "text": "drags a huge"
+  },
+  {
+   "s": 8.89,
+   "e": 9.49,
+   "text": "wake of"
+  },
+  {
+   "s": 9.49,
+   "e": 10.09,
+   "text": "low-pressure air"
+  },
+  {
+   "s": 10.09,
+   "e": 10.83,
+   "text": "behind it,"
+  },
+  {
+   "s": 10.83,
+   "e": 11.33,
+   "text": "and that wake"
+  },
+  {
+   "s": 11.33,
+   "e": 11.91,
+   "text": "pulls the ball"
+  },
+  {
+   "s": 11.91,
+   "e": 12.6,
+   "text": "back."
+  },
+  {
+   "s": 12.77,
+   "e": 13.51,
+   "text": "The dimples stir"
+  },
+  {
+   "s": 13.51,
+   "e": 13.93,
+   "text": "up a thin"
+  },
+  {
+   "s": 13.93,
+   "e": 14.37,
+   "text": "layer of"
+  },
+  {
+   "s": 14.37,
+   "e": 14.97,
+   "text": "turbulent air"
+  },
+  {
+   "s": 14.97,
+   "e": 15.63,
+   "text": "that clings to"
+  },
+  {
+   "s": 15.63,
+   "e": 16.01,
+   "text": "the ball for"
+  },
+  {
+   "s": 16.01,
+   "e": 16.779999999999998,
+   "text": "longer..."
+  },
+  {
+   "s": 16.83,
+   "e": 17.17,
+   "text": "so the air"
+  },
+  {
+   "s": 17.17,
+   "e": 18.31,
+   "text": "lets go later,"
+  },
+  {
+   "s": 18.31,
+   "e": 18.53,
+   "text": "the wake"
+  },
+  {
+   "s": 18.53,
+   "e": 19.55,
+   "text": "shrinks, and so"
+  },
+  {
+   "s": 19.55,
+   "e": 20.424,
+   "text": "does the drag."
+  },
+  {
+   "s": 20.424,
+   "e": 21.021,
+   "text": "The result?"
+  },
+  {
+   "s": 21.021,
+   "e": 21.53,
+   "text": "A dimpled ball"
+  },
+  {
+   "s": 21.53,
+   "e": 22.15,
+   "text": "flies about"
+  },
+  {
+   "s": 22.15,
+   "e": 23.33,
+   "text": "twice as far."
+  },
+  {
+   "s": 23.33,
+   "e": 23.83,
+   "text": "Most golf balls"
+  },
+  {
+   "s": 23.83,
+   "e": 24.49,
+   "text": "have between"
+  },
+  {
+   "s": 24.49,
+   "e": 24.83,
+   "text": "three hundred"
+  },
+  {
+   "s": 24.83,
+   "e": 25.75,
+   "text": "and five hundred"
+  },
+  {
+   "s": 25.75,
+   "e": 26.55,
+   "text": "dimples."
+  }
+ ],
+ "moves": [
+  [
+   2.17,
+   2.57
+  ],
+  [
+   6.85,
+   7.25
+  ],
+  [
+   12.77,
+   13.17
+  ],
+  [
+   16.83,
+   17.229999999999997
+  ],
+  [
+   20.424,
+   20.823999999999998
+  ],
+  [
+   23.33,
+   23.729999999999997
+  ]
+ ]
+}

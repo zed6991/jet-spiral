@@ -1,0 +1,11 @@
+Title: How Does an Airbag Know You Crashed? 🎮 #shorts
+
+Description:
+Your airbag has about 30 milliseconds to save your life, faster than a blink. A tiny crash-sensor chip holds a microscopic weight on springs: hard braking barely moves it, but a crash slams it forward and the car fires the airbag. A spark lights a small chemical charge that makes a huge burst of gas, mostly nitrogen. The bag lets gas out through vent holes as you hit it, so you don't bounce back. The whole thing is over in about a tenth of a second.
+
+Every frame is 8-bit pixel art drawn by code.
+#airbag #cars #howitworks #shorts
+
+Facts (checked 12 Oct 2026):
+- MEMS accelerometer crash sensor (tiny moving mass, threshold so normal braking doesn't trigger); igniter lights a propellant (sodium azide in older bags, guanidine nitrate-type in newer) producing mostly nitrogen gas; bag deflates through vents ([Science ABC](https://www.scienceabc.com/innovation/airbags-deploy-fast-car-accident-threshold-working-mechanism-accelerometer-acu-sensor), [NBC News](https://www.nbcnews.com/business/autos/how-do-air-bags-work-why-can-they-be-dangerous-n252711), [Kwik Fit](https://www.kwik-fit.com/blog/how-do-airbags-work))
+- Bag up in ~20-30 ms, event over by ~100 ms (ZF engineer quoted in [Gardner Web](https://gardnerweb.com/articles/airbags-on-the-outside)); a blink takes ~100 ms or more

@@ -1,0 +1,446 @@
+{
+ "duration": 37.41,
+ "endHit": 33.809999999999995,
+ "drop": 10.91,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.15,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 0.39,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 0.61,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 0.77,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 0.99,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.19,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.77,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 2.85
+  },
+  {
+   "kind": "slap",
+   "t": 2.95,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 2.97,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 3.21,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 3.39,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 3.61,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 3.75,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 4.01,
+   "gain": -16
+  },
+  {
+   "kind": "stamp",
+   "t": 4.05,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 4.05,
+   "gain": -13
+  },
+  {
+   "kind": "rip",
+   "t": 4.45
+  },
+  {
+   "kind": "stamp",
+   "t": 5.1
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.34,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 5.81,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 5.86
+  },
+  {
+   "kind": "type",
+   "t": 6.39,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 6.99,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 8.27,
+   "dur": 0.45
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.42,
+   "dur": 0.4
+  },
+  {
+   "kind": "type",
+   "t": 8.52,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 8.82,
+   "dur": 0.45
+  },
+  {
+   "kind": "zip",
+   "t": 8.89,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 8.94
+  },
+  {
+   "kind": "slap",
+   "t": 10.62,
+   "gain": -12
+  },
+  {
+   "kind": "buzz",
+   "t": 10.64
+  },
+  {
+   "kind": "thuds",
+   "t": 10.78
+  },
+  {
+   "kind": "marker",
+   "t": 11.21,
+   "dur": 1.1399999999999988,
+   "gain": -18
+  },
+  {
+   "kind": "riser",
+   "t": 11.45,
+   "dur": 0.9
+  },
+  {
+   "kind": "stamp",
+   "t": 12.35,
+   "gain": -9
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.42,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 12.89,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 12.94
+  },
+  {
+   "kind": "marker",
+   "t": 13.81,
+   "dur": 1.9399999999999995,
+   "gain": -23
+  },
+  {
+   "kind": "marker",
+   "t": 14.69,
+   "dur": 0.3,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 15.26,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 15.73,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 15.78
+  },
+  {
+   "kind": "slap",
+   "t": 15.83,
+   "gain": -17
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.36,
+   "dur": 0.4
+  },
+  {
+   "kind": "marker",
+   "t": 17.57,
+   "dur": 0.4,
+   "gain": -22
+  },
+  {
+   "kind": "pin",
+   "t": 17.78
+  },
+  {
+   "kind": "zip",
+   "t": 17.83,
+   "dur": 0.5
+  },
+  {
+   "kind": "marker",
+   "t": 18.03,
+   "dur": 0.35,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 18.84
+  },
+  {
+   "kind": "marker",
+   "t": 19.09,
+   "dur": 0.35,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 19.61,
+   "dur": 1
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.46,
+   "dur": 0.4
+  },
+  {
+   "kind": "pin",
+   "t": 20.88
+  },
+  {
+   "kind": "marker",
+   "t": 21.13,
+   "dur": 0.35,
+   "gain": -23
+  },
+  {
+   "kind": "marker",
+   "t": 21.99,
+   "dur": 0.9,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.36,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 23.83,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 23.88
+  },
+  {
+   "kind": "type",
+   "t": 24.13,
+   "dur": 1.02
+  },
+  {
+   "kind": "marker",
+   "t": 24.47,
+   "dur": 0.4,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.98,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 25.45,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 25.45,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 25.5
+  },
+  {
+   "kind": "type",
+   "t": 26.34,
+   "dur": 1.7200000000000017
+  },
+  {
+   "kind": "marker",
+   "t": 28.01,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "whooshDown",
+   "t": 28.08,
+   "dur": 1
+  },
+  {
+   "kind": "slap",
+   "t": 29.93,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 30.03,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 30.27,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 30.43,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 30.67,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 31.01,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 31.17,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 31.31,
+   "gain": -12
+  },
+  {
+   "kind": "whooshDown",
+   "t": 31.51
+  },
+  {
+   "kind": "slap",
+   "t": 31.61,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 32.03,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 32.33,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 32.57,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 32.87,
+   "gain": -16
+  },
+  {
+   "kind": "riser",
+   "t": 32.91,
+   "dur": 0.9
+  },
+  {
+   "kind": "slap",
+   "t": 33.01,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 33.23,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 33.43,
+   "gain": -16
+  },
+  {
+   "kind": "endhit",
+   "t": 33.81
+  },
+  {
+   "kind": "type",
+   "t": 34.21,
+   "dur": 0.9
+  }
+ ]
+}

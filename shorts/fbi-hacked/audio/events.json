@@ -1,0 +1,529 @@
+{
+ "duration": 40.83,
+ "endHit": 37.23,
+ "drop": 8.72,
+ "events": [
+  {
+   "kind": "slap",
+   "t": 0.15,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 0.39,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 0.93,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 1.05,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 1.37,
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 2.19
+  },
+  {
+   "kind": "slap",
+   "t": 2.29,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.29,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.59,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 2.91,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 3.71,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 3.91,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 4.41,
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 4.69
+  },
+  {
+   "kind": "slap",
+   "t": 4.79,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 5.49,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 5.55,
+   "gain": -16
+  },
+  {
+   "kind": "slap",
+   "t": 5.79,
+   "gain": -10
+  },
+  {
+   "kind": "slap",
+   "t": 6.17,
+   "gain": -12
+  },
+  {
+   "kind": "rip",
+   "t": 6.57
+  },
+  {
+   "kind": "slap",
+   "t": 6.75,
+   "gain": -12
+  },
+  {
+   "kind": "stamp",
+   "t": 6.85,
+   "gain": -9
+  },
+  {
+   "kind": "boom",
+   "t": 6.85,
+   "gain": -13
+  },
+  {
+   "kind": "stamp",
+   "t": 7.22
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.15,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 8.62,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 8.67
+  },
+  {
+   "kind": "type",
+   "t": 11.13,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 12.47,
+   "dur": 0.45
+  },
+  {
+   "kind": "stamp",
+   "t": 12.57,
+   "gain": -11
+  },
+  {
+   "kind": "type",
+   "t": 15.07,
+   "dur": 0.45
+  },
+  {
+   "kind": "type",
+   "t": 16.53,
+   "dur": 0.45
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.88,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 18.35,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 18.35,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 18.4
+  },
+  {
+   "kind": "type",
+   "t": 19.25,
+   "dur": 3.9700000000000015
+  },
+  {
+   "kind": "marker",
+   "t": 23.17,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.86,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 25.33,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 25.38
+  },
+  {
+   "kind": "slap",
+   "t": 27.94,
+   "gain": -12
+  },
+  {
+   "kind": "buzz",
+   "t": 27.96
+  },
+  {
+   "kind": "stamp",
+   "t": 28.57,
+   "gain": -11
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.04,
+   "dur": 0.4
+  },
+  {
+   "kind": "zip",
+   "t": 29.51,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 29.56
+  },
+  {
+   "kind": "slap",
+   "t": 29.61,
+   "gain": -17
+  },
+  {
+   "kind": "marker",
+   "t": 32.55,
+   "dur": 0.4,
+   "gain": -22
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.62,
+   "dur": 0.4
+  },
+  {
+   "kind": "slap",
+   "t": 33.09,
+   "gain": -14
+  },
+  {
+   "kind": "zip",
+   "t": 33.09,
+   "dur": 0.5
+  },
+  {
+   "kind": "pin",
+   "t": 33.14
+  },
+  {
+   "kind": "type",
+   "t": 33.55,
+   "dur": 0.9400000000000077
+  },
+  {
+   "kind": "whooshDown",
+   "t": 33.98,
+   "dur": 1
+  },
+  {
+   "kind": "marker",
+   "t": 34.49,
+   "dur": 0.45,
+   "gain": -18
+  },
+  {
+   "kind": "slap",
+   "t": 35.83,
+   "gain": -12
+  },
+  {
+   "kind": "slap",
+   "t": 36.21,
+   "gain": -12
+  },
+  {
+   "kind": "riser",
+   "t": 36.33,
+   "dur": 0.9
+  },
+  {
+   "kind": "slap",
+   "t": 36.45,
+   "gain": -12
+  },
+  {
+   "kind": "endhit",
+   "t": 37.23
+  },
+  {
+   "kind": "type",
+   "t": 37.63,
+   "dur": 0.9
+  }
+ ],
+ "board": {
+  "start": 6.57,
+  "finaleAt": 35.73
+ },
+ "captions": [
+  {
+   "s": 7.17,
+   "e": 7.85,
+   "text": "Monday, September"
+  },
+  {
+   "s": 7.85,
+   "e": 8.72,
+   "text": "twenty-first."
+  },
+  {
+   "s": 8.72,
+   "e": 10.01,
+   "text": "ShinyHunters use"
+  },
+  {
+   "s": 10.01,
+   "e": 10.83,
+   "text": "a secret flaw"
+  },
+  {
+   "s": 10.83,
+   "e": 11.53,
+   "text": "in Oracle's"
+  },
+  {
+   "s": 11.53,
+   "e": 12.33,
+   "text": "PeopleSoft..."
+  },
+  {
+   "s": 12.33,
+   "e": 13.11,
+   "text": "a zero-day."
+  },
+  {
+   "s": 13.11,
+   "e": 13.91,
+   "text": "From there, they"
+  },
+  {
+   "s": 13.91,
+   "e": 14.55,
+   "text": "slip into the"
+  },
+  {
+   "s": 14.55,
+   "e": 15.41,
+   "text": "FBI's government"
+  },
+  {
+   "s": 15.41,
+   "e": 16.13,
+   "text": "cloud."
+  },
+  {
+   "s": 16.13,
+   "e": 16.89,
+   "text": "They claim two"
+  },
+  {
+   "s": 16.89,
+   "e": 17.43,
+   "text": "to three"
+  },
+  {
+   "s": 17.43,
+   "e": 18.31,
+   "text": "terabytes."
+  },
+  {
+   "s": 18.31,
+   "e": 19.25,
+   "text": "Their sample:"
+  },
+  {
+   "s": 19.25,
+   "e": 19.89,
+   "text": "five thousand"
+  },
+  {
+   "s": 19.89,
+   "e": 21.19,
+   "text": "FBI employees."
+  },
+  {
+   "s": 21.19,
+   "e": 22.290000000000003,
+   "text": "Home addresses."
+  },
+  {
+   "s": 22.43,
+   "e": 22.85,
+   "text": "Birthdays."
+  },
+  {
+   "s": 22.85,
+   "e": 23.95,
+   "text": "Even spouses."
+  },
+  {
+   "s": 23.95,
+   "e": 25.13,
+   "text": "Then the FBI's"
+  },
+  {
+   "s": 25.13,
+   "e": 26.11,
+   "text": "own jobs website"
+  },
+  {
+   "s": 26.11,
+   "e": 26.79,
+   "text": "gets a new"
+  },
+  {
+   "s": 26.79,
+   "e": 27.07,
+   "text": "banner:"
+  },
+  {
+   "s": 27.07,
+   "e": 27.79,
+   "text": "\"This site has"
+  },
+  {
+   "s": 27.79,
+   "e": 28.57,
+   "text": "been seized by"
+  },
+  {
+   "s": 28.57,
+   "e": 29.09,
+   "text": "ShinyHunters.\""
+  },
+  {
+   "s": 29.09,
+   "e": 30.19,
+   "text": "Their demand?"
+  },
+  {
+   "s": 30.19,
+   "e": 31.05,
+   "text": "Not money."
+  },
+  {
+   "s": 31.05,
+   "e": 31.59,
+   "text": "They want the"
+  },
+  {
+   "s": 31.59,
+   "e": 32.05,
+   "text": "FBI to take"
+  },
+  {
+   "s": 32.05,
+   "e": 33.19,
+   "text": "down one warning."
+  },
+  {
+   "s": 33.19,
+   "e": 33.93,
+   "text": "The FBI says"
+  },
+  {
+   "s": 33.93,
+   "e": 34.49,
+   "text": "it's"
+  },
+  {
+   "s": 34.49,
+   "e": 35.37,
+   "text": "investigating."
+  },
+  {
+   "s": 35.37,
+   "e": 35.629999999999995,
+   "text": "So..."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   6.42
+  ],
+  [
+   6.42,
+   6.87
+  ],
+  [
+   8.15,
+   8.57
+  ],
+  [
+   17.88,
+   18.3
+  ],
+  [
+   24.86,
+   25.28
+  ],
+  [
+   29.04,
+   29.46
+  ],
+  [
+   32.62,
+   33.04
+  ],
+  [
+   33.98,
+   35.18
+  ]
+ ]
+}

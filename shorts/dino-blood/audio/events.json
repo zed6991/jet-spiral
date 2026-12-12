@@ -1,0 +1,394 @@
+{
+ "duration": 39.82,
+ "endHit": 38.02,
+ "drop": null,
+ "events": [
+  {
+   "kind": "roar",
+   "t": 0.1
+  },
+  {
+   "kind": "stamp",
+   "t": 3.177
+  },
+  {
+   "kind": "roar",
+   "t": 7.01
+  },
+  {
+   "kind": "ding",
+   "t": 8.55
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.367
+  },
+  {
+   "kind": "scan",
+   "t": 10.03
+  },
+  {
+   "kind": "ding",
+   "t": 11.07
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.73
+  },
+  {
+   "kind": "zoom",
+   "t": 14.256
+  },
+  {
+   "kind": "blip",
+   "t": 16.37
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.156
+  },
+  {
+   "kind": "scan",
+   "t": 19.65
+  },
+  {
+   "kind": "stamp",
+   "t": 21.55
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.45
+  },
+  {
+   "kind": "drip",
+   "t": 24.11
+  },
+  {
+   "kind": "ding",
+   "t": 25.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.77
+  },
+  {
+   "kind": "buzz",
+   "t": 27.61
+  },
+  {
+   "kind": "stamp",
+   "t": 29.09
+  },
+  {
+   "kind": "blip",
+   "t": 33.53
+  },
+  {
+   "kind": "whoosh",
+   "t": 26.257
+  },
+  {
+   "kind": "riser",
+   "t": 36.83
+  },
+  {
+   "kind": "stamp",
+   "t": 37.43
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.35
+  },
+  {
+   "kind": "endhit",
+   "t": 38.02
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 6.4670000000000005,
+  "finaleAt": 38.02
+ },
+ "captions": [
+  {
+   "s": 0.51,
+   "e": 0.95,
+   "text": "Scientists may"
+  },
+  {
+   "s": 0.95,
+   "e": 1.27,
+   "text": "have found"
+  },
+  {
+   "s": 1.27,
+   "e": 1.95,
+   "text": "blood inside a"
+  },
+  {
+   "s": 1.95,
+   "e": 2.95,
+   "text": "dinosaur."
+  },
+  {
+   "s": 3.025,
+   "e": 3.65,
+   "text": "A hundred and"
+  },
+  {
+   "s": 3.65,
+   "e": 3.97,
+   "text": "fifteen"
+  },
+  {
+   "s": 3.97,
+   "e": 5.43,
+   "text": "million years"
+  },
+  {
+   "s": 5.43,
+   "e": 6.3,
+   "text": "old."
+  },
+  {
+   "s": 6.567,
+   "e": 6.97,
+   "text": "It came from"
+  },
+  {
+   "s": 6.97,
+   "e": 7.51,
+   "text": "a meat eater"
+  },
+  {
+   "s": 7.51,
+   "e": 7.95,
+   "text": "in Brazil"
+  },
+  {
+   "s": 7.95,
+   "e": 8.55,
+   "text": "called"
+  },
+  {
+   "s": 8.55,
+   "e": 9.5,
+   "text": "Aratasaurus."
+  },
+  {
+   "s": 9.93,
+   "e": 10.49,
+   "text": "Inside its"
+  },
+  {
+   "s": 10.49,
+   "e": 11.43,
+   "text": "bones are tiny"
+  },
+  {
+   "s": 11.43,
+   "e": 12.35,
+   "text": "tunnels, where"
+  },
+  {
+   "s": 12.35,
+   "e": 12.85,
+   "text": "blood vessels"
+  },
+  {
+   "s": 12.85,
+   "e": 14.245,
+   "text": "used to run."
+  },
+  {
+   "s": 14.356,
+   "e": 14.59,
+   "text": "In those"
+  },
+  {
+   "s": 14.59,
+   "e": 15.25,
+   "text": "tunnels, the"
+  },
+  {
+   "s": 15.25,
+   "e": 15.79,
+   "text": "team spotted"
+  },
+  {
+   "s": 15.79,
+   "e": 16.77,
+   "text": "tiny round"
+  },
+  {
+   "s": 16.77,
+   "e": 17.81,
+   "text": "shapes, about"
+  },
+  {
+   "s": 17.81,
+   "e": 18.37,
+   "text": "the size of"
+  },
+  {
+   "s": 18.37,
+   "e": 19.4,
+   "text": "blood cells."
+  },
+  {
+   "s": 19.65,
+   "e": 19.99,
+   "text": "Then they"
+  },
+  {
+   "s": 19.99,
+   "e": 20.53,
+   "text": "tested the"
+  },
+  {
+   "s": 20.53,
+   "e": 21.55,
+   "text": "chemistry, and"
+  },
+  {
+   "s": 21.55,
+   "e": 22.86,
+   "text": "found heme."
+  },
+  {
+   "s": 22.97,
+   "e": 23.39,
+   "text": "That's the"
+  },
+  {
+   "s": 23.39,
+   "e": 23.73,
+   "text": "part of your"
+  },
+  {
+   "s": 23.73,
+   "e": 24.11,
+   "text": "blood that"
+  },
+  {
+   "s": 24.11,
+   "e": 24.39,
+   "text": "carries"
+  },
+  {
+   "s": 24.39,
+   "e": 25.47,
+   "text": "oxygen, and"
+  },
+  {
+   "s": 25.47,
+   "e": 26.457,
+   "text": "makes it red."
+  },
+  {
+   "s": 26.457,
+   "e": 27.61,
+   "text": "This isn't"
+  },
+  {
+   "s": 27.61,
+   "e": 29.01,
+   "text": "living blood."
+  },
+  {
+   "s": 29.01,
+   "e": 29.39,
+   "text": "No Jurassic"
+  },
+  {
+   "s": 29.39,
+   "e": 30.48,
+   "text": "Park."
+  },
+  {
+   "s": 30.51,
+   "e": 30.95,
+   "text": "Just chemical"
+  },
+  {
+   "s": 30.95,
+   "e": 32.227,
+   "text": "traces, and"
+  },
+  {
+   "s": 32.227,
+   "e": 33.19,
+   "text": "some experts"
+  },
+  {
+   "s": 33.19,
+   "e": 33.53,
+   "text": "aren't"
+  },
+  {
+   "s": 33.53,
+   "e": 34.55,
+   "text": "convinced yet."
+  },
+  {
+   "s": 34.55,
+   "e": 34.85,
+   "text": "But if it"
+  },
+  {
+   "s": 34.85,
+   "e": 35.730000000000004,
+   "text": "holds up,"
+  },
+  {
+   "s": 35.81,
+   "e": 36.41,
+   "text": "dinosaur blood"
+  },
+  {
+   "s": 36.41,
+   "e": 37.43,
+   "text": "just left a"
+  },
+  {
+   "s": 37.43,
+   "e": 38.470000000000006,
+   "text": "fingerprint."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   6.4670000000000005,
+   6.867000000000001
+  ],
+  [
+   9.83,
+   10.23
+  ],
+  [
+   14.256,
+   14.656
+  ],
+  [
+   19.549999999999997,
+   19.949999999999996
+  ],
+  [
+   22.869999999999997,
+   23.269999999999996
+  ],
+  [
+   26.357,
+   26.756999999999998
+  ],
+  [
+   34.449999999999996,
+   34.849999999999994
+  ]
+ ]
+}

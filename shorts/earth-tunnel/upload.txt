@@ -1,0 +1,11 @@
+Title: What If You Jumped Through the Earth? 🌍 #shorts
+
+Description:
+Fall through a tunnel through the centre of the Earth (ignoring heat, air and the planet's spin) and gravity speeds you up all the way to the middle, where you pass at about 8 km per second. Past the centre, gravity pulls you back and slows you down, so you arrive at the far side and stop, right at the edge, about 42 minutes later. For a uniform-density Earth, any straight tunnel between two points takes the same time. With the real Earth's density it's closer to 38 minutes.
+
+Every frame is a 3D voxel world built by code.
+#space #physics #earth #whatif #science #shorts
+
+Facts (checked 24 Oct 2026):
+- The gravity-train result: about 42 minutes through any straight tunnel for a uniform-density Earth; peak speed about 7.9 km/s ([Wikipedia: Gravity train](https://en.wikipedia.org/wiki/Gravity_train))
+- With realistic density, a fall through the centre takes about 38 minutes (Klotz, American Journal of Physics, 2015) ([Wikipedia: Gravity train](https://en.wikipedia.org/wiki/Gravity_train))

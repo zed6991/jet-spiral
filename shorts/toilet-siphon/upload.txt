@@ -1,0 +1,11 @@
+Title: Your Toilet Doesn't Push. It Sucks. 🚽 #shorts
+
+Description:
+A flush doesn't push waste away, it siphons it. Behind the bowl is a curved trapway with a hump. Flushing dumps the tank's water in all at once, so the water rises over the hump and fills the pipe on the far side. The falling water then pulls the rest of the bowl after it, like sucking on a straw: a siphon. When the bowl empties, air gets in, the siphon breaks with a gurgle, and it stops. The water left in the bowl and trap is a seal that keeps sewer gas out.
+
+A cut-out collage animated by code. The photo cut-outs are AI-generated illustrations, not real photos.
+#toilet #physics #siphon #engineering #howitworks #shorts
+
+Facts (checked 26 Oct 2026):
+- A flush toilet's trapway acts as a siphon: tank water pushed over the bend starts the siphon, which keeps pulling until air breaks it ([This Old House: How does a siphon work](https://www.thisoldhouse.com/plumbing/how-does-a-siphon-work), [Wikibooks: How things work, flush toilet](https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Flush_Toilet))
+- The water standing in the S-bend forms a seal that blocks sewer odours (S-trap patented by Alexander Cummings, 1775) ([Vikidia: Flush toilet](https://en.vikidia.org/wiki/Flush_toilet))

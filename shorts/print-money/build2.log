@@ -1,0 +1,76 @@
+== events
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\events.js C:\Users\User\one-shot-video\shorts\print-money
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+43 events, duration 36.94s, end hit 35.14s, drop cue null -> C:\Users\User\one-shot-video\shorts\print-money\audio\events.json
+   events done in 6s
+== sfx
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\sfx_ai.py C:\Users\User\one-shot-video\shorts\print-money
+AI sfx pack: 25 files in C:\Users\User\one-shot-video\shorts\print-money\audio\sfx
+   sfx done in 1s
+== mix
+  $ C:\Users\User\one-shot-video\.venv\Scripts\python.exe C:\Users\User\one-shot-video\engine\tools\mix.py C:\Users\User\one-shot-video\shorts\print-money
+music: drops [2.56, 11.41, 20.87, 25.29]; track starts at 0.00s
+narration over bed: min 7.7 dB, median 24.4 dB
+43 sound events; measured -12.17 LUFS -> C:\Users\User\one-shot-video\shorts\print-money\audio\mix.wav
+   mix done in 3s
+== check
+info  loudness -13.9 LUFS, true peak -2.2 dBFS
+0 failure(s), 0 warning(s)
+   check done in 0s
+== layout
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+0 failure(s), 0 warning(s)
+   layout done in 7s
+== render
+  $ C:\Program Files\nodejs\node.EXE C:\Users\User\one-shot-video\engine\tools\render.js C:\Users\User\one-shot-video\shorts\print-money 1080 C:\Users\User\one-shot-video\shorts\print-money\out\print-money.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/2216  39s  eta 1407s
+frame 120/2216  66s  eta 1147s
+frame 180/2216  91s  eta 1033s
+frame 240/2216  118s  eta 974s
+frame 300/2216  144s  eta 917s
+frame 360/2216  170s  eta 878s
+frame 420/2216  197s  eta 842s
+frame 480/2216  224s  eta 810s
+frame 540/2216  250s  eta 777s
+frame 600/2216  276s  eta 744s
+frame 660/2216  303s  eta 714s
+frame 720/2216  329s  eta 684s
+frame 780/2216  355s  eta 654s
+frame 840/2216  382s  eta 626s
+frame 900/2216  409s  eta 598s
+frame 960/2216  438s  eta 573s
+frame 1020/2216  466s  eta 547s
+frame 1080/2216  495s  eta 520s
+frame 1140/2216  523s  eta 494s
+frame 1200/2216  552s  eta 468s
+frame 1260/2216  581s  eta 441s
+frame 1320/2216  609s  eta 414s
+frame 1380/2216  636s  eta 385s
+frame 1440/2216  660s  eta 356s
+frame 1500/2216  686s  eta 327s
+frame 1560/2216  713s  eta 300s
+frame 1620/2216  740s  eta 272s
+frame 1680/2216  766s  eta 244s
+frame 1740/2216  795s  eta 217s
+frame 1800/2216  821s  eta 190s
+frame 1860/2216  845s  eta 162s
+frame 1920/2216  876s  eta 135s
+frame 1980/2216  910s  eta 108s
+frame 2040/2216  955s  eta 82s
+frame 2100/2216  1001s  eta 55s
+frame 2160/2216  1056s  eta 27s
+upscaled master -> C:\Users\User\one-shot-video\shorts\print-money\out\print-money_1440.mp4
+done 1080px x 2216 frames, 6 workers -> C:\Users\User\one-shot-video\shorts\print-money\out\print-money.mp4 in 1163s
+   render done in 1169s
+== qc
+info  print-money.mp4: 1080x1920, 60 fps, 36.9s, mean brightness 108/255, 0% near-black frames
+0 failure(s), 0 warning(s)
+   qc done in 1s
+all done in 1187s

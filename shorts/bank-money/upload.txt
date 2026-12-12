@@ -1,0 +1,22 @@
+Title: How Banks Create Money (Out of Nothing)
+Category: 27
+
+Description:
+Where does money actually come from? Most of the money you use isn't printed by the government, and banks don't just lend out other people's savings. When a bank makes a loan, it creates a brand new deposit in the borrower's account at the same moment. That is new money. Repaying a loan destroys it again.
+
+In this video:
+0:00 Where money comes from
+0:16 Your money is mostly deposits (about 97% in the UK)
+0:36 The textbook "money multiplier"
+0:56 What really happens when you take out a loan
+1:30 Repaying a loan destroys money
+1:40 What stops banks creating unlimited money
+2:04 Reserves
+2:21 Why it matters to you
+
+Rendered entirely in code (physically based gold-coin studio renders, no AI video). AI-generated narration. Educational content, not financial advice.
+#money #banking #economics #finance #moneycreation
+
+Facts (checked 1 Nov 2026):
+- Bank of England, "Money creation in the modern economy", Quarterly Bulletin 2014 Q1 (McLeay, Radia & Thomas): [Bank of England](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy), [PDF](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy)
+- US reserve requirements set to 0% from 26 March 2020: [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/reservereq.htm)

@@ -1,0 +1,1268 @@
+{
+ "duration": 87.12,
+ "endHit": 84.12,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0,
+   "dur": 2.2,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 0.1,
+   "name": "spaceEngineLow",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 1.99,
+   "name": "impactBell_heavy",
+   "gain": -18,
+   "rate": 0.7
+  },
+  {
+   "kind": "slap",
+   "t": 2.01
+  },
+  {
+   "kind": "type",
+   "t": 2.94,
+   "dur": 1.2,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 4.91,
+   "name": "forceField",
+   "gain": -20
+  },
+  {
+   "kind": "riser",
+   "t": 5.91,
+   "dur": 1.9,
+   "gain": -20
+  },
+  {
+   "kind": "glitch",
+   "t": 8.05
+  },
+  {
+   "kind": "boom",
+   "t": 8.07
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.48,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 8.93,
+   "name": "impactMetal_light",
+   "rate": 0.8,
+   "gain": -20
+  },
+  {
+   "kind": "type",
+   "t": 9.23,
+   "dur": 1,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 10.93,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.23,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 13.13,
+   "name": "forceField",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 16.25,
+   "name": "error",
+   "gain": -20,
+   "rate": 0.8
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.93,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 19.45,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 21.14,
+   "name": "impactGlass_heavy",
+   "gain": -10
+  },
+  {
+   "kind": "sample",
+   "t": 21.23,
+   "name": "impactGlass_light",
+   "gain": -16,
+   "v": 2
+  },
+  {
+   "kind": "sample",
+   "t": 22.41,
+   "name": "forceField",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 22.46,
+   "name": "error",
+   "gain": -22,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 23.74,
+   "name": "tick",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 23.9,
+   "name": "tick",
+   "gain": -18,
+   "rate": 1.05
+  },
+  {
+   "kind": "sample",
+   "t": 24.06,
+   "name": "tick",
+   "gain": -18,
+   "rate": 1.1
+  },
+  {
+   "kind": "sample",
+   "t": 24.22,
+   "name": "tick",
+   "gain": -18,
+   "rate": 1.15
+  },
+  {
+   "kind": "sample",
+   "t": 24.38,
+   "name": "tick",
+   "gain": -18,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 24.69,
+   "name": "error",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 25.821,
+   "name": "select",
+   "gain": -18,
+   "rate": 0.9
+  },
+  {
+   "kind": "buzz",
+   "t": 27.305,
+   "gain": -24
+  },
+  {
+   "kind": "boom",
+   "t": 27.255,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.63,
+   "gain": -22
+  },
+  {
+   "kind": "type",
+   "t": 27.93,
+   "dur": 2,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 30.75,
+   "name": "confirmation",
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 31.09,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 31.69,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1
+  },
+  {
+   "kind": "sample",
+   "t": 31.83,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1.06
+  },
+  {
+   "kind": "sample",
+   "t": 31.97,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1.12
+  },
+  {
+   "kind": "sample",
+   "t": 32.11,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1.18
+  },
+  {
+   "kind": "sample",
+   "t": 32.25,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1.24
+  },
+  {
+   "kind": "stamp",
+   "t": 32.71
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.18,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 34.41,
+   "name": "select",
+   "gain": -18
+  },
+  {
+   "kind": "stamp",
+   "t": 36.06
+  },
+  {
+   "kind": "type",
+   "t": 37.13,
+   "dur": 1.4,
+   "gain": -26
+  },
+  {
+   "kind": "whoosh",
+   "t": 39.6,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 39.75,
+   "name": "impactMetal_light",
+   "gain": -20
+  },
+  {
+   "kind": "slap",
+   "t": 40.61
+  },
+  {
+   "kind": "whoosh",
+   "t": 41.56,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 41.71,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1.1
+  },
+  {
+   "kind": "sample",
+   "t": 43.79,
+   "name": "question",
+   "gain": -20
+  },
+  {
+   "kind": "whoosh",
+   "t": 44.7,
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 44.85,
+   "name": "impactMetal_light",
+   "gain": -20,
+   "rate": 1.2
+  },
+  {
+   "kind": "sample",
+   "t": 45.45,
+   "name": "computerNoise",
+   "gain": -26
+  },
+  {
+   "kind": "whoosh",
+   "t": 45.899,
+   "gain": -20
+  },
+  {
+   "kind": "riser",
+   "t": 46.249,
+   "dur": 1,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 48.55,
+   "name": "slime",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 48.75,
+   "name": "maximize",
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 49.41,
+   "name": "pluck",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 49.66,
+   "name": "pluck",
+   "gain": -18,
+   "rate": 1.3
+  },
+  {
+   "kind": "sample",
+   "t": 50.67,
+   "name": "scratch",
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 51.93,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 52.83,
+   "name": "forceField",
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 54.69,
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 54.99,
+   "name": "impactBell_heavy",
+   "gain": -18,
+   "rate": 0.6
+  },
+  {
+   "kind": "boom",
+   "t": 56.61,
+   "gain": -14
+  },
+  {
+   "kind": "type",
+   "t": 57.39,
+   "dur": 1.6,
+   "gain": -28
+  },
+  {
+   "kind": "sample",
+   "t": 57.59,
+   "name": "tick",
+   "gain": -20,
+   "rate": 0.9
+  },
+  {
+   "kind": "sample",
+   "t": 57.79,
+   "name": "tick",
+   "gain": -20,
+   "rate": 0.93
+  },
+  {
+   "kind": "sample",
+   "t": 57.99,
+   "name": "tick",
+   "gain": -20,
+   "rate": 0.96
+  },
+  {
+   "kind": "sample",
+   "t": 58.19,
+   "name": "tick",
+   "gain": -20,
+   "rate": 0.99
+  },
+  {
+   "kind": "sample",
+   "t": 58.39,
+   "name": "tick",
+   "gain": -20,
+   "rate": 1.02
+  },
+  {
+   "kind": "sample",
+   "t": 58.59,
+   "name": "tick",
+   "gain": -20,
+   "rate": 1.05
+  },
+  {
+   "kind": "sample",
+   "t": 58.79,
+   "name": "tick",
+   "gain": -20,
+   "rate": 1.08
+  },
+  {
+   "kind": "sample",
+   "t": 58.99,
+   "name": "tick",
+   "gain": -20,
+   "rate": 1.11
+  },
+  {
+   "kind": "sample",
+   "t": 59.57,
+   "name": "impactPunch_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 59.99,
+   "name": "impactPunch_heavy",
+   "gain": -16
+  },
+  {
+   "kind": "whoosh",
+   "t": 60.83,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 61.33,
+   "name": "select",
+   "gain": -20,
+   "rate": 1
+  },
+  {
+   "kind": "sample",
+   "t": 61.51,
+   "name": "select",
+   "gain": -20,
+   "rate": 1.1
+  },
+  {
+   "kind": "sample",
+   "t": 61.69,
+   "name": "select",
+   "gain": -20,
+   "rate": 1.2
+  },
+  {
+   "kind": "stamp",
+   "t": 62.39
+  },
+  {
+   "kind": "sample",
+   "t": 64.15,
+   "name": "spaceEngineLow",
+   "gain": -20,
+   "rate": 0.7
+  },
+  {
+   "kind": "whoosh",
+   "t": 65.44,
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 65.54,
+   "name": "impactSoft_medium",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 66.91,
+   "name": "error",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 68.95,
+   "name": "tick",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 69.13,
+   "name": "tick",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 69.31,
+   "name": "tick",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 69.49,
+   "name": "tick",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 69.67,
+   "name": "tick",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 69.85,
+   "name": "tick",
+   "gain": -18
+  },
+  {
+   "kind": "boom",
+   "t": 69.55,
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 70.113,
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 70.413,
+   "name": "confirmation",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 71.83,
+   "name": "open",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 71.93,
+   "name": "maximize",
+   "gain": -20
+  },
+  {
+   "kind": "sample",
+   "t": 73.71,
+   "name": "tick",
+   "gain": -16
+  },
+  {
+   "kind": "type",
+   "t": 74.51,
+   "dur": 1,
+   "gain": -26
+  },
+  {
+   "kind": "sample",
+   "t": 75.01,
+   "name": "select",
+   "gain": -20,
+   "rate": 1
+  },
+  {
+   "kind": "sample",
+   "t": 75.36,
+   "name": "select",
+   "gain": -20,
+   "rate": 0.92
+  },
+  {
+   "kind": "sample",
+   "t": 75.71,
+   "name": "select",
+   "gain": -20,
+   "rate": 0.84
+  },
+  {
+   "kind": "sample",
+   "t": 77.29,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "whoosh",
+   "t": 77.91,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 79.35,
+   "name": "computerNoise",
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 80.77,
+   "name": "question",
+   "gain": -20,
+   "rate": 0.8
+  },
+  {
+   "kind": "riser",
+   "t": 81.45,
+   "dur": 1.3,
+   "gain": -22
+  },
+  {
+   "kind": "endhit",
+   "t": 84.12
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   30
+  ],
+  [
+   46,
+   70
+  ]
+ ],
+ "board": {
+  "start": 8.83,
+  "finaleAt": 84.12
+ },
+ "captions": [
+  {
+   "s": 0.21,
+   "e": 0.97,
+   "text": "A young scientist"
+  },
+  {
+   "s": 0.97,
+   "e": 1.99,
+   "text": "in Siberia is"
+  },
+  {
+   "s": 1.99,
+   "e": 2.75,
+   "text": "dead..."
+  },
+  {
+   "s": 2.75,
+   "e": 3.27,
+   "text": "and nearly two"
+  },
+  {
+   "s": 3.27,
+   "e": 4.11,
+   "text": "hundred people have"
+  },
+  {
+   "s": 4.11,
+   "e": 4.71,
+   "text": "been locked away"
+  },
+  {
+   "s": 4.71,
+   "e": 5.83,
+   "text": "in hospital."
+  },
+  {
+   "s": 5.83,
+   "e": 6.61,
+   "text": "Everyone is asking"
+  },
+  {
+   "s": 6.61,
+   "e": 7.66,
+   "text": "one question."
+  },
+  {
+   "s": 7.763,
+   "e": 8.07,
+   "text": "Was it the"
+  },
+  {
+   "s": 8.07,
+   "e": 8.819999999999999,
+   "text": "plague?"
+  },
+  {
+   "s": 8.83,
+   "e": 9.27,
+   "text": "Her name was"
+  },
+  {
+   "s": 9.27,
+   "e": 10.559999999999999,
+   "text": "Darya Shipilova."
+  },
+  {
+   "s": 10.73,
+   "e": 10.93,
+   "text": "She was"
+  },
+  {
+   "s": 10.93,
+   "e": 11.91,
+   "text": "twenty-eight, and"
+  },
+  {
+   "s": 11.91,
+   "e": 12.43,
+   "text": "she worked at"
+  },
+  {
+   "s": 12.43,
+   "e": 13.23,
+   "text": "the Irkutsk"
+  },
+  {
+   "s": 13.23,
+   "e": 13.89,
+   "text": "Anti-Plague"
+  },
+  {
+   "s": 13.89,
+   "e": 14.62,
+   "text": "Institute..."
+  },
+  {
+   "s": 14.85,
+   "e": 15.35,
+   "text": "a lab that"
+  },
+  {
+   "s": 15.35,
+   "e": 16.01,
+   "text": "studies some of"
+  },
+  {
+   "s": 16.01,
+   "e": 16.67,
+   "text": "the most dangerous"
+  },
+  {
+   "s": 16.67,
+   "e": 18.23,
+   "text": "germs on Earth."
+  },
+  {
+   "s": 18.23,
+   "e": 19.05,
+   "text": "Russian media report"
+  },
+  {
+   "s": 19.05,
+   "e": 19.61,
+   "text": "that on September"
+  },
+  {
+   "s": 19.61,
+   "e": 20.71,
+   "text": "twenty-fifth..."
+  },
+  {
+   "s": 21.01,
+   "e": 21.47,
+   "text": "she broke a"
+  },
+  {
+   "s": 21.47,
+   "e": 22.35,
+   "text": "test tube holding"
+  },
+  {
+   "s": 22.35,
+   "e": 23.64,
+   "text": "plague bacteria."
+  },
+  {
+   "s": 23.74,
+   "e": 24.59,
+   "text": "Five days later,"
+  },
+  {
+   "s": 24.59,
+   "e": 25.691,
+   "text": "she fell ill."
+  },
+  {
+   "s": 25.691,
+   "e": 26.5,
+   "text": "On October second..."
+  },
+  {
+   "s": 27.005,
+   "e": 27.93,
+   "text": "she died."
+  },
+  {
+   "s": 27.93,
+   "e": 28.43,
+   "text": "One hundred and"
+  },
+  {
+   "s": 28.43,
+   "e": 29.37,
+   "text": "ninety-seven people"
+  },
+  {
+   "s": 29.37,
+   "e": 29.77,
+   "text": "who had been"
+  },
+  {
+   "s": 29.77,
+   "e": 30.37,
+   "text": "near her were"
+  },
+  {
+   "s": 30.37,
+   "e": 31.59,
+   "text": "put under watch."
+  },
+  {
+   "s": 31.59,
+   "e": 32.53,
+   "text": "Five hospitals went"
+  },
+  {
+   "s": 32.53,
+   "e": 33.07,
+   "text": "into quarantine."
+  },
+  {
+   "s": 33.07,
+   "e": 34.41,
+   "text": "But Russia's health"
+  },
+  {
+   "s": 34.41,
+   "e": 35.53,
+   "text": "watchdog says its"
+  },
+  {
+   "s": 35.53,
+   "e": 36.25,
+   "text": "tests found no"
+  },
+  {
+   "s": 36.25,
+   "e": 37.09,
+   "text": "plague..."
+  },
+  {
+   "s": 37.09,
+   "e": 38.11,
+   "text": "only pneumonia,"
+  },
+  {
+   "s": 38.11,
+   "e": 38.49,
+   "text": "from an unknown"
+  },
+  {
+   "s": 38.49,
+   "e": 39.39,
+   "text": "cause."
+  },
+  {
+   "s": 39.487,
+   "e": 40.15,
+   "text": "The Kremlin calls"
+  },
+  {
+   "s": 40.15,
+   "e": 41.620000000000005,
+   "text": "the reports rumours."
+  },
+  {
+   "s": 41.65,
+   "e": 42.13,
+   "text": "The World Health"
+  },
+  {
+   "s": 42.13,
+   "e": 43.07,
+   "text": "Organization is"
+  },
+  {
+   "s": 43.07,
+   "e": 43.79,
+   "text": "still waiting for"
+  },
+  {
+   "s": 43.79,
+   "e": 44.12,
+   "text": "answers..."
+  },
+  {
+   "s": 44.12,
+   "e": 45.01,
+   "text": "and the White"
+  },
+  {
+   "s": 45.01,
+   "e": 46.249,
+   "text": "House is watching."
+  },
+  {
+   "s": 46.249,
+   "e": 46.69,
+   "text": "So why is"
+  },
+  {
+   "s": 46.69,
+   "e": 47.23,
+   "text": "the world so"
+  },
+  {
+   "s": 47.23,
+   "e": 48.080000000000005,
+   "text": "nervous?"
+  },
+  {
+   "s": 48.17,
+   "e": 48.55,
+   "text": "Plague is a"
+  },
+  {
+   "s": 48.55,
+   "e": 49.41,
+   "text": "germ carried by"
+  },
+  {
+   "s": 49.41,
+   "e": 50.49,
+   "text": "fleas, which live"
+  },
+  {
+   "s": 50.49,
+   "e": 51.15,
+   "text": "on rats and"
+  },
+  {
+   "s": 51.15,
+   "e": 52.28,
+   "text": "wild rodents."
+  },
+  {
+   "s": 52.33,
+   "e": 53.49,
+   "text": "And in Siberia,"
+  },
+  {
+   "s": 53.49,
+   "e": 54.05,
+   "text": "it still lives"
+  },
+  {
+   "s": 54.05,
+   "e": 55.09,
+   "text": "in the wild."
+  },
+  {
+   "s": 55.09,
+   "e": 55.77,
+   "text": "Seven hundred years"
+  },
+  {
+   "s": 55.77,
+   "e": 56.45,
+   "text": "ago, it became"
+  },
+  {
+   "s": 56.45,
+   "e": 57.49,
+   "text": "the Black Death."
+  },
+  {
+   "s": 57.49,
+   "e": 58.05,
+   "text": "In just seven"
+  },
+  {
+   "s": 58.05,
+   "e": 59.09,
+   "text": "years, it killed"
+  },
+  {
+   "s": 59.09,
+   "e": 59.81,
+   "text": "between a third"
+  },
+  {
+   "s": 59.81,
+   "e": 60.37,
+   "text": "and half of"
+  },
+  {
+   "s": 60.37,
+   "e": 61.05,
+   "text": "everyone in Europe."
+  },
+  {
+   "s": 61.05,
+   "e": 62.15,
+   "text": "The worst kind"
+  },
+  {
+   "s": 62.15,
+   "e": 63.51,
+   "text": "is pneumonic plague."
+  },
+  {
+   "s": 63.51,
+   "e": 63.97,
+   "text": "It gets into"
+  },
+  {
+   "s": 63.97,
+   "e": 64.78,
+   "text": "the lungs..."
+  },
+  {
+   "s": 64.87,
+   "e": 65.49,
+   "text": "and spreads through"
+  },
+  {
+   "s": 65.49,
+   "e": 66.25,
+   "text": "coughs, from one"
+  },
+  {
+   "s": 66.25,
+   "e": 66.91,
+   "text": "person to the"
+  },
+  {
+   "s": 66.91,
+   "e": 67.604,
+   "text": "next."
+  },
+  {
+   "s": 67.604,
+   "e": 68.676,
+   "text": "Without treatment,"
+  },
+  {
+   "s": 68.676,
+   "e": 69.09,
+   "text": "it can kill"
+  },
+  {
+   "s": 69.09,
+   "e": 69.53,
+   "text": "in a single"
+  },
+  {
+   "s": 69.53,
+   "e": 70.413,
+   "text": "day."
+  },
+  {
+   "s": 70.413,
+   "e": 71.29,
+   "text": "The good news?"
+  },
+  {
+   "s": 71.33,
+   "e": 72.35,
+   "text": "Today, antibiotics"
+  },
+  {
+   "s": 72.35,
+   "e": 73.25,
+   "text": "cure it,"
+  },
+  {
+   "s": 73.25,
+   "e": 73.71,
+   "text": "if they're given"
+  },
+  {
+   "s": 73.71,
+   "e": 74.55,
+   "text": "fast."
+  },
+  {
+   "s": 74.55,
+   "e": 75.07,
+   "text": "And the WHO"
+  },
+  {
+   "s": 75.07,
+   "e": 76.07,
+   "text": "says the risk"
+  },
+  {
+   "s": 76.07,
+   "e": 76.57,
+   "text": "to the rest"
+  },
+  {
+   "s": 76.57,
+   "e": 77.07,
+   "text": "of the world"
+  },
+  {
+   "s": 77.07,
+   "e": 78.21,
+   "text": "is very low."
+  },
+  {
+   "s": 78.21,
+   "e": 78.75,
+   "text": "But until Russia"
+  },
+  {
+   "s": 78.75,
+   "e": 79.53,
+   "text": "shows its test"
+  },
+  {
+   "s": 79.53,
+   "e": 80.43,
+   "text": "results..."
+  },
+  {
+   "s": 80.45,
+   "e": 81.29,
+   "text": "one question hangs"
+  },
+  {
+   "s": 81.29,
+   "e": 82.65,
+   "text": "over Siberia."
+  },
+  {
+   "s": 82.65,
+   "e": 83.43,
+   "text": "What really killed"
+  },
+  {
+   "s": 83.43,
+   "e": 84.57000000000001,
+   "text": "Darya?"
+  }
+ ],
+ "moves": [
+  [
+   0,
+   4.2
+  ],
+  [
+   6.609999999999999,
+   8.01
+  ],
+  [
+   8.02,
+   8.52
+  ],
+  [
+   8.63,
+   9.530000000000001
+  ],
+  [
+   12.229999999999999,
+   14.229999999999999
+  ],
+  [
+   16.05,
+   18.45
+  ],
+  [
+   17.93,
+   18.93
+  ],
+  [
+   22.11,
+   23.71
+  ],
+  [
+   27.63,
+   28.43
+  ],
+  [
+   31.09,
+   32.49
+  ],
+  [
+   33.18,
+   34.78
+  ],
+  [
+   39.35,
+   44.85
+  ],
+  [
+   45.949000000000005,
+   46.849000000000004
+  ],
+  [
+   51.93,
+   53.73
+  ],
+  [
+   54.74,
+   56.64
+  ],
+  [
+   57.59,
+   60.790000000000006
+  ],
+  [
+   60.830000000000005,
+   61.830000000000005
+  ],
+  [
+   70.113,
+   71.513
+  ],
+  [
+   77.91,
+   80.50999999999999
+  ],
+  [
+   82.45,
+   85.95
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/bike-tick
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+141 events, duration 35.22s, end hit 33.42s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/bike-tick/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+AI sfx pack: 28 files in /Users/zaeed/one-shot-video-local/shorts/bike-tick/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 22.0 dB
+141 sound events; measured -14.48 LUFS -> /Users/zaeed/one-shot-video-local/shorts/bike-tick/audio/mix.wav
+   mix done in 6s
+== check
+WARN  caption 'And inside' at 5.50s is on screen for only 0.29s
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 1 warning(s)
+   check done in 0s
+all done in 8s

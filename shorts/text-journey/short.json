@@ -1,0 +1,123 @@
+{
+ "title": "Where Does Your Text Message Actually Go?",
+ "style": "kinetic",
+ "voice": "Fenrir",
+ "tempo": 1.04,
+ "direction": "Narrate this YouTube Short like a top-tier science explainer channel: bright, curious and energetic, with a confident warm voice and a hint of a smile. Punchy and fast-paced, crisp and clear, landing each number with emphasis. Play the final line as a dry, deadpan joke. Only short beats at the ellipses.",
+ "music": {
+  "file": "audio/music/score.mp3",
+  "db": -16,
+  "prompt": "Instrumental only, no vocals. About 50 seconds. Modern upbeat tech explainer underscore in the style of Kurzgesagt and Vox: bright plucky synth arpeggios, marimba and glassy mallets, tight punchy electronic drums, warm sub bass, 120 BPM, optimistic and curious with a sense of speed and wonder. Starts light and sparse with plucks for 4 seconds, then a clear energetic drop with full drums around 5 seconds, a short airy breakdown around 25 seconds, builds back up, and ends with a clean final hit.",
+  "drop": "First"
+ },
+ "endHit": "read+0.4",
+ "tail": 2.7,
+ "keywords": [],
+ "tracker": {
+  "from": "First+0.45",
+  "to": "The whole-0.05",
+  "stops": [
+   "First",
+   "radio",
+   "light",
+   "dives",
+   "another tower",
+   "buzz"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "send",
+   "at": "start",
+   "tap": "tap",
+   "send": "send",
+   "trip": "trip",
+   "planet": "planet",
+   "title": [
+    "WHERE DOES YOUR",
+    "TEXT ACTUALLY GO?"
+   ],
+   "msg": "you free tonight?",
+   "name": "Sam",
+   "prev": "what are you up to"
+  },
+  {
+   "type": "binary",
+   "at": "First",
+   "word": "you",
+   "ones": "ones",
+   "radio": "radio",
+   "tower": "tower",
+   "msg": "you free tonight?",
+   "name": "Sam",
+   "oy": 1250
+  },
+  {
+   "type": "fibre",
+   "at": "From there",
+   "light": "light",
+   "pulses": "Pulses",
+   "thin": "thin",
+   "hair": "hair",
+   "ox": 820,
+   "oy": 1000,
+   "ring": "#2ee6ff"
+  },
+  {
+   "type": "ocean",
+   "at": "Going",
+   "in": "push",
+   "dives": "dives",
+   "count": "Over",
+   "countEnd": "kilometres+0.3",
+   "carry": "carrying",
+   "pct": "ninety-nine",
+   "pctEnd": "percent+0.3",
+   "data": "data"
+  },
+  {
+   "type": "hose",
+   "at": "Each",
+   "thick": "thick",
+   "hose": "garden",
+   "oy": 760
+  },
+  {
+   "type": "sharks",
+   "at": "And no",
+   "dont": "don't",
+   "anchors": "anchors",
+   "in": "zoom"
+  },
+  {
+   "type": "map",
+   "at": "London",
+   "ms": "milliseconds",
+   "ox": 950,
+   "oy": 720
+  },
+  {
+   "type": "arrive",
+   "at": "Then",
+   "wave": "another radio",
+   "buzz": "buzz",
+   "msg": "you free tonight?",
+   "from": "New message"
+  },
+  {
+   "type": "total",
+   "at": "The whole",
+   "second": "second",
+   "in": "zoom"
+  },
+  {
+   "type": "read",
+   "at": "And they",
+   "read": "read",
+   "msg": "you free tonight?",
+   "name": "Sam",
+   "prev": "what are you up to",
+   "oy": 900
+  }
+ ]
+}

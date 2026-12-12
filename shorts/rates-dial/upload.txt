@@ -1,0 +1,13 @@
+Title: How Interest Rates Cool Down Prices 🌡️ #shorts
+Category: 27
+
+Description:
+When inflation runs hot, central banks raise interest rates. Banks pass that on, so loans for big things like houses and cars cost more each month, and saving pays better. People and businesses borrow and spend less, so shops can't keep raising prices, and inflation cools. Squeeze too hard and the economy slows and jobs are cut, so central banks adjust rates like a thermostat: up when the economy runs too hot, down when it's too cold. (The effect is slow: the Bank of England says it usually takes up to two years.) The monthly payment shown is an illustrative example.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The pipe-and-valve economy is a simplified illustration.
+#economics #interestrates #inflation #howtheworldworks #shorts
+
+Sources (checked 30 Nov 2026):
+- Bank of England, How do higher interest rates help to lower inflation?: https://www.bankofengland.co.uk/explainers/how-do-higher-interest-rates-help-to-lower-inflation
+- Bank of England, What are interest rates?: https://www.bankofengland.co.uk/explainers/what-are-interest-rates
+- Full Fact, Economy introductions: interest rate changes: https://fullfact.org/economy/guide-economy-interest-rates/

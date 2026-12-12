@@ -1,0 +1,357 @@
+{
+ "duration": 50.99,
+ "endHit": 46.989999999999995,
+ "drop": 21.63,
+ "events": [
+  {
+   "kind": "boom",
+   "t": 0.15,
+   "gain": -16
+  },
+  {
+   "kind": "type",
+   "t": 2.25,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.25,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 3.57,
+   "gain": -19
+  },
+  {
+   "kind": "type",
+   "t": 4.87,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.49,
+   "gain": -27
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.27,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 10.21,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.61,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 16.91,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.49,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "pin",
+   "t": 19.49,
+   "gain": -19
+  },
+  {
+   "kind": "type",
+   "t": 21.63,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.63,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 26.39,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.11,
+   "gain": -27
+  },
+  {
+   "kind": "pin",
+   "t": 28.67,
+   "gain": -19
+  },
+  {
+   "kind": "type",
+   "t": 28.67,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 30.35,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "type",
+   "t": 30.85,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "boom",
+   "t": 32.35,
+   "gain": -17
+  },
+  {
+   "kind": "type",
+   "t": 34.71,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.71,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.01,
+   "gain": -27
+  },
+  {
+   "kind": "type",
+   "t": 37.41,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "type",
+   "t": 40.49,
+   "dur": 0.35,
+   "gain": -24
+  },
+  {
+   "kind": "type",
+   "t": 42.65,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "type",
+   "t": 42.95,
+   "dur": 0.6,
+   "gain": -25
+  },
+  {
+   "kind": "pin",
+   "t": 43.15,
+   "gain": -19
+  },
+  {
+   "kind": "whoosh",
+   "t": 44.15,
+   "dur": 0.8,
+   "gain": -23
+  },
+  {
+   "kind": "boom",
+   "t": 44.75,
+   "gain": -16
+  }
+ ],
+ "board": {
+  "start": 0,
+  "finaleAt": 46.989999999999995
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 2.61,
+   "text": "In September fifteen nineteen, five ships"
+  },
+  {
+   "s": 2.61,
+   "e": 4.29,
+   "text": "left the coast of Spain with about"
+  },
+  {
+   "s": 4.29,
+   "e": 6.21,
+   "text": "two hundred and seventy men."
+  },
+  {
+   "s": 6.21,
+   "e": 8.41,
+   "text": "Their captain, Ferdinand Magellan, had"
+  },
+  {
+   "s": 8.41,
+   "e": 10.15,
+   "text": "promised the king a western route to"
+  },
+  {
+   "s": 10.15,
+   "e": 11.51,
+   "text": "the Spice Islands."
+  },
+  {
+   "s": 11.51,
+   "e": 13.49,
+   "text": "They sailed south, down the coast of"
+  },
+  {
+   "s": 13.49,
+   "e": 15.67,
+   "text": "South America, searching for a gap in"
+  },
+  {
+   "s": 15.67,
+   "e": 16.63,
+   "text": "the continent."
+  },
+  {
+   "s": 16.63,
+   "e": 18.53,
+   "text": "A year later, they found it..."
+  },
+  {
+   "s": 18.53,
+   "e": 20.45,
+   "text": "a cold, twisting strait at the bottom"
+  },
+  {
+   "s": 20.45,
+   "e": 21.63,
+   "text": "of the world."
+  },
+  {
+   "s": 21.63,
+   "e": 23.21,
+   "text": "Beyond it lay an ocean no European"
+  },
+  {
+   "s": 23.21,
+   "e": 24.77,
+   "text": "had ever crossed."
+  },
+  {
+   "s": 24.77,
+   "e": 26.31,
+   "text": "They thought it would be short."
+  },
+  {
+   "s": 26.31,
+   "e": 28.09,
+   "text": "It took more than three months."
+  },
+  {
+   "s": 28.09,
+   "e": 30.17,
+   "text": "The crew ate leather and sawdust."
+  },
+  {
+   "s": 30.17,
+   "e": 32.35,
+   "text": "Then, in the Philippines, Magellan was"
+  },
+  {
+   "s": 32.35,
+   "e": 33.59,
+   "text": "killed in battle."
+  },
+  {
+   "s": 33.59,
+   "e": 36.15,
+   "text": "But one ship, the Victoria, kept sailing"
+  },
+  {
+   "s": 36.15,
+   "e": 36.99,
+   "text": "west..."
+  },
+  {
+   "s": 36.99,
+   "e": 39.67,
+   "text": "across the Indian Ocean, around Africa, and"
+  },
+  {
+   "s": 39.67,
+   "e": 40.39,
+   "text": "home."
+  },
+  {
+   "s": 40.39,
+   "e": 42.89,
+   "text": "In September fifteen twenty-two, eighteen"
+  },
+  {
+   "s": 42.89,
+   "e": 44.43,
+   "text": "men stepped ashore."
+  },
+  {
+   "s": 44.43,
+   "e": 45.75,
+   "text": "They were the first people to sail"
+  },
+  {
+   "s": 45.75,
+   "e": 47.589999999999996,
+   "text": "around the world."
+  }
+ ],
+ "moves": [
+  [
+   2.25,
+   3.65
+  ],
+  [
+   9.27,
+   10.87
+  ],
+  [
+   11.61,
+   13.209999999999999
+  ],
+  [
+   17.49,
+   18.889999999999997
+  ],
+  [
+   21.63,
+   23.43
+  ],
+  [
+   30.35,
+   31.85
+  ],
+  [
+   34.71,
+   36.31
+  ],
+  [
+   44.15,
+   46.35
+  ]
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "style": "mograph",
+ "kit": "plague",
+ "title": "The Siberia Plague Scare",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, warm, authoritative adult male American documentary narrator.",
+ "direction": "Measured, clear and serious, like a premium investigative news documentary. Not rushed: let each fact land, with short beats at the ellipses. A respectful tone, a young woman has died. Read the numbers clearly. Slightly ominous in the history section. End on the question quietly.",
+ "tts_seed": 7,
+ "tempo": 1.0,
+ "music": {
+  "engine": "ace",
+  "file": "audio/music/score.mp3",
+  "seconds": 110,
+  "bpm": 80,
+  "key": "D minor",
+  "prompt": "instrumental, dark cinematic documentary thriller underscore, deep sub bass pulses, slow ticking clock percussion, cold eerie strings and airy dark pads, distant choir texture, restrained and suspenseful, investigative news documentary, gradual build to an ominous climax then a quiet unresolved ending, no vocals"
+ },
+ "sfx_ai": true,
+ "scenes": [
+  {
+   "type": "plHook",
+   "at": "start",
+   "dead": "dead",
+   "two": "two hundred",
+   "hospital": "hospital",
+   "question": "question",
+   "plague": "plague"
+  },
+  {
+   "type": "plWho",
+   "at": "Her name",
+   "age": "twenty-eight",
+   "irkutsk": "Irkutsk",
+   "dangerous": "dangerous",
+   "earth": "Earth"
+  },
+  {
+   "type": "plTube",
+   "at": "Russian media",
+   "sept": "September",
+   "broke": "broke",
+   "five": "Five days",
+   "fell": "fell ill",
+   "october": "October",
+   "died": "died"
+  },
+  {
+   "type": "plQuarantine",
+   "at": "One hundred",
+   "watch": "watch",
+   "hospitals": "Five hospitals",
+   "quarantine": "quarantine"
+  },
+  {
+   "type": "plDenial",
+   "at": "Russia's health-0.45",
+   "watchdog": "watchdog",
+   "noplague": "no plague",
+   "pneumonia": "pneumonia",
+   "unknown": "unknown",
+   "kremlin": "Kremlin",
+   "rumours": "rumours",
+   "who": "World Health",
+   "answers": "answers",
+   "white": "White House"
+  },
+  {
+   "type": "plGerm",
+   "at": "So why",
+   "nervous": "nervous",
+   "germ": "germ",
+   "fleas": "fleas",
+   "rats": "rats",
+   "siberia": "Siberia#2"
+  },
+  {
+   "type": "plBlack",
+   "at": "Seven hundred",
+   "black": "Black Death",
+   "seven": "just seven",
+   "third": "third",
+   "half": "half",
+   "europe": "Europe"
+  },
+  {
+   "type": "plForms",
+   "at": "worst-0.5",
+   "pneumonic": "pneumonic",
+   "lungs": "lungs",
+   "coughs": "coughs",
+   "person": "one person",
+   "next": "next",
+   "single": "single day"
+  },
+  {
+   "type": "plCure",
+   "at": "The good news",
+   "antibiotics": "antibiotics",
+   "fast": "fast",
+   "who": "the WHO",
+   "low": "very low"
+  },
+  {
+   "type": "plOutro",
+   "at": "But until",
+   "results": "test results",
+   "question": "question#2",
+   "what": "What really"
+  }
+ ],
+ "keywords": [
+  "dead",
+  "two",
+  "hundred",
+  "plague",
+  "plague?",
+  "twenty-eight",
+  "Irkutsk",
+  "broke",
+  "died",
+  "ninety-seven",
+  "quarantine",
+  "no",
+  "rumours",
+  "fleas",
+  "rats",
+  "Black",
+  "Death",
+  "third",
+  "half",
+  "pneumonic",
+  "lungs",
+  "coughs",
+  "day",
+  "antibiotics",
+  "low",
+  "Darya?"
+ ],
+ "tail": 3.0,
+ "motionBlur": {
+  "samples": 4,
+  "shutter": 0.5
+ },
+ "ambience": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": 30,
+   "db": -34
+  },
+  {
+   "name": "room",
+   "from": 46,
+   "to": 70,
+   "db": -36
+  }
+ ],
+ "sfx": {
+  "slap": "A tight, punchy cinematic UI hit: short deep thump with a crisp digital click, one-shot",
+  "type": "Soft fast digital data readout chirps and tiny computer beeps, continuous",
+  "stamp": "A heavy cinematic impact hit with a metallic ring and short sub boom, one-shot",
+  "buzz": "A hospital heart monitor flatline alarm, one long continuous electronic beep, one-shot",
+  "whoosh": "A fast clean cinematic air whoosh transition, one-shot",
+  "riser": "A dark cinematic tension riser, eerie rising strings and air, building to a peak",
+  "boom": "A deep cinematic boom impact with sub bass and a short rumble tail, one-shot",
+  "glitch": "A harsh digital glitch stutter with a distorted static burst, one-shot"
+ }
+}

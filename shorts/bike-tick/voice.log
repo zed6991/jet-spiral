@@ -1,0 +1,35 @@
+== voice
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/tts.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/zaeed/one-shot-video/.venv/lib/python3.12/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+  Qwen3-TTS (VoiceDesign 1.7B): 24s in ComfyUI
+Narrator_s211.wav: 42.64s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 211)
+  seed 211: score 76.7 (words 98.1%, long pauses 8, 42.6s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s212.wav: 38.40s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 212)
+  seed 212: score 95.1 (words 98.1%, long pauses 2, 38.4s)
+  Qwen3-TTS (VoiceDesign 1.7B): 22s in ComfyUI
+Narrator_s213.wav: 37.92s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 213)
+  seed 213: score 85.1 (words 97.1%, long pauses 8, 37.9s)
+  Qwen3-TTS (VoiceDesign 1.7B): 24s in ComfyUI
+Narrator_s214.wav: 41.60s (ComfyUI Qwen3-TTS VoiceDesign 1.7B, seed 214)
+  seed 214: score 78.3 (words 98.1%, long pauses 9, 41.6s)
+best take: seed 212 (score 95.0) -> Narrator.wav
+   voice done in 106s
+== vo
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/edit_vo.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+38.40s -> 33.23s -> 33.20s (14 pauses tightened, tempo 1.0)
+   vo done in 0s
+== align
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/align.py /Users/zaeed/one-shot-video-local/shorts/bike-tick
+Align:   0%|          | 0/33.2 [00:00<?, ?sec/s]Align:  60%|█████▉    | 19.9/33.2 [00:00<00:00, 21.05sec/s]Align: 100%|█████████▉| 33.18/33.2 [00:01<00:00, 28.75sec/s]Align: 100%|██████████| 33.2/33.2 [00:01<00:00, 26.99sec/s] 
+Adjustment:   0%|          | 0/33.18 [00:00<?, ?sec/s]Adjustment: 100%|██████████| 33.18/33.18 [00:00<00:00, 34387.70sec/s]
+105 words, narration ends 33.17s (8 zero-length words snapped to pauses)
+   align done in 3s
+all done in 109s

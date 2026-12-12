@@ -1,0 +1,531 @@
+{
+ "duration": 29.66,
+ "endHit": 27.26,
+ "drop": 2.95,
+ "events": [
+  {
+   "kind": "sample",
+   "t": 2.93,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.8,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 4.298,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.168,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 9.15,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.02,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 13.05,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.92,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 19.07,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.94,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 21.355,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.225,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 24.87,
+   "name": "impactSoft_medium",
+   "gain": -24
+  },
+  {
+   "kind": "whoosh",
+   "t": 24.74,
+   "gain": -22
+  },
+  {
+   "kind": "sample",
+   "t": 3.35,
+   "name": "impactMetal_light",
+   "gain": -16
+  },
+  {
+   "kind": "sample",
+   "t": 4.618,
+   "name": "impactMetal_light",
+   "gain": -18,
+   "rate": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 7.07,
+   "name": "select",
+   "gain": -16
+  },
+  {
+   "kind": "whooshDown",
+   "t": 7.018,
+   "dur": 0.8,
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 7.918,
+   "name": "impactMetal_heavy",
+   "gain": -20,
+   "verb": 0.6
+  },
+  {
+   "kind": "sample",
+   "t": 13.37,
+   "name": "impactMetal_light",
+   "gain": -18,
+   "rate": 0.9
+  },
+  {
+   "kind": "sample",
+   "t": 18.44,
+   "name": "impactBell_heavy",
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 18.49,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "whooshDown",
+   "t": 9.27,
+   "dur": 1.2,
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 10.52,
+   "name": "impactMetal_heavy",
+   "gain": -14,
+   "verb": 0.8
+  },
+  {
+   "kind": "sample",
+   "t": 10.57,
+   "name": "error",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 20.59,
+   "name": "impactMetal_light",
+   "gain": -14
+  },
+  {
+   "kind": "sample",
+   "t": 20.64,
+   "name": "confirmation",
+   "gain": -18
+  },
+  {
+   "kind": "sample",
+   "t": 21.575,
+   "name": "lowFrequency_explosion",
+   "gain": -24
+  },
+  {
+   "kind": "sample",
+   "t": 24.89,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 25.17,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 25.45,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 25.73,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 26.01,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 26.29,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 26.57,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 26.85,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 27.13,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 27.41,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 27.69,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 27.97,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 28.25,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 28.53,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 28.81,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 29.09,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 29.37,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  },
+  {
+   "kind": "sample",
+   "t": 29.65,
+   "name": "impactMetal_light",
+   "gain": -28,
+   "rate": 0.7
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [
+  [
+   0,
+   null
+  ]
+ ],
+ "board": {
+  "start": 0,
+  "finaleAt": 27.26
+ },
+ "captions": [
+  {
+   "s": 0.27,
+   "e": 0.59,
+   "text": "Ever wondered"
+  },
+  {
+   "s": 0.59,
+   "e": 1.57,
+   "text": "why manhole"
+  },
+  {
+   "s": 1.57,
+   "e": 2.05,
+   "text": "covers are"
+  },
+  {
+   "s": 2.05,
+   "e": 2.95,
+   "text": "round?"
+  },
+  {
+   "s": 2.95,
+   "e": 3.41,
+   "text": "Try a square"
+  },
+  {
+   "s": 3.41,
+   "e": 4.24,
+   "text": "one."
+  },
+  {
+   "s": 4.318,
+   "e": 4.63,
+   "text": "Tip it on"
+  },
+  {
+   "s": 4.63,
+   "e": 5.49,
+   "text": "its side..."
+  },
+  {
+   "s": 5.49,
+   "e": 6.05,
+   "text": "and it slips"
+  },
+  {
+   "s": 6.05,
+   "e": 6.93,
+   "text": "straight through"
+  },
+  {
+   "s": 6.93,
+   "e": 7.89,
+   "text": "the diagonal of"
+  },
+  {
+   "s": 7.89,
+   "e": 8.92,
+   "text": "its own hole."
+  },
+  {
+   "s": 9.17,
+   "e": 9.65,
+   "text": "That's a heavy"
+  },
+  {
+   "s": 9.65,
+   "e": 10.53,
+   "text": "slab of iron"
+  },
+  {
+   "s": 10.53,
+   "e": 11.15,
+   "text": "dropping onto"
+  },
+  {
+   "s": 11.15,
+   "e": 11.83,
+   "text": "whoever's"
+  },
+  {
+   "s": 11.83,
+   "e": 12.959999999999999,
+   "text": "working below."
+  },
+  {
+   "s": 13.07,
+   "e": 13.73,
+   "text": "A circle is"
+  },
+  {
+   "s": 13.73,
+   "e": 14.41,
+   "text": "the same width"
+  },
+  {
+   "s": 14.41,
+   "e": 14.93,
+   "text": "in every"
+  },
+  {
+   "s": 14.93,
+   "e": 16.55,
+   "text": "direction, so no"
+  },
+  {
+   "s": 16.55,
+   "e": 17.23,
+   "text": "matter how you"
+  },
+  {
+   "s": 17.23,
+   "e": 17.81,
+   "text": "turn it,"
+  },
+  {
+   "s": 17.81,
+   "e": 18.23,
+   "text": "it can never"
+  },
+  {
+   "s": 18.23,
+   "e": 19.09,
+   "text": "fall in."
+  },
+  {
+   "s": 19.09,
+   "e": 19.55,
+   "text": "It doesn't need"
+  },
+  {
+   "s": 19.55,
+   "e": 20.19,
+   "text": "lining up to"
+  },
+  {
+   "s": 20.19,
+   "e": 20.87,
+   "text": "go back in,"
+  },
+  {
+   "s": 20.87,
+   "e": 21.375,
+   "text": "either."
+  },
+  {
+   "s": 21.375,
+   "e": 21.71,
+   "text": "And a round"
+  },
+  {
+   "s": 21.71,
+   "e": 22.53,
+   "text": "shaft handles"
+  },
+  {
+   "s": 22.53,
+   "e": 23.01,
+   "text": "the soil"
+  },
+  {
+   "s": 23.01,
+   "e": 23.79,
+   "text": "pressing in from"
+  },
+  {
+   "s": 23.79,
+   "e": 24.84,
+   "text": "every side."
+  },
+  {
+   "s": 24.89,
+   "e": 25.441,
+   "text": "Bonus:"
+  },
+  {
+   "s": 25.441,
+   "e": 26.01,
+   "text": "you can roll"
+  },
+  {
+   "s": 26.01,
+   "e": 26.65,
+   "text": "it instead of"
+  },
+  {
+   "s": 26.65,
+   "e": 27.71,
+   "text": "carrying it."
+  }
+ ],
+ "moves": [
+  [
+   2.95,
+   3.35
+  ],
+  [
+   4.318,
+   4.718
+  ],
+  [
+   9.17,
+   9.57
+  ],
+  [
+   13.07,
+   13.47
+  ],
+  [
+   19.09,
+   19.49
+  ],
+  [
+   21.375,
+   21.775
+  ],
+  [
+   24.89,
+   25.29
+  ]
+ ]
+}

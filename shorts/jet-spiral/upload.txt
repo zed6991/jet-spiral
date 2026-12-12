@@ -1,0 +1,16 @@
+Title: Why Jet Engines Have a Spiral Painted On 🌀 #shorts
+Category: 27
+
+Description:
+That white spiral (or comma) on the spinner in the middle of many jet engines is a safety marking. A turbofan's fan spins thousands of times a minute, so the blades blur into a see-through disc, and ground crews wear ear protection, so they may not hear an engine spool up. When the spinner turns, the painted spiral swirls and flickers, so one glance tells you the engine is running: stay clear of the intake.
+
+Some people say the spiral scares birds away. Airlines and manufacturers say that has not been proven: studies have been inconclusive. Not every engine has one (for example, Embraer E-Jets have plain spinners).
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration. The fan speed readout is illustrative.
+#aviation #jetengine #airplane #howitworks #shorts
+
+Sources (checked 11 Nov 2026):
+- KLM Blog, What's that comma doing in that engine?: https://blog.klm.com/whats-that-comma-doing-in-that-engine/
+- Jalopnik, Here's what those white spirals inside airplane engines are for: https://jalopnik.com/heres-what-those-white-spirals-inside-airplane-engines-1793128634
+- AeroSavvy, Aircraft engine spirals: https://aerosavvy.com/aircraft-engine-spirals/
+- SlashGear, Why jet engines have spirals on them: https://www.slashgear.com/1916066/jet-engine-spiral-purpose-reason-explained/

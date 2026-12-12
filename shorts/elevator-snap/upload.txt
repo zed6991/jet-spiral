@@ -1,0 +1,11 @@
+Title: What If Your Elevator Cable Snaps? 🛗 #shorts
+
+Description:
+In 1854, Elisha Otis stood on a raised platform at the New York Crystal Palace and had the rope cut. The platform dropped a few inches and stopped: a spring-loaded catch snapped out and locked into toothed rails. Modern elevators hang on several steel ropes, any one of which can hold the car by itself. And if the car ever overspeeds, a governor (a spinning wheel at the top of the shaft) trips the safety gear, which clamps onto the guide rails and stops the car.
+
+A cut-out collage animated by code. The photo cut-outs are AI-generated illustrations, not real photos. The 1854 demonstration painting and Otis's 1861 patent drawing are public domain (Wikimedia Commons / US National Archives).
+#elevator #engineering #history #otis #howitworks #shorts
+
+Facts (checked 26 Oct 2026):
+- 1854 Crystal Palace demonstration: Otis rode the platform up, the hoisting rope was cut, and the safety catch engaged the rails after a short drop (accounts say a few inches; sources differ on axe vs. knife) ([Wikipedia: Elisha Otis](https://en.wikipedia.org/wiki/Elisha_Otis), [VTDigger](https://vtdigger.org/2017/04/16/cities-rise-thanks-vermonter/), [Guinness World Records](https://www.guinnessworldrecords.com/world-records/72451-first-safety-elevator-lift))
+- A car typically hangs from 4-8 steel ropes, any one of which can support it alone; an overspeed governor trips safeties that clamp the guide rails ([Science ABC: How safe are you in an elevator](https://www.scienceabc.com/innovation/how-safe-are-you-in-an-elevator), [US patent 5377786: Elevator with a governor](https://patents.google.com/patent/US5377786))

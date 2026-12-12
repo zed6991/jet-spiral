@@ -1,0 +1,10 @@
+Title: Your Key Is a Secret Code Cut Into Metal 🔑 #shorts
+
+Description:
+How does a key open a lock? Inside a pin-tumbler lock are stacks of pins, each split in two and pushed down by springs, which stop the cylinder from turning. Each cut on your key lifts its pin to a different height. The right key lines every split up with the edge of the cylinder (the shear line), so it turns. With the wrong key, one pin is off and the lock stays stuck.
+
+Every frame is paper-craft animation drawn by code.
+#lock #key #engineering #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- Pin tumbler locks: key pins and driver pins must split exactly at the shear line for the plug to turn ([Wikipedia: Pin tumbler lock](https://en.wikipedia.org/wiki/Pin_tumbler_lock))

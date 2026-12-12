@@ -1,0 +1,83 @@
+{
+ "title": "5,127 Failures",
+ "style": "pixel",
+ "kit": "dyson",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "An upbeat, playful adult male narrator with a light British accent and big storytelling energy, like a retro arcade announcer crossed with a documentary host. Clear and characterful.",
+ "direction": "Fun, punchy storytelling with game-show energy. Deadpan on each 'failed'. Build excitement on 'did', triumphant on 'best-selling', then a warm, knowing finish on 'prototype two'.",
+ "tts_seed": 21,
+ "tempo": 1.05,
+ "music": {
+  "engine": "ace",
+  "seed": 1984,
+  "file": "audio/music/score.mp3",
+  "drop": "did",
+  "drop_fill": true,
+  "seconds": 80,
+  "bpm": 140,
+  "key": "C major",
+  "prompt": "instrumental, upbeat 8-bit chiptune, retro NES video game soundtrack, square wave lead melody, fast arpeggios, triangle bass, noise drums, heroic and playful, level music, no vocals",
+  "db": -15
+ },
+ "sfx_ai": true,
+ "tail": 2.2,
+ "scenes": [
+  {
+   "type": "workshop",
+   "at": "start"
+  },
+  {
+   "type": "fails",
+   "at": "Prototype-0.2"
+  },
+  {
+   "type": "count",
+   "at": "By his own-0.1"
+  },
+  {
+   "type": "win",
+   "at": "And number-0.1"
+  },
+  {
+   "type": "market",
+   "at": "British companies-0.1"
+  },
+  {
+   "type": "top",
+   "at": "Within-0.1"
+  },
+  {
+   "type": "reveal",
+   "at": "That designer-0.1"
+  },
+  {
+   "type": "end",
+   "at": "So next-0.1"
+  }
+ ],
+ "keywords": [
+  "1979",
+  "failed",
+  "debt",
+  "did",
+  "Japan",
+  "1993",
+  "best-selling",
+  "Dyson",
+  "game",
+  "two"
+ ],
+ "sfx": {
+  "pin": "Retro 8-bit coin pickup sound, bright two-note blip, one-shot",
+  "buzz": "Retro 8-bit game over jingle, short descending square wave notes, one-shot",
+  "boom": "Retro 8-bit explosion, crunchy white noise burst, one-shot",
+  "stamp": "Retro 8-bit error buzz, harsh low square wave, one-shot",
+  "riser": "Retro 8-bit power-up, fast rising square wave arpeggio, ends abruptly",
+  "type": "Fast retro 8-bit counter blips ticking rapidly, continuous",
+  "whoosh": "Retro 8-bit swoosh, quick noise sweep, one-shot",
+  "whooshDown": "Retro 8-bit falling pitch slide, descending square wave, one-shot",
+  "zip": "Retro 8-bit power on sound, rising whirr, one-shot",
+  "endhit": "Retro 8-bit level complete fanfare, triumphant chiptune jingle, one-shot"
+ }
+}

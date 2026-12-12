@@ -1,0 +1,13 @@
+Title: Why Do Eyes Glow Red in Flash Photos? 👁️ #shorts
+Category: 27
+
+Description:
+In dim light your pupils dilate. A camera flash is far too brief for them to react, so its light passes through the wide pupil to the back of the eye and reflects off the choroid, a layer rich in blood vessels behind the retina, then travels straight back toward the lens next to the flash: red eye. Red-eye reduction fires a pre-flash first so your pupils constrict before the photo. Cats and many other animals have a reflective layer behind the retina, the tapetum lucidum, which makes their eyes shine green or gold.
+
+Rendered entirely in code (a physically based raymarcher with a refractive cornea, no AI video). AI-generated narration.
+#redeye #eyes #science #photography #shorts
+
+Sources (checked 8 Nov 2026):
+- Wikipedia, Red-eye effect: https://en.wikipedia.org/wiki/Red-eye_effect
+- All About Vision, "What causes red eyes in photos?": https://www.allaboutvision.com/resources/red-eye-photo/
+- Wikipedia, Tapetum lucidum: https://en.wikipedia.org/wiki/Tapetum_lucidum

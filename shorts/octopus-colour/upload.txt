@@ -1,0 +1,18 @@
+Title: How Octopuses Change Colour in a Blink 🐙 #shorts
+Category: 27
+
+Description:
+Those tiny freckles all over an octopus are chromatophores: little elastic bags of red, yellow or brown pigment. Each one is ringed by radial muscles that are wired straight to the brain. When the muscles contract, the bag is stretched wide and its colour shows; when they relax, it springs back to a speck. Firing thousands at once lets an octopus change its whole look in under a second. Below them, iridophores and leucophores reflect light into shimmering blues, greens and whites, and muscles in the skin raise bumps called papillae to copy the texture of rock or weed.
+
+The strange part: octopus eyes have only one type of light-sensing cell, so they are thought to be colour blind. How they still match colours is not settled. Ideas include their oddly shaped pupils and light-sensitive proteins in the skin itself (octopus skin does respond to light), but none is proven.
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration: voice cloned from a LibriTTS-R reader (speaker 3000, CC BY 4.0). The octopus is a stylised model, chromatophores are drawn much larger than life, and the on-screen timer is illustrative.
+#octopus #ocean #science #animals #howitworks #shorts
+
+Sources (checked 9 Dec 2026):
+- Smithsonian Ocean, How Octopuses and Squids Change Color: https://ocean.si.edu/ocean-life/invertebrates/how-octopuses-and-squids-change-color
+- Live Science, How do octopuses change color?: https://www.livescience.com/how-do-octopuses-change-color
+- Science Friday, Secrets of Cephalopod Camouflage: https://www.sciencefriday.com/articles/secrets-of-cephalopod-camouflage/
+- Hadjisolomou et al. 2021, Frontiers in Physiology (chromatophore response timing): https://www.frontiersin.org/articles/10.3389/fphys.2021.675252
+- Ramirez & Oakley 2015, Journal of Experimental Biology (light-activated chromatophores in octopus skin): https://pmc.ncbi.nlm.nih.gov/articles/PMC4448664
+- Scientific American, Octopuses Are Colorblind. Here's How They See the World: https://www.scientificamerican.com/article/octopuses-are-colorblind-heres-how-they-see-the-world/

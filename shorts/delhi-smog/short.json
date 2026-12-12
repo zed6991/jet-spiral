@@ -1,0 +1,85 @@
+{
+ "fps": 30,
+ "tts": "comfy",
+ "voice": "Narrator",
+ "tts_temperature": 0.8,
+ "voice_fx": "hq",
+ "captionSize": 90,
+ "captionWords": 3,
+ "captionChars": 14,
+ "style": "real",
+ "tempo": 1.0,
+ "tail": 1.8,
+ "sfx_ai": true,
+ "kitLibs": [
+  "cardkit"
+ ],
+ "tts_takes": 4,
+ "tts_window": [
+  33,
+  39.5
+ ],
+ "voice_design": "A friendly, natural American woman in her late twenties, talking to a friend across the table. Warm, bright and genuinely curious, with a light smile in her voice. Conversational, clear, not an announcer.",
+ "title": "Why Does Delhi's Air Get Trapped Every November?",
+ "kit": "smog",
+ "tts_seed": 501,
+ "music": {
+  "engine": "ace",
+  "seed": 7411,
+  "file": "audio/music/score.mp3",
+  "seconds": 45,
+  "bpm": 88,
+  "key": "A minor",
+  "db": -16,
+  "prompt": "instrumental, curious calm documentary, soft sitar plucks, warm pads, gentle tabla, light marimba, crafty handmade feel, slightly hazy then resolving warm, no vocals"
+ },
+ "sfx": {
+  "whoosh": "Soft airy cinematic whoosh, one-shot",
+  "stamp": "Deep soft cinematic impact hit, one-shot",
+  "riser": "Short rising shimmer build-up, half a second, one-shot",
+  "ding": "Soft warm glass chime, one-shot",
+  "blip": "Tiny soft UI tick, one-shot",
+  "click": "Single crisp small plastic click, one-shot",
+  "paper": "Cardboard lid lifted off a box, light papery scrape, one-shot",
+  "tug": "Fabric tug and stretch, one-shot",
+  "wind": "Soft gentle breeze, short, one-shot",
+  "firework": "Distant small firework pop and crackle, one-shot",
+  "car": "Small car passing by, short, one-shot",
+  "fire": "Small crackling fire, short, one-shot"
+ },
+ "direction": "Simple and friendly, like explaining something cool to a curious 12-year-old. Natural, relaxed pace, short sentences, a little playful, warm payoff at the end.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start"
+  },
+  {
+   "type": "eve",
+   "at": "On the night-0.1"
+  },
+  {
+   "type": "normal",
+   "at": "Here's the trick-0.1"
+  },
+  {
+   "type": "cold",
+   "at": "But on cold-0.1"
+  },
+  {
+   "type": "lid",
+   "at": "Now the cold-0.1"
+  },
+  {
+   "type": "trap",
+   "at": "Smoke from-0.1"
+  },
+  {
+   "type": "pile",
+   "at": "And with no-0.1"
+  },
+  {
+   "type": "end",
+   "at": "Same city-0.1"
+  }
+ ]
+}

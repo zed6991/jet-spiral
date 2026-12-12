@@ -1,0 +1,11 @@
+Title: Your Microwave Doesn't Cook Food 🎮 #shorts
+
+Description:
+How does a microwave heat your food? A tube called a magnetron shoots invisible microwaves into the box. Almost all food has water in it, and every water molecule has a plus end and a minus end, a bit like a tiny magnet. The waves flip back and forth billions of times a second, so the water keeps twisting to line up with them. All that jostling turns into heat. And the holes in the door are far too small for the 12 cm waves to get out, but light gets through, so you can still watch your food.
+
+Every frame is 8-bit pixel art drawn by code.
+#microwave #science #physics #howitworks #shorts
+
+Facts (checked 17 Oct 2026):
+- Ovens run at about 2.45 GHz; water molecules are polar and rotate as they keep trying to line up with the alternating field, which heats the food. Water has no special "resonance" at this frequency ([Wikipedia: Microwave oven](https://en.wikipedia.org/wiki/Microwave_oven), [FDA](https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens))
+- The magnetron makes waves about 12 cm long; the door's holes are too small for them to pass but let light through ([Explain That Stuff](https://www.explainthatstuff.com/microwaveovens.html))

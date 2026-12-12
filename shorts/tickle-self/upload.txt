@@ -1,0 +1,10 @@
+Title: Why You Can't Tickle Yourself 🤭 #shorts
+
+Description:
+When you move, your brain sends a copy of the movement plan to the cerebellum, which predicts the touch you're about to feel and turns the feeling down. No surprise, no tickle. Someone else's touch can't be predicted, so it tickles. In a UCL experiment, people used a robot to tickle their own hand; adding a delay of about a fifth of a second made it feel more ticklish, because the prediction no longer matched.
+
+Every frame is a 3D voxel world built by code.
+#brain #science #psychology #funfacts #howitworks #shorts
+
+Facts (checked 24 Oct 2026):
+- Self-produced touch is predicted by the cerebellum and feels less tickly; robot delays up to 200 ms increased tickliness (Blakemore, Wolpert & Frith, Nature Neuroscience 1998) ([Scientific American](https://www.scientificamerican.com/article/why-cant-a-person-tickle/))

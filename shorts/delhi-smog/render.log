@@ -1,0 +1,29 @@
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/delhi-smog 1080 /Users/zaeed/one-shot-video-local/shorts/delhi-smog/out/delhi-smog.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1067  110s  eta 1850s
+frame 120/1067  209s  eta 1650s
+frame 180/1067  309s  eta 1525s
+frame 240/1067  401s  eta 1382s
+frame 300/1067  492s  eta 1258s
+frame 360/1067  583s  eta 1145s
+frame 420/1067  675s  eta 1041s
+frame 480/1067  770s  eta 942s
+frame 540/1067  864s  eta 843s
+frame 600/1067  957s  eta 745s
+frame 660/1067  1056s  eta 651s
+frame 720/1067  1151s  eta 555s
+frame 780/1067  1247s  eta 459s
+frame 840/1067  1343s  eta 363s
+frame 900/1067  1437s  eta 267s
+frame 960/1067  1531s  eta 171s
+frame 1020/1067  1621s  eta 75s
+done 1080px x 1067 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/delhi-smog/out/delhi-smog.mp4 in 1705s
+   render done in 1706s
+all done in 1706s

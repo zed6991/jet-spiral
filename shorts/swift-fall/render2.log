@@ -1,0 +1,29 @@
+== render
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/render.js /Users/zaeed/one-shot-video-local/shorts/swift-fall 1080 /Users/zaeed/one-shot-video-local/shorts/swift-fall/out/swift-fall.mp4
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+frame 60/1047  11s  eta 188s
+frame 120/1047  20s  eta 157s
+frame 180/1047  29s  eta 141s
+frame 240/1047  38s  eta 129s
+frame 300/1047  48s  eta 120s
+frame 360/1047  58s  eta 111s
+frame 420/1047  69s  eta 102s
+frame 480/1047  79s  eta 94s
+frame 540/1047  89s  eta 84s
+frame 600/1047  99s  eta 74s
+frame 660/1047  110s  eta 64s
+frame 720/1047  120s  eta 55s
+frame 780/1047  130s  eta 45s
+frame 840/1047  140s  eta 35s
+frame 900/1047  150s  eta 25s
+frame 960/1047  160s  eta 14s
+frame 1020/1047  173s  eta 5s
+done 1080px x 1047 frames, 6 workers -> /Users/zaeed/one-shot-video-local/shorts/swift-fall/out/swift-fall.mp4 in 189s
+   render done in 190s
+all done in 190s

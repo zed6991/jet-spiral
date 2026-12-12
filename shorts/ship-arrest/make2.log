@@ -1,0 +1,20 @@
+== events
+  $ /Users/zaeed/tools/node/bin/node /Users/zaeed/one-shot-video-local/engine/tools/events.js /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+[page] Failed to load resource: the server responded with a status of 404 (Not Found)
+39 events, duration 33.45s, end hit 31.65s, drop cue null -> /Users/zaeed/one-shot-video-local/shorts/ship-arrest/audio/events.json
+   events done in 1s
+== sfx
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/sfx_ai.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+AI sfx pack: 34 files in /Users/zaeed/one-shot-video-local/shorts/ship-arrest/audio/sfx
+   sfx done in 1s
+== mix
+  $ /Users/zaeed/one-shot-video/.venv/bin/python /Users/zaeed/one-shot-video-local/engine/tools/mix.py /Users/zaeed/one-shot-video-local/shorts/ship-arrest
+music: drops []; track starts at 0.00s
+narration over bed: min 6.5 dB, median 20.0 dB
+39 sound events; measured -14.14 LUFS -> /Users/zaeed/one-shot-video-local/shorts/ship-arrest/audio/mix.wav
+   mix done in 6s
+== check
+info  loudness -14.0 LUFS, true peak -1.2 dBFS
+0 failure(s), 0 warning(s)
+   check done in 0s
+all done in 8s

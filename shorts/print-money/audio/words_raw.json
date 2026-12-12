@@ -1,0 +1,471 @@
+{
+ "text": " Why can't a country just print more money, and make everyone rich? Picture a tiny island. It has ten loaves of bread, and ten coins. So each loaf costs one coin. Now the king prints ten more coins. Everyone feels richer! But the bakery still only makes ten loaves. More coins are chasing the same bread. So the price goes up, to two coins. Nobody is richer. Each coin just buys less. That's inflation. Zimbabwe printed money like this. In 2008, prices were doubling about every day. Money isn't wealth. The bread is.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "can't",
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "word": "a",
+   "start": 0.7,
+   "end": 0.74
+  },
+  {
+   "word": "country",
+   "start": 0.74,
+   "end": 1.04
+  },
+  {
+   "word": "just",
+   "start": 1.04,
+   "end": 1.4
+  },
+  {
+   "word": "print",
+   "start": 1.68,
+   "end": 1.8
+  },
+  {
+   "word": "more",
+   "start": 1.8,
+   "end": 2.04
+  },
+  {
+   "word": "money,",
+   "start": 2.04,
+   "end": 2.34
+  },
+  {
+   "word": "and",
+   "start": 2.84,
+   "end": 2.84
+  },
+  {
+   "word": "make",
+   "start": 2.84,
+   "end": 3.08
+  },
+  {
+   "word": "everyone",
+   "start": 3.08,
+   "end": 3.46
+  },
+  {
+   "word": "rich?",
+   "start": 3.46,
+   "end": 4.4
+  },
+  {
+   "word": "Picture",
+   "start": 4.4,
+   "end": 4.4
+  },
+  {
+   "word": "a",
+   "start": 4.4,
+   "end": 4.82
+  },
+  {
+   "word": "tiny",
+   "start": 4.98,
+   "end": 5.24
+  },
+  {
+   "word": "island.",
+   "start": 5.24,
+   "end": 5.54
+  },
+  {
+   "word": "It",
+   "start": 6.06,
+   "end": 6.08
+  },
+  {
+   "word": "has",
+   "start": 6.08,
+   "end": 6.24
+  },
+  {
+   "word": "ten",
+   "start": 6.24,
+   "end": 6.52
+  },
+  {
+   "word": "loaves",
+   "start": 6.52,
+   "end": 6.8
+  },
+  {
+   "word": "of",
+   "start": 6.8,
+   "end": 6.94
+  },
+  {
+   "word": "bread,",
+   "start": 6.94,
+   "end": 7.24
+  },
+  {
+   "word": "and",
+   "start": 7.62,
+   "end": 7.62
+  },
+  {
+   "word": "ten",
+   "start": 7.62,
+   "end": 7.84
+  },
+  {
+   "word": "coins.",
+   "start": 7.84,
+   "end": 8.32
+  },
+  {
+   "word": "So",
+   "start": 8.66,
+   "end": 8.8
+  },
+  {
+   "word": "each",
+   "start": 8.8,
+   "end": 9.16
+  },
+  {
+   "word": "loaf",
+   "start": 9.16,
+   "end": 9.5
+  },
+  {
+   "word": "costs",
+   "start": 9.5,
+   "end": 9.9
+  },
+  {
+   "word": "one",
+   "start": 9.9,
+   "end": 10.3
+  },
+  {
+   "word": "coin.",
+   "start": 10.3,
+   "end": 10.4
+  },
+  {
+   "word": "Now",
+   "start": 10.94,
+   "end": 11.08
+  },
+  {
+   "word": "the",
+   "start": 11.08,
+   "end": 11.28
+  },
+  {
+   "word": "king",
+   "start": 11.28,
+   "end": 11.46
+  },
+  {
+   "word": "prints",
+   "start": 11.46,
+   "end": 11.88
+  },
+  {
+   "word": "ten",
+   "start": 11.88,
+   "end": 12.3
+  },
+  {
+   "word": "more",
+   "start": 12.3,
+   "end": 12.6
+  },
+  {
+   "word": "coins.",
+   "start": 12.6,
+   "end": 13.35
+  },
+  {
+   "word": "Everyone",
+   "start": 13.4,
+   "end": 13.66
+  },
+  {
+   "word": "feels",
+   "start": 13.66,
+   "end": 14.08
+  },
+  {
+   "word": "richer!",
+   "start": 14.08,
+   "end": 14.54
+  },
+  {
+   "word": "But",
+   "start": 14.84,
+   "end": 14.98
+  },
+  {
+   "word": "the",
+   "start": 14.98,
+   "end": 15.3
+  },
+  {
+   "word": "bakery",
+   "start": 15.34,
+   "end": 15.66
+  },
+  {
+   "word": "still",
+   "start": 15.66,
+   "end": 16.02
+  },
+  {
+   "word": "only",
+   "start": 16.02,
+   "end": 16.34
+  },
+  {
+   "word": "makes",
+   "start": 16.34,
+   "end": 16.66
+  },
+  {
+   "word": "ten",
+   "start": 16.66,
+   "end": 16.94
+  },
+  {
+   "word": "loaves.",
+   "start": 16.94,
+   "end": 17.3
+  },
+  {
+   "word": "More",
+   "start": 17.8,
+   "end": 17.94
+  },
+  {
+   "word": "coins",
+   "start": 17.94,
+   "end": 18.3
+  },
+  {
+   "word": "are",
+   "start": 18.3,
+   "end": 18.66
+  },
+  {
+   "word": "chasing",
+   "start": 18.66,
+   "end": 19.02
+  },
+  {
+   "word": "the",
+   "start": 19.02,
+   "end": 19.28
+  },
+  {
+   "word": "same",
+   "start": 19.28,
+   "end": 19.48
+  },
+  {
+   "word": "bread.",
+   "start": 19.48,
+   "end": 19.8
+  },
+  {
+   "word": "So",
+   "start": 20.2,
+   "end": 20.38
+  },
+  {
+   "word": "the",
+   "start": 20.38,
+   "end": 20.7
+  },
+  {
+   "word": "price",
+   "start": 20.74,
+   "end": 20.88
+  },
+  {
+   "word": "goes",
+   "start": 20.88,
+   "end": 21.08
+  },
+  {
+   "word": "up,",
+   "start": 21.08,
+   "end": 21.26
+  },
+  {
+   "word": "to",
+   "start": 21.7,
+   "end": 21.8
+  },
+  {
+   "word": "two",
+   "start": 21.8,
+   "end": 22.06
+  },
+  {
+   "word": "coins.",
+   "start": 22.06,
+   "end": 22.56
+  },
+  {
+   "word": "Nobody",
+   "start": 22.88,
+   "end": 23.08
+  },
+  {
+   "word": "is",
+   "start": 23.08,
+   "end": 23.44
+  },
+  {
+   "word": "richer.",
+   "start": 23.44,
+   "end": 23.54
+  },
+  {
+   "word": "Each",
+   "start": 24.08,
+   "end": 24.26
+  },
+  {
+   "word": "coin",
+   "start": 24.36,
+   "end": 24.6
+  },
+  {
+   "word": "just",
+   "start": 24.6,
+   "end": 24.94
+  },
+  {
+   "word": "buys",
+   "start": 24.94,
+   "end": 25.38
+  },
+  {
+   "word": "less.",
+   "start": 25.38,
+   "end": 26.23
+  },
+  {
+   "word": "That's",
+   "start": 26.46,
+   "end": 26.66
+  },
+  {
+   "word": "inflation.",
+   "start": 26.66,
+   "end": 27.9
+  },
+  {
+   "word": "Zimbabwe",
+   "start": 27.94,
+   "end": 27.94
+  },
+  {
+   "word": "printed",
+   "start": 27.94,
+   "end": 28.38
+  },
+  {
+   "word": "money",
+   "start": 28.38,
+   "end": 28.6
+  },
+  {
+   "word": "like",
+   "start": 28.6,
+   "end": 28.84
+  },
+  {
+   "word": "this.",
+   "start": 28.84,
+   "end": 28.94
+  },
+  {
+   "word": "In",
+   "start": 29.7,
+   "end": 29.7
+  },
+  {
+   "word": "2008,",
+   "start": 29.7,
+   "end": 30.62
+  },
+  {
+   "word": "prices",
+   "start": 30.74,
+   "end": 30.74
+  },
+  {
+   "word": "were",
+   "start": 30.74,
+   "end": 31.0
+  },
+  {
+   "word": "doubling",
+   "start": 31.06,
+   "end": 31.28
+  },
+  {
+   "word": "about",
+   "start": 31.28,
+   "end": 31.66
+  },
+  {
+   "word": "every",
+   "start": 31.66,
+   "end": 32.14
+  },
+  {
+   "word": "day.",
+   "start": 32.14,
+   "end": 32.96
+  },
+  {
+   "word": "Money",
+   "start": 32.96,
+   "end": 33.14
+  },
+  {
+   "word": "isn't",
+   "start": 33.14,
+   "end": 33.68
+  },
+  {
+   "word": "wealth.",
+   "start": 33.68,
+   "end": 33.86
+  },
+  {
+   "word": "The",
+   "start": 34.36,
+   "end": 34.44
+  },
+  {
+   "word": "bread",
+   "start": 34.48,
+   "end": 34.64
+  },
+  {
+   "word": "is.",
+   "start": 34.64,
+   "end": 34.74
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

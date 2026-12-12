@@ -1,0 +1,491 @@
+{
+ "text": " Your elevator cable just snapped. Don't panic. In 1854, a man named Elisha Otis stood on a platform, high above a crowd, and gave an order. Cut the rope. Whack! It dropped... a few inches. And stopped. Steel teeth sprang out and bit into the rails. Today it's even safer. Your elevator hangs on several steel cables, and each one can hold the whole car by itself. And if it ever falls too fast, a spinning wheel up top trips the brakes. Clamps grab the rails. Stop. So the scariest thing in an elevator... is the music.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "word": "elevator",
+   "start": 0.2,
+   "end": 0.46
+  },
+  {
+   "word": "cable",
+   "start": 0.46,
+   "end": 0.96
+  },
+  {
+   "word": "just",
+   "start": 0.96,
+   "end": 1.54
+  },
+  {
+   "word": "snapped.",
+   "start": 1.54,
+   "end": 2.64
+  },
+  {
+   "word": "Don't",
+   "start": 2.64,
+   "end": 2.78
+  },
+  {
+   "word": "panic.",
+   "start": 2.78,
+   "end": 3.64
+  },
+  {
+   "word": "In",
+   "start": 3.66,
+   "end": 3.66
+  },
+  {
+   "word": "1854,",
+   "start": 3.66,
+   "end": 5.04
+  },
+  {
+   "word": "a",
+   "start": 5.06,
+   "end": 5.06
+  },
+  {
+   "word": "man",
+   "start": 5.06,
+   "end": 5.24
+  },
+  {
+   "word": "named",
+   "start": 5.24,
+   "end": 5.54
+  },
+  {
+   "word": "Elisha",
+   "start": 5.54,
+   "end": 6.24
+  },
+  {
+   "word": "Otis",
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "word": "stood",
+   "start": 6.48,
+   "end": 6.74
+  },
+  {
+   "word": "on",
+   "start": 6.74,
+   "end": 6.86
+  },
+  {
+   "word": "a",
+   "start": 6.86,
+   "end": 6.94
+  },
+  {
+   "word": "platform,",
+   "start": 6.94,
+   "end": 7.54
+  },
+  {
+   "word": "high",
+   "start": 7.72,
+   "end": 7.74
+  },
+  {
+   "word": "above",
+   "start": 7.74,
+   "end": 8.0
+  },
+  {
+   "word": "a",
+   "start": 8.0,
+   "end": 8.08
+  },
+  {
+   "word": "crowd,",
+   "start": 8.08,
+   "end": 8.26
+  },
+  {
+   "word": "and",
+   "start": 8.26,
+   "end": 8.84
+  },
+  {
+   "word": "gave",
+   "start": 8.84,
+   "end": 9.12
+  },
+  {
+   "word": "an",
+   "start": 9.12,
+   "end": 9.28
+  },
+  {
+   "word": "order.",
+   "start": 9.28,
+   "end": 9.94
+  },
+  {
+   "word": "Cut",
+   "start": 9.94,
+   "end": 9.98
+  },
+  {
+   "word": "the",
+   "start": 9.98,
+   "end": 10.12
+  },
+  {
+   "word": "rope.",
+   "start": 10.12,
+   "end": 10.47
+  },
+  {
+   "word": "Whack!",
+   "start": 11.04,
+   "end": 11.26
+  },
+  {
+   "word": "It",
+   "start": 11.64,
+   "end": 11.72
+  },
+  {
+   "word": "dropped...",
+   "start": 11.72,
+   "end": 12.27
+  },
+  {
+   "word": "a",
+   "start": 12.7,
+   "end": 12.82
+  },
+  {
+   "word": "few",
+   "start": 12.82,
+   "end": 13.14
+  },
+  {
+   "word": "inches.",
+   "start": 13.14,
+   "end": 13.44
+  },
+  {
+   "word": "And",
+   "start": 14.02,
+   "end": 14.36
+  },
+  {
+   "word": "stopped.",
+   "start": 14.36,
+   "end": 15.64
+  },
+  {
+   "word": "Steel",
+   "start": 15.64,
+   "end": 15.64
+  },
+  {
+   "word": "teeth",
+   "start": 15.64,
+   "end": 15.84
+  },
+  {
+   "word": "sprang",
+   "start": 15.84,
+   "end": 16.2
+  },
+  {
+   "word": "out",
+   "start": 16.2,
+   "end": 16.54
+  },
+  {
+   "word": "and",
+   "start": 16.54,
+   "end": 16.72
+  },
+  {
+   "word": "bit",
+   "start": 16.72,
+   "end": 17.02
+  },
+  {
+   "word": "into",
+   "start": 17.02,
+   "end": 17.36
+  },
+  {
+   "word": "the",
+   "start": 17.36,
+   "end": 17.46
+  },
+  {
+   "word": "rails.",
+   "start": 17.46,
+   "end": 17.88
+  },
+  {
+   "word": "Today",
+   "start": 18.46,
+   "end": 18.46
+  },
+  {
+   "word": "it's",
+   "start": 18.46,
+   "end": 19.12
+  },
+  {
+   "word": "even",
+   "start": 19.28,
+   "end": 19.38
+  },
+  {
+   "word": "safer.",
+   "start": 19.38,
+   "end": 20.34
+  },
+  {
+   "word": "Your",
+   "start": 20.34,
+   "end": 20.36
+  },
+  {
+   "word": "elevator",
+   "start": 20.36,
+   "end": 20.64
+  },
+  {
+   "word": "hangs",
+   "start": 20.64,
+   "end": 21.02
+  },
+  {
+   "word": "on",
+   "start": 21.02,
+   "end": 21.24
+  },
+  {
+   "word": "several",
+   "start": 21.24,
+   "end": 21.5
+  },
+  {
+   "word": "steel",
+   "start": 21.5,
+   "end": 21.88
+  },
+  {
+   "word": "cables,",
+   "start": 21.88,
+   "end": 22.44
+  },
+  {
+   "word": "and",
+   "start": 22.76,
+   "end": 22.86
+  },
+  {
+   "word": "each",
+   "start": 22.86,
+   "end": 22.98
+  },
+  {
+   "word": "one",
+   "start": 22.98,
+   "end": 23.24
+  },
+  {
+   "word": "can",
+   "start": 23.24,
+   "end": 23.42
+  },
+  {
+   "word": "hold",
+   "start": 23.42,
+   "end": 23.58
+  },
+  {
+   "word": "the",
+   "start": 23.58,
+   "end": 23.72
+  },
+  {
+   "word": "whole",
+   "start": 23.72,
+   "end": 23.88
+  },
+  {
+   "word": "car",
+   "start": 23.88,
+   "end": 24.18
+  },
+  {
+   "word": "by",
+   "start": 24.18,
+   "end": 24.26
+  },
+  {
+   "word": "itself.",
+   "start": 24.26,
+   "end": 24.66
+  },
+  {
+   "word": "And",
+   "start": 25.44,
+   "end": 25.44
+  },
+  {
+   "word": "if",
+   "start": 25.44,
+   "end": 25.54
+  },
+  {
+   "word": "it",
+   "start": 25.54,
+   "end": 25.66
+  },
+  {
+   "word": "ever",
+   "start": 25.66,
+   "end": 25.92
+  },
+  {
+   "word": "falls",
+   "start": 25.92,
+   "end": 26.26
+  },
+  {
+   "word": "too",
+   "start": 26.26,
+   "end": 26.5
+  },
+  {
+   "word": "fast,",
+   "start": 26.5,
+   "end": 26.92
+  },
+  {
+   "word": "a",
+   "start": 27.2,
+   "end": 27.2
+  },
+  {
+   "word": "spinning",
+   "start": 27.2,
+   "end": 27.5
+  },
+  {
+   "word": "wheel",
+   "start": 27.5,
+   "end": 27.8
+  },
+  {
+   "word": "up",
+   "start": 27.8,
+   "end": 27.98
+  },
+  {
+   "word": "top",
+   "start": 27.98,
+   "end": 28.16
+  },
+  {
+   "word": "trips",
+   "start": 28.16,
+   "end": 28.62
+  },
+  {
+   "word": "the",
+   "start": 28.62,
+   "end": 28.9
+  },
+  {
+   "word": "brakes.",
+   "start": 28.9,
+   "end": 29.2
+  },
+  {
+   "word": "Clamps",
+   "start": 29.74,
+   "end": 30.04
+  },
+  {
+   "word": "grab",
+   "start": 30.04,
+   "end": 30.36
+  },
+  {
+   "word": "the",
+   "start": 30.36,
+   "end": 30.7
+  },
+  {
+   "word": "rails.",
+   "start": 30.7,
+   "end": 31.3
+  },
+  {
+   "word": "Stop.",
+   "start": 32.02,
+   "end": 32.28
+  },
+  {
+   "word": "So",
+   "start": 32.66,
+   "end": 32.74
+  },
+  {
+   "word": "the",
+   "start": 32.74,
+   "end": 32.84
+  },
+  {
+   "word": "scariest",
+   "start": 32.84,
+   "end": 33.48
+  },
+  {
+   "word": "thing",
+   "start": 33.48,
+   "end": 33.66
+  },
+  {
+   "word": "in",
+   "start": 33.66,
+   "end": 33.8
+  },
+  {
+   "word": "an",
+   "start": 33.8,
+   "end": 33.88
+  },
+  {
+   "word": "elevator...",
+   "start": 33.88,
+   "end": 34.23
+  },
+  {
+   "word": "is",
+   "start": 34.68,
+   "end": 35.12
+  },
+  {
+   "word": "the",
+   "start": 35.12,
+   "end": 35.56
+  },
+  {
+   "word": "music.",
+   "start": 35.56,
+   "end": 36.16
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

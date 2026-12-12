@@ -1,0 +1,101 @@
+{
+ "title": "Your Tattoo Is Being Eaten Right Now",
+ "style": "cinema3d",
+ "kit": "tattoo",
+ "tts": "comfy",
+ "voice": "Narrator",
+ "voice_design": "A deep, calm, slightly dramatic adult male American narrator, like a viral 3D animation science channel. Low warm voice, clear diction, quietly intriguing, with a hint of menace on the hook.",
+ "direction": "Narrate like a viral 3D science-animation channel for a very young audience: simple, punchy and fast, low and gripping. Hushed and creepy on 'being eaten... right now', quick on the needle, playful on 'bad guy', a little funny on 'So they just... hold it', creepy on 'spits the ink out', building on 'again... and again... and again', then a slow hushed finish.",
+ "tts_seed": 11,
+ "tempo": 1.1,
+ "music": {
+  "engine": "ace",
+  "seed": 5151,
+  "file": "audio/music/score.mp3",
+  "drop": "Down here",
+  "drop_fill": true,
+  "seconds": 75,
+  "bpm": 96,
+  "key": "D minor",
+  "prompt": "instrumental, dark mysterious cinematic science documentary underscore, deep sub bass pulses, eerie glassy synth textures, ticking percussion, tense heartbeat rhythm, slow build into a big ominous drop, microscopic world, no vocals",
+  "db": -16
+ },
+ "sfx_ai": true,
+ "motionBlur": {
+  "samples": 5,
+  "shutter": 0.5
+ },
+ "tail": 1.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": "start",
+   "gulp": "eaten"
+  },
+  {
+   "type": "needle",
+   "at": "A needle-0.1",
+   "deep": "deep"
+  },
+  {
+   "type": "layers",
+   "at": "Not the top-0.1",
+   "top": "top layer",
+   "flake": "falls off"
+  },
+  {
+   "type": "invader",
+   "at": "Down here-0.1",
+   "invader": "bad guy",
+   "guard": "So tiny",
+   "swallow": "eat it",
+   "big": "too big",
+   "hold": "hold"
+  },
+  {
+   "type": "recycle",
+   "at": "When a cleaner-0.1",
+   "dies": "dies",
+   "spits": "spits",
+   "fresh": "A new one",
+   "again": "Again"
+  },
+  {
+   "type": "end",
+   "at": "That's why-0.1",
+   "gulp": "eaten#2"
+  }
+ ],
+ "keywords": [
+  "eaten",
+  "deep",
+  "top",
+  "falls",
+  "deeper",
+  "bad",
+  "cleaner",
+  "eat",
+  "big",
+  "hold",
+  "dies",
+  "spits",
+  "new",
+  "again",
+  "stays"
+ ],
+ "sfx": {
+  "pin": "Soft wet organic pop, small squelch, one-shot",
+  "buzz": "Low ominous alarm pulse, dark warning tone, one-shot",
+  "boom": "Deep cinematic low boom with sub bass, one-shot",
+  "stamp": "Heavy cinematic impact hit, short, one-shot",
+  "riser": "Dark cinematic riser, rising tension swell, ends abruptly",
+  "type": "Electric tattoo machine buzzing continuously, rapid needle vibration, close up, steady",
+  "whoosh": "Fast cinematic whoosh, airy swish, one-shot",
+  "whooshDown": "Deep descending whoosh, diving down, one-shot",
+  "zip": "Wet slimy gulp, organic swallowing squelch, one-shot",
+  "endhit": "Deep cinematic final boom with long dark tail, one-shot"
+ },
+ "captionWords": 3,
+ "captionChars": 14,
+ "captionSize": 100
+}

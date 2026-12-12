@@ -1,0 +1,437 @@
+{
+ "duration": 37.42,
+ "endHit": 35.62,
+ "drop": null,
+ "events": [
+  {
+   "kind": "sparkle",
+   "t": 0.2
+  },
+  {
+   "kind": "glint",
+   "t": 1.6
+  },
+  {
+   "kind": "clink",
+   "t": 1.76
+  },
+  {
+   "kind": "glint",
+   "t": 2.57
+  },
+  {
+   "kind": "stamp",
+   "t": 4.58
+  },
+  {
+   "kind": "tick",
+   "t": 3.68
+  },
+  {
+   "kind": "glint",
+   "t": 4.954
+  },
+  {
+   "kind": "whoosh",
+   "t": 3.33
+  },
+  {
+   "kind": "laser",
+   "t": 6.65
+  },
+  {
+   "kind": "tick",
+   "t": 6.954
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.254
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.49
+  },
+  {
+   "kind": "tick",
+   "t": 10.27
+  },
+  {
+   "kind": "stamp",
+   "t": 11.67
+  },
+  {
+   "kind": "whoosh",
+   "t": 8.09
+  },
+  {
+   "kind": "laser",
+   "t": 12.79
+  },
+  {
+   "kind": "glint",
+   "t": 15.83
+  },
+  {
+   "kind": "glint",
+   "t": 16.85
+  },
+  {
+   "kind": "tick",
+   "t": 14.62
+  },
+  {
+   "kind": "whooshDown",
+   "t": 18.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 12.59
+  },
+  {
+   "kind": "sparkle",
+   "t": 20.19
+  },
+  {
+   "kind": "stamp",
+   "t": 20.44
+  },
+  {
+   "kind": "glint",
+   "t": 21.09
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.99
+  },
+  {
+   "kind": "riser",
+   "t": 25.27
+  },
+  {
+   "kind": "sparkle",
+   "t": 25.87
+  },
+  {
+   "kind": "stamp",
+   "t": 28.08
+  },
+  {
+   "kind": "glint",
+   "t": 22.084
+  },
+  {
+   "kind": "blip",
+   "t": 22.73
+  },
+  {
+   "kind": "glint",
+   "t": 25.08
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.184
+  },
+  {
+   "kind": "laser",
+   "t": 29.199
+  },
+  {
+   "kind": "whooshDown",
+   "t": 31.17
+  },
+  {
+   "kind": "stamp",
+   "t": 31.66
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.899
+  },
+  {
+   "kind": "sparkle",
+   "t": 32.75
+  },
+  {
+   "kind": "glint",
+   "t": 33.83
+  },
+  {
+   "kind": "stamp",
+   "t": 34.76
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.45
+  },
+  {
+   "kind": "endhit",
+   "t": 35.62
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 3.4299999999999997,
+  "finaleAt": 35.62
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.55,
+   "text": "Why does a"
+  },
+  {
+   "s": 0.55,
+   "e": 1.81,
+   "text": "diamond sparkle, but a"
+  },
+  {
+   "s": 1.81,
+   "e": 2.37,
+   "text": "glass copy"
+  },
+  {
+   "s": 2.37,
+   "e": 3.53,
+   "text": "looks dull?"
+  },
+  {
+   "s": 3.53,
+   "e": 4.53,
+   "text": "Same shape."
+  },
+  {
+   "s": 4.53,
+   "e": 5.454,
+   "text": "Same cut."
+  },
+  {
+   "s": 5.454,
+   "e": 6.07,
+   "text": "The secret is"
+  },
+  {
+   "s": 6.07,
+   "e": 6.71,
+   "text": "how hard a"
+  },
+  {
+   "s": 6.71,
+   "e": 7.43,
+   "text": "diamond bends"
+  },
+  {
+   "s": 7.43,
+   "e": 8.29,
+   "text": "light."
+  },
+  {
+   "s": 8.29,
+   "e": 8.81,
+   "text": "Inside a"
+  },
+  {
+   "s": 8.81,
+   "e": 9.75,
+   "text": "diamond, light"
+  },
+  {
+   "s": 9.75,
+   "e": 10.71,
+   "text": "slows to less"
+  },
+  {
+   "s": 10.71,
+   "e": 11.57,
+   "text": "than half its"
+  },
+  {
+   "s": 11.57,
+   "e": 12.79,
+   "text": "normal speed."
+  },
+  {
+   "s": 12.79,
+   "e": 13.21,
+   "text": "So it bends"
+  },
+  {
+   "s": 13.21,
+   "e": 14.35,
+   "text": "sharply, and"
+  },
+  {
+   "s": 14.35,
+   "e": 15.37,
+   "text": "it gets trapped."
+  },
+  {
+   "s": 15.403,
+   "e": 15.73,
+   "text": "It hits the"
+  },
+  {
+   "s": 15.73,
+   "e": 16.65,
+   "text": "back faces and"
+  },
+  {
+   "s": 16.65,
+   "e": 17.45,
+   "text": "bounces right"
+  },
+  {
+   "s": 17.45,
+   "e": 18.35,
+   "text": "back up,"
+  },
+  {
+   "s": 18.35,
+   "e": 18.75,
+   "text": "instead of"
+  },
+  {
+   "s": 18.75,
+   "e": 19.27,
+   "text": "leaking out"
+  },
+  {
+   "s": 19.27,
+   "e": 20.19,
+   "text": "the bottom."
+  },
+  {
+   "s": 20.19,
+   "e": 20.57,
+   "text": "That's the"
+  },
+  {
+   "s": 20.57,
+   "e": 21.384,
+   "text": "sparkle."
+  },
+  {
+   "s": 21.384,
+   "e": 21.83,
+   "text": "And every"
+  },
+  {
+   "s": 21.83,
+   "e": 22.73,
+   "text": "color bends a"
+  },
+  {
+   "s": 22.73,
+   "e": 23.53,
+   "text": "slightly different"
+  },
+  {
+   "s": 23.53,
+   "e": 24.49,
+   "text": "amount, so"
+  },
+  {
+   "s": 24.49,
+   "e": 25.03,
+   "text": "white light"
+  },
+  {
+   "s": 25.03,
+   "e": 25.87,
+   "text": "splits into"
+  },
+  {
+   "s": 25.87,
+   "e": 27.53,
+   "text": "tiny rainbows."
+  },
+  {
+   "s": 27.53,
+   "e": 28.03,
+   "text": "Jewelers call"
+  },
+  {
+   "s": 28.03,
+   "e": 29.099,
+   "text": "that fire."
+  },
+  {
+   "s": 29.099,
+   "e": 29.59,
+   "text": "Glass bends"
+  },
+  {
+   "s": 29.59,
+   "e": 30.612,
+   "text": "light less,"
+  },
+  {
+   "s": 30.612,
+   "e": 31.19,
+   "text": "so most of"
+  },
+  {
+   "s": 31.19,
+   "e": 31.83,
+   "text": "it slips out"
+  },
+  {
+   "s": 31.83,
+   "e": 32.65,
+   "text": "the back."
+  },
+  {
+   "s": 32.65,
+   "e": 33.61,
+   "text": "A diamond is"
+  },
+  {
+   "s": 33.61,
+   "e": 34.29,
+   "text": "a light trap"
+  },
+  {
+   "s": 34.29,
+   "e": 36.07,
+   "text": "with one exit."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   3.4299999999999997,
+   3.8299999999999996
+  ],
+  [
+   5.354,
+   5.7540000000000004
+  ],
+  [
+   8.19,
+   8.59
+  ],
+  [
+   12.69,
+   13.09
+  ],
+  [
+   20.09,
+   20.49
+  ],
+  [
+   21.284,
+   21.683999999999997
+  ],
+  [
+   28.999,
+   29.398999999999997
+  ],
+  [
+   32.55,
+   32.949999999999996
+  ]
+ ]
+}

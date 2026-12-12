@@ -1,0 +1,454 @@
+{
+ "duration": 39.2,
+ "endHit": 37.4,
+ "drop": 9.19,
+ "events": [
+  {
+   "kind": "growlS",
+   "t": 0.05
+  },
+  {
+   "kind": "stamp",
+   "t": 0.1
+  },
+  {
+   "kind": "buzz",
+   "t": 2.36
+  },
+  {
+   "kind": "broom",
+   "t": 3.49
+  },
+  {
+   "kind": "pin",
+   "t": 3.89
+  },
+  {
+   "kind": "tick",
+   "t": 4.93
+  },
+  {
+   "kind": "pin",
+   "t": 6.69
+  },
+  {
+   "kind": "tick",
+   "t": 7.37
+  },
+  {
+   "kind": "tick",
+   "t": 7.75
+  },
+  {
+   "kind": "pin",
+   "t": 11.01
+  },
+  {
+   "kind": "tick",
+   "t": 9.93
+  },
+  {
+   "kind": "tick",
+   "t": 5.37
+  },
+  {
+   "kind": "pin",
+   "t": 8.36
+  },
+  {
+   "kind": "squelch",
+   "t": 9.2
+  },
+  {
+   "kind": "broom",
+   "t": 11.85
+  },
+  {
+   "kind": "gurgle",
+   "t": 13.39
+  },
+  {
+   "kind": "pin",
+   "t": 15.19
+  },
+  {
+   "kind": "squelch",
+   "t": 16.19
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.71
+  },
+  {
+   "kind": "whooshDown",
+   "t": 17.348
+  },
+  {
+   "kind": "stamp",
+   "t": 18.31
+  },
+  {
+   "kind": "stamp",
+   "t": 18.71
+  },
+  {
+   "kind": "stamp",
+   "t": 19.33
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.178
+  },
+  {
+   "kind": "muffledS",
+   "t": 21.97
+  },
+  {
+   "kind": "pin",
+   "t": 23.47
+  },
+  {
+   "kind": "bubbles",
+   "t": 24.46
+  },
+  {
+   "kind": "squelch",
+   "t": 25.83
+  },
+  {
+   "kind": "growlS",
+   "t": 27.74
+  },
+  {
+   "kind": "stamp",
+   "t": 27.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.31
+  },
+  {
+   "kind": "alarm",
+   "t": 30.03
+  },
+  {
+   "kind": "squelch",
+   "t": 30.55
+  },
+  {
+   "kind": "tick",
+   "t": 31.57
+  },
+  {
+   "kind": "pin",
+   "t": 32.27
+  },
+  {
+   "kind": "whoosh",
+   "t": 28.24
+  },
+  {
+   "kind": "pin",
+   "t": 34.49
+  },
+  {
+   "kind": "bagS",
+   "t": 35.55
+  },
+  {
+   "kind": "binS",
+   "t": 36.6
+  },
+  {
+   "kind": "stamp",
+   "t": 36.65
+  },
+  {
+   "kind": "whoosh",
+   "t": 33.21
+  },
+  {
+   "kind": "endhit",
+   "t": 37.4
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.83,
+  "finaleAt": 37.4
+ },
+ "captions": [
+  {
+   "s": 0.15,
+   "e": 0.89,
+   "text": "That growl"
+  },
+  {
+   "s": 0.89,
+   "e": 1.27,
+   "text": "isn't your"
+  },
+  {
+   "s": 1.27,
+   "e": 2.31,
+   "text": "stomach asking"
+  },
+  {
+   "s": 2.31,
+   "e": 3.41,
+   "text": "for food."
+  },
+  {
+   "s": 3.41,
+   "e": 3.59,
+   "text": "It's a"
+  },
+  {
+   "s": 3.59,
+   "e": 4.93,
+   "text": "cleaning crew."
+  },
+  {
+   "s": 4.93,
+   "e": 5.37,
+   "text": "About two"
+  },
+  {
+   "s": 5.37,
+   "e": 6.13,
+   "text": "hours after"
+  },
+  {
+   "s": 6.13,
+   "e": 6.69,
+   "text": "your last"
+  },
+  {
+   "s": 6.69,
+   "e": 7.75,
+   "text": "meal, your gut"
+  },
+  {
+   "s": 7.75,
+   "e": 8.41,
+   "text": "starts a"
+  },
+  {
+   "s": 8.41,
+   "e": 9.19,
+   "text": "sweep."
+  },
+  {
+   "s": 9.19,
+   "e": 9.93,
+   "text": "A wave of"
+  },
+  {
+   "s": 9.93,
+   "e": 10.07,
+   "text": "squeezing"
+  },
+  {
+   "s": 10.07,
+   "e": 11.01,
+   "text": "starts at your"
+  },
+  {
+   "s": 11.01,
+   "e": 11.85,
+   "text": "stomach and"
+  },
+  {
+   "s": 11.85,
+   "e": 12.65,
+   "text": "rolls all the"
+  },
+  {
+   "s": 12.65,
+   "e": 13.39,
+   "text": "way down your"
+  },
+  {
+   "s": 13.39,
+   "e": 14.55,
+   "text": "intestines,"
+  },
+  {
+   "s": 14.55,
+   "e": 14.95,
+   "text": "pushing out"
+  },
+  {
+   "s": 14.95,
+   "e": 15.19,
+   "text": "leftover"
+  },
+  {
+   "s": 15.19,
+   "e": 16.19,
+   "text": "crumbs and"
+  },
+  {
+   "s": 16.19,
+   "e": 17.24,
+   "text": "bacteria."
+  },
+  {
+   "s": 17.398,
+   "e": 17.99,
+   "text": "Doctors call"
+  },
+  {
+   "s": 17.99,
+   "e": 18.31,
+   "text": "it the"
+  },
+  {
+   "s": 18.31,
+   "e": 18.71,
+   "text": "migrating"
+  },
+  {
+   "s": 18.71,
+   "e": 20.53,
+   "text": "motor complex."
+  },
+  {
+   "s": 20.53,
+   "e": 20.91,
+   "text": "With food"
+  },
+  {
+   "s": 20.91,
+   "e": 22.07,
+   "text": "inside, it's"
+  },
+  {
+   "s": 22.07,
+   "e": 22.97,
+   "text": "muffled."
+  },
+  {
+   "s": 22.97,
+   "e": 23.23,
+   "text": "But when"
+  },
+  {
+   "s": 23.23,
+   "e": 24.13,
+   "text": "you're empty,"
+  },
+  {
+   "s": 24.13,
+   "e": 24.89,
+   "text": "it's just gas"
+  },
+  {
+   "s": 24.89,
+   "e": 25.43,
+   "text": "and liquid"
+  },
+  {
+   "s": 25.43,
+   "e": 26.21,
+   "text": "getting shoved"
+  },
+  {
+   "s": 26.21,
+   "e": 26.75,
+   "text": "through a"
+  },
+  {
+   "s": 26.75,
+   "e": 27.89,
+   "text": "tube."
+  },
+  {
+   "s": 27.89,
+   "e": 28.46,
+   "text": "Rumble."
+  },
+  {
+   "s": 28.46,
+   "e": 28.99,
+   "text": "If you still"
+  },
+  {
+   "s": 28.99,
+   "e": 29.907,
+   "text": "don't eat,"
+  },
+  {
+   "s": 29.907,
+   "e": 30.55,
+   "text": "the wave comes"
+  },
+  {
+   "s": 30.55,
+   "e": 31.57,
+   "text": "back, every"
+  },
+  {
+   "s": 31.57,
+   "e": 32.27,
+   "text": "hour and a"
+  },
+  {
+   "s": 32.27,
+   "e": 33.43,
+   "text": "half or so."
+  },
+  {
+   "s": 33.43,
+   "e": 34.19,
+   "text": "So the growl"
+  },
+  {
+   "s": 34.19,
+   "e": 35.17,
+   "text": "isn't hunger."
+  },
+  {
+   "s": 35.17,
+   "e": 35.75,
+   "text": "It's your gut"
+  },
+  {
+   "s": 35.75,
+   "e": 36.65,
+   "text": "taking out the"
+  },
+  {
+   "s": 36.65,
+   "e": 37.85,
+   "text": "trash."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.83,
+   5.23
+  ],
+  [
+   17.298,
+   17.697999999999997
+  ],
+  [
+   20.43,
+   20.83
+  ],
+  [
+   28.36,
+   28.759999999999998
+  ],
+  [
+   33.33,
+   33.73
+  ]
+ ]
+}

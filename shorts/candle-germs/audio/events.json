@@ -1,0 +1,445 @@
+{
+ "duration": 40.22,
+ "endHit": 38.62,
+ "drop": null,
+ "events": [
+  {
+   "kind": "match",
+   "t": 0,
+   "gain": -4
+  },
+  {
+   "kind": "stamp",
+   "t": 1.82
+  },
+  {
+   "kind": "riser",
+   "t": 3.01
+  },
+  {
+   "kind": "ding",
+   "t": 3.56,
+   "gain": -4
+  },
+  {
+   "kind": "stamp",
+   "t": 4.862
+  },
+  {
+   "kind": "blip",
+   "t": 6.96
+  },
+  {
+   "kind": "blip",
+   "t": 9.06
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.512
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.39
+  },
+  {
+   "kind": "squelch",
+   "t": 12.4
+  },
+  {
+   "kind": "squelch",
+   "t": 12.99,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.29
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.23
+  },
+  {
+   "kind": "riser",
+   "t": 16.83
+  },
+  {
+   "kind": "stamp",
+   "t": 17.38
+  },
+  {
+   "kind": "pop",
+   "t": 18.68,
+   "gain": -4
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.13
+  },
+  {
+   "kind": "blow",
+   "t": 20.01
+  },
+  {
+   "kind": "fizz",
+   "t": 20.51,
+   "gain": -4
+  },
+  {
+   "kind": "blip",
+   "t": 22.3
+  },
+  {
+   "kind": "stamp",
+   "t": 23.18
+  },
+  {
+   "kind": "whoosh",
+   "t": 19.69
+  },
+  {
+   "kind": "splat",
+   "t": 25.1
+  },
+  {
+   "kind": "splat",
+   "t": 25.81,
+   "gain": -3
+  },
+  {
+   "kind": "blip",
+   "t": 26.88
+  },
+  {
+   "kind": "stamp",
+   "t": 27.76
+  },
+  {
+   "kind": "whoosh",
+   "t": 23.87
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.273
+  },
+  {
+   "kind": "ding",
+   "t": 30.66
+  },
+  {
+   "kind": "blip",
+   "t": 33.78
+  },
+  {
+   "kind": "stamp",
+   "t": 31.661,
+   "gain": -4
+  },
+  {
+   "kind": "ding",
+   "t": 34.43,
+   "gain": -6
+  },
+  {
+   "kind": "stamp",
+   "t": 29.073
+  },
+  {
+   "kind": "match",
+   "t": 35.25,
+   "gain": -3
+  },
+  {
+   "kind": "riser",
+   "t": 37.41
+  },
+  {
+   "kind": "ding",
+   "t": 38.01
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.05
+  },
+  {
+   "kind": "endhit",
+   "t": 38.62
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 4.712000000000001,
+  "finaleAt": 38.62
+ },
+ "captions": [
+  {
+   "s": 0.23,
+   "e": 0.73,
+   "text": "Blowing out"
+  },
+  {
+   "s": 0.73,
+   "e": 1.11,
+   "text": "birthday"
+  },
+  {
+   "s": 1.11,
+   "e": 1.77,
+   "text": "candles feels"
+  },
+  {
+   "s": 1.77,
+   "e": 2.942,
+   "text": "harmless."
+  },
+  {
+   "s": 2.942,
+   "e": 3.51,
+   "text": "But scientists"
+  },
+  {
+   "s": 3.51,
+   "e": 4.42,
+   "text": "tested it."
+  },
+  {
+   "s": 4.812,
+   "e": 5.79,
+   "text": "At Clemson University,"
+  },
+  {
+   "s": 6.33,
+   "e": 7.01,
+   "text": "volunteers ate"
+  },
+  {
+   "s": 7.01,
+   "e": 8.03,
+   "text": "pizza, then"
+  },
+  {
+   "s": 8.03,
+   "e": 8.41,
+   "text": "blew out"
+  },
+  {
+   "s": 8.41,
+   "e": 9.11,
+   "text": "candles on a"
+  },
+  {
+   "s": 9.11,
+   "e": 9.95,
+   "text": "fake frosted"
+  },
+  {
+   "s": 9.95,
+   "e": 10.89,
+   "text": "cake. The team"
+  },
+  {
+   "s": 10.89,
+   "e": 11.55,
+   "text": "scraped up the"
+  },
+  {
+   "s": 11.55,
+   "e": 12.45,
+   "text": "frosting and"
+  },
+  {
+   "s": 12.45,
+   "e": 12.89,
+   "text": "grew whatever"
+  },
+  {
+   "s": 12.89,
+   "e": 14.16,
+   "text": "landed on it."
+  },
+  {
+   "s": 14.33,
+   "e": 15.5,
+   "text": "On average,"
+  },
+  {
+   "s": 15.51,
+   "e": 16.21,
+   "text": "the blown-on"
+  },
+  {
+   "s": 16.21,
+   "e": 17.05,
+   "text": "frosting had"
+  },
+  {
+   "s": 17.05,
+   "e": 17.83,
+   "text": "about fifteen"
+  },
+  {
+   "s": 17.83,
+   "e": 18.63,
+   "text": "times more"
+  },
+  {
+   "s": 18.63,
+   "e": 19.919999999999998,
+   "text": "bacteria."
+  },
+  {
+   "s": 19.99,
+   "e": 20.39,
+   "text": "When you blow"
+  },
+  {
+   "s": 20.39,
+   "e": 21.27,
+   "text": "hard, your"
+  },
+  {
+   "s": 21.27,
+   "e": 21.95,
+   "text": "breath carries"
+  },
+  {
+   "s": 21.95,
+   "e": 22.95,
+   "text": "tiny droplets"
+  },
+  {
+   "s": 22.95,
+   "e": 24,
+   "text": "of spit."
+  },
+  {
+   "s": 24.17,
+   "e": 24.75,
+   "text": "They shoot out"
+  },
+  {
+   "s": 24.75,
+   "e": 25.59,
+   "text": "and rain down"
+  },
+  {
+   "s": 25.59,
+   "e": 26.88,
+   "text": "on the icing."
+  },
+  {
+   "s": 26.93,
+   "e": 27.61,
+   "text": "Some people"
+  },
+  {
+   "s": 27.61,
+   "e": 28.05,
+   "text": "sprayed way"
+  },
+  {
+   "s": 28.05,
+   "e": 28.51,
+   "text": "more than"
+  },
+  {
+   "s": 28.51,
+   "e": 29.36,
+   "text": "others."
+  },
+  {
+   "s": 29.373,
+   "e": 30.32,
+   "text": "Should you panic?"
+  },
+  {
+   "s": 30.61,
+   "e": 31.32,
+   "text": "No."
+  },
+  {
+   "s": 31.432,
+   "e": 31.79,
+   "text": "The scientist"
+  },
+  {
+   "s": 31.79,
+   "e": 32.49,
+   "text": "said the"
+  },
+  {
+   "s": 32.49,
+   "e": 32.85,
+   "text": "chance of"
+  },
+  {
+   "s": 32.85,
+   "e": 33.45,
+   "text": "getting sick"
+  },
+  {
+   "s": 33.45,
+   "e": 35.1,
+   "text": "is very small."
+  },
+  {
+   "s": 35.25,
+   "e": 36.13,
+   "text": "But maybe skip"
+  },
+  {
+   "s": 36.13,
+   "e": 36.51,
+   "text": "that slice"
+  },
+  {
+   "s": 36.51,
+   "e": 36.93,
+   "text": "when the"
+  },
+  {
+   "s": 36.93,
+   "e": 37.57,
+   "text": "birthday kid"
+  },
+  {
+   "s": 37.57,
+   "e": 39.07,
+   "text": "has a cold."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   4.712000000000001,
+   5.112000000000001
+  ],
+  [
+   10.49,
+   10.89
+  ],
+  [
+   14.23,
+   14.63
+  ],
+  [
+   19.889999999999997,
+   20.289999999999996
+  ],
+  [
+   24.07,
+   24.47
+  ],
+  [
+   29.273,
+   29.673
+  ],
+  [
+   35.15,
+   35.55
+  ]
+ ]
+}

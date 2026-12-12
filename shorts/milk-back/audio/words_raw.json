@@ -1,0 +1,516 @@
+{
+ "text": " Ever run in for milk and walk out with forty dollars of snacks? Most people think milk is at the back to trap you. That's only half true. Milk is heavy, and it has to stay cold. Trucks drop it off at the back of the store, right into giant fridges behind the wall. So the shortest, coldest trip is to the back. Those huge fridges also need big machines and pipes, and they fit best along the back wall. But stores noticed something. To reach the milk, you walk past everything else. So they built the whole store around that walk.",
+ "words": [
+  {
+   "word": "Ever",
+   "start": 0.2,
+   "end": 0.2
+  },
+  {
+   "word": "run",
+   "start": 0.2,
+   "end": 0.46
+  },
+  {
+   "word": "in",
+   "start": 0.46,
+   "end": 0.64
+  },
+  {
+   "word": "for",
+   "start": 0.64,
+   "end": 0.86
+  },
+  {
+   "word": "milk",
+   "start": 0.86,
+   "end": 1.18
+  },
+  {
+   "word": "and",
+   "start": 1.18,
+   "end": 1.48
+  },
+  {
+   "word": "walk",
+   "start": 1.48,
+   "end": 1.7
+  },
+  {
+   "word": "out",
+   "start": 1.7,
+   "end": 1.94
+  },
+  {
+   "word": "with",
+   "start": 1.94,
+   "end": 2.12
+  },
+  {
+   "word": "forty",
+   "start": 2.18,
+   "end": 2.38
+  },
+  {
+   "word": "dollars",
+   "start": 2.38,
+   "end": 2.7
+  },
+  {
+   "word": "of",
+   "start": 2.7,
+   "end": 2.96
+  },
+  {
+   "word": "snacks?",
+   "start": 2.96,
+   "end": 3.56
+  },
+  {
+   "word": "Most",
+   "start": 4.16,
+   "end": 4.32
+  },
+  {
+   "word": "people",
+   "start": 4.32,
+   "end": 4.62
+  },
+  {
+   "word": "think",
+   "start": 4.62,
+   "end": 4.94
+  },
+  {
+   "word": "milk",
+   "start": 4.94,
+   "end": 5.26
+  },
+  {
+   "word": "is",
+   "start": 5.26,
+   "end": 5.48
+  },
+  {
+   "word": "at",
+   "start": 5.48,
+   "end": 5.6
+  },
+  {
+   "word": "the",
+   "start": 5.62,
+   "end": 5.72
+  },
+  {
+   "word": "back",
+   "start": 5.72,
+   "end": 5.94
+  },
+  {
+   "word": "to",
+   "start": 5.94,
+   "end": 6.2
+  },
+  {
+   "word": "trap",
+   "start": 6.2,
+   "end": 6.44
+  },
+  {
+   "word": "you.",
+   "start": 6.44,
+   "end": 7.04
+  },
+  {
+   "word": "That's",
+   "start": 7.04,
+   "end": 7.3
+  },
+  {
+   "word": "only",
+   "start": 7.3,
+   "end": 7.48
+  },
+  {
+   "word": "half",
+   "start": 7.48,
+   "end": 7.74
+  },
+  {
+   "word": "true.",
+   "start": 7.74,
+   "end": 8.39
+  },
+  {
+   "word": "Milk",
+   "start": 8.82,
+   "end": 8.98
+  },
+  {
+   "word": "is",
+   "start": 8.98,
+   "end": 9.22
+  },
+  {
+   "word": "heavy,",
+   "start": 9.22,
+   "end": 9.68
+  },
+  {
+   "word": "and",
+   "start": 10.06,
+   "end": 10.1
+  },
+  {
+   "word": "it",
+   "start": 10.1,
+   "end": 10.2
+  },
+  {
+   "word": "has",
+   "start": 10.2,
+   "end": 10.4
+  },
+  {
+   "word": "to",
+   "start": 10.4,
+   "end": 10.58
+  },
+  {
+   "word": "stay",
+   "start": 10.58,
+   "end": 10.82
+  },
+  {
+   "word": "cold.",
+   "start": 10.82,
+   "end": 11.32
+  },
+  {
+   "word": "Trucks",
+   "start": 11.9,
+   "end": 12.12
+  },
+  {
+   "word": "drop",
+   "start": 12.12,
+   "end": 12.32
+  },
+  {
+   "word": "it",
+   "start": 12.32,
+   "end": 12.46
+  },
+  {
+   "word": "off",
+   "start": 12.46,
+   "end": 12.6
+  },
+  {
+   "word": "at",
+   "start": 12.6,
+   "end": 12.76
+  },
+  {
+   "word": "the",
+   "start": 12.76,
+   "end": 12.84
+  },
+  {
+   "word": "back",
+   "start": 12.84,
+   "end": 13.0
+  },
+  {
+   "word": "of",
+   "start": 13.0,
+   "end": 13.14
+  },
+  {
+   "word": "the",
+   "start": 13.14,
+   "end": 13.24
+  },
+  {
+   "word": "store,",
+   "start": 13.24,
+   "end": 13.64
+  },
+  {
+   "word": "right",
+   "start": 14.12,
+   "end": 14.24
+  },
+  {
+   "word": "into",
+   "start": 14.24,
+   "end": 14.5
+  },
+  {
+   "word": "giant",
+   "start": 14.5,
+   "end": 14.88
+  },
+  {
+   "word": "fridges",
+   "start": 14.88,
+   "end": 15.4
+  },
+  {
+   "word": "behind",
+   "start": 15.4,
+   "end": 15.86
+  },
+  {
+   "word": "the",
+   "start": 15.86,
+   "end": 16.06
+  },
+  {
+   "word": "wall.",
+   "start": 16.06,
+   "end": 16.44
+  },
+  {
+   "word": "So",
+   "start": 16.86,
+   "end": 16.96
+  },
+  {
+   "word": "the",
+   "start": 16.96,
+   "end": 17.1
+  },
+  {
+   "word": "shortest,",
+   "start": 17.1,
+   "end": 17.52
+  },
+  {
+   "word": "coldest",
+   "start": 17.76,
+   "end": 18.02
+  },
+  {
+   "word": "trip",
+   "start": 18.02,
+   "end": 18.3
+  },
+  {
+   "word": "is",
+   "start": 18.3,
+   "end": 18.58
+  },
+  {
+   "word": "to",
+   "start": 18.58,
+   "end": 18.72
+  },
+  {
+   "word": "the",
+   "start": 18.72,
+   "end": 18.84
+  },
+  {
+   "word": "back.",
+   "start": 18.84,
+   "end": 19.1
+  },
+  {
+   "word": "Those",
+   "start": 19.52,
+   "end": 19.74
+  },
+  {
+   "word": "huge",
+   "start": 19.74,
+   "end": 20.06
+  },
+  {
+   "word": "fridges",
+   "start": 20.06,
+   "end": 20.46
+  },
+  {
+   "word": "also",
+   "start": 20.46,
+   "end": 20.8
+  },
+  {
+   "word": "need",
+   "start": 20.8,
+   "end": 21.16
+  },
+  {
+   "word": "big",
+   "start": 21.16,
+   "end": 21.42
+  },
+  {
+   "word": "machines",
+   "start": 21.42,
+   "end": 21.8
+  },
+  {
+   "word": "and",
+   "start": 21.8,
+   "end": 22.08
+  },
+  {
+   "word": "pipes,",
+   "start": 22.08,
+   "end": 22.38
+  },
+  {
+   "word": "and",
+   "start": 22.86,
+   "end": 22.96
+  },
+  {
+   "word": "they",
+   "start": 22.96,
+   "end": 23.08
+  },
+  {
+   "word": "fit",
+   "start": 23.08,
+   "end": 23.22
+  },
+  {
+   "word": "best",
+   "start": 23.28,
+   "end": 23.54
+  },
+  {
+   "word": "along",
+   "start": 23.54,
+   "end": 23.88
+  },
+  {
+   "word": "the",
+   "start": 23.88,
+   "end": 24.08
+  },
+  {
+   "word": "back",
+   "start": 24.08,
+   "end": 24.28
+  },
+  {
+   "word": "wall.",
+   "start": 24.28,
+   "end": 24.78
+  },
+  {
+   "word": "But",
+   "start": 25.2,
+   "end": 25.2
+  },
+  {
+   "word": "stores",
+   "start": 25.2,
+   "end": 25.54
+  },
+  {
+   "word": "noticed",
+   "start": 25.54,
+   "end": 25.98
+  },
+  {
+   "word": "something.",
+   "start": 25.98,
+   "end": 26.56
+  },
+  {
+   "word": "To",
+   "start": 26.9,
+   "end": 27.0
+  },
+  {
+   "word": "reach",
+   "start": 27.0,
+   "end": 27.14
+  },
+  {
+   "word": "the",
+   "start": 27.14,
+   "end": 27.32
+  },
+  {
+   "word": "milk,",
+   "start": 27.32,
+   "end": 27.58
+  },
+  {
+   "word": "you",
+   "start": 28.06,
+   "end": 28.08
+  },
+  {
+   "word": "walk",
+   "start": 28.08,
+   "end": 28.28
+  },
+  {
+   "word": "past",
+   "start": 28.38,
+   "end": 28.6
+  },
+  {
+   "word": "everything",
+   "start": 28.6,
+   "end": 28.98
+  },
+  {
+   "word": "else.",
+   "start": 28.98,
+   "end": 29.3
+  },
+  {
+   "word": "So",
+   "start": 30.34,
+   "end": 30.44
+  },
+  {
+   "word": "they",
+   "start": 30.44,
+   "end": 30.58
+  },
+  {
+   "word": "built",
+   "start": 30.58,
+   "end": 30.74
+  },
+  {
+   "word": "the",
+   "start": 30.74,
+   "end": 30.92
+  },
+  {
+   "word": "whole",
+   "start": 30.92,
+   "end": 31.1
+  },
+  {
+   "word": "store",
+   "start": 31.1,
+   "end": 31.44
+  },
+  {
+   "word": "around",
+   "start": 31.44,
+   "end": 31.74
+  },
+  {
+   "word": "that",
+   "start": 31.74,
+   "end": 31.98
+  },
+  {
+   "word": "walk.",
+   "start": 31.98,
+   "end": 32.36
+  }
+ ],
+ "aligner": "stable-ts small.en"
+}

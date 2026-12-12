@@ -1,0 +1,381 @@
+{
+ "text": " Every popcorn kernel is a tiny bomb. Inside, there's a little drop of water. And the shell is super tough, like a sealed pot. Heat it up... and the water turns to steam. The pressure builds... and builds... nine times stronger than the air around you. Then the shell can't take it. Pop! The soft stuff inside bursts out into fluffy foam... and freezes that way. That's why every popcorn kernel is a tiny bomb.",
+ "words": [
+  {
+   "word": "Every",
+   "start": 0.06,
+   "end": 0.36
+  },
+  {
+   "word": "popcorn",
+   "start": 0.36,
+   "end": 0.62
+  },
+  {
+   "word": "kernel",
+   "start": 0.62,
+   "end": 1.04
+  },
+  {
+   "word": "is",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "word": "a",
+   "start": 1.36,
+   "end": 1.46
+  },
+  {
+   "word": "tiny",
+   "start": 1.46,
+   "end": 1.68
+  },
+  {
+   "word": "bomb.",
+   "start": 1.68,
+   "end": 2.43
+  },
+  {
+   "word": "Inside,",
+   "start": 3.2,
+   "end": 3.6
+  },
+  {
+   "word": "there's",
+   "start": 3.7,
+   "end": 3.76
+  },
+  {
+   "word": "a",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "word": "little",
+   "start": 3.84,
+   "end": 4.0
+  },
+  {
+   "word": "drop",
+   "start": 4.0,
+   "end": 4.32
+  },
+  {
+   "word": "of",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "word": "water.",
+   "start": 4.48,
+   "end": 4.88
+  },
+  {
+   "word": "And",
+   "start": 5.42,
+   "end": 5.52
+  },
+  {
+   "word": "the",
+   "start": 5.52,
+   "end": 5.58
+  },
+  {
+   "word": "shell",
+   "start": 5.58,
+   "end": 5.78
+  },
+  {
+   "word": "is",
+   "start": 5.78,
+   "end": 6.0
+  },
+  {
+   "word": "super",
+   "start": 6.0,
+   "end": 6.32
+  },
+  {
+   "word": "tough,",
+   "start": 6.32,
+   "end": 6.72
+  },
+  {
+   "word": "like",
+   "start": 6.72,
+   "end": 7.02
+  },
+  {
+   "word": "a",
+   "start": 7.02,
+   "end": 7.14
+  },
+  {
+   "word": "sealed",
+   "start": 7.14,
+   "end": 7.44
+  },
+  {
+   "word": "pot.",
+   "start": 7.44,
+   "end": 8.02
+  },
+  {
+   "word": "Heat",
+   "start": 8.3,
+   "end": 8.36
+  },
+  {
+   "word": "it",
+   "start": 8.36,
+   "end": 8.52
+  },
+  {
+   "word": "up...",
+   "start": 8.52,
+   "end": 8.78
+  },
+  {
+   "word": "and",
+   "start": 9.04,
+   "end": 9.16
+  },
+  {
+   "word": "the",
+   "start": 9.16,
+   "end": 9.24
+  },
+  {
+   "word": "water",
+   "start": 9.24,
+   "end": 9.5
+  },
+  {
+   "word": "turns",
+   "start": 9.5,
+   "end": 9.94
+  },
+  {
+   "word": "to",
+   "start": 9.94,
+   "end": 10.14
+  },
+  {
+   "word": "steam.",
+   "start": 10.14,
+   "end": 10.78
+  },
+  {
+   "word": "The",
+   "start": 11.02,
+   "end": 11.12
+  },
+  {
+   "word": "pressure",
+   "start": 11.12,
+   "end": 11.36
+  },
+  {
+   "word": "builds...",
+   "start": 11.36,
+   "end": 11.84
+  },
+  {
+   "word": "and",
+   "start": 11.84,
+   "end": 12.52
+  },
+  {
+   "word": "builds...",
+   "start": 12.52,
+   "end": 13.1
+  },
+  {
+   "word": "nine",
+   "start": 13.3,
+   "end": 13.58
+  },
+  {
+   "word": "times",
+   "start": 13.58,
+   "end": 13.92
+  },
+  {
+   "word": "stronger",
+   "start": 13.92,
+   "end": 14.32
+  },
+  {
+   "word": "than",
+   "start": 14.32,
+   "end": 14.78
+  },
+  {
+   "word": "the",
+   "start": 14.78,
+   "end": 14.9
+  },
+  {
+   "word": "air",
+   "start": 14.9,
+   "end": 15.14
+  },
+  {
+   "word": "around",
+   "start": 15.14,
+   "end": 15.52
+  },
+  {
+   "word": "you.",
+   "start": 15.52,
+   "end": 15.68
+  },
+  {
+   "word": "Then",
+   "start": 16.34,
+   "end": 16.52
+  },
+  {
+   "word": "the",
+   "start": 16.52,
+   "end": 16.64
+  },
+  {
+   "word": "shell",
+   "start": 16.64,
+   "end": 16.86
+  },
+  {
+   "word": "can't",
+   "start": 16.86,
+   "end": 17.3
+  },
+  {
+   "word": "take",
+   "start": 17.3,
+   "end": 17.5
+  },
+  {
+   "word": "it.",
+   "start": 17.5,
+   "end": 18.02
+  },
+  {
+   "word": "Pop!",
+   "start": 18.02,
+   "end": 18.24
+  },
+  {
+   "word": "The",
+   "start": 18.66,
+   "end": 18.76
+  },
+  {
+   "word": "soft",
+   "start": 18.76,
+   "end": 18.96
+  },
+  {
+   "word": "stuff",
+   "start": 18.96,
+   "end": 19.34
+  },
+  {
+   "word": "inside",
+   "start": 19.34,
+   "end": 19.56
+  },
+  {
+   "word": "bursts",
+   "start": 19.56,
+   "end": 20.12
+  },
+  {
+   "word": "out",
+   "start": 20.12,
+   "end": 20.48
+  },
+  {
+   "word": "into",
+   "start": 20.48,
+   "end": 20.66
+  },
+  {
+   "word": "fluffy",
+   "start": 20.66,
+   "end": 21.02
+  },
+  {
+   "word": "foam...",
+   "start": 21.02,
+   "end": 21.4
+  },
+  {
+   "word": "and",
+   "start": 21.4,
+   "end": 22.1
+  },
+  {
+   "word": "freezes",
+   "start": 22.1,
+   "end": 22.42
+  },
+  {
+   "word": "that",
+   "start": 22.42,
+   "end": 22.82
+  },
+  {
+   "word": "way.",
+   "start": 22.82,
+   "end": 23.24
+  },
+  {
+   "word": "That's",
+   "start": 23.72,
+   "end": 23.86
+  },
+  {
+   "word": "why",
+   "start": 23.86,
+   "end": 23.98
+  },
+  {
+   "word": "every",
+   "start": 23.98,
+   "end": 24.32
+  },
+  {
+   "word": "popcorn",
+   "start": 24.32,
+   "end": 24.74
+  },
+  {
+   "word": "kernel",
+   "start": 24.74,
+   "end": 25.28
+  },
+  {
+   "word": "is",
+   "start": 25.28,
+   "end": 25.68
+  },
+  {
+   "word": "a",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "word": "tiny",
+   "start": 25.8,
+   "end": 26.08
+  },
+  {
+   "word": "bomb.",
+   "start": 26.08,
+   "end": 26.78
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

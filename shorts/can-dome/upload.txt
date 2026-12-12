@@ -1,0 +1,16 @@
+Title: Why Soda Cans Curve In at the Bottom 🥤 #shorts
+Category: 27
+
+Description:
+The bottom of a soda can is a dome, and it's there for strength. The gas in the drink pushes on every wall, and cans are typically specified to hold about 90 psi, close to three times the pressure in a car tire. The metal is very thin, so a flat bottom would bulge outwards unless it were made thicker. A dome works like an arch: it carries the push out to the ring the can stands on. If the pressure gets too high, the dome can snap inside out. Engineers call this dome reversal, and cans are tested for it.
+
+The can is a made-up brand. Metal is drawn thicker than life in the cutaways, and the bulge, the wobble and the glowing lines are illustrations. 90 psi is a typical strength requirement, not the everyday pressure in a cold can, and car tires vary (roughly 30 to 35 psi).
+
+Rendered entirely in code (a physically based raymarcher, no AI video). AI-generated narration (LibriTTS-R CC BY 4.0 voice reference).
+#soda #engineering #howitworks #science #shorts
+
+Sources (checked 12 Dec 2026):
+- US Patent 6131761 (domed can bottom, 90 psi buckle strength requirement, dome reversal): https://patents.google.com/patent/US6131761A/en
+- US Patent 4834256 (90 to 110 psi specification, side wall about 0.004 to 0.005 inch): https://patents.google.com/patent/US4834256A/en
+- US Patent 7472800 (how the dome reverses under pressure): https://patents.google.com/patent/US7472800B2/en
+- Hosford and Duncan, The Aluminum Beverage Can, Scientific American, September 1994: https://www.scientificamerican.com/article/the-aluminum-beverage-can/

@@ -1,0 +1,504 @@
+{
+ "duration": 39.76,
+ "endHit": 37.96,
+ "drop": null,
+ "events": [
+  {
+   "kind": "riser",
+   "t": 0.1
+  },
+  {
+   "kind": "stamp",
+   "t": 1.25
+  },
+  {
+   "kind": "blip",
+   "t": 3.73
+  },
+  {
+   "kind": "boom",
+   "t": 5.41
+  },
+  {
+   "kind": "ding",
+   "t": 7.57,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 7.73,
+   "gain": -6
+  },
+  {
+   "kind": "ding",
+   "t": 7.89,
+   "gain": -6
+  },
+  {
+   "kind": "whoosh",
+   "t": 6.57
+  },
+  {
+   "kind": "blip",
+   "t": 10.09
+  },
+  {
+   "kind": "whoosh",
+   "t": 11.13
+  },
+  {
+   "kind": "ding",
+   "t": 13.89
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.21
+  },
+  {
+   "kind": "ding",
+   "t": 16.47
+  },
+  {
+   "kind": "whoosh",
+   "t": 14.83
+  },
+  {
+   "kind": "blip",
+   "t": 17.99
+  },
+  {
+   "kind": "riser",
+   "t": 18.87
+  },
+  {
+   "kind": "stamp",
+   "t": 20.23
+  },
+  {
+   "kind": "whoosh",
+   "t": 17.69
+  },
+  {
+   "kind": "whoosh",
+   "t": 21.07
+  },
+  {
+   "kind": "blip",
+   "t": 21.77
+  },
+  {
+   "kind": "blip",
+   "t": 24.53
+  },
+  {
+   "kind": "ding",
+   "t": 26.13
+  },
+  {
+   "kind": "whoosh",
+   "t": 20.87
+  },
+  {
+   "kind": "blip",
+   "t": 28.27,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.34,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.41,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.48,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.55,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.62,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.69,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.76,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.83,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.9,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 28.97,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 29.04,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 29.11,
+   "gain": -20
+  },
+  {
+   "kind": "blip",
+   "t": 29.18,
+   "gain": -20
+  },
+  {
+   "kind": "stamp",
+   "t": 30.97
+  },
+  {
+   "kind": "whoosh",
+   "t": 27.33
+  },
+  {
+   "kind": "ding",
+   "t": 33.25
+  },
+  {
+   "kind": "stamp",
+   "t": 34.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 32.114
+  },
+  {
+   "kind": "whooshDown",
+   "t": 35.89
+  },
+  {
+   "kind": "stamp",
+   "t": 37.09
+  },
+  {
+   "kind": "whoosh",
+   "t": 35.57
+  },
+  {
+   "kind": "endhit",
+   "t": 37.96
+  }
+ ],
+ "musicAt": [],
+ "ambienceAt": [],
+ "board": {
+  "start": 6.67,
+  "finaleAt": 37.96
+ },
+ "captions": [
+  {
+   "s": 0.37000000000000005,
+   "e": 1.25,
+   "text": "This comet is"
+  },
+  {
+   "s": 1.25,
+   "e": 2.49,
+   "text": "not from here."
+  },
+  {
+   "s": 2.49,
+   "e": 2.85,
+   "text": "It's called"
+  },
+  {
+   "s": 2.85,
+   "e": 4.73,
+   "text": "three I Atlas,"
+  },
+  {
+   "s": 4.73,
+   "e": 5.19,
+   "text": "and it came"
+  },
+  {
+   "s": 5.19,
+   "e": 5.67,
+   "text": "from another"
+  },
+  {
+   "s": 5.67,
+   "e": 6.62,
+   "text": "star."
+  },
+  {
+   "s": 6.77,
+   "e": 7.07,
+   "text": "We've only"
+  },
+  {
+   "s": 7.07,
+   "e": 7.57,
+   "text": "ever found"
+  },
+  {
+   "s": 7.57,
+   "e": 8.41,
+   "text": "three visitors"
+  },
+  {
+   "s": 8.41,
+   "e": 9.41,
+   "text": "like it."
+  },
+  {
+   "s": 9.41,
+   "e": 10.09,
+   "text": "So scientists"
+  },
+  {
+   "s": 10.09,
+   "e": 11.13,
+   "text": "pointed the"
+  },
+  {
+   "s": 11.13,
+   "e": 11.77,
+   "text": "James Webb"
+  },
+  {
+   "s": 11.77,
+   "e": 12.45,
+   "text": "telescope at"
+  },
+  {
+   "s": 12.45,
+   "e": 13.47,
+   "text": "it, and found"
+  },
+  {
+   "s": 13.47,
+   "e": 13.89,
+   "text": "something"
+  },
+  {
+   "s": 13.89,
+   "e": 15.03,
+   "text": "strange."
+  },
+  {
+   "s": 15.03,
+   "e": 15.73,
+   "text": "Its ice is"
+  },
+  {
+   "s": 15.73,
+   "e": 16.47,
+   "text": "packed with"
+  },
+  {
+   "s": 16.47,
+   "e": 16.69,
+   "text": "heavy"
+  },
+  {
+   "s": 16.69,
+   "e": 17.689999999999998,
+   "text": "hydrogen."
+  },
+  {
+   "s": 17.89,
+   "e": 18.23,
+   "text": "That's normal"
+  },
+  {
+   "s": 18.23,
+   "e": 19.11,
+   "text": "hydrogen with"
+  },
+  {
+   "s": 19.11,
+   "e": 19.81,
+   "text": "one extra"
+  },
+  {
+   "s": 19.81,
+   "e": 20.23,
+   "text": "piece in the"
+  },
+  {
+   "s": 20.23,
+   "e": 21.07,
+   "text": "middle."
+  },
+  {
+   "s": 21.07,
+   "e": 21.77,
+   "text": "Extreme cold"
+  },
+  {
+   "s": 21.77,
+   "e": 22.59,
+   "text": "pushes heavy"
+  },
+  {
+   "s": 22.59,
+   "e": 23.43,
+   "text": "hydrogen into"
+  },
+  {
+   "s": 23.43,
+   "e": 24.27,
+   "text": "ice."
+  },
+  {
+   "s": 24.27,
+   "e": 25.29,
+   "text": "So more of"
+  },
+  {
+   "s": 25.29,
+   "e": 26.13,
+   "text": "it means a"
+  },
+  {
+   "s": 26.13,
+   "e": 26.35,
+   "text": "colder"
+  },
+  {
+   "s": 26.35,
+   "e": 27.5,
+   "text": "birthplace."
+  },
+  {
+   "s": 27.53,
+   "e": 28.19,
+   "text": "This comet has"
+  },
+  {
+   "s": 28.19,
+   "e": 29.03,
+   "text": "about fourteen"
+  },
+  {
+   "s": 29.03,
+   "e": 29.95,
+   "text": "times more"
+  },
+  {
+   "s": 29.95,
+   "e": 30.57,
+   "text": "than a comet"
+  },
+  {
+   "s": 30.57,
+   "e": 31.15,
+   "text": "from our own"
+  },
+  {
+   "s": 31.15,
+   "e": 32.160000000000004,
+   "text": "solar system."
+  },
+  {
+   "s": 32.314,
+   "e": 32.77,
+   "text": "It formed"
+  },
+  {
+   "s": 32.77,
+   "e": 33.25,
+   "text": "somewhere"
+  },
+  {
+   "s": 33.25,
+   "e": 34.35,
+   "text": "frozen,"
+  },
+  {
+   "s": 34.35,
+   "e": 34.83,
+   "text": "billions of"
+  },
+  {
+   "s": 34.83,
+   "e": 35.77,
+   "text": "years ago."
+  },
+  {
+   "s": 35.77,
+   "e": 36.09,
+   "text": "Now it's"
+  },
+  {
+   "s": 36.09,
+   "e": 36.945,
+   "text": "leaving, and"
+  },
+  {
+   "s": 36.945,
+   "e": 37.27,
+   "text": "it's never"
+  },
+  {
+   "s": 37.27,
+   "e": 38.410000000000004,
+   "text": "coming back."
+  }
+ ],
+ "moves": [
+  [
+   0,
+   0.4
+  ],
+  [
+   6.67,
+   7.07
+  ],
+  [
+   9.31,
+   9.71
+  ],
+  [
+   14.93,
+   15.33
+  ],
+  [
+   17.79,
+   18.189999999999998
+  ],
+  [
+   20.97,
+   21.369999999999997
+  ],
+  [
+   27.43,
+   27.83
+  ],
+  [
+   32.214,
+   32.614
+  ],
+  [
+   35.67,
+   36.07
+  ]
+ ]
+}

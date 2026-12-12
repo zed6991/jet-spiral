@@ -1,0 +1,466 @@
+{
+ "text": " Plane windows are never square. And the reason cost lives. In 1954, the world's first jet airliner started breaking apart in the sky. Every flight, the cabin gets pumped full of air, and the whole plane puffs up like a balloon. Then it lands, and shrinks. Up, down. Thousands of times. On a smooth curve, that stretch spreads out. But a sharp corner traps it all in one tiny spot. A crack starts... grows... and rips the plane open. So engineers rounded every corner. And that's why plane windows are never square.",
+ "words": [
+  {
+   "word": "Plane",
+   "start": 0.14,
+   "end": 0.2
+  },
+  {
+   "word": "windows",
+   "start": 0.2,
+   "end": 0.56
+  },
+  {
+   "word": "are",
+   "start": 0.56,
+   "end": 0.88
+  },
+  {
+   "word": "never",
+   "start": 0.88,
+   "end": 1.08
+  },
+  {
+   "word": "square.",
+   "start": 1.08,
+   "end": 1.78
+  },
+  {
+   "word": "And",
+   "start": 2.4,
+   "end": 2.42
+  },
+  {
+   "word": "the",
+   "start": 2.42,
+   "end": 2.5
+  },
+  {
+   "word": "reason",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "word": "cost",
+   "start": 2.72,
+   "end": 3.12
+  },
+  {
+   "word": "lives.",
+   "start": 3.12,
+   "end": 3.67
+  },
+  {
+   "word": "In",
+   "start": 4.36,
+   "end": 4.36
+  },
+  {
+   "word": "1954,",
+   "start": 4.36,
+   "end": 5.48
+  },
+  {
+   "word": "the",
+   "start": 5.72,
+   "end": 5.72
+  },
+  {
+   "word": "world's",
+   "start": 5.72,
+   "end": 6.06
+  },
+  {
+   "word": "first",
+   "start": 6.16,
+   "end": 6.26
+  },
+  {
+   "word": "jet",
+   "start": 6.48,
+   "end": 6.58
+  },
+  {
+   "word": "airliner",
+   "start": 6.58,
+   "end": 6.96
+  },
+  {
+   "word": "started",
+   "start": 6.96,
+   "end": 7.46
+  },
+  {
+   "word": "breaking",
+   "start": 7.46,
+   "end": 7.72
+  },
+  {
+   "word": "apart",
+   "start": 7.72,
+   "end": 8.08
+  },
+  {
+   "word": "in",
+   "start": 8.12,
+   "end": 8.44
+  },
+  {
+   "word": "the",
+   "start": 8.44,
+   "end": 8.56
+  },
+  {
+   "word": "sky.",
+   "start": 8.56,
+   "end": 9.36
+  },
+  {
+   "word": "Every",
+   "start": 9.48,
+   "end": 9.58
+  },
+  {
+   "word": "flight,",
+   "start": 9.58,
+   "end": 10.14
+  },
+  {
+   "word": "the",
+   "start": 10.16,
+   "end": 10.16
+  },
+  {
+   "word": "cabin",
+   "start": 10.16,
+   "end": 10.36
+  },
+  {
+   "word": "gets",
+   "start": 10.36,
+   "end": 10.66
+  },
+  {
+   "word": "pumped",
+   "start": 10.78,
+   "end": 10.88
+  },
+  {
+   "word": "full",
+   "start": 11.08,
+   "end": 11.18
+  },
+  {
+   "word": "of",
+   "start": 11.18,
+   "end": 11.32
+  },
+  {
+   "word": "air,",
+   "start": 11.32,
+   "end": 11.66
+  },
+  {
+   "word": "and",
+   "start": 11.7,
+   "end": 11.76
+  },
+  {
+   "word": "the",
+   "start": 11.76,
+   "end": 11.88
+  },
+  {
+   "word": "whole",
+   "start": 11.88,
+   "end": 12.02
+  },
+  {
+   "word": "plane",
+   "start": 12.02,
+   "end": 12.42
+  },
+  {
+   "word": "puffs",
+   "start": 12.42,
+   "end": 12.82
+  },
+  {
+   "word": "up",
+   "start": 12.82,
+   "end": 12.94
+  },
+  {
+   "word": "like",
+   "start": 12.98,
+   "end": 13.08
+  },
+  {
+   "word": "a",
+   "start": 13.08,
+   "end": 13.18
+  },
+  {
+   "word": "balloon.",
+   "start": 13.18,
+   "end": 13.48
+  },
+  {
+   "word": "Then",
+   "start": 13.96,
+   "end": 14.04
+  },
+  {
+   "word": "it",
+   "start": 14.04,
+   "end": 14.12
+  },
+  {
+   "word": "lands,",
+   "start": 14.12,
+   "end": 14.72
+  },
+  {
+   "word": "and",
+   "start": 14.74,
+   "end": 14.76
+  },
+  {
+   "word": "shrinks.",
+   "start": 14.76,
+   "end": 14.96
+  },
+  {
+   "word": "Up,",
+   "start": 15.78,
+   "end": 15.94
+  },
+  {
+   "word": "down.",
+   "start": 16.48,
+   "end": 17.56
+  },
+  {
+   "word": "Thousands",
+   "start": 17.56,
+   "end": 17.56
+  },
+  {
+   "word": "of",
+   "start": 17.56,
+   "end": 17.8
+  },
+  {
+   "word": "times.",
+   "start": 17.8,
+   "end": 18.34
+  },
+  {
+   "word": "On",
+   "start": 18.7,
+   "end": 18.76
+  },
+  {
+   "word": "a",
+   "start": 18.76,
+   "end": 18.86
+  },
+  {
+   "word": "smooth",
+   "start": 18.86,
+   "end": 19.08
+  },
+  {
+   "word": "curve,",
+   "start": 19.08,
+   "end": 19.5
+  },
+  {
+   "word": "that",
+   "start": 19.5,
+   "end": 19.9
+  },
+  {
+   "word": "stretch",
+   "start": 19.9,
+   "end": 20.18
+  },
+  {
+   "word": "spreads",
+   "start": 20.18,
+   "end": 20.6
+  },
+  {
+   "word": "out.",
+   "start": 20.6,
+   "end": 21.1
+  },
+  {
+   "word": "But",
+   "start": 21.44,
+   "end": 21.48
+  },
+  {
+   "word": "a",
+   "start": 21.48,
+   "end": 21.56
+  },
+  {
+   "word": "sharp",
+   "start": 21.56,
+   "end": 21.82
+  },
+  {
+   "word": "corner",
+   "start": 21.82,
+   "end": 22.24
+  },
+  {
+   "word": "traps",
+   "start": 22.24,
+   "end": 22.62
+  },
+  {
+   "word": "it",
+   "start": 22.62,
+   "end": 22.86
+  },
+  {
+   "word": "all",
+   "start": 22.86,
+   "end": 23.0
+  },
+  {
+   "word": "in",
+   "start": 23.0,
+   "end": 23.22
+  },
+  {
+   "word": "one",
+   "start": 23.22,
+   "end": 23.42
+  },
+  {
+   "word": "tiny",
+   "start": 23.42,
+   "end": 23.8
+  },
+  {
+   "word": "spot.",
+   "start": 23.8,
+   "end": 24.4
+  },
+  {
+   "word": "A",
+   "start": 24.84,
+   "end": 24.84
+  },
+  {
+   "word": "crack",
+   "start": 25.0,
+   "end": 25.1
+  },
+  {
+   "word": "starts...",
+   "start": 25.1,
+   "end": 25.35
+  },
+  {
+   "word": "grows...",
+   "start": 26.26,
+   "end": 26.7
+  },
+  {
+   "word": "and",
+   "start": 27.14,
+   "end": 27.24
+  },
+  {
+   "word": "rips",
+   "start": 27.24,
+   "end": 27.58
+  },
+  {
+   "word": "the",
+   "start": 27.58,
+   "end": 27.76
+  },
+  {
+   "word": "plane",
+   "start": 27.94,
+   "end": 28.06
+  },
+  {
+   "word": "open.",
+   "start": 28.06,
+   "end": 28.34
+  },
+  {
+   "word": "So",
+   "start": 28.94,
+   "end": 29.0
+  },
+  {
+   "word": "engineers",
+   "start": 29.0,
+   "end": 29.24
+  },
+  {
+   "word": "rounded",
+   "start": 29.24,
+   "end": 29.76
+  },
+  {
+   "word": "every",
+   "start": 29.76,
+   "end": 30.12
+  },
+  {
+   "word": "corner.",
+   "start": 30.12,
+   "end": 30.7
+  },
+  {
+   "word": "And",
+   "start": 31.14,
+   "end": 31.24
+  },
+  {
+   "word": "that's",
+   "start": 31.24,
+   "end": 31.44
+  },
+  {
+   "word": "why",
+   "start": 31.44,
+   "end": 31.58
+  },
+  {
+   "word": "plane",
+   "start": 31.58,
+   "end": 31.84
+  },
+  {
+   "word": "windows",
+   "start": 31.84,
+   "end": 32.2
+  },
+  {
+   "word": "are",
+   "start": 32.2,
+   "end": 32.46
+  },
+  {
+   "word": "never",
+   "start": 32.46,
+   "end": 32.72
+  },
+  {
+   "word": "square.",
+   "start": 32.72,
+   "end": 33.28
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

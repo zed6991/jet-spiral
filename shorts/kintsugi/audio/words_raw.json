@@ -1,0 +1,861 @@
+{
+ "text": " You remember the night it broke. The message you read twice. The door you heard close. When scientists scanned people looking at a photo of the person who left them... some of the same brain areas lit up as physical pain. So no. It wasn't just in your head. In Japan, when a precious bowl shatters, they don't throw it away. They mend it with lacquer... and gold. It's called kintsugi. The cracks become the most beautiful part. And it's not just pottery. Researchers followed young scientists who just missed out on a major grant. The ones who failed, and kept going, went on to publish more breakthrough papers than the ones who barely won. The setback didn't end them. It sharpened them. So don't bury the pain. Don't pretend it never happened. Ask what it taught you... and pour it into the work. Every early morning. Every rep. Every page. One day, someone will ask how you got so strong. And you'll know. It was the cracks. Filled with gold.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.06,
+   "end": 0.14
+  },
+  {
+   "word": "remember",
+   "start": 0.14,
+   "end": 0.28
+  },
+  {
+   "word": "the",
+   "start": 0.28,
+   "end": 0.68
+  },
+  {
+   "word": "night",
+   "start": 0.68,
+   "end": 0.88
+  },
+  {
+   "word": "it",
+   "start": 0.88,
+   "end": 1.0
+  },
+  {
+   "word": "broke.",
+   "start": 1.0,
+   "end": 1.5
+  },
+  {
+   "word": "The",
+   "start": 1.84,
+   "end": 1.84
+  },
+  {
+   "word": "message",
+   "start": 1.84,
+   "end": 2.14
+  },
+  {
+   "word": "you",
+   "start": 2.14,
+   "end": 2.42
+  },
+  {
+   "word": "read",
+   "start": 2.42,
+   "end": 2.62
+  },
+  {
+   "word": "twice.",
+   "start": 2.62,
+   "end": 3.32
+  },
+  {
+   "word": "The",
+   "start": 3.9,
+   "end": 3.92
+  },
+  {
+   "word": "door",
+   "start": 3.92,
+   "end": 4.12
+  },
+  {
+   "word": "you",
+   "start": 4.12,
+   "end": 4.44
+  },
+  {
+   "word": "heard",
+   "start": 4.44,
+   "end": 4.7
+  },
+  {
+   "word": "close.",
+   "start": 4.7,
+   "end": 5.35
+  },
+  {
+   "word": "When",
+   "start": 5.82,
+   "end": 5.84
+  },
+  {
+   "word": "scientists",
+   "start": 5.84,
+   "end": 6.38
+  },
+  {
+   "word": "scanned",
+   "start": 6.38,
+   "end": 6.88
+  },
+  {
+   "word": "people",
+   "start": 6.88,
+   "end": 7.4
+  },
+  {
+   "word": "looking",
+   "start": 7.48,
+   "end": 7.72
+  },
+  {
+   "word": "at",
+   "start": 7.72,
+   "end": 7.94
+  },
+  {
+   "word": "a",
+   "start": 7.94,
+   "end": 7.98
+  },
+  {
+   "word": "photo",
+   "start": 7.98,
+   "end": 8.28
+  },
+  {
+   "word": "of",
+   "start": 8.28,
+   "end": 8.56
+  },
+  {
+   "word": "the",
+   "start": 8.56,
+   "end": 8.66
+  },
+  {
+   "word": "person",
+   "start": 8.78,
+   "end": 8.96
+  },
+  {
+   "word": "who",
+   "start": 8.98,
+   "end": 9.14
+  },
+  {
+   "word": "left",
+   "start": 9.14,
+   "end": 9.34
+  },
+  {
+   "word": "them...",
+   "start": 9.34,
+   "end": 9.44
+  },
+  {
+   "word": "some",
+   "start": 10.36,
+   "end": 10.46
+  },
+  {
+   "word": "of",
+   "start": 10.46,
+   "end": 10.58
+  },
+  {
+   "word": "the",
+   "start": 10.58,
+   "end": 10.7
+  },
+  {
+   "word": "same",
+   "start": 10.7,
+   "end": 10.94
+  },
+  {
+   "word": "brain",
+   "start": 10.94,
+   "end": 11.2
+  },
+  {
+   "word": "areas",
+   "start": 11.2,
+   "end": 11.72
+  },
+  {
+   "word": "lit",
+   "start": 11.72,
+   "end": 12.04
+  },
+  {
+   "word": "up",
+   "start": 12.04,
+   "end": 12.18
+  },
+  {
+   "word": "as",
+   "start": 12.18,
+   "end": 12.36
+  },
+  {
+   "word": "physical",
+   "start": 12.42,
+   "end": 12.52
+  },
+  {
+   "word": "pain.",
+   "start": 12.52,
+   "end": 12.97
+  },
+  {
+   "word": "So",
+   "start": 13.64,
+   "end": 13.74
+  },
+  {
+   "word": "no.",
+   "start": 13.74,
+   "end": 14.04
+  },
+  {
+   "word": "It",
+   "start": 14.62,
+   "end": 14.72
+  },
+  {
+   "word": "wasn't",
+   "start": 14.72,
+   "end": 15.1
+  },
+  {
+   "word": "just",
+   "start": 15.1,
+   "end": 15.4
+  },
+  {
+   "word": "in",
+   "start": 15.52,
+   "end": 15.62
+  },
+  {
+   "word": "your",
+   "start": 15.62,
+   "end": 15.76
+  },
+  {
+   "word": "head.",
+   "start": 15.76,
+   "end": 16.16
+  },
+  {
+   "word": "In",
+   "start": 16.8,
+   "end": 16.9
+  },
+  {
+   "word": "Japan,",
+   "start": 16.9,
+   "end": 17.5
+  },
+  {
+   "word": "when",
+   "start": 17.94,
+   "end": 17.96
+  },
+  {
+   "word": "a",
+   "start": 17.96,
+   "end": 17.98
+  },
+  {
+   "word": "precious",
+   "start": 17.98,
+   "end": 18.36
+  },
+  {
+   "word": "bowl",
+   "start": 18.36,
+   "end": 18.68
+  },
+  {
+   "word": "shatters,",
+   "start": 18.68,
+   "end": 19.38
+  },
+  {
+   "word": "they",
+   "start": 19.64,
+   "end": 19.74
+  },
+  {
+   "word": "don't",
+   "start": 19.74,
+   "end": 19.94
+  },
+  {
+   "word": "throw",
+   "start": 19.94,
+   "end": 20.14
+  },
+  {
+   "word": "it",
+   "start": 20.18,
+   "end": 20.28
+  },
+  {
+   "word": "away.",
+   "start": 20.28,
+   "end": 20.64
+  },
+  {
+   "word": "They",
+   "start": 20.96,
+   "end": 21.06
+  },
+  {
+   "word": "mend",
+   "start": 21.06,
+   "end": 21.22
+  },
+  {
+   "word": "it",
+   "start": 21.22,
+   "end": 21.46
+  },
+  {
+   "word": "with",
+   "start": 21.46,
+   "end": 21.64
+  },
+  {
+   "word": "lacquer...",
+   "start": 21.64,
+   "end": 21.96
+  },
+  {
+   "word": "and",
+   "start": 22.46,
+   "end": 22.56
+  },
+  {
+   "word": "gold.",
+   "start": 22.8,
+   "end": 23.38
+  },
+  {
+   "word": "It's",
+   "start": 23.38,
+   "end": 23.46
+  },
+  {
+   "word": "called",
+   "start": 23.56,
+   "end": 23.66
+  },
+  {
+   "word": "kintsugi.",
+   "start": 23.66,
+   "end": 23.91
+  },
+  {
+   "word": "The",
+   "start": 24.86,
+   "end": 24.86
+  },
+  {
+   "word": "cracks",
+   "start": 24.96,
+   "end": 25.12
+  },
+  {
+   "word": "become",
+   "start": 25.12,
+   "end": 25.5
+  },
+  {
+   "word": "the",
+   "start": 25.5,
+   "end": 25.82
+  },
+  {
+   "word": "most",
+   "start": 25.82,
+   "end": 26.02
+  },
+  {
+   "word": "beautiful",
+   "start": 26.02,
+   "end": 26.5
+  },
+  {
+   "word": "part.",
+   "start": 26.5,
+   "end": 27.3
+  },
+  {
+   "word": "And",
+   "start": 27.74,
+   "end": 27.78
+  },
+  {
+   "word": "it's",
+   "start": 27.78,
+   "end": 27.96
+  },
+  {
+   "word": "not",
+   "start": 28.0,
+   "end": 28.1
+  },
+  {
+   "word": "just",
+   "start": 28.1,
+   "end": 28.42
+  },
+  {
+   "word": "pottery.",
+   "start": 28.42,
+   "end": 28.87
+  },
+  {
+   "word": "Researchers",
+   "start": 30.08,
+   "end": 30.14
+  },
+  {
+   "word": "followed",
+   "start": 30.14,
+   "end": 30.74
+  },
+  {
+   "word": "young",
+   "start": 30.74,
+   "end": 30.96
+  },
+  {
+   "word": "scientists",
+   "start": 30.96,
+   "end": 31.54
+  },
+  {
+   "word": "who",
+   "start": 32.16,
+   "end": 32.26
+  },
+  {
+   "word": "just",
+   "start": 32.26,
+   "end": 32.48
+  },
+  {
+   "word": "missed",
+   "start": 32.48,
+   "end": 32.76
+  },
+  {
+   "word": "out",
+   "start": 32.76,
+   "end": 33.06
+  },
+  {
+   "word": "on",
+   "start": 33.06,
+   "end": 33.24
+  },
+  {
+   "word": "a",
+   "start": 33.24,
+   "end": 33.32
+  },
+  {
+   "word": "major",
+   "start": 33.42,
+   "end": 33.6
+  },
+  {
+   "word": "grant.",
+   "start": 33.6,
+   "end": 34.1
+  },
+  {
+   "word": "The",
+   "start": 34.72,
+   "end": 34.8
+  },
+  {
+   "word": "ones",
+   "start": 34.86,
+   "end": 35.0
+  },
+  {
+   "word": "who",
+   "start": 35.0,
+   "end": 35.26
+  },
+  {
+   "word": "failed,",
+   "start": 35.26,
+   "end": 36.16
+  },
+  {
+   "word": "and",
+   "start": 36.2,
+   "end": 36.22
+  },
+  {
+   "word": "kept",
+   "start": 36.22,
+   "end": 36.4
+  },
+  {
+   "word": "going,",
+   "start": 36.4,
+   "end": 36.85
+  },
+  {
+   "word": "went",
+   "start": 37.56,
+   "end": 37.66
+  },
+  {
+   "word": "on",
+   "start": 37.66,
+   "end": 37.9
+  },
+  {
+   "word": "to",
+   "start": 37.9,
+   "end": 38.08
+  },
+  {
+   "word": "publish",
+   "start": 38.08,
+   "end": 38.44
+  },
+  {
+   "word": "more",
+   "start": 38.44,
+   "end": 38.76
+  },
+  {
+   "word": "breakthrough",
+   "start": 38.76,
+   "end": 39.08
+  },
+  {
+   "word": "papers",
+   "start": 39.08,
+   "end": 39.66
+  },
+  {
+   "word": "than",
+   "start": 39.66,
+   "end": 39.96
+  },
+  {
+   "word": "the",
+   "start": 39.96,
+   "end": 40.08
+  },
+  {
+   "word": "ones",
+   "start": 40.1,
+   "end": 40.3
+  },
+  {
+   "word": "who",
+   "start": 40.3,
+   "end": 40.56
+  },
+  {
+   "word": "barely",
+   "start": 40.56,
+   "end": 40.82
+  },
+  {
+   "word": "won.",
+   "start": 40.82,
+   "end": 41.44
+  },
+  {
+   "word": "The",
+   "start": 42.04,
+   "end": 42.14
+  },
+  {
+   "word": "setback",
+   "start": 42.14,
+   "end": 42.38
+  },
+  {
+   "word": "didn't",
+   "start": 42.38,
+   "end": 43.16
+  },
+  {
+   "word": "end",
+   "start": 43.16,
+   "end": 43.28
+  },
+  {
+   "word": "them.",
+   "start": 43.28,
+   "end": 43.58
+  },
+  {
+   "word": "It",
+   "start": 43.9,
+   "end": 43.94
+  },
+  {
+   "word": "sharpened",
+   "start": 43.98,
+   "end": 44.42
+  },
+  {
+   "word": "them.",
+   "start": 44.42,
+   "end": 44.56
+  },
+  {
+   "word": "So",
+   "start": 45.36,
+   "end": 45.46
+  },
+  {
+   "word": "don't",
+   "start": 45.46,
+   "end": 45.78
+  },
+  {
+   "word": "bury",
+   "start": 45.78,
+   "end": 45.94
+  },
+  {
+   "word": "the",
+   "start": 45.94,
+   "end": 46.2
+  },
+  {
+   "word": "pain.",
+   "start": 46.2,
+   "end": 46.7
+  },
+  {
+   "word": "Don't",
+   "start": 47.18,
+   "end": 47.36
+  },
+  {
+   "word": "pretend",
+   "start": 47.36,
+   "end": 47.62
+  },
+  {
+   "word": "it",
+   "start": 47.62,
+   "end": 47.9
+  },
+  {
+   "word": "never",
+   "start": 47.9,
+   "end": 48.14
+  },
+  {
+   "word": "happened.",
+   "start": 48.14,
+   "end": 48.7
+  },
+  {
+   "word": "Ask",
+   "start": 49.32,
+   "end": 49.62
+  },
+  {
+   "word": "what",
+   "start": 49.68,
+   "end": 49.78
+  },
+  {
+   "word": "it",
+   "start": 49.78,
+   "end": 49.88
+  },
+  {
+   "word": "taught",
+   "start": 49.88,
+   "end": 50.1
+  },
+  {
+   "word": "you...",
+   "start": 50.1,
+   "end": 50.48
+  },
+  {
+   "word": "and",
+   "start": 51.02,
+   "end": 51.12
+  },
+  {
+   "word": "pour",
+   "start": 51.12,
+   "end": 51.38
+  },
+  {
+   "word": "it",
+   "start": 51.38,
+   "end": 51.64
+  },
+  {
+   "word": "into",
+   "start": 51.64,
+   "end": 51.88
+  },
+  {
+   "word": "the",
+   "start": 51.88,
+   "end": 52.06
+  },
+  {
+   "word": "work.",
+   "start": 52.06,
+   "end": 52.71
+  },
+  {
+   "word": "Every",
+   "start": 53.06,
+   "end": 53.32
+  },
+  {
+   "word": "early",
+   "start": 53.32,
+   "end": 53.62
+  },
+  {
+   "word": "morning.",
+   "start": 53.62,
+   "end": 54.3
+  },
+  {
+   "word": "Every",
+   "start": 54.64,
+   "end": 54.92
+  },
+  {
+   "word": "rep.",
+   "start": 54.92,
+   "end": 55.32
+  },
+  {
+   "word": "Every",
+   "start": 55.68,
+   "end": 55.94
+  },
+  {
+   "word": "page.",
+   "start": 55.94,
+   "end": 56.96
+  },
+  {
+   "word": "One",
+   "start": 56.96,
+   "end": 57.12
+  },
+  {
+   "word": "day,",
+   "start": 57.12,
+   "end": 57.5
+  },
+  {
+   "word": "someone",
+   "start": 57.96,
+   "end": 58.2
+  },
+  {
+   "word": "will",
+   "start": 58.2,
+   "end": 58.4
+  },
+  {
+   "word": "ask",
+   "start": 58.4,
+   "end": 58.64
+  },
+  {
+   "word": "how",
+   "start": 58.64,
+   "end": 58.9
+  },
+  {
+   "word": "you",
+   "start": 58.9,
+   "end": 59.06
+  },
+  {
+   "word": "got",
+   "start": 59.06,
+   "end": 59.2
+  },
+  {
+   "word": "so",
+   "start": 59.2,
+   "end": 59.52
+  },
+  {
+   "word": "strong.",
+   "start": 59.52,
+   "end": 59.84
+  },
+  {
+   "word": "And",
+   "start": 59.84,
+   "end": 60.58
+  },
+  {
+   "word": "you'll",
+   "start": 60.58,
+   "end": 60.8
+  },
+  {
+   "word": "know.",
+   "start": 60.8,
+   "end": 61.22
+  },
+  {
+   "word": "It",
+   "start": 61.68,
+   "end": 61.78
+  },
+  {
+   "word": "was",
+   "start": 61.78,
+   "end": 61.92
+  },
+  {
+   "word": "the",
+   "start": 61.92,
+   "end": 62.08
+  },
+  {
+   "word": "cracks.",
+   "start": 62.08,
+   "end": 62.48
+  },
+  {
+   "word": "Filled",
+   "start": 63.1,
+   "end": 63.22
+  },
+  {
+   "word": "with",
+   "start": 63.22,
+   "end": 63.44
+  },
+  {
+   "word": "gold.",
+   "start": 63.44,
+   "end": 63.86
+  }
+ ],
+ "aligner": "stable-ts base.en"
+}

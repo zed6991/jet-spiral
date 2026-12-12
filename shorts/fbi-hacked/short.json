@@ -1,0 +1,60 @@
+{
+  "title": "The Gang That Hacked the FBI",
+  "voice": "Charon",
+  "tempo": 1.06,
+  "direction": "Narrate this YouTube Short like a gripping tech-thriller news explainer: a confident, low, slightly gravelly storyteller revealing something ironic and unsettling. Punchy, fast-paced and urgent, but crisp and clear. Only short beats at the ellipses. Read the quoted banner with a dry, mocking edge. End on the question with a knowing, quiet weight.",
+  "music": { "file": "audio/music/pro1.mp3", "drop": "ShinyHunters use" },
+  "keywords": ["MAY", "FBI", "EXAGGERATES", "HACKED", "MONDAY", "SHINYHUNTERS", "ZERO-DAY", "CLOUD", "TERABYTES",
+    "FIVE", "THOUSAND", "SPOUSES", "SEIZED", "MONEY", "WARNING", "INVESTIGATING", "EXAGGERATING"],
+
+  "hook": {
+    "pages": [
+      { "at": "In", "lines": [
+        { "size": 96, "words": ["IN", "MAY,", "THE"] },
+        { "size": 160, "words": ["FBI"] },
+        { "size": 84, "words": ["WARNED:"] } ] },
+      { "at": "this", "lines": [
+        { "size": 84, "words": ["THIS", "HACKER", "GANG"] },
+        { "size": 100, "words": ["EXAGGERATES"] },
+        { "size": 76, "words": ["WHAT", "IT", "STEALS"] } ] },
+      { "at": "So", "lines": [
+        { "size": 96, "words": ["SO", "THE", "GANG"] },
+        { "size": 150, "words": ["HACKED"] },
+        { "size": 120, "words": ["THE", "FBI"] } ],
+        "stamp": { "text": "BREACHED", "at": "FBI#2+0.1", "size": 120, "rot": -0.12 } }
+    ]
+  },
+
+  "board": {
+    "start": "Monday-0.6",
+    "items": [
+      { "type": "folder", "at": "Monday-0.6", "file": "CASE FILE  No. 2026-0921", "title": ["THE GANG THAT", "HACKED THE FBI"],
+        "sub": "FBIjobs.gov  ·  PeopleSoft  ·  gov cloud", "date": { "text": "SEPT 21 2026", "at": "Monday+0.05" } },
+      { "type": "terminal", "at": "ShinyHunters", "title": "SHINYHUNTERS  -  SESSION 09/21", "tag": "A",
+        "lines": [["> target: peoplesoft", "Oracle's"], ["> exploit: 0-day", "zero-day"],
+                  ["> pivot: fbi gov cloud", "government"], ["> exfil: 2-3 TB", "two"]],
+        "stamps": [{ "text": "ZERO-DAY", "at": "zero-day+0.1", "dx": 30, "dy": 180, "size": 80 }] },
+      { "type": "document", "at": "sample", "header": "LEAKED SAMPLE  -  FBI STAFF", "tag": "B",
+        "quote": ["5,000 employees", "home addresses", "birthdays", "spouses"], "write": ["five", "spouses+0.25"],
+        "circle": { "line": 3, "at": "spouses" } },
+      { "type": "browser", "at": "jobs", "url": "fbijobs.gov", "title": "FBI JOBS",
+        "sub": "careers  ·  special agent applications", "tag": "C", "denied": "seized", "deniedText": "SITE SEIZED",
+        "stamps": [{ "text": "BY SHINYHUNTERS", "at": "ShinyHunters#2", "dx": 10, "dy": 110, "size": 60 }] },
+      { "type": "sticky", "at": "demand", "lines": ["NOT", "money"], "paper": "stickyPink",
+        "note": { "text": "delete the May 15 warning", "at": "warning" } },
+      { "type": "document", "at": "The FBI says", "header": "FBI  -  STATEMENT", "tag": "D",
+        "quote": ["\"...aware of claims", "regarding unauthorized", "activity... currently", "investigating.\""],
+        "write": ["says", "investigating+0.2"], "circle": { "line": 3, "at": "investigating" } }
+    ]
+  },
+
+  "finale": {
+    "pages": [
+      { "at": "who", "y": 820, "lines": [
+        { "size": 110, "words": ["WHO", "WAS"] },
+        { "size": 110, "words": ["EXAGGERATING?"] } ],
+        "stamp": { "text": "UNDER INVESTIGATION", "at": "end", "size": 60, "y": 1200 },
+        "typed": { "text": "fbijobs.gov: \"down for maintenance\"", "at": "end+0.4", "y": 1360 } }
+    ]
+  }
+}
