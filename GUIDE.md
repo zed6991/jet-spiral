@@ -82,7 +82,7 @@ make.py shorts/foo events mix render    # changed cue timings
 make.py shorts/foo voice --force        # re-record narration
 ```
 
-Render settings (environment variables): `WORKERS=n` sets the number of parallel Chrome workers (default is min(6, cores−2)). `CRF=18` sets quality, where lower means better and bigger. `PNG=1` sends frames losslessly.
+Render settings (environment variables): `WORKERS=n` sets the number of parallel Chrome workers (default is min(10, cores−2)). `CRF=18` sets quality, where lower means better and bigger. `PNG=1` sends frames losslessly.
 
 ### Cues (how timing works)
 

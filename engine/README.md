@@ -19,7 +19,7 @@ Word timings use free local alignment once `pip install stable-ts` is done (`ALI
 WARN = 2.5s+ with no camera move or sound, captions shown under 0.3s. `review` sends the stills sheet + mix (not a 360p video), so card text is legible to the judge.
 
 Typical timings: events 3s, mix 5s, snaps 4s, render ~80s for 37s at 1080x1920 (6 parallel Chrome workers).
-Env knobs: `WORKERS=n` (render workers, default min(6, cores-2)), `CRF=16` (quality), `JPEG=1` (lossy frame transfer; PNG is the default and costs no extra time).
+Env knobs: `WORKERS=n` (render workers, default min(10, cores-2)), `CRF=16` (quality), `JPEG=1` (lossy frame transfer; PNG is the default and costs no extra time).
 
 ## Cues
 

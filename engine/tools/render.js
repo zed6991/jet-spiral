@@ -1,7 +1,7 @@
 // Parallel export: N headless Chrome workers each encode a contiguous frame range, then the
 // segments are joined losslessly (concat, stream copy) and the mix is muxed in.
 // Usage: node tools/render.js <shortDir> [width=1080] [out=<shortDir>/out/short.mp4]
-//   env UPSCALE=1440 (also write a 1440p upload master), WORKERS=n (default min(6, cores-2)), JPEG=1 (lossy frame transfer, old default), CRF=16, FPS=n (else short.json "fps", else 30)
+//   env UPSCALE=1440 (also write a 1440p upload master), WORKERS=n (default min(10, cores-2)), JPEG=1 (lossy frame transfer, old default), CRF=16, FPS=n (else short.json "fps", else 30)
 //   Frames go to x264 as lossless PNG: same render time as JPEG, measurably closer to the page (SSIM).
 const { spawn, spawnSync } = require('child_process');
 const os = require('os');
@@ -52,7 +52,7 @@ async function main() {
   FPS = parseInt(process.env.FPS || spec.fps || (spec.style === 'real' ? '60' : '30'), 10);
   const width = parseInt(process.argv[3] || '1080', 10);
   const out = path.resolve(process.argv[4] || path.join(shortDir, 'out', 'short.mp4'));
-  const workers = parseInt(process.env.WORKERS || String(Math.max(1, Math.min(6, os.cpus().length - 2))), 10);
+  const workers = parseInt(process.env.WORKERS || String(Math.max(1, Math.min(10, os.cpus().length - 2))), 10);
   const audio = path.join(shortDir, 'audio', 'mix.wav');
   if (!fs.existsSync(audio)) throw new Error('missing ' + audio + ' (run the mix step first)');
   const tmp = path.join(shortDir, 'out', '_segments');

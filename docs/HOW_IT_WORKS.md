@@ -100,7 +100,7 @@ the voice and sets the final loudness to -14 LUFS.
 
 ## 7. Rendering
 
-`render.js` opens up to six headless Chrome windows. Each one draws its own part of the film and passes the frames to
+`render.js` opens up to ten headless Chrome windows (`WORKERS=n` changes it). Each one draws its own part of the film and passes the frames to
 ffmpeg. The parts are joined without re-encoding and the sound is added. The result is 1080x1920 at 60 fps, with an
 optional upscaled 1440p copy for YouTube.
 
