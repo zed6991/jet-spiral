@@ -5,6 +5,7 @@ sound effects are generated locally, and one command takes a script to a checked
 
 | Read this | For |
 |---|---|
+| **[docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md)** | **How a video is generated, from script to MP4. Start here** |
 | [docs/REAL_WORKFLOW.md](docs/REAL_WORKFLOW.md) | The current workflow, step by step |
 | [CLAUDE.md](CLAUDE.md) | House style rules, narration recipe and gotchas |
 | [docs/WRITING.md](docs/WRITING.md) | How to write a script |
@@ -13,7 +14,7 @@ sound effects are generated locally, and one command takes a script to a checked
 ## How it works
 
 ```
-script.txt ──► voice (Qwen3-TTS) ──► word timings (stable-ts) ──┐
+script.txt ──► voice (VoxCPM2) ───► word timings (stable-ts) ──┐
                                                                 ▼
 short.json (scenes cued by spoken phrases) ──► kit  engine/web/js/rl-<kit>.js
                                                                 │
@@ -31,9 +32,11 @@ that defines the 3D scene, cameras and on-screen graphics. Scenes are cued by ph
 ## Setup
 
 - Python 3.11+ with `pip install -r requirements.txt`, Node.js with `npm install`, `ffmpeg` and Google Chrome.
-- `source env.sh` puts the tools on the path and activates the Python environment.
-- Local audio needs ComfyUI on port 8188 (voice and SFX) and, for the music step only, a second instance on port 8189
+- `env.sh` is not in git. It is a small local script that puts the tools on the path and activates the Python environment.
+- Local audio needs ComfyUI on port 8188 for music and SFX. On a Mac, the music step needs a second instance on port 8189
   started with `--bf16-unet` (`COMFY_URL=http://127.0.0.1:8189`).
+- The voice (VoxCPM2) runs in its own Python environment (`VOX_PY`) and copies a reference clip: a `.wav` plus a `.txt`
+  transcript in `VOICE_REFS`. Neither the model nor the clip is in git.
 - Uploading needs `client_secret.json` and `youtube_token.json` in the repo root. Both are gitignored.
 
 ## Make a Short

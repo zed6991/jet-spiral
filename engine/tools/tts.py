@@ -8,7 +8,9 @@ the voice instead. "tts_seed" fixes the take (default 7). "tts_takes": n makes n
 each locally and keeps the one that reads the script most faithfully with the fewest dead-air pauses (others kept as takes/<voice>_s<seed>.wav).
 "tts": "clone" copies a real reference voice with Chatterbox (mlx-audio, MIT): "voice_ref" names a clip in ~/ai/voice-refs/refs
 (or is a path to a wav). The script is read in chunks of a few sentences, each chunk gets "tts_takes" takes and the most
-faithful one is kept. "tts_exaggeration" (0.5) sets expressiveness, "tts_cfg" (0.5) how tightly pacing follows the reference."""
+faithful one is kept. "tts_exaggeration" (0.5) sets expressiveness, "tts_cfg" (0.5) how tightly pacing follows the reference.
+With "tts_engine": "voxcpm" the clone is made by VoxCPM2 instead (tts_vox_worker.py, 48 kHz). The owner's narrator since
+12 Dec 2026 is "voice_ref": "voice1" on that engine; takes whose pitch drifts from the reference score lower."""
 import hashlib
 import json
 import os
@@ -120,6 +122,7 @@ CUSTOM_SPEAKERS = {"Aiden", "Dylan", "Eric", "Ono_Anna", "Ryan", "Serena", "Sohe
 
 
 VOICE_REFS = Path(os.environ.get("VOICE_REFS", str(Path.home() / "ai" / "voice-refs" / "refs")))
+VOX_PY = os.environ.get("VOX_PY", str(Path.home() / "tts_env" / "tests" / "vox" / "Scripts" / "python.exe"))
 CLONE_MODEL = os.environ.get("CLONE_MODEL", "mlx-community/chatterbox-fp16")
 
 
@@ -140,8 +143,26 @@ def trim(x, sr, thresh=0.012, pad=0.03):
     return x[max(0, idx[0] - int(pad * sr)): idx[-1] + int(pad * sr)]
 
 
+def median_pitch(path):
+    """Median pitch (Hz) of the voiced parts, by autocorrelation."""
+    x, sr = sf.read(path)
+    x = x if x.ndim == 1 else x[:, 0]
+    w, found = int(0.04 * sr), []
+    level = np.sqrt(np.mean(x ** 2))
+    for i in range(0, len(x) - w, w):
+        s = x[i:i + w] - x[i:i + w].mean()
+        if np.sqrt(np.mean(s ** 2)) < level:
+            continue
+        a = np.correlate(s, s, "full")[w - 1:]
+        lo, hi = int(sr / 320), int(sr / 65)
+        k = lo + int(a[lo:hi].argmax())
+        if a[k] > 0.5 * a[0]:
+            found.append(sr / k)
+    return float(np.median(found)) if found else 0.0
+
+
 def synth_clone(d, voice, script, spec):
-    """Chatterbox clone of a reference voice: chunked, best of n takes per chunk, joined with short breaths of silence."""
+    """Chatterbox (or VoxCPM2) clone of a reference voice: chunked, best of n takes per chunk, joined with short breaths of silence."""
     import stable_whisper
     ref = Path(spec.get("voice_ref", ""))
     ref = ref if ref.suffix == ".wav" and ref.exists() else VOICE_REFS / f"{spec.get('voice_ref')}.wav"
@@ -159,8 +180,11 @@ def synth_clone(d, voice, script, spec):
            "exaggeration": float(spec.get("tts_exaggeration", 0.5)), "cfg": float(spec.get("tts_cfg", 0.5)),
            "temperature": float(spec.get("tts_temperature", 0.8)), "model": CLONE_MODEL}
     (work / "job.json").write_text(json.dumps(job))
-    r = subprocess.run([LOCAL_PY, str(Path(__file__).with_name("tts_clone_worker.py")), str(work / "job.json")],
-                       capture_output=True, text=True)
+    vox = spec.get("tts_engine") == "voxcpm"
+    py, worker = (VOX_PY, "tts_vox_worker.py") if vox else (LOCAL_PY, "tts_clone_worker.py")
+    r = subprocess.run([py, str(Path(__file__).with_name(worker)), str(work / "job.json")],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    ref_pitch = median_pitch(ref) if vox else 0
     if r.returncode != 0:
         raise SystemExit(f"clone TTS failed:\n{(r.stderr or r.stdout)[-1500:]}")
     model = stable_whisper.load_model(os.environ.get("ALIGN_MODEL", "small.en"), device="cpu")
@@ -173,17 +197,20 @@ def synth_clone(d, voice, script, spec):
             score, acc, gaps = take_score(wav, text, model)
             rate = len(text.split()) / sf.info(wav).duration   # words per second: penalise rushed or dragging reads
             score -= 8.0 * max(0.0, abs(rate - 2.75) - 0.45)
+            if ref_pitch:   # keep one narrator: more than 1.5 semitones off the reference costs points
+                drift = 12 * np.log2(max(median_pitch(wav), 1) / ref_pitch)
+                score -= 4.0 * max(0.0, abs(drift) - 1.5)
             rows.append((round(score, 1), k, acc, rate))
         score, k, acc, rate = max(rows)
         print(f"  chunk {i + 1}/{len(chunks)}: take {k} (words {acc:.0f}%, {rate:.2f} w/s; scores {[r[0] for r in rows]})")
         x, sr = sf.read(work / f"c{i}_t{k}.wav")
         parts += [trim(x, sr), np.zeros(int(gap * sr))]
     x = np.concatenate(parts[:-1])
-    fade = int(0.01 * SAMPLE_RATE)
+    fade = int(0.01 * sr)
     x[:fade] *= np.linspace(0, 1, fade); x[-fade:] *= np.linspace(1, 0, fade)
     out = takes_dir / f"{voice}.wav"
-    sf.write(out, x, SAMPLE_RATE)
-    print(f"{out.name}: {len(x) / SAMPLE_RATE:.2f}s (Chatterbox clone of {ref.stem}, {len(chunks)} chunks x {n} takes)")
+    sf.write(out, x, sr)
+    print(f"{out.name}: {len(x) / sr:.2f}s ({'VoxCPM2' if vox else 'Chatterbox'} clone of {ref.stem}, {len(chunks)} chunks x {n} takes)")
     return out
 
 
@@ -194,9 +221,9 @@ def take_score(wav, script, model):
     heard = model.transcribe(str(wav), language="en", verbose=None).text
     acc = 100 * difflib.SequenceMatcher(None, norm(script), norm(heard)).ratio()
     err = subprocess.run(["ffmpeg", "-i", str(wav), "-af", "silencedetect=n=-38dB:d=0.75", "-f", "null", "-"], capture_output=True, text=True).stderr
-    x, _ = sf.read(wav)
+    x, rate = sf.read(wav)
     starts = [float(v) for v in re.findall(r"silence_start: ([0-9.]+)", err)]
-    gaps = sum(1 for v in starts if 0.3 < v < len(x) / SAMPLE_RATE - 0.8)   # long pauses inside the read
+    gaps = sum(1 for v in starts if 0.3 < v < len(x) / rate - 0.8)   # long pauses inside the read
     clip = float(np.mean(np.abs(x) > 0.985)) * 1e4
     return acc - 1.5 * gaps - clip, acc, gaps
 

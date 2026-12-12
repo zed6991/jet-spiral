@@ -47,7 +47,7 @@ Topic: <TOPIC_HERE>
 ## Script & Audio
 - **Script (`script.txt`):** 85–106 words (35–40s), junior-level, 2+ verified sources. Arc: hook question → wrong guess → real answer → 3–4 mechanism beats → optional myth (`NOT PROVEN` grey stamp) → looping payoff.
 - **Metadata (`upload.txt`):** `Category: 27`, sources, `"Rendered entirely in code … AI-generated narration."`
-- **Audio (`short.json`):** `tts: "clone"`, `voice: "L3000"`, `tempo: 1.0`, `music.engine: "ace"` (~104–106 bpm), `sfx_ai: true` (one SFX per beat).
+- **Audio (`short.json`):** `tts: "clone"`, `tts_engine: "voxcpm"`, `voice` and `voice_ref: "voice1"`, `tts_takes: 6`, `voice_fx: "natural"`, `tempo: 1.0`, `music.engine: "ace"` (~104–106 bpm), `sfx_ai: true` (one SFX per beat).
 
 ## Execution Gates (Run in Order)
 1. **Scaffold & Voice:** `python engine/tools/make.py new <slug>`, write `script.txt`/`short.json`/`upload.txt`, start ComfyUI (`C:\ComfyUI\ComfyUI_windows_portable\run_nvidia_gpu.bat` on `127.0.0.1:8188`), run `make.py shorts/<slug> voice vo align` (use `ALIGN_MODEL=small.en` if words collapse).

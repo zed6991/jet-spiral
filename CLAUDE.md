@@ -54,7 +54,7 @@ Set `"style": "real", "kit": "<kit>"` in `short.json`. The kit lives in `engine/
 - **Sentences:** short, with one idea each and no jargon.
 - **Pacing:** `"tempo": 1.0`. 1.05 felt rushed.
 - **`direction`:** "Simple, friendly and clear, like explaining to a curious 12-year-old. Relaxed pace, short sentences, a little playful, warm payoff at the end."
-- **Voice:** Qwen3-TTS via ComfyUI (`"tts": "comfy"`, `tts_takes` 3, `voice_fx` "hq").
+- **Voice (owner's pick, 12 Dec 2026):** voice 1, a local VoxCPM2 clone: `"tts": "clone", "tts_engine": "voxcpm", "voice": "voice1", "voice_ref": "voice1", "tts_takes": 6, "voice_fx": "natural"`. About 7 min for 110 words. `make.py new` still scaffolds the old Qwen voice: change it by hand. Credit LibriTTS-R (CC BY 4.0) in `upload.txt`.
 - **Music:** ACE-Step (`"engine": "ace"`). It needs a second ComfyUI on port 8189 started with `--bf16-unet`, selected via `COMFY_URL`. Stop it afterwards.
 - **SFX:** Stable Audio (`"sfx_ai": true`).
 - **Dates:** don't say "this week" or "today" in news scripts, because the take may publish days later. Put the event date on screen instead.

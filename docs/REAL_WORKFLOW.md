@@ -21,7 +21,8 @@ Everything under `audio/` except `words.json`, `words_raw.json` and `events.json
    ELI5/TIL) into `shorts/_briefs/<date>-candidates.json`. The `/trend-short` skill automates the whole chain.
 2. **Write** `script.txt`, `short.json` (copied from a recent Short) and `upload.txt`.
    On `feat/quality-pass`, `python engine/tools/make.py new <name>` scaffolds all three in this style.
-3. **Voice and timings.** Local ComfyUI on port 8188 must be running.
+3. **Voice and timings.** Since 12 Dec 2026 the voice is a VoxCPM2 clone (`"tts": "clone", "tts_engine": "voxcpm"`), which
+   does not need ComfyUI. The `voice` line below describes the older Qwen setup.
    `python engine/tools/make.py shorts/<name> voice vo align`
    - `voice`: Qwen3-TTS VoiceDesign via ComfyUI, best of `tts_takes`, optionally filtered by `tts_window` (seconds).
    - `vo`: pause tightening, tempo and the `hq` vocal chain.
